@@ -1034,3 +1034,6 @@ html.large .bigbtn__txt b { font-size: 1.3rem; }
 .dacts .dact__ico svg { width: 14px; height: 14px; }
 .dacts .dact b { font-size: .82rem; }
 .dacts .dact__sub { font-size: .6rem; margin-top: 0; }
+.trio--home { background: linear-gradient(135deg, #EAF7F1 0%, #E7F2FB 48%, #FDEFE2 100%); box-shadow: inset 0 0 0 1px rgba(120, 170, 160, .14); }
+.trio--home .trio__eyebrow { color: #2E8B72; }
+.trio--home .trio3 img { height: 96px; }
