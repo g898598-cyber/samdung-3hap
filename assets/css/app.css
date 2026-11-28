@@ -1011,3 +1011,7 @@ html.large .card__dish { font-size: .78rem; }
 .bigbtn:active { transform: translateY(1px); }
 html.large .bigbtn { min-height: 92px; }
 html.large .bigbtn__txt b { font-size: 1.3rem; }
+.trio3 { gap: 0; }
+.trio3 img { height: 86px; }
+.trio--home .trio3 img { height: 80px; }
+.trio--shop .trio3 img { height: 92px; }
