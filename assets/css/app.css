@@ -308,7 +308,7 @@ html.large .creator__t { font-size: .92rem; }
 .shop-item.is-done .shop-item__name { color: var(--ink-3); text-decoration: line-through; }
 .shop-item__name { font-size: .92rem; font-weight: 600; letter-spacing: -0.02em; }
 .shop-item__qty { margin-left: auto; font-size: .82rem; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
-.shop-item__qty.is-sauce { color: var(--sauce); font-weight: 700; }
+.shop-item__qty.is-sauce { color: var(--ink-2); font-weight: 700; }
 .shop-item.is-done .shop-item__qty { color: var(--ink-3); font-weight: 500; }
 .shop-del { flex: none; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #C9C4B9; }
 .shop-del svg { width: 14px; height: 14px; }
