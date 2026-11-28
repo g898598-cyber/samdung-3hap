@@ -408,7 +408,7 @@
     const spicy = /떡볶이|마라|매운|청양|불닭|짬뽕|고추장/.test([r && r.name, r && r.tagline].join(' '));
     return '<div class="bigacts" role="group" aria-label="바로 가기">' +
       '<button class="bigbtn bigbtn--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
-        '<span class="bigbtn__txt"><b>원본영상</b><span>' + videoCount + '개 영상 보기</span></span>' +
+        '<span class="bigbtn__txt"><b>원본영상</b><span>3합 3개 영상 보기</span></span>' +
         '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/c2.webp" alt="" loading="lazy" /></span>' +
       '</button>' +
       '<button class="bigbtn bigbtn--shop" type="button" data-act="jump" data-to="secShop">' +
@@ -888,7 +888,7 @@
       photoLine(r) +
 
       '<div class="dacts" role="group" aria-label="빠른 실행">' +
-        '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="원본영상 ' + videoCount + '개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">' + videoCount + '개 영상</span></button>' +
+        '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="3합 원본영상 3개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">3합 3개</span></button>' +
         '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
         '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop" aria-label="이 요리 추천 상품 4개로 바로 가기"><span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b><span class="dact__sub">추천 상품 4개</span></button>' +
       '</div>' +
