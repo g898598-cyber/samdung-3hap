@@ -310,7 +310,7 @@
         '<a class="card__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
           '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
           '<span class="card__pop">' +
-            '<em class="card__hook">' + esc(pt.hook) + '</em>' +
+            '<em class="card__hook' + (pt.hook.length > 12 ? ' card__hook--xs' : pt.hook.length > 9 ? ' card__hook--s' : pt.hook.length > 7 ? ' card__hook--m' : '') + '">' + esc(pt.hook) + '</em>' +
             (pt.dish ? '<b class="card__dish">' + esc(pt.dish) + '</b>' : '') +
           '</span>' +
         '</a>' +
@@ -403,20 +403,23 @@
     return '<span class="trio3 ' + (cls || '') + '"><img class="stk" src="' + src + '" alt="" loading="lazy" /></span>';
   }
 
-  /* v1.7.1 · 상세 하단 큰 버튼 2개 (원본영상 · 최저가 구매) + 세쌍둥이 이모티콘
-     c4 = 대박!! (새 시트에서 누끼), c5 = 특가다!! — 잔상 픽셀 0개 컷 */
-  function bigActions(r, videoCount) {
-    return '<div class="bigacts" role="group" aria-label="바로 가기">' +
+  /* v1.7.1 · 상세 하단 큰 버튼 (각각 따로 배치 가능)
+     c6 = 대박!!, c7 = 특가다!! — 새 시트 누끼(글씨 제거·잔상 0) */
+  function bigBtnVideo() {
+    return '<div class="bigacts" role="group" aria-label="원본영상 바로 가기">' +
       '<button class="bigbtn bigbtn--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
         '<span class="bigbtn__txt"><b>원본영상</b><span>세 사람 + 참고 영상</span></span>' +
-        '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/c4.webp" alt="대박!" loading="lazy" /></span>' +
-      '</button>' +
+        '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/c6.webp" alt="대박!" loading="lazy" /></span>' +
+      '</button></div>';
+  }
+  function bigBtnShop() {
+    return '<div class="bigacts" role="group" aria-label="최저가 구매 바로 가기">' +
       '<button class="bigbtn bigbtn--shop" type="button" data-act="jump" data-to="secShop">' +
         '<span class="bigbtn__txt"><b>최저가 구매</b><span>추천 상품 4개 보기</span></span>' +
-        '<span class="bigbtn__art"><img class="stk stk--wiggle" src="assets/images/stickers/c5.webp" alt="특가다!" loading="lazy" /></span>' +
-      '</button>' +
-    '</div>';
+        '<span class="bigbtn__art"><img class="stk stk--wiggle" src="assets/images/stickers/c7.webp" alt="특가다!" loading="lazy" /></span>' +
+      '</button></div>';
   }
+  function bigActions(r, videoCount) { return bigBtnShop() + bigBtnVideo(); }
 
   function trioBanner(kind, r) {
     if (kind === 'home') {
@@ -882,27 +885,30 @@
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      /* v1.7.1 · 상단 2단: 왼쪽 작은 음식 사진(약 38%) + 오른쪽 재료 — 스크롤 최소화 */
-      '<div class="dsplit">' +
-        '<div class="dsplit__pic">' +
-          (r.image ? '<img src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="dsplit__noimg">' + I.pot + '</span>') +
+      /* v1.7.1 · 상단: 왼쪽 작은 음식 사진(43%) + 오른쪽 세로 3버튼 (사진 높이와 꼭 맞춤) */
+      '<div class="dtop2">' +
+        '<div class="dtop2__pic">' +
+          (r.image ? '<img src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="dtop2__noimg">' + I.pot + '</span>') +
           photoLine(r, true) +
         '</div>' +
-        '<div class="dsplit__ing">' +
-          (r.tagline ? '<p class="dsplit__tag">' + esc(r.tagline) + '</p>' : '') +
-          '<div class="dsec__h dsec__h--ing"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지</span></div>' +
-          '<div class="ingcol">' +
-            (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
-            (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') +
-          '</div>' +
+        '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
+          '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
+            '<span class="dact__ico">' + I.play + '</span><b>원본영상</b></button>' +
+          '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips">' +
+            '<span class="dact__ico">' + I.spark + '</span><b>3합 비법</b></button>' +
+          '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop">' +
+            '<span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b></button>' +
         '</div>' +
       '</div>' +
-      '<button class="ing-add ing-add--line" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
 
-      '<div class="dacts" role="group" aria-label="빠른 실행">' +
-        '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="3합 원본영상 4개 채널 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">3합 3개</span></button>' +
-        '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
-        '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop" aria-label="이 요리 추천 상품 4개로 바로 가기"><span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b><span class="dact__sub">추천 상품 4개</span></button>' +
+      '<div class="dsec dsec--ing">' +
+        (r.tagline ? '<p class="dtag">' + esc(r.tagline) + '</p>' : '') +
+        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지 (양념 포함)</span></div>' +
+        '<div class="ing4">' +
+          (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
+          (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') +
+        '</div>' +
+        '<button class="ing-add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
       '</div>' +
 
       '<div class="dsec dsec--steps">' +
@@ -919,6 +925,10 @@
 
       (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
 
+      bigBtnShop() +
+      recipeShopSec(r) +
+
+      bigBtnVideo() +
       /* v1.7.1 · 원본영상: 4명 채널 버튼 카드를 펼쳐서 (중복 얇은 줄 없음) */
       '<section class="dsec dsec--videos" id="secVideos">' +
         '<div class="dsec__h"><h2>원본영상</h2><span>세 사람의 영상 · 옥주부는 참고</span></div>' +
@@ -932,8 +942,6 @@
         '<div class="srcline"><p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
       '</div></details>' +
 
-      bigActions(r, videoCount) +
-      recipeShopSec(r) +
       '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
     '</div>';
   }
