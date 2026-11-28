@@ -107,5 +107,179 @@
       "status": "pending",
       "url": "https://search.shopping.naver.com/search/all?query=%EC%83%88%EC%9A%B0%EC%A0%93%20500g"
     }
+  },
+  "showcase": {
+    "_readme": [
+      "장보기 탭의 '한 줄 4칸 바둑판' 상품관. items 를 4개 단위로 끊어 한 줄에 4개씩 그린다.",
+      "가격(price)은 네이버 쇼핑 커넥트 '발급 링크 관리'에 뜬 할인가(2026-11-28 기준)다.",
+      "url 은 branding 링크가 아니라 개인에게 발급된 https://naver.me/... 제휴 링크만 넣는다.",
+      "고지 문구는 disclosure 를 그대로 쓰고, 상품관 바로 위에 표시한다."
+    ],
+    "title": "삼둥이의 집밥 장보기 특가",
+    "subtitle": "레시피에 쓰는 양념부터 살림템까지 · 4개씩 한눈에",
+    "disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    "priceNote": "가격은 2026년 11월 28일 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "items": [
+      {
+        "id": "soy4",
+        "name": "해찬들 간장 4종",
+        "sub": "진간장·국간장·맛간장·양조간장",
+        "price": 4490,
+        "emoji": "🍶",
+        "tint": "#F6EBDC",
+        "url": "https://naver.me/FP8HRJi0",
+        "store": "CJ제일제당"
+      },
+      {
+        "id": "sesame",
+        "name": "국산 참기름 180ml",
+        "sub": "저온압착 진한 참기름",
+        "price": 27900,
+        "emoji": "🫙",
+        "tint": "#F4EEDC",
+        "url": "https://naver.me/GT48rYKd",
+        "store": "농부창고"
+      },
+      {
+        "id": "gochugaru",
+        "name": "국산 고춧가루 500g",
+        "sub": "한근 · 보통맛",
+        "price": 13900,
+        "emoji": "🌶️",
+        "tint": "#FCE7E1",
+        "url": "https://naver.me/5YopZY5V",
+        "store": "상주이장님농장"
+      },
+      {
+        "id": "garlic",
+        "name": "국내산 다진마늘 1kg",
+        "sub": "냉장 · 손질 없이",
+        "price": 8900,
+        "emoji": "🧄",
+        "tint": "#F0F3E6",
+        "url": "https://naver.me/Fjm6ykAF",
+        "store": "더싱싱"
+      },
+      {
+        "id": "olive",
+        "name": "엑스트라버진 올리브오일 1L",
+        "sub": "냉압착 유리병",
+        "price": 12330,
+        "emoji": "🫒",
+        "tint": "#F3F0DE",
+        "url": "https://naver.me/50BPhWfR",
+        "store": "위레스코"
+      },
+      {
+        "id": "spam",
+        "name": "스팸 클래식 340g×9",
+        "sub": "통조림 햄 · 대용량",
+        "price": 41300,
+        "emoji": "🥫",
+        "tint": "#FBE8E7",
+        "url": "https://naver.me/FlBEy69m",
+        "store": "코어링크스토어"
+      },
+      {
+        "id": "dasida",
+        "name": "다시다 쇠고기골드 1kg",
+        "sub": "국물·만능 조미료",
+        "price": 20480,
+        "emoji": "🍲",
+        "tint": "#F6EAD8",
+        "url": "https://naver.me/Fc6DZE5J",
+        "store": "CJ제일제당"
+      },
+      {
+        "id": "foil",
+        "name": "에어프라이어 종이호일 150매",
+        "sub": "원형·사각 무표백",
+        "price": 9900,
+        "emoji": "📄",
+        "tint": "#EDF1F5",
+        "url": "https://naver.me/xwoAxU0i",
+        "store": "이놀"
+      },
+      {
+        "id": "gim",
+        "name": "한나네김 조미김 8봉",
+        "sub": "구운김 · 밥도둑",
+        "price": 18800,
+        "emoji": "🍙",
+        "tint": "#E9F1E4",
+        "url": "https://naver.me/IGsNoTI0",
+        "store": "한나네김"
+      },
+      {
+        "id": "chicken",
+        "name": "단백질 닭가슴살",
+        "sub": "메이크샐러드 · 100g",
+        "price": 4900,
+        "emoji": "🍗",
+        "tint": "#FBEAE2",
+        "url": "https://naver.me/Gpri4U2b",
+        "store": "메이크샐러드"
+      },
+      {
+        "id": "tangerine",
+        "name": "제주 노지 감귤",
+        "sub": "겨울 귤 · 3kg",
+        "price": 14900,
+        "emoji": "🍊",
+        "tint": "#FFF1D9",
+        "url": "https://naver.me/5xgrzbRe",
+        "store": "인하네"
+      },
+      {
+        "id": "beef",
+        "name": "투뿔 한우 갈비살",
+        "sub": "숙성 · 구이용",
+        "price": 31900,
+        "emoji": "🥩",
+        "tint": "#F9E5E3",
+        "url": "https://naver.me/xiLJKQeR",
+        "store": "화려한우"
+      },
+      {
+        "id": "pan",
+        "name": "테팔 프라이팬 20cm",
+        "sub": "인덕션 겸용 · 티타늄",
+        "price": 24900,
+        "emoji": "🍳",
+        "tint": "#ECEFF3",
+        "url": "https://naver.me/5PWL7UiX",
+        "store": "테팔"
+      },
+      {
+        "id": "towel",
+        "name": "호텔 수건 200g",
+        "sub": "코튼클라우드 40수",
+        "price": 4390,
+        "emoji": "🧺",
+        "tint": "#E9F1F1",
+        "url": "https://naver.me/GKIiTnwu",
+        "store": "코튼클라우드"
+      },
+      {
+        "id": "mask",
+        "name": "KF94 마스크 100매",
+        "sub": "데일리핏 새부리형",
+        "price": 15800,
+        "emoji": "😷",
+        "tint": "#ECF0F7",
+        "url": "https://naver.me/5T0WkZRd",
+        "store": "메디케이알"
+      },
+      {
+        "id": "wipes",
+        "name": "미엘 물티슈 100매×20",
+        "sub": "캡형 · 아기 물티슈",
+        "price": 23900,
+        "emoji": "🧻",
+        "tint": "#EDF3EE",
+        "url": "https://naver.me/GtYKSc19",
+        "store": "미엘물티슈"
+      }
+    ]
   }
 }
