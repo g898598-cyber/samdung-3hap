@@ -1050,9 +1050,9 @@ html.large .ingc { font-size: 1.28rem; }
 
 /* ══ v1.7.1 ══════════════════════════════════════════════════ */
 /* ① 홈 카드 제목 — 캘리그라피(손붓) 굵은 제목 + 진한 그라데이션·그림자 */
-@font-face { font-family: 'Bagel'; font-weight: 400; font-style: normal; font-display: swap;
-  src: url('../fonts/bagel-fat-one.woff2') format('woff2'); }
-.card__hook { font-family: 'Bagel', 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+@font-face { font-family: 'Jua'; font-weight: 400; font-style: normal; font-display: swap;
+  src: url('../fonts/jua-400.woff2') format('woff2'); }
+.card__hook { font-family: 'Jua', 'Jua', 'Pretendard', sans-serif; font-weight: 400;
   font-size: 1.14rem; line-height: 1.12; letter-spacing: -0.012em; color: #FFE071;
   text-shadow: 0 1px 0 rgba(58, 18, 0, .95), 0 2px 2px rgba(0, 0, 0, .85),
                0 3px 0 rgba(58, 18, 0, .55), 0 8px 18px rgba(0, 0, 0, .75);
@@ -1158,3 +1158,160 @@ html.large .vch__card { min-height: 0; }
 /* 채널 검색으로 연결되는 카드의 돋보기 아이콘은 선으로 그린다 */
 .vch__play--search { background: #EEF3FF; color: #2563EB; }
 .vch__play--search svg { fill: none; stroke: currentColor; stroke-width: 2.2; margin-left: 0; }
+
+/* ══ v1.7.2 · 홈 카드 제목을 유튜브 썸네일처럼 — 사진 가운데 크게 ══ */
+.card__pop {
+  position: absolute; inset: 0; left: 0; right: 0; top: 0; bottom: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 3px; padding: 8px 7px; text-align: center;
+  background:
+    radial-gradient(120% 90% at 50% 52%, rgba(12, 6, 3, .62) 0%, rgba(12, 6, 3, .40) 52%, rgba(12, 6, 3, .10) 100%);
+}
+.card__hook {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.44rem; line-height: 1.06; letter-spacing: -0.01em; color: #FFE04A;
+  padding: 0; max-width: 100%;
+  text-shadow:
+    -2px -2px 0 #3A1200, 2px -2px 0 #3A1200, -2px 2px 0 #3A1200, 2px 2px 0 #3A1200,
+    -2px 0 0 #3A1200, 2px 0 0 #3A1200, 0 -2px 0 #3A1200, 0 2px 0 #3A1200,
+    0 5px 12px rgba(0, 0, 0, .85);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+  overflow: hidden; word-break: keep-all; text-wrap: balance;
+}
+.card__dish {
+  font-family: 'Pretendard', sans-serif; font-weight: 800;
+  font-size: 1.02rem; letter-spacing: -0.03em; color: #FFFFFF; opacity: 1;
+  text-shadow:
+    -1.6px -1.6px 0 rgba(26, 10, 0, .95), 1.6px -1.6px 0 rgba(26, 10, 0, .95),
+    -1.6px 1.6px 0 rgba(26, 10, 0, .95), 1.6px 1.6px 0 rgba(26, 10, 0, .95),
+    0 1.6px 0 rgba(26, 10, 0, .95), 0 -1.6px 0 rgba(26, 10, 0, .95),
+    0 4px 10px rgba(0, 0, 0, .8);
+  white-space: normal; overflow: visible; text-overflow: clip;
+}
+html.large .card__hook { font-size: 1.52rem; }
+html.large .card__dish { font-size: 1.1rem; }
+@media (max-width: 359px) {
+  .card__hook { font-size: 1.28rem; }
+  .card__dish { font-size: .94rem; }
+}
+
+/* v1.7.2 · 요리명도 썸네일 스티커처럼 — 빨간 배지 + 흰 글씨 + 살짝 기울임 */
+.card__dish {
+  align-self: center; margin-top: 4px; padding: 1px 9px 2px;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.06rem; letter-spacing: -0.005em; color: #FFF8F2; opacity: 1;
+  background: linear-gradient(180deg, #FF4326 0%, #D2150A 100%);
+  border: 1.5px solid rgba(46, 8, 0, .92); border-radius: 9px;
+  box-shadow: 0 3px 0 rgba(46, 8, 0, .55), 0 8px 16px rgba(0, 0, 0, .55);
+  transform: rotate(-1.4deg);
+  text-shadow: 0 1px 0 rgba(70, 10, 0, .85), 0 2px 5px rgba(0, 0, 0, .5);
+  white-space: normal; text-align: center; line-height: 1.18;
+}
+html.large .card__dish { font-size: 1.12rem; }
+@media (max-width: 359px) { .card__dish { font-size: .96rem; padding: 0 7px 1px; } }
+
+/* ══ v1.7.3 · 제목 글씨체 Jua(주아) + 카드 너비에 맞춘 크기 (…로 잘리지 않게) ══ */
+.card__hook {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.6rem; line-height: 1.08; letter-spacing: -0.005em;
+  display: block; overflow: visible; -webkit-line-clamp: unset; -webkit-box-orient: unset;
+  text-wrap: balance;
+}
+.card__hook--m { font-size: 1.46rem; }
+.card__hook--s { font-size: 1.34rem; }
+.card__hook--xs { font-size: 1.22rem; }
+.card__dish {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.04rem; letter-spacing: 0;
+}
+html.large .card__hook { font-size: 1.72rem; }
+html.large .card__hook--m { font-size: 1.56rem; }
+html.large .card__hook--s { font-size: 1.42rem; }
+html.large .card__hook--xs { font-size: 1.3rem; }
+html.large .card__dish { font-size: 1.12rem; }
+@media (max-width: 359px) {
+  .card__hook { font-size: 1.44rem; }
+  .card__hook--m { font-size: 1.34rem; }
+  .card__hook--s { font-size: 1.24rem; }
+  .card__hook--xs { font-size: 1.14rem; }
+  .card__dish { font-size: .96rem; }
+}
+
+/* ══ v1.7.3 · 상세 상단: 왼쪽 음식 사진 60% + 오른쪽 슬림 3버튼 ══ */
+.dtop2 { display: grid; grid-template-columns: minmax(0, 60%) minmax(0, 1fr); gap: 8px;
+  margin: 8px 12px 0; align-items: stretch; }
+.dtop2__pic { position: relative; min-width: 0; border-radius: 16px; overflow: hidden;
+  background: #E9E3D6; box-shadow: 0 8px 20px -12px rgba(22, 21, 15, .5); }
+.dtop2__pic > img { display: block; width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.dtop2__noimg { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1/1;
+  color: var(--ink-3); }
+.dtop2__noimg svg { width: 28px; height: 28px; }
+.dtop2__pic .photo-cr { position: absolute; left: 0; right: 0; bottom: 0; margin: 0;
+  padding: 12px 7px 4px; font-size: .5rem; line-height: 1.25; color: #FFF; letter-spacing: -.01em;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, .55) 62%, rgba(0, 0, 0, .72) 100%);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .9); overflow-wrap: anywhere; }
+.dtop2__pic .photo-cr a { color: #FFF; text-decoration: underline; text-underline-offset: 1px; }
+.dtop2__acts { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.dtop2__acts .dact { flex: 1 1 0; min-height: 0; display: flex; flex-direction: row; align-items: center;
+  justify-content: center; gap: 6px; padding: 0 8px; border-radius: 13px; }
+.dtop2__acts .dact__ico { width: 22px; height: 22px; border-radius: 7px; flex: none; }
+.dtop2__acts .dact__ico svg { width: 12px; height: 12px; }
+.dtop2__acts .dact b { margin: 0; font-size: .86rem; letter-spacing: -.04em; line-height: 1.15; text-align: left; }
+html.large .dtop2__acts .dact b { font-size: .92rem; }
+
+/* 재료는 전체 가로폭에서 2~3줄로 콤팩트하게 */
+.dsec--ing { margin-top: 12px; }
+.dtag { margin: 0 0 3px; font-size: .74rem; font-weight: 800; letter-spacing: -.03em; color: var(--brand-deep); }
+.dsec--ing .ing4 { gap: 0 9px; }
+.dsec--ing .ingc { font-size: 1.02rem; line-height: 1.42; }
+.dsec--ing .ing-add { margin-top: 9px; }
+html.large .dsec--ing .ingc { font-size: 1.12rem; }
+@media (max-width: 359px) {
+  .dtop2 { grid-template-columns: minmax(0, 58%) minmax(0, 1fr); gap: 7px; }
+  .dtop2__acts .dact b { font-size: .8rem; }
+  .dsec--ing .ingc { font-size: .96rem; }
+}
+
+/* 재료를 3줄 안에 (전체 가로폭) */
+.dsec--ing .ing4 { gap: 0 7px; }
+.dsec--ing .ingc { font-size: .97rem; line-height: 1.38; }
+.dsec--ing .ingc .ingi { font-size: .92em; }
+.dsec--ing .ing4 { gap: 0 6px; }
+.dsec--ing .ingc { font-size: .93rem; }
+.dsec--ing .ingc { font-size: .90rem; letter-spacing: -0.04em; }
+.dsec--ing .ingc { font-size: .93rem; }
+
+/* ══ v1.7.3 · 큰 버튼 캐릭터를 버튼에 한 몸처럼 (크림 스포트라이트 + 바닥 그림자) ══ */
+.bigbtn__art { position: relative; width: 96px; height: 74px; align-items: flex-end; justify-content: center; }
+.bigbtn__art::before {
+  content: ''; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 84px; height: 84px; border-radius: 50%;
+  background: radial-gradient(circle at 50% 44%,
+    rgba(255, 249, 240, .96) 0%, rgba(255, 244, 228, .82) 46%, rgba(255, 236, 212, .45) 68%, rgba(255, 232, 205, 0) 78%);
+}
+.bigbtn--shop .bigbtn__art::before {
+  background: radial-gradient(circle at 50% 44%,
+    rgba(255, 243, 230, .98) 0%, rgba(255, 234, 214, .9) 48%, rgba(255, 224, 198, .5) 70%, rgba(255, 220, 190, 0) 80%);
+}
+.bigbtn__art::after {
+  content: ''; position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%);
+  width: 52px; height: 10px; border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 50%, rgba(92, 44, 12, .38) 0%, rgba(92, 44, 12, .16) 55%, rgba(92, 44, 12, 0) 72%);
+}
+.bigbtn__art img { position: relative; height: 64px; filter: drop-shadow(0 6px 9px rgba(92, 44, 12, .30)); }
+/* 스포트라이트는 조금 더 부드럽게, 캐릭터는 조금 크게 */
+.bigbtn__art::before { width: 80px; height: 80px;
+  background: radial-gradient(circle at 50% 45%,
+    rgba(255, 250, 242, .90) 0%, rgba(255, 245, 230, .68) 48%, rgba(255, 238, 216, .32) 68%, rgba(255, 234, 210, 0) 80%); }
+.bigbtn--shop .bigbtn__art::before {
+  background: radial-gradient(circle at 50% 45%,
+    rgba(255, 246, 234, .94) 0%, rgba(255, 238, 219, .78) 48%, rgba(255, 228, 204, .38) 68%, rgba(255, 222, 194, 0) 80%); }
+.bigbtn__art img { height: 66px; }
+/* 스포트라이트 대신 캐릭터 실루엣을 따라가는 부드러운 크림 글로우 */
+.bigbtn__art::before { width: 72px; height: 72px;
+  background: radial-gradient(circle at 50% 48%,
+    rgba(255, 250, 242, .40) 0%, rgba(255, 246, 233, .26) 52%, rgba(255, 240, 222, 0) 74%); }
+.bigbtn--shop .bigbtn__art::before { background: radial-gradient(circle at 50% 48%,
+    rgba(255, 248, 238, .46) 0%, rgba(255, 242, 226, .28) 52%, rgba(255, 238, 218, 0) 74%); }
+.bigbtn__art img { filter: drop-shadow(0 0 10px rgba(255, 251, 243, .95)) drop-shadow(0 0 4px rgba(255, 248, 236, .95)) drop-shadow(0 6px 9px rgba(92, 44, 12, .26)); }
+.bigbtn__art::before { display: none; }
