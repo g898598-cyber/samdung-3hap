@@ -1,12 +1,12 @@
 # 🍳 삼둥이의3합 (samdung-3hap)
 
 **추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형 · 옥주부(정종철)**
-네 사람의 비법을 한 그릇에 담은 집밥 레시피 앱입니다.
+세 사람의 비법을 한 그릇에 담은 집밥 레시피 앱입니다.
 설치 없이 브라우저에서 바로 열리고(PWA), 같은 파일로 안드로이드 앱(Capacitor)까지 만들 수 있습니다.
 
 - 버전: **v1.1.0** (2026-11-28)
-- **집밥 100선**(4인 팁·인분 계산·타이머·원본영상) + **공개 레시피 1,920선**(식약처·TheMealDB)
-- **총 2,020개 레시피**, 없는 요리도 4인 채널 영상으로 바로 찾기, 요리건강tv 연결
+- **집밥 100선**(3합 팁·인분 계산·타이머·원본영상) + **공개 레시피 1,920선**(식약처·TheMealDB)
+- **총 2,020개 레시피**, 없는 요리도 3합 채널 영상으로 바로 찾기, 요리건강tv 연결
 
 ---
 
@@ -62,7 +62,7 @@ apps/samdung-3hap/
 ├─ config/affiliate_links.json  수익화 링크 + 요리건강tv 주소
 ├─ data/
 │  ├─ recipes.json            집밥 100선 원본(재료·양념·순서·팁·손질팁·나라)
-│  ├─ youtube_links.json      4명 × 100요리 링크(검증 영상 65 + 채널 검색 335)
+│  ├─ youtube_links.json      4채널 × 100요리 링크(공식 3합 3 + 옥주부 참고 1)(검증 영상 65 + 채널 검색 335)
 │  ├─ public_recipes.json     공개 레시피 1,920개(식약처 1,155 + TheMealDB 788, 중복 제거)
 │  ├─ new_recipes/            v1.1 신규 82개 원본(part1~7)
 │  ├─ image_prompts*.json     사진 생성 프롬프트
@@ -70,7 +70,7 @@ apps/samdung-3hap/
 ├─ tools/
 │  ├─ build.py                recipes + youtube + affiliate → assets/js/data.js
 │  ├─ expand_recipes.py       new_recipes/*.json → recipes.json (100선, 나라·순번)
-│  ├─ make_search_links.py    새 요리 4인 채널 검색 링크 생성(+--verify)
+│  ├─ make_search_links.py    새 요리 3합 채널 검색 링크 생성(+--verify)
 │  ├─ fetch_foodsafety_pages.py  식약처 레시피 공개 화면 수집(캐시)
 │  ├─ fetch_public_recipes.py    공개 데이터 정제 → public_recipes.json
 │  ├─ gen_images_v11.py       신규 82장 사진 생성(900×900 JPEG)
@@ -101,7 +101,7 @@ python3 -m http.server 8080     # 브라우저에서 http://localhost:8080
 # 1) 집밥 100선 (신규 파트 병합)
 python3 tools/expand_recipes.py
 
-# 2) 새 요리의 4인 채널 검색 링크
+# 2) 새 요리의 3합 채널 검색 링크
 python3 tools/make_search_links.py --verify
 
 # 3) 공개 레시피 아카이브 (식약처 화면 + TheMealDB)
@@ -129,7 +129,7 @@ python3 tools/make_www.py
 
 ## 6. 유튜브 링크
 
-- 100선 × 4명 = **400개 링크**: 검증된 영상 65개 + 채널 검색 335개.
+- 100선 × 4채널 = **400개 링크**(공식 3합 300 + 옥주부 참고 100): 검증된 영상 65개 + 채널 검색 335개.
 - 새 요리는 각 채널의 검색 주소로 연결합니다(실제 200 응답 확인).
   - `https://www.youtube.com/@chuchu_cook/search?query=갈비찜`
   - `https://www.youtube.com/@1mincook/search?query=갈비찜`
@@ -185,7 +185,7 @@ python3 tools/screenshot.py
 |---|---|
 | `preview_home.png` | 홈(100선) |
 | `preview_home_scroll.png` | 홈 스크롤(공개 아카이브) |
-| `preview_watch.png` | ‘감바스’ 4인 원본영상 카드 |
+| `preview_watch.png` | ‘감바스’ 원본영상 카드 |
 | `preview_world.png` | 세계요리(중식) 작은 목록 |
 | `preview_search.png` | 검색 결과(100선+공개) |
 | `preview_detail.png` | 상세 상단 · 요리명 옆 인분 조절기 |
@@ -202,60 +202,7 @@ python3 tools/screenshot.py
 
 ## 10. 고지
 
-- 100선의 ‘3합 팁’은 네 사람이 공개한 영상·인터뷰에서 다룬 방식을 **참고해 재구성**한 것이며, 원작자의 공식 레시피와 다를 수 있습니다.
+- 100선의 ‘3합 팁’은 세 사람이 공개한 영상·인터뷰에서 다룬 방식을 **참고해 재구성**한 것이며, 원작자의 공식 레시피와 다를 수 있습니다.
 - 공개 아카이브 레시피는 식품의약품안전처·TheMealDB의 **공개 데이터를 원문 그대로** 옮긴 것이며, 사진·3합 팁은 제공하지 않습니다.
 - 음식 사진 100장은 이 앱을 위해 생성한 이미지입니다.
 - 폰트: Pretendard (SIL Open Font License 1.1).
-
----
-
-## 11. 배포 (2026-11-28)
-
-| 항목 | 값 |
-|---|---|
-| **웹 앱(설치 없이 바로)** | <https://g898598-cyber.github.io/samdung-3hap/> |
-| 저장소 | <https://github.com/g898598-cyber/samdung-3hap> (public) |
-| 웹 배포 브랜치 | `gh-pages` — `www/` 빌드 결과가 **루트**에 있습니다 (GitHub Pages 소스) |
-| 소스 브랜치 | `main` — 이 폴더 전체 (Capacitor 프로젝트 포함) |
-
-**웹 앱 갱신 순서**
-
-```bash
-python3 tools/build.py          # data/*.json → assets/js/data.js
-python3 tools/make_www.py       # www/ 재생성
-# www/ 내용을 gh-pages 브랜치 루트에 반영 후 push (GitHub Pages 자동 재배포)
-```
-
-**안드로이드 APK/AAB 빌드** — `ci/android-build.yml` 은 GitHub Actions 워크플로입니다.
-지금 연결된 GitHub 앱에는 `workflows` 권한이 없어 `.github/workflows/` 로 직접 올릴 수 없습니다.
-둘 중 하나로 켜면 됩니다.
-
-1. GitHub 웹에서 `Add file → Create new file` → 파일 이름 `.github/workflows/android-build.yml` → `ci/android-build.yml` 내용을 붙여넣고 커밋
-2. 또는 Pickle의 GitHub 연결 권한에 `Workflows` 쓰기를 추가한 뒤 `.github/workflows/` 로 옮겨 커밋
-
-켜진 뒤에는 Actions 탭에서 **Android build (APK / AAB)** → `Run workflow` 를 누르면
-`samdung-3hap-debug-apk`(설치용)와 `samdung-3hap-release-aab`(Play Console 업로드용) 아티팩트가 생성됩니다.
-
----
-
-## 12. v1.2 — 외국 요리 한국어 번역 + 원스크린 상세 (2026-11-28)
-
-**① TheMealDB 공개 레시피 786건 한국어화**
-- `data/public_recipes.json`의 TheMealDB 786건(요리명·재료·조리순서·태그·팁)을 전부 한국어로 번역했다.
-- 파이프라인: `tools/mt_fill.py`(번역 캐시 채우기) → `tools/apply_ko.py`(후보정 후 데이터 반영). 후보정 규칙은 `tools/kcook.py`.
-  - 단위 변환: 파운드/온스 → g, 인치 → cm, °F → °C, 쿼트 → L, 테이블스푼·티스푼 → 큰술·작은술
-  - 재료 표기: `"다진 돼지고기 450g"`처럼 재료명+수량 순서로 정리, `To serve X` → `곁들임: X`
-  - 요리명 보정 사전(NAME_FIX)·태그 사전 포함, 원문 이름은 `nameEn` 필드에 보존
-- 번역 캐시: `data/translation_cache.json` (재번역 없이 다시 빌드 가능)
-
-**② 상세 화면 원스크린 (스크롤 없이 한눈에)**
-- 상단 compact header: 뒤로 · 썸네일 · 요리명 · `- N인분 +` · 찜
-- 보조 칩 아코디언: 🎬 원본영상 / ✨ 3합 비법 / ⏱ 타이머 / 🛒 장보기 — 누를 때만 펼침
-- 재료·양: 손글씨 폰트(Gaegu, `assets/fonts/gaegu-400.woff2`)로 2열 초컴팩트 칩, 양념은 빨간 글씨
-- 조리 순서: 번호 + 핵심 문장(2줄, 탭하면 펼침) 컴팩트 카드. 단계가 10개를 넘으면 더 조밀한 목록 모드
-- 390×844에서 `#r/jeyuk`·`#r/kimchi-jjigae`·공개 레시피 상세가 **scrollHeight ≤ 844**(스크롤 0)로 확인됨
-- 검수 스크립트: `python3 tools/check_onepage.py` (콘솔 오류·깨진 이미지·scrollHeight 측정 + 스크린샷)
-
-**③ 3합 표기 정리**
-- 공식 3합은 **추추의 한끼식사 · 어남선생(류수영) · 1분요리 뚝딱이형** 세 사람. '네 사람/4인' 문구를 '세 사람의 한 끼 / 3합'으로 바꿨다.
-- 옥주부는 공식 3합에서 빼고, 상세 화면의 **'참고 영상'**과 **'참고' 팁**으로만 남겼다(데이터·영상 링크는 그대로 유지).

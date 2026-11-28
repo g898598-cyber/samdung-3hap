@@ -124,7 +124,7 @@ svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width:
 .search.is-filled .search__clear { display: flex; }
 .search__clear svg { position: static; width: 15px; height: 15px; }
 
-/* ── 네 사람 소개 한 줄 ──────────────────────────────────── */
+/* ── 세 사람 소개 한 줄 ──────────────────────────────────── */
 .fourline { display: flex; align-items: center; gap: 6px; margin: 12px 2px 0; overflow-x: auto; scrollbar-width: none; }
 .fourline::-webkit-scrollbar { display: none; }
 .fourline__t { flex: none; font-size: .72rem; font-weight: 700; color: var(--ink-3); letter-spacing: -0.02em; }
@@ -565,7 +565,7 @@ html.large .grid { gap: 14px 11px; }
 .wrow__n { margin-left: auto; font-size: .72rem; color: var(--ink-3); }
 .wrow svg { width: 14px; height: 14px; color: var(--ink-3); }
 
-/* ── 없는 요리 → 4인 영상 바로 보기 카드 ─────────────────── */
+/* ── 없는 요리 → 3합 영상 바로 보기 카드 ─────────────────── */
 .watchcard { margin: 4px 0 18px; padding: 14px 14px 12px; border-radius: 16px; background: #FFF8F5; border: 1px solid #F7D9CC; box-shadow: var(--shadow-1); }
 .watchcard--compact { margin: 16px 0 6px; }
 .watchcard__head { display: flex; gap: 9px; align-items: flex-start; margin-bottom: 10px; }
