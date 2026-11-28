@@ -628,3 +628,117 @@ html.large .grid { gap: 14px 11px; }
 /* 브라우저 기본 검색 지우기(X) 버튼은 우리 버튼과 겹치므로 숨김 */
 input[type="search"]::-webkit-search-cancel-button,
 input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
+
+/* ══ v1.2 원스크린 상세 (요리 중 스크롤 없이 한눈에) ═══════════ */
+@font-face { font-family: 'Gaegu'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/gaegu-400.woff2') format('woff2'); }
+
+.detail--one { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+
+.dtop {
+  display: flex; align-items: center; gap: 7px;
+  padding: calc(env(safe-area-inset-top) + 5px) 12px 5px;
+  background: var(--bg); position: sticky; top: 0; z-index: 30;
+  border-bottom: 1px solid var(--line-2);
+}
+.dtop .circle-btn { width: 34px; height: 34px; box-shadow: none; }
+.dtop .circle-btn svg { width: 17px; height: 17px; }
+.dthumb { width: 34px; height: 34px; border-radius: 10px; object-fit: cover; flex: none; background: #E7E2D8; }
+.dtop__t { min-width: 0; flex: 1; }
+.dtop__t h1 { font-size: 1.02rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dtop__t p { margin-top: 1px; font-size: .66rem; font-weight: 600; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dtop .circle-btn.is-on { color: var(--brand); border-color: #F7C7B5; background: var(--brand-soft); }
+.dtop .circle-btn.is-on svg { fill: var(--brand); stroke: var(--brand); }
+.dtop .servpill { flex: none; }
+
+/* 인분 조절기(작게) */
+.servpill { display: inline-flex; align-items: center; gap: 1px; padding: 2px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); }
+.servpill button { width: 24px; height: 24px; border-radius: 7px; display: flex; align-items: center; justify-content: center; color: var(--ink-2); background: var(--surface-2); }
+.servpill button:disabled { opacity: .35; }
+.servpill button svg { width: 12px; height: 12px; }
+.servpill__val { min-width: 40px; text-align: center; font-size: .68rem; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.servpill__val b { font-size: .82rem; font-weight: 800; color: var(--ink); }
+
+/* 보조 칩 + 아코디언 */
+.dchips { display: flex; flex-wrap: wrap; gap: 5px; padding: 6px 12px 1px; }
+.dchip { flex: 0 0 auto; }
+.dchip > summary {
+  list-style: none; display: inline-flex; align-items: center; gap: 4px;
+  height: 26px; padding: 0 9px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  font-size: .70rem; font-weight: 700; color: var(--ink-2); cursor: pointer;
+}
+.dchip > summary::-webkit-details-marker { display: none; }
+.dchip > summary svg { width: 13px; height: 13px; color: var(--brand); }
+.dchip[open] > summary { background: #23211B; border-color: #23211B; color: #fff; }
+.dchip[open] > summary svg { color: #FFD9CB; }
+.dchip[open] { flex: 1 0 100%; }
+.dpanel { margin-top: 6px; padding: 10px 11px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-1); }
+.dpanel .video-row { padding: 8px; border-radius: 11px; }
+.dpanel .video-row__ava { width: 30px; height: 30px; font-size: .7rem; border-radius: 9px; }
+.dpanel .video-row__title { font-size: .78rem; -webkit-line-clamp: 1; }
+.dpanel .people { margin-bottom: 7px; }
+.dpanel .tipbox { padding: 10px 11px 10px 13px; }
+.dpanel .tipbox__txt { font-size: .82rem; line-height: 1.55; }
+.dpanel .videos { gap: 6px; }
+.tipbox--ref { margin-top: 8px; opacity: .92; }
+.refbadge { display: inline-flex; height: 15px; align-items: center; padding: 0 5px; border-radius: 5px; background: var(--surface-2); border: 1px solid var(--line); font-size: .58rem; font-weight: 700; color: var(--ink-3); letter-spacing: 0; vertical-align: 1px; }
+.video-row--ref { opacity: .92; }
+.tlines { display: flex; flex-direction: column; gap: 5px; }
+.tline { display: flex; align-items: center; gap: 7px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); font-size: .8rem; font-weight: 600; color: var(--ink); text-align: left; }
+.tline svg { width: 14px; height: 14px; color: var(--brand); flex: none; }
+.tline span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tline b { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+
+/* 재료(손글씨 · 2열) */
+.dsec { margin: 7px 12px 0; }
+.dsec__h { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; }
+.dsec__h h2 { font-size: .92rem; font-weight: 800; letter-spacing: -0.03em; }
+.dsec__h span { font-size: .66rem; font-weight: 600; color: var(--ink-3); }
+.sauce-t { color: var(--sauce); }
+.ing2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 5px; }
+.ingc {
+  font-family: 'Gaegu', 'Nanum Pen Script', 'Pretendard', cursive;
+  font-size: .98rem; line-height: 1.1; letter-spacing: -0.01em; color: #2A2A22;
+  background: #FFFDF6; border: 1px solid #EFE9DA; border-radius: 8px;
+  padding: 3px 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.ingc b { font-weight: 700; color: #15150F; }
+.ingc--sauce { color: var(--sauce); background: #FFF7F5; border-color: #F6DCD5; }
+.ingc--sauce b { color: var(--sauce); }
+.dguide { margin-top: 4px; font-size: .66rem; color: var(--ink-3); font-weight: 500; }
+.dorig { margin: 6px 12px 0; font-size: .68rem; color: var(--ink-3); font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* 조리 순서(한눈에) */
+.dsec--steps { margin-bottom: 4px; }
+.steps2 { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.st { display: flex; gap: 6px; padding: 3px 6px 3px 5px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line-2); }
+.st__n { flex: none; width: 17px; height: 17px; margin-top: 1px; border-radius: 50%; background: var(--brand-soft); color: var(--brand-deep); font-size: .64rem; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.st__b { flex: 1; min-width: 0; }
+.st__t { font-size: .80rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; }
+.st__d { margin-top: 0; font-size: .75rem; color: #4E4A42; line-height: 1.32; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.st__d--full { margin-top: 0; -webkit-line-clamp: 2; }
+.st.is-open .st__d { -webkit-line-clamp: none; }
+.steps2--dense .st__d { -webkit-line-clamp: 1; font-size: .71rem; line-height: 1.22; }
+.steps2--dense .st.is-open .st__d { -webkit-line-clamp: none; }
+.steps2--dense .st { padding: 0 4px 0 2px; background: none; border: 0; border-bottom: 1px dashed var(--line-2); border-radius: 0; gap: 5px; }
+.steps2--dense .st__n { width: 14px; height: 14px; font-size: .56rem; }
+.steps2--dense .st.is-open { background: #FFFDF6; border-bottom-color: transparent; border-radius: 8px; }
+.steps2--dense .st__d--full { -webkit-line-clamp: 1; }
+.st__timer { flex: none; align-self: flex-start; display: inline-flex; align-items: center; gap: 3px; height: 20px; padding: 0 6px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line); font-size: .62rem; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.st__timer svg { width: 11px; height: 11px; color: var(--brand); }
+
+.dmore { margin: 6px 12px 0; }
+.dmore > summary { list-style: none; display: flex; align-items: center; height: 30px; padding: 0 11px; border-radius: 10px; border: 1px dashed #DDD6C8; background: #FBF8F0; font-size: .72rem; font-weight: 700; color: #8A7358; cursor: pointer; }
+.dmore > summary::-webkit-details-marker { display: none; }
+.dmore .dpanel { background: #FBF8F0; }
+.dintro { font-size: .82rem; color: var(--ink-2); line-height: 1.55; }
+.detail--one .foot { margin: 4px 12px 0; }
+.detail--one .foot p { font-size: .64rem; }
+.srcline { margin-top: 8px; }
+.srcline p { font-size: .68rem; color: var(--ink-3); line-height: 1.55; }
+.srcline a { display: inline-flex; align-items: center; gap: 3px; margin-top: 4px; font-size: .72rem; font-weight: 700; color: var(--brand-deep); }
+.srcline a svg { width: 13px; height: 13px; }
+
+/* 큰 글씨 모드에서도 한 화면 유지에 가깝게 */
+html.large .st__d { font-size: .8rem; }
+html.large .ingc { font-size: 1.06rem; }

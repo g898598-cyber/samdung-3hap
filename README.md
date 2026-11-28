@@ -235,3 +235,27 @@ python3 tools/make_www.py       # www/ 재생성
 
 켜진 뒤에는 Actions 탭에서 **Android build (APK / AAB)** → `Run workflow` 를 누르면
 `samdung-3hap-debug-apk`(설치용)와 `samdung-3hap-release-aab`(Play Console 업로드용) 아티팩트가 생성됩니다.
+
+---
+
+## 12. v1.2 — 외국 요리 한국어 번역 + 원스크린 상세 (2026-11-28)
+
+**① TheMealDB 공개 레시피 786건 한국어화**
+- `data/public_recipes.json`의 TheMealDB 786건(요리명·재료·조리순서·태그·팁)을 전부 한국어로 번역했다.
+- 파이프라인: `tools/mt_fill.py`(번역 캐시 채우기) → `tools/apply_ko.py`(후보정 후 데이터 반영). 후보정 규칙은 `tools/kcook.py`.
+  - 단위 변환: 파운드/온스 → g, 인치 → cm, °F → °C, 쿼트 → L, 테이블스푼·티스푼 → 큰술·작은술
+  - 재료 표기: `"다진 돼지고기 450g"`처럼 재료명+수량 순서로 정리, `To serve X` → `곁들임: X`
+  - 요리명 보정 사전(NAME_FIX)·태그 사전 포함, 원문 이름은 `nameEn` 필드에 보존
+- 번역 캐시: `data/translation_cache.json` (재번역 없이 다시 빌드 가능)
+
+**② 상세 화면 원스크린 (스크롤 없이 한눈에)**
+- 상단 compact header: 뒤로 · 썸네일 · 요리명 · `- N인분 +` · 찜
+- 보조 칩 아코디언: 🎬 원본영상 / ✨ 3합 비법 / ⏱ 타이머 / 🛒 장보기 — 누를 때만 펼침
+- 재료·양: 손글씨 폰트(Gaegu, `assets/fonts/gaegu-400.woff2`)로 2열 초컴팩트 칩, 양념은 빨간 글씨
+- 조리 순서: 번호 + 핵심 문장(2줄, 탭하면 펼침) 컴팩트 카드. 단계가 10개를 넘으면 더 조밀한 목록 모드
+- 390×844에서 `#r/jeyuk`·`#r/kimchi-jjigae`·공개 레시피 상세가 **scrollHeight ≤ 844**(스크롤 0)로 확인됨
+- 검수 스크립트: `python3 tools/check_onepage.py` (콘솔 오류·깨진 이미지·scrollHeight 측정 + 스크린샷)
+
+**③ 3합 표기 정리**
+- 공식 3합은 **추추의 한끼식사 · 어남선생(류수영) · 1분요리 뚝딱이형** 세 사람. '네 사람/4인' 문구를 '세 사람의 한 끼 / 3합'으로 바꿨다.
+- 옥주부는 공식 3합에서 빼고, 상세 화면의 **'참고 영상'**과 **'참고' 팁**으로만 남겼다(데이터·영상 링크는 그대로 유지).
