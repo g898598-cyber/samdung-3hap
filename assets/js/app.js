@@ -395,17 +395,26 @@
     return 's16';
   }
 
+  /* 세쌍둥이 3명을 각각 다른 박자로 움직이게 (한 장 통째로 흔들지 않는다) */
+  function trioLayers(set, cls) {
+    const cls3 = ['stk--bob', 'stk--wiggle', 'stk--float'];
+    return '<span class="trio3 ' + (cls || '') + '">' +
+      ['a', 'b', 'c'].map(function (k, i) {
+        return '<img class="stk ' + cls3[i] + '" style="animation-delay:' + (i * 0.45) + 's" src="assets/images/stickers/' + set + '_' + k + '.png" alt="" loading="lazy" />';
+      }).join('') + '</span>';
+  }
+
   function trioBanner(kind, r) {
     if (kind === 'home') {
       return '<div class="trio trio--home">' +
         '<div class="trio__copy"><p class="trio__eyebrow">세쌍둥이의 부엌</p><strong>오늘 뭐 먹지?</strong>' +
         '<p class="trio__sub">세 사람의 비법에서 골라 보세요</p></div>' +
-        '<div class="trio__pic"><img class="stk stk--bob" src="assets/images/stickers/s02.png" alt="활짝 웃는 세쌍둥이" loading="lazy" /></div>' +
+        '<div class="trio__pic">' + trioLayers('t02') + '</div>' +
         '</div>';
     }
     if (kind === 'detail') {
       return '<div class="trio trio--eatsign">' +
-        '<img class="stk stk--bob" src="assets/images/stickers/' + stickerFor(r) + '.png" alt="맛있게 먹는 세쌍둥이" loading="lazy" />' +
+        trioLayers(/떡볶이|마라|매운|청양|불닭|짬뽕|고추장/.test([r && r.name, r && r.tagline].join(' ')) ? 't04' : 't05') +
         '<div class="trio__copy"><strong>맛있게 먹자!</strong><p class="trio__sub">오늘 한 끼, 수고했어요.</p></div>' +
         '</div>';
     }
@@ -413,7 +422,7 @@
     return '<div class="trio trio--shop">' +
       '<div class="trio__copy"><strong>' + (filled ? '장보기 완료!' : '장보러 가 볼까요?') + '</strong>' +
       '<p class="trio__sub">' + (filled ? '장바구니 들고 세쌍둥이가<br>기다리고 있어요.' : '레시피에서 재료를 담으면<br>여기에 차꼭차꼭 모여요.') + '</p></div>' +
-      '<img class="stk stk--bob" src="assets/images/stickers/s13.png" alt="장바구니를 끄는 세쌍둥이" loading="lazy" />' +
+      trioLayers('t13') +
       '</div>';
   }
 

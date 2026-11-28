@@ -981,3 +981,12 @@ html.large .card__dish { font-size: .78rem; }
 .stk--float { animation: stkFloat 3.4s ease-in-out infinite; will-change: transform; }
 @media (prefers-reduced-motion: reduce) { .stk--bob, .stk--wiggle, .stk--float { animation: none; } }
 .trio__pic img.stk, .trio--eatsign img.stk, .trio--shop img.stk { filter: drop-shadow(0 8px 14px rgba(120, 70, 40, .18)); }
+
+/* ══ v1.7 · 세쌍둥이 3명 개별 레이어 ════════════════════════ */
+.trio3 { display: inline-flex; align-items: flex-end; gap: 2px; }
+.trio3 img { display: block; height: 92px; width: auto; filter: drop-shadow(0 6px 10px rgba(120, 70, 40, .16)); }
+.trio--home .trio3 img { height: 84px; }
+.trio--eatsign .trio3 { flex: none; }
+.trio--eatsign .trio3 img { height: 88px; }
+.trio--shop .trio3 img { height: 96px; }
+@media (max-width: 359px) { .trio3 img { height: 78px; } }
