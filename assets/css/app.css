@@ -695,7 +695,7 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 /* 3대 버튼(3열 꽉 차게) */
 .dacts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin: 10px 12px 0; }
 .dact {
-  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  position: relative; display: flex; text-decoration: none; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
   min-height: 70px; padding: 9px 4px 8px; border-radius: 16px; color: #fff; text-align: center;
   box-shadow: 0 9px 18px -9px rgba(22, 21, 15, .6), inset 0 1px 0 rgba(255, 255, 255, .3);
   transition: transform .12s ease, box-shadow .12s ease;
@@ -806,20 +806,34 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 .dsec__h h2 { font-size: 1rem; font-weight: 800; letter-spacing: -0.03em; }
 .dsec__h span { font-size: .72rem; font-weight: 600; color: var(--ink-3); }
 .sauce-t { color: var(--sauce); }
-/* 재료 — 네모 박스 없이 손글씨 메모처럼 (v1.5) */
-.ing4 { display: flex; flex-wrap: wrap; gap: 2px 10px; align-content: start; }
+/* 재료 — 네모 박스 없이 손글씨 메모처럼, 진한 검정 글씨로 2~3줄 압축 (v1.6) */
+.ing4 { display: flex; flex-wrap: wrap; gap: 0 6px; align-content: start; margin-top: 1px; }
 .ingc {
-  display: inline-flex; align-items: baseline; gap: 4px;
-  max-width: 100%; padding: 2px 0; background: none; box-shadow: none; border-radius: 0;
+  display: inline-flex; align-items: baseline; gap: 3px;
+  max-width: 100%; padding: 0; background: none; box-shadow: none; border-radius: 0;
   font-family: 'Gaegu', 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  font-size: .98rem; font-weight: 400; line-height: 1.55; letter-spacing: -0.01em; color: #2A2A22;
+  font-size: .84rem; font-weight: 400; line-height: 1.5; letter-spacing: -0.02em; color: #23221C;
   white-space: nowrap;
 }
-.ingc .ingi { flex: none; width: auto; margin: 0; font-size: 1em; line-height: 1.5; font-style: normal; text-align: center; overflow: visible; }
+.ingc .ingi { flex: none; width: auto; margin: 0; font-size: .92em; line-height: 1.45; font-style: normal; text-align: center; overflow: visible; }
 .ingc .ingt { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.ingc b { margin-left: 1px; font-weight: 700; color: var(--brand-deep); font-size: .95em; letter-spacing: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.ingc--sauce { background: none; box-shadow: none; color: var(--sauce); }
-.ingc--sauce b { color: var(--sauce); }
+.ingc b { margin-left: 0; font-weight: 700; color: #23221C; font-size: .93em; letter-spacing: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* 양념도 같은 진한 색 — 빨간 글씨 없이 정갈하게 */
+.ingc--sauce { background: none; box-shadow: none; color: #23221C; }
+.ingc--sauce b { color: #23221C; }
+/* 재료를 장보기 목록에 담는 작은 버튼(초록 장보기 버튼은 인포크링크로 나간다) */
+.ing-add { display: inline-flex; align-items: center; gap: 5px; margin-top: 7px; min-height: 32px; padding: 0 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); font-size: .76rem; font-weight: 700; color: var(--ink-2); letter-spacing: -0.02em; }
+.ing-add svg { width: 13px; height: 13px; stroke-width: 2.4; color: var(--brand); }
+.ing-add:active { background: var(--brand-soft); border-color: #F7C7B5; color: var(--brand-deep); }
+/* 장보기 화면 상단 — 쌈둥하우스 인포크링크 배너 */
+.shop-link { display: flex; align-items: center; gap: 11px; margin-top: 12px; padding: 13px 14px; border-radius: 16px; background: linear-gradient(150deg, #37CB80 0%, #16A05C 58%, #0C7545 100%); color: #fff; text-decoration: none; box-shadow: 0 10px 20px -12px rgba(12, 117, 69, .8), inset 0 1px 0 rgba(255, 255, 255, .28); }
+.shop-link:active { transform: translateY(1px); }
+.shop-link__ico { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 11px; background: rgba(255, 255, 255, .22); font-size: 1rem; }
+.shop-link__txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.shop-link__txt b { font-size: .95rem; font-weight: 800; letter-spacing: -0.03em; }
+.shop-link__txt span { font-size: .74rem; font-weight: 600; opacity: .92; }
+.shop-link__go { flex: none; display: flex; }
+.shop-link__go svg { width: 17px; height: 17px; stroke-width: 2.2; }
 .ing2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 8px; align-content: start; }
 /* 공개 레시피 재료는 아이콘 없이 글자만 — display:block 으로 두어 한 글자씩 세로로 쌓이지 않게 한다 */
 .ing2 .ingc {
@@ -871,5 +885,5 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 /* 큰 글씨 모드에서는 더 크게, 재료는 2칸으로 */
 html.large .st__d { font-size: .99rem; }
 html.large .st__t { font-size: 1.08rem; }
-html.large .ingc { font-size: 1.15rem; }
-html.large .ing4 { gap: 2px 14px; }
+html.large .ingc { font-size: 1rem; }
+html.large .ing4 { gap: 1px 12px; }

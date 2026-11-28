@@ -69,6 +69,8 @@
   /* ── 저장소 ─────────────────────────────────────────────── */
   const KEY = 's3hap.v1';
   const store = { fav: [], recent: [], shop: [], memo: '', scale: 'normal' };
+  // 장보기 → 쌈둥하우스 인포크링크(식재료 모음). 앱·PWA 어디서나 같은 주소로 연다.
+  const SHOP_URL = 'https://link.inpock.co.kr/pstk3';
   function loadStore() {
     try {
       const raw = localStorage.getItem(KEY);
@@ -154,7 +156,8 @@
     if (u === '큰술' || u === '작은술') {
       const n = Math.round(v * 2) / 2;              // 0.5 단위
       if (n < 0.5) return '약간';
-      return (Number.isInteger(n) ? n : n.toFixed(1)) + u;
+      // 큰술 → T, 작은술 → t (레시피 표기 그대로, 짧게)
+      return (Number.isInteger(n) ? n : n.toFixed(1)) + (u === '큰술' ? 'T' : 't');
     }
     if (COUNT_UNITS.indexOf(u) > -1) {
       if (Math.abs(v - Math.round(v)) < 0.08) return Math.round(v) + u;
@@ -532,12 +535,20 @@
   }
 
   /* ── 화면: 장보기 ───────────────────────────────────────── */
+  function shopLinkBanner() {
+    return '<a class="shop-link" href="' + SHOP_URL + '" target="_blank" rel="noopener noreferrer" data-ext="1" aria-label="쌈둥하우스 식재료 모음 — 인포크링크(새 창)">' +
+      '<span class="shop-link__ico" aria-hidden="true">🛒</span>' +
+      '<span class="shop-link__txt"><b>쌈둥하우스 식재료 모음</b><span>인포크링크에서 바로 보기</span></span>' +
+      '<span class="shop-link__go" aria-hidden="true">' + I.arrow + '</span></a>';
+  }
+
   function viewShop() {
     const items = store.shop;
     if (!items.length) {
       return '<div class="page"><div class="shop-head"><h1>장보기</h1><p>레시피에서 담은 재료가 여기에 모입니다.</p></div>' +
+        shopLinkBanner() +
         trioBanner('shop-empty') +
-        emptyHTML('장보기 목록이 비어 있어요', '레시피 상세에서 ‘장보기에 담기’를 눌러 보세요') + '</div>';
+        emptyHTML('장보기 목록이 비어 있어요', '레시피 상세의 ‘재료 장보기 목록에 담기’를 눌러 보세요') + '</div>';
     }
     const groups = {};
     items.forEach(function (it) { (groups[it.recipeName] = groups[it.recipeName] || []).push(it); });
@@ -556,6 +567,7 @@
 
     return '<div class="page">' +
       '<div class="shop-head"><h1>장보기</h1><p>' + items.length + '개 담음 · ' + doneN + '개 완료</p></div>' +
+      shopLinkBanner() +
       trioBanner('shop-filled') +
       groupHTML +
       '<div class="shop-bar">' +
@@ -747,13 +759,14 @@
       '<div class="dacts" role="group" aria-label="빠른 실행">' +
         '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="원본영상 ' + videoCount + '개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">' + videoCount + '개 영상</span></button>' +
         '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
-        '<button class="dact dact--shop" type="button" data-act="add-shop" data-id="' + r.id + '" aria-label="재료 ' + allIng.length + '가지 장보기에 담기"><span class="dact__ico">' + I.cart + '</span><b>장보기</b><span class="dact__sub">재료 ' + allIng.length + '가지</span></button>' +
+        '<a class="dact dact--shop" href="' + SHOP_URL + '" target="_blank" rel="noopener noreferrer" data-ext="1" aria-label="쌈둥하우스 장보기 — 추천 식재료 보기(새 창)"><span class="dact__ico">' + I.cart + '</span><b>장보기</b><span class="dact__sub">쌈둥하우스 최저가</span></a>' +
       '</div>' +
 
       '<div class="dsec">' +
-        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · <b class="sauce-t">양념</b>은 빨간 글씨</span></div>' +
+        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지 (양념 포함)</span></div>' +
         '<div class="ing4">' + (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
           (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') + '</div>' +
+        '<button class="ing-add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
 
       '</div>' +
 
@@ -1091,6 +1104,19 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   }
+
+  /* 외부 링크(인포크링크 등) — 안드로이드 웹뷰·PWA에서도 새 창/브라우저로 열리게 */
+  document.addEventListener('click', function (e) {
+    const a = e.target.closest ? e.target.closest('a[data-ext]') : null;
+    if (!a) return;
+    const url = a.getAttribute('href');
+    if (!url) return;
+    e.preventDefault();
+    const native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+    let w = null;
+    try { w = window.open(url, native ? '_system' : '_blank'); } catch (err) { w = null; }
+    if (!w) location.href = url;   // 팝업이 막히면 현재 창에서 연다
+  });
 
   document.addEventListener('click', function (e) {
     const el = e.target.closest('[data-act]');
