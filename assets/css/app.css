@@ -1429,7 +1429,7 @@ html.large .card__meta { -webkit-line-clamp: 3; }
     -2px 0 0 #000, 2px 0 0 #000, 0 -2px 0 #000, 0 2px 0 #000,
     0 3px 0 rgba(0, 0, 0, .6), 0 7px 12px rgba(0, 0, 0, .9);
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
-  overflow: hidden; word-break: keep-all; text-wrap: balance;
+  overflow: hidden; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance;
 }
 .card__hook--m { font-size: 1.4rem; }
 .card__hook--s { font-size: 1.32rem; }

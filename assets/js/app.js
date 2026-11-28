@@ -1168,9 +1168,49 @@
     } else if (tab === 'my') {
       bindMemo();
     }
+    // v1.7.8 · 카드 제목이 찜(하트) 버튼에 가리거나 카드 밖으로 넘치지 않게 살짝 줄인다
+    fitHooks();
     // 공개 데이터는 첫 화면을 그린 뒤 천천히 불러온다
     if (!PUB.loaded && !PUB.loading) setTimeout(loadPublic, 120);
   }
+
+  /* 카드 제목이 카드 밖·하트 버튼과 겹치면 1px씩 줄여 들어가게 (기기 글씨 확대 대응) */
+  function fitHooks() {
+    const items = [];
+    $$('.card').forEach(function (c) {
+      const hook = c.querySelector('.card__hook');
+      if (!hook) return;
+      hook.style.fontSize = '';
+      items.push({ hook: hook, fav: c.querySelector('.card__fav') });
+    });
+    for (let round = 0; round < 10; round++) {
+      const dirty = [];
+      items.forEach(function (it) {
+        const fs = parseFloat(getComputedStyle(it.hook).fontSize) || 0;
+        if (fs <= 13) return;
+        const rng = document.createRange();
+        rng.selectNodeContents(it.hook);
+        const first = rng.getClientRects()[0];
+        if (!first) return;
+        const fr = it.fav ? it.fav.getBoundingClientRect() : null;
+        const hr = it.hook.getBoundingClientRect();
+        const hitFav = fr && fr.width > 0 && first.top < fr.bottom && first.bottom > fr.top && first.right > fr.left - 2;
+        const outBox = first.right > hr.right + 1;
+        if (hitFav || outBox) dirty.push(it);
+      });
+      if (!dirty.length) break;
+      dirty.forEach(function (it) {
+        const fs = parseFloat(getComputedStyle(it.hook).fontSize) || 0;
+        it.hook.style.fontSize = (fs - 1) + 'px';
+      });
+    }
+  }
+  let fitTimer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(fitHooks, 150);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHooks);
 
   function touchRecent(id) {
     store.recent = [id].concat(store.recent.filter(function (x) { return x !== id; })).slice(0, 12);
@@ -1597,6 +1637,7 @@
     document.documentElement.classList.toggle('large', store.scale === 'large');
     scaleBtn.setAttribute('aria-pressed', String(store.scale === 'large'));
     scaleBtn.querySelector('.scale-btn__txt').textContent = store.scale === 'large' ? '원래 크기' : '큰 글씨';
+    fitHooks();
   }
   scaleBtn.addEventListener('click', function () {
     store.scale = store.scale === 'large' ? 'normal' : 'large';
