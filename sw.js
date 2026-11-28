@@ -1,13 +1,14 @@
 /* 삼둥이의3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v1.4.0';
+const VERSION = 's3hap-v1.5.0';
 const SHELL = [
   './',
   './index.html',
   './manifest.json',
   './assets/css/app.css',
   './assets/js/data.js',
+  './assets/js/step-inline.js',
   './assets/js/app.js',
   './assets/fonts/Pretendard-Regular.woff2',
   './assets/fonts/Pretendard-Medium.woff2',
@@ -17,6 +18,9 @@ const SHELL = [
   './assets/fonts/gaegu-400.woff2',
   './data/public_recipes.json',
   './config/affiliate_links.json',
+  './assets/images/creators/chuchu.jpg',
+  './assets/images/creators/eonam.svg',
+  './assets/images/creators/ttakdaki.jpg',
   './assets/images/trio-hero.png',
   './assets/images/trio-eat.png',
   './assets/images/trio-shop.png',
