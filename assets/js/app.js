@@ -536,16 +536,42 @@
 
   /* ── 화면: 장보기 ───────────────────────────────────────── */
   function shopLinkBanner() {
-    return '<a class="shop-link" href="' + SHOP_URL + '" target="_blank" rel="noopener noreferrer" data-ext="1" aria-label="쌈둥하우스 식재료 모음 — 인포크링크(새 창)">' +
+    const n = SHOP_TOTAL ? SHOP_TOTAL + '개 전체 보기' : '전체 보기';
+    return '<a class="shop-link" href="' + SHOP_URL + '" target="_blank" rel="noopener noreferrer" data-ext="1" aria-label="쌈둥하우스 인포크링크 ' + n + '(새 창)">' +
       '<span class="shop-link__ico" aria-hidden="true">🛒</span>' +
-      '<span class="shop-link__txt"><b>쌈둥하우스 식재료 모음</b><span>인포크링크에서 바로 보기</span></span>' +
+      '<span class="shop-link__txt"><b>쌈둥하우스 ' + n + '</b><span>인포크링크 · 식재료부터 살림템까지</span></span>' +
       '<span class="shop-link__go" aria-hidden="true">' + I.arrow + '</span></a>';
+  }
+
+  /* ── 장보기 탭: 한 줄 4칸 바둑판 상품관 (v1.7) ─────────────── */
+  const SHOW = CFG.showcase || null;
+  const SHOP_TOTAL = (SHOW && SHOW.totalCount) || 58;
+  function won(n) { return Number(n).toLocaleString('ko-KR'); }
+
+  function shopShowcase() {
+    if (!SHOW || !SHOW.items || !SHOW.items.length) return '';
+    const cards = SHOW.items.map(function (it) {
+      return '<a class="pquad" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" data-ext="1"' +
+        ' aria-label="' + esc(it.name + ' ' + won(it.price) + '원 — 네이버 제휴 링크(새 창)') + '">' +
+        '<span class="pquad__th" style="--tint:' + esc(it.tint || '#F4F1EA') + '"><i class="pquad__ico" aria-hidden="true">' + esc(it.emoji || '🛒') + '</i></span>' +
+        '<span class="pquad__n">' + esc(it.name) + '</span>' +
+        '<span class="pquad__p">' + won(it.price) + '<em>원</em></span>' +
+      '</a>';
+    }).join('');
+    return '<section class="pshow" aria-label="' + esc(SHOW.title || '장보기 특가') + '">' +
+      '<div class="pshow__head"><h2>' + esc(SHOW.title || '장보기 특가') + '</h2><span>' + SHOW.items.length + '개 · 한 줄 4칸</span></div>' +
+      (SHOW.subtitle ? '<p class="pshow__sub">' + esc(SHOW.subtitle) + '</p>' : '') +
+      '<p class="pshow__ad">' + esc(SHOW.disclosure || CFG.disclosure || '') + '</p>' +
+      '<div class="pquad-grid">' + cards + '</div>' +
+      (SHOW.priceNote ? '<p class="pshow__note">' + esc(SHOW.priceNote) + '</p>' : '') +
+    '</section>';
   }
 
   function viewShop() {
     const items = store.shop;
     if (!items.length) {
       return '<div class="page"><div class="shop-head"><h1>장보기</h1><p>레시피에서 담은 재료가 여기에 모입니다.</p></div>' +
+        shopShowcase() +
         shopLinkBanner() +
         trioBanner('shop-empty') +
         emptyHTML('장보기 목록이 비어 있어요', '레시피 상세의 ‘재료 장보기 목록에 담기’를 눌러 보세요') + '</div>';
@@ -567,6 +593,7 @@
 
     return '<div class="page">' +
       '<div class="shop-head"><h1>장보기</h1><p>' + items.length + '개 담음 · ' + doneN + '개 완료</p></div>' +
+      shopShowcase() +
       shopLinkBanner() +
       trioBanner('shop-filled') +
       groupHTML +

@@ -911,3 +911,33 @@ html.large .st__d { font-size: .99rem; }
 html.large .st__t { font-size: 1.08rem; }
 html.large .ingc { font-size: 1rem; }
 html.large .ing4 { gap: 1px 12px; }
+
+/* ── v1.7 · 장보기 탭: '한 줄 4칸 바둑판' 상품관 ─────────────── */
+.pshow { margin-top: 13px; padding: 13px 12px 11px; border-radius: 18px; background: linear-gradient(180deg, #FFFFFF 0%, #FFFCF6 100%); border: 1px solid #F0EBE0; box-shadow: 0 1px 2px rgba(22, 21, 15, .04), 0 10px 24px -18px rgba(22, 21, 15, .35); }
+.pshow__head { display: flex; align-items: baseline; gap: 7px; }
+.pshow__head h2 { font-size: 1.02rem; font-weight: 800; letter-spacing: -0.04em; }
+.pshow__head span { margin-left: auto; font-size: .66rem; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.pshow__sub { margin-top: 3px; font-size: .72rem; font-weight: 600; color: var(--ink-2); letter-spacing: -0.02em; word-break: keep-all; }
+/* 공정위 대가성 고지 — 상품관 바로 위 */
+.pshow__ad { margin-top: 8px; padding: 6px 8px; border-radius: 9px; background: #F5F2EA; border: 1px solid #EDE7DA; font-size: .64rem; line-height: 1.45; font-weight: 600; color: #7B7462; word-break: keep-all; }
+.pquad-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 7px; margin-top: 10px; }
+.pquad { display: flex; flex-direction: column; min-width: 0; text-decoration: none; color: var(--ink); }
+.pquad__th { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1 / 1; border-radius: 13px; background: radial-gradient(115% 115% at 32% 22%, #FFFFFF 0%, var(--tint, #F4F1EA) 60%, var(--tint, #F4F1EA) 100%); border: 1px solid rgba(22, 21, 15, .05); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), 0 2px 7px rgba(22, 21, 15, .07); transition: transform .12s ease; }
+.pquad__ico { font-style: normal; font-size: 1.85rem; line-height: 1; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .12)); }
+.pquad:active .pquad__th { transform: scale(.955); }
+.pquad__n { margin-top: 5px; min-height: 2.7em; font-size: .7rem; font-weight: 700; line-height: 1.35; letter-spacing: -0.025em; color: #2A2823; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: keep-all; overflow-wrap: anywhere; }
+.pquad__p { margin-top: 2px; font-size: .78rem; font-weight: 800; letter-spacing: -0.03em; color: var(--brand-deep); font-variant-numeric: tabular-nums; }
+.pquad__p em { font-style: normal; margin-left: 1px; font-size: .84em; font-weight: 700; }
+.pshow__note { margin-top: 9px; font-size: .62rem; line-height: 1.4; color: var(--ink-3); font-weight: 500; word-break: keep-all; }
+@media (max-width: 359px) {
+  .pquad-grid { gap: 9px 5px; }
+  .pquad__ico { font-size: 1.6rem; }
+  .pquad__n { font-size: .66rem; }
+  .pquad__p { font-size: .74rem; }
+}
+/* 큰 글씨 모드: 4칸은 너무 좁아지니 3칸으로 (찌그러짐 방지) */
+html.large .pquad-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 9px; }
+html.large .pquad__ico { font-size: 2rem; }
+html.large .pquad__n { font-size: .76rem; }
+html.large .pquad__p { font-size: .84rem; }
+html.large .pshow__ad { font-size: .68rem; }
