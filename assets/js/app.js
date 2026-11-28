@@ -1152,6 +1152,8 @@
     else { html = viewHome(); document.title = '삼둥이의3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
+    // 화면이 바뀌면 열려 있던 3합 비법 시트는 닫는다(홈으로 돌아갔는데 시트가 남지 않게)
+    if (tipSheet && !tipSheet.hidden) closeTipSheet();
     view.className = 'view' + (isDetail ? ' view--detail' : '');
     appbar.style.display = isDetail ? 'none' : '';
     $$('.tab').forEach(function (t) { t.classList.toggle('is-on', t.dataset.tab === tab && !isDetail); });
