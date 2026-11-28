@@ -7,3 +7,4 @@ android/
 # 로컬 수집 캐시(공개 데이터 원본)
 .cache_fs/
 .tmp_img/
+keystore/
