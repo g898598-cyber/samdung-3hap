@@ -2,14 +2,17 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8" />
-<!-- 카카오톡·SNS 공유 미리보기 카드 (1200×630) — v1.7.5 '밝고 쨍한 실사 치킨' 버전.
+<!-- 카카오톡·SNS 공유 미리보기 카드 (1200×630) — v1.7.6 '노란 훅 카피 + 치킨 먹는 세쌍둥이' 버전.
      tools/make_og_share.py 가 이 파일을 헤드리스 크로미움으로 찍어
      assets/images/og-share.png 를 만든다. 여기서 직접 열어도 미리보기 된다.
      배경 사진: assets/images/og-chicken-hero.jpg
        원본 Pexels #32067295 "Delicious Crispy Fried Chicken Wings on Plate" (Miro Vrlik, Pexels License — 출처 표기 불필요, 상업적 사용 가능)
        크롭(플레이트를 오른쪽 2/3로) + 밝기·채도·샤픈 보정본. AI 생성 아님(실사).
      왼쪽 글자 뒤에는 사진을 덮는 검정 대신 '따뜻한 크림빛 가독성 그라데이션'만 두고,
-     오른쪽 치킨 사진은 보정 없이 100% 밝게 살린다. 캐릭터는 넣지 않는다. -->
+     오른쪽 치킨 사진은 보정 없이 100% 밝게 살린다.
+     훅 카피 "오늘 뭐 해먹지?" 는 쨍한 노랑 + 굵은 진갈색 외곽선·그림자.
+     오른쪽 아래에는 치킨을 먹고 침 흘리는 세쌍둥이 큰 얼굴
+     assets/images/chars/triplets-chicken.png (흰 배경 누끼, 1960년대 한국 아이 감성) 를 얹는다. -->
 <style>
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-ExtraBold.woff2"); font-weight: 800; }
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-Bold.woff2"); font-weight: 700; }
@@ -59,8 +62,18 @@
 
   /* 메인 훅 카피 */
   .hook { position: absolute; left: 54px; top: 194px; }
-  .hook .q { font-weight: 800; font-size: 94px; line-height: .98; letter-spacing: -0.058em; color: #D11F05;
-    text-shadow: 0 2px 0 rgba(255,255,255,.55), 0 6px 18px rgba(140,40,0,.16); }
+  /* 쨍한 노란 훅 카피 — 같은 글자를 뒤에 겹쳐 굵은 진갈색 외곽선을 만들고,
+     앞 글자는 노랑 그라데이션으로 채운다. */
+  .hook .q { position: relative; font-weight: 800; font-size: 94px; line-height: .98; letter-spacing: -0.058em;
+    filter: drop-shadow(0 4px 0 rgba(92,30,0,.34)) drop-shadow(0 10px 16px rgba(140,45,0,.22)); }
+  .hook .q .out { position: absolute; left: 0; top: 0; color: #3C1A00;
+    -webkit-text-stroke: 11px #3C1A00; }
+  .hook .q .fill { position: relative; display: block;
+    background: linear-gradient(178deg, #FFF06B 4%, #FFE14D 38%, #FFD426 72%, #FFC400 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  /* 오른쪽 아래 — 치킨 먹고 침 흘리는 세쌍둥이 큰 얼굴 */
+  .kids { position: absolute; right: -10px; bottom: -8px; width: 330px;
+    filter: drop-shadow(0 12px 20px rgba(84,30,0,.30)); }
   .hook .l2 { margin-top: 16px; font-weight: 800; font-size: 53px; line-height: 1.12; letter-spacing: -0.05em; color: #26120A;
     text-shadow: 0 1px 0 rgba(255,255,255,.6); }
   .hook .l2 em { font-style: normal; color: #E23A0B; }
@@ -88,8 +101,7 @@
     background: linear-gradient(180deg, #FFD34A 0%, #FFAE00 100%); color: #3A1F00; font-size: 17px; font-weight: 800;
     box-shadow: inset 0 -1px 0 rgba(160,90,0,.35); }
 
-  /* v1.7.4 — 공유 카드에서는 세쌍둥이 캐릭터를 빼고 음식 사진이 시원하게 보이도록 함(요청).
-     앱 본문·홈 배너·상세 버튼의 캐릭터는 그대로입니다. */
+  /* v1.7.6 — 요청으로 세쌍둥이를 오른쪽 아래에 다시 넣음(치킨 먹고 침 흘리는 모습). */
 </style>
 </head>
 <body>
@@ -109,8 +121,10 @@
       <span class="free">100% 무료</span>
     </div>
 
+    <img class="kids" src="../assets/images/chars/triplets-chicken.png" alt="" />
+
     <div class="hook">
-      <div class="q">"오늘 뭐 해먹지?"</div>
+      <div class="q"><span class="out">"오늘 뭐 해먹지?"</span><span class="fill">"오늘 뭐 해먹지?"</span></div>
       <div class="l2">어남·추추·뚝딱 <em><span id="cnt">2,024</span>개</em></div>
       <div class="l3">싹 다 모았다<span>!</span></div>
     </div>
