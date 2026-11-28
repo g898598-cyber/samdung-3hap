@@ -1,7 +1,9 @@
 /* ══════════════════════════════════════════════════════════════
-   삼둥이의3합 · app.js  (v1.1)
-   추추 · 어남선생 · 뚝딱이형 · 옥주부 — 네 사람의 한 끼
+   삼둥이의3합 · app.js  (v1.2)
+   추추 · 어남선생 · 뚝딱이형 — 세 사람의 한 끼
+   (옥주부는 공식 3합에서 빼고 '참고 영상'으로만 쓴다)
    + 공개 레시피 아카이브(식약처·TheMealDB) + 없는 요리 영상 바로찾기
+   + v1.2: 외국 요리 한국어 번역, 상세 화면 원스크린(스크롤 없이 한눈에)
    ══════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
@@ -9,7 +11,8 @@
   const DATA = window.APP_DATA || { meta: {}, people: {}, recipes: [] };
   const RECIPES = DATA.recipes || [];
   const PEOPLE = DATA.people || {};
-  const PERSON_ORDER = ['chuchu', 'eonam', 'ttakdaki', 'okjubu'];
+  const PERSON_ORDER = ['chuchu', 'eonam', 'ttakdaki'];   // 공식 3합
+  const REF_ORDER = ['okjubu'];                            // 참고 영상(공식 아님)
   let CFG = window.__AFFILIATE__ || { items: {}, disclosure: '', tv: {}, program: {} };
 
   const CATS = [
@@ -302,8 +305,8 @@
       '<span class="video-row__play">' + I.play + '</span></a>' : '';
     return '<div class="watchcard' + (compact ? ' watchcard--compact' : '') + '">' +
       '<div class="watchcard__head"><span class="watchcard__ico">' + I.play + '</span>' +
-        '<div><strong>‘' + esc(q) + '’ 4인 원본영상 바로 보기</strong>' +
-        '<em>100선에 없는 요리도 네 사람 채널에서 바로 찾아 드려요</em></div></div>' +
+        '<div><strong>‘' + esc(q) + '’ 원본영상 바로 보기</strong>' +
+        '<em>100선에 없는 요리도 3합 채널에서 바로 찾아 드려요</em></div></div>' +
       '<div class="videos">' + rows + tvRow + '</div>' +
       '<p class="note-line">채널 검색 결과가 새 창에서 열립니다. 영상이 없으면 그 채널의 다른 요리를 보여 줍니다.</p>' +
       '</div>';
@@ -315,7 +318,7 @@
       return '<a class="wlink" href="' + esc(searchUrl(k, q)) + '" target="_blank" rel="noopener noreferrer" style="--c:' + p.color + '">' +
         '<i></i>' + esc(p.short || '') + I.arrow + '</a>';
     }).join('');
-    return '<div class="watchstrip"><p>' + I.play + '‘' + esc(q) + '’ 4인 채널 영상으로 바로 보기</p><div class="wlinks">' + chips + '</div></div>';
+    return '<div class="watchstrip"><p>' + I.play + '‘' + esc(q) + '’ 3합 채널 영상으로 바로 보기</p><div class="wlinks">' + chips + '</div></div>';
   }
 
   function searchUrl(person, q) {
@@ -371,7 +374,7 @@
       const page = state.page || 1;
       const pl = publicList('한식', page);
       body =
-        '<div class="section-head"><h2>100선 · 네 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
+        '<div class="section-head"><h2>100선 · 세 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
         (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요')) +
         '<div class="arch-head"><div><h2>한식 공개 레시피</h2>' +
           '<p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + (PUB.loaded ? pubCount('한식').toLocaleString() + '개' : '약 1,000개') + '</p></div>' +
@@ -390,7 +393,7 @@
         '</div>' +
 
         '<div class="fourline">' +
-          '<span class="fourline__t">네 사람의 한 끼</span>' +
+          '<span class="fourline__t">세 사람의 한 끼</span>' +
           PERSON_ORDER.map(function (k) {
             const p = PEOPLE[k] || {};
             return '<b><i style="background:' + (p.color || '#888') + '"></i>' + esc(p.short || '') + '</b>';
@@ -436,7 +439,7 @@
     }).join('');
 
     return '<div class="page">' +
-      '<div class="types-hero"><h1>요리 종류</h1><p>오늘 기분에 맞는 한 그릇부터 골라 보세요.<br>' + '4명의 비법이 메뉴마다 들어 있습니다.</p></div>' +
+      '<div class="types-hero"><h1>요리 종류</h1><p>오늘 기분에 맞는 한 그릇부터 골라 보세요.<br>' + '세 사람의 비법이 메뉴마다 들어 있습니다.</p></div>' +
       '<div class="section-head"><h2>집밥 카테고리</h2><span class="count">' + RECIPES.length + '개 레시피</span></div>' +
       cards +
       '<div class="section-head"><h2>시간으로 찾기</h2></div>' +
@@ -446,7 +449,7 @@
         '<button type="button" data-act="time" data-max="45"><strong>45분</strong><span>주말 한 끼</span></button>' +
       '</div>' +
       '<div class="worldsmall"><h3>' + I.globe + '세계요리 (작게)</h3><div class="wrows">' + worldRows + '</div></div>' +
-      '<div class="foot"><p>레시피의 팁은 네 사람이 공개한 영상의 방식을 참고해 재구성한 것입니다.<br>정확한 원본은 레시피의 ‘원본영상보기’에서 확인하세요.</p></div>' +
+      '<div class="foot"><p>레시피의 팁은 세 사람이 공개한 영상의 방식을 참고해 재구성한 것입니다.<br>정확한 원본은 레시피의 ‘원본영상보기’에서 확인하세요.</p></div>' +
     '</div>';
   }
 
@@ -505,36 +508,89 @@
     '</div>';
   }
 
+  /* ── 상세 화면 공용 조각 (v1.2 · 원스크린) ─────────────────── */
+  // 재료 문자열 안의 수량만 곱한다. (공개 레시피: "올리브오일 1큰술" 같은 문자열)
+  function scaleText(txt, f) {
+    if (!f || f === 1) return txt;
+    return String(txt).replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/g, function (m) {
+      if (m.indexOf('/') > -1) {
+        const p = m.split('/');
+        const v = Number(p[0]) / Number(p[1]) * f;
+        if (Math.abs(v - Math.round(v)) < 0.06) return String(Math.round(v));
+        const fr = [[0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
+        for (let i = 0; i < fr.length; i++) if (Math.abs(v - fr[i][0]) < 0.06) return fr[i][1];
+        return String(Math.round(v * 10) / 10);
+      }
+      const v = Number(m) * f;
+      if (Math.abs(v - Math.round(v)) < 0.06) return String(Math.round(v));
+      const fr = [[0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
+      for (let i = 0; i < fr.length; i++) if (Math.abs(v - fr[i][0]) < 0.06) return fr[i][1];
+      return String(Math.round(v * 10) / 10);
+    });
+  }
+
+  function servPill(r, servings, mini) {
+    const base = r.baseServings || 2;
+    return '<div class="servpill' + (mini ? ' servpill--mini' : '') + '" role="group" aria-label="인분 조절">' +
+      '<button type="button" data-act="serv" data-d="-1" aria-label="인분 줄이기"' + (servings <= 1 ? ' disabled' : '') + '>' + I.minus + '</button>' +
+      '<span class="servpill__val"><b>' + servings + '</b>인분</span>' +
+      '<button type="button" data-act="serv" data-d="1" aria-label="인분 늘리기"' + (servings >= 8 ? ' disabled' : '') + '>' + I.plus + '</button>' +
+      '</div>';
+  }
+
+  function compactTop(r, servings, on, sub) {
+    return '<div class="dtop">' +
+      '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
+      (r.image ? '<img class="dthumb" src="' + r.image + '" alt="" />' : '') +
+      '<div class="dtop__t"><h1>' + esc(r.name) + '</h1><p>' + esc(sub || '') + '</p></div>' +
+      servPill(r, servings, true) +
+      '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+      '</div>';
+  }
+
+  function scaleGuide() {
+    return '<p class="dguide">손으로 적은 재료와 양 — 인분을 바꾸면 양이 함께 바뀝니다.</p>';
+  }
+
   /* ── 화면: 레시피 상세(3합) ─────────────────────────────── */
   function viewDetail(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const base = r.baseServings || 2;
     const servings = state.servings[r.id] || base;
     const tipKey = state.tipOf && state.tipOf[r.id] ? state.tipOf[r.id] : 'chuchu';
+    const tipPerson = PEOPLE[tipKey] || {};
+    const tipText = (r.tips && r.tips[tipKey]) || '';
 
-    const ingRows = function (arr) {
-      return arr.map(function (x) {
-        return '<div class="ing-row"><span class="ing-row__name">' + esc(x.n) + '</span>' +
-          '<span class="ing-row__dots"></span>' +
-          '<span class="ing-row__qty">' + esc(qtyText(x, base, servings)) + '</span></div>';
-      }).join('');
+    const ingChip = function (x, sauce) {
+      return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' + esc(x.n) + ' <b>' + esc(qtyText(x, base, servings)) + '</b></span>';
     };
+    const allIng = [].concat(r.ingredients.main || [], r.ingredients.sauce || []);
 
-    const steps = r.steps.map(function (s, i) {
-      return '<div class="step"><span class="step__no">' + (i + 1) + '</span><div class="step__body">' +
-        '<p class="step__title">' + esc(s.title) + '</p>' +
-        '<p class="step__desc">' + esc(s.desc) + '</p>' +
-        (s.timer ? '<button class="timer-btn" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '">' + I.timer + fmtDur(s.timer) + ' 타이머</button>' : '') +
-        '</div></div>';
+    const steps = (r.steps || []).map(function (s, i) {
+      return '<li class="st" data-act="step">' +
+        '<span class="st__n">' + (i + 1) + '</span>' +
+        '<div class="st__b"><p class="st__t">' + esc(s.title) + '</p>' +
+        '<p class="st__d">' + esc(s.desc) + '</p></div>' +
+        (s.timer ? '<button class="st__timer" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '" aria-label="' + fmtDur(s.timer) + ' 타이머">' + I.timer + fmtDur(s.timer) + '</button>' : '') +
+        '</li>';
     }).join('');
+
+    const timerList = (r.steps || []).filter(function (s) { return s.timer; }).map(function (s) {
+      return '<button class="tline" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '">' + I.timer + '<span>' + esc(s.title) + '</span><b>' + fmtDur(s.timer) + '</b></button>';
+    }).join('') || '<p class="note-line">이 요리는 단계별 타이머가 없어요. 위 조리 순서의 시계 아이콘을 눌러 직접 맞출 수 있어요.</p>';
 
     const tipPills = PERSON_ORDER.map(function (k) {
       const p = PEOPLE[k] || {};
       return '<button class="person' + (tipKey === k ? ' is-on' : '') + '" type="button" data-act="tip" data-p="' + k + '" style="' + (tipKey === k ? '' : '--tip-color:' + p.color) + '">' +
-        '<span class="person__dot" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.name) + '</button>';
+        '<span class="person__dot" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.short || p.name || '') + '</button>';
     }).join('');
-    const tipPerson = PEOPLE[tipKey] || {};
-    const tipText = (r.tips && r.tips[tipKey]) || '';
+
+    const refTips = REF_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      const t = (r.tips || {})[k];
+      if (!t) return '';
+      return '<div class="tipbox tipbox--ref" style="--tip-color:' + p.color + '"><p class="tipbox__who">' + esc(p.name) + ' <span class="refbadge">참고</span></p><p class="tipbox__txt">' + esc(t) + '</p></div>';
+    }).join('');
 
     const videos = PERSON_ORDER.map(function (k) {
       const v = (r.videos || {})[k];
@@ -553,6 +609,18 @@
       '</a>';
     }).join('');
 
+    const refVideos = REF_ORDER.map(function (k) {
+      const v = (r.videos || {})[k];
+      const p = PEOPLE[k] || {};
+      if (!v) return '';
+      const isSearch = v.type !== 'video';
+      return '<a class="video-row video-row--ref" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="video-row__ava" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' +
+        '<span class="video-row__body"><span class="video-row__who">' + esc(p.name) + '<span class="badge">참고 영상</span></span>' +
+        '<span class="video-row__title">' + esc(isSearch ? (String(v.title || '').replace((p.name || '') + '에서 ', '') || (r.name + ' 영상 찾기')) : (v.title || (r.name + ' 영상'))) + '</span></span>' +
+        '<span class="video-row__play">' + (isSearch ? I.search : I.play) + '</span></a>';
+    }).join('');
+
     const buyIds = (r.tools || []).concat(r.shopping || []);
     const buyRows = buyIds.map(function (id) {
       const it = (CFG.items || {})[id];
@@ -568,119 +636,86 @@
       '<span class="buy-row__txt"><strong>' + esc(tv.name || '요리건강tv') + '에서 보기</strong><span>이 요리 영상 모아 보기</span></span>' +
       '<span class="buy-row__go is-tv">보기</span></a>' : '';
 
-    return '<div class="detail">' +
-      '<div class="detail__top" id="detailTop">' +
-        '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
-        '<span class="title-mini">' + esc(r.name) + '</span>' +
-        '<div class="servpill servpill--mini" role="group" aria-label="인분 조절">' +
-          '<button type="button" data-act="serv" data-d="-1" aria-label="인분 줄이기"' + (servings <= 1 ? ' disabled' : '') + '>' + I.minus + '</button>' +
-          '<span class="servpill__val"><b>' + servings + '</b>인분</span>' +
-          '<button type="button" data-act="serv" data-d="1" aria-label="인분 늘리기"' + (servings >= 6 ? ' disabled' : '') + '>' + I.plus + '</button>' +
-        '</div>' +
-        '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+    return '<div class="detail detail--one">' +
+      compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
+
+      '<div class="dchips">' +
+        '<details class="dchip"><summary>' + I.play + '원본영상</summary><div class="dpanel"><div class="videos">' + videos + refVideos + '</div>' +
+          '<p class="note-line">세 사람의 채널 영상으로 연결됩니다. 옥주부는 참고 영상으로만 담았습니다.</p></div></details>' +
+        '<details class="dchip"><summary>' + I.spark + '3합 비법</summary><div class="dpanel">' +
+          '<div class="people">' + tipPills + '</div>' +
+          '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '"><p class="tipbox__who">' + esc(tipPerson.name || '') + '의 비법</p><p class="tipbox__txt">' + esc(tipText) + '</p></div>' +
+          refTips + '</div></details>' +
+        '<details class="dchip"><summary>' + I.timer + '타이머</summary><div class="dpanel"><div class="tlines">' + timerList + '</div></div></details>' +
+        '<details class="dchip"><summary>' + I.cart + '장보기</summary><div class="dpanel"><button class="btn-wide" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.cart + '장보기에 담기</button>' +
+          '<p class="note-line">재료 ' + allIng.length + '가지를 지금 인분(' + servings + '인분) 기준으로 담습니다.</p></div></details>' +
       '</div>' +
 
-      '<div class="hero"><img src="' + r.image + '" alt="' + esc(r.name) + '" />' +
-        '<span class="hero__tag">' + I.spark + '3합 레시피</span></div>' +
-
-      '<div class="detail__head">' +
-        '<div class="titleline">' +
-          '<h1>' + esc(r.name) + '</h1>' +
-          '<div class="servpill" role="group" aria-label="인분 조절">' +
-            '<button type="button" data-act="serv" data-d="-1" aria-label="인분 줄이기"' + (servings <= 1 ? ' disabled' : '') + '>' + I.minus + '</button>' +
-            '<span class="servpill__val"><b>' + servings + '</b>인분</span>' +
-            '<button type="button" data-act="serv" data-d="1" aria-label="인분 늘리기"' + (servings >= 6 ? ' disabled' : '') + '>' + I.plus + '</button>' +
-          '</div>' +
-        '</div>' +
-        '<p class="tagline">' + esc(r.tagline) + '</p>' +
-        '<div class="metarow">' +
-          '<span>' + I.clock + r.time + '분</span>' +
-          '<span>' + esc(r.category) + '</span>' +
-          '<span>' + esc(r.difficulty) + '</span>' +
-          '<span>' + ((r.ingredients.main || []).length + (r.ingredients.sauce || []).length) + '가지 재료</span>' +
-        '</div>' +
-        '<p class="intro">' + esc(r.intro) + '</p>' +
+      '<div class="dsec">' +
+        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 기준 · <b class="sauce-t">양념</b>은 빨간 글씨</span></div>' +
+        '<div class="ing2">' + (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
+          (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') + '</div>' +
       '</div>' +
 
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>재료</h2><span class="hint"><b class="hint__serv">' + servings + '인분</b> 기준 · 양념은 <b style="color:#D92D20">빨간 글씨</b></span></div>' +
-        '<div class="ing-group"><div class="ing-group__title"><i></i>주재료</div>' + ingRows(r.ingredients.main || []) + '</div>' +
-        '<div class="ing-group ing-group--sauce"><div class="ing-group__title"><i></i>양념</div>' + ingRows(r.ingredients.sauce || []) + '</div>' +
-        '<button class="btn-wide" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.cart + '장보기에 담기</button>' +
+      '<div class="dsec dsec--steps">' +
+        '<div class="dsec__h"><h2>조리 순서</h2><span>' + (r.steps || []).length + '단계 · 시계를 누르면 타이머</span></div>' +
+        '<ol class="steps2' + ((r.steps || []).length > 9 ? ' steps2--dense' : '') + '">' + steps + '</ol>' +
       '</div>' +
 
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>조리 순서</h2><span class="hint">버튼을 누르면 타이머</span></div>' +
-        '<div class="steps">' + steps + '</div>' +
-      '</div>' +
+      '<details class="dmore"><summary>손질 팁 · 도구 사기 · 소개 더 보기</summary><div class="dpanel">' +
+        (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
+        (r.handling ? '<div class="handling" style="margin:10px 0 0">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div>' : '') +
+        (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
+        '<div class="srcline"><p>출처 · 삼둥이의3합 100선 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
+      '</div></details>' +
 
-      '<div class="panel panel--flat">' +
-        '<div class="panel__head"><h2>네 사람의 3합 팁</h2></div>' +
-        '<div class="people" style="margin-top:10px">' + tipPills + '</div>' +
-        '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '">' +
-          '<p class="tipbox__who">' + esc(tipPerson.name || '') + '의 팁</p>' +
-          '<p class="tipbox__txt">' + esc(tipText) + '</p>' +
-        '</div>' +
-      '</div>' +
-
-      '<div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling || '') + '</p></div>' +
-
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>원본영상보기</h2><span class="hint">유튜브로 열립니다</span></div>' +
-        '<div class="videos" style="margin-top:10px">' + videos + '</div>' +
-        '<p class="note-line">네 사람의 실제 채널 영상으로 연결됩니다. 영상이 내려갔거나 검색으로 표시된 경우에는 유튜브에서 ‘' + esc(r.name) + '’ 검색 결과가 열립니다.</p>' +
-      '</div>' +
-
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>도구·재료 사기</h2><span class="hint">' + esc((CFG.program || {}).name || '네이버 쇼핑') + '</span></div>' +
-        '<div class="buy-list" style="margin-top:10px">' + tvRow + buyRows + '</div>' +
-        '<p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' +
-      '</div>' +
-
-      '<div class="foot"><p>삼둥이의3합 · 추추의 한끼식사 + 어남선생 류수영 + 1분요리 뚝딱이형 + 옥주부(정종철)</p></div>' +
+      '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
     '</div>';
   }
 
-  /* ── 화면: 공개 레시피 상세 ─────────────────────────────── */
+  /* ── 화면: 공개 레시피 상세 (v1.2 · 원스크린 + 한국어 번역) ── */
   function viewPubDetail(r) {
-    const ing = (r.ingredients || []).map(function (x) {
-      return '<div class="ing-row"><span class="ing-row__name">' + esc(x) + '</span></div>';
-    }).join('');
-    const steps = (r.steps || []).map(function (s, i) {
-      return '<div class="step"><span class="step__no">' + (i + 1) + '</span><div class="step__body">' +
-        '<p class="step__desc">' + esc(s) + '</p></div></div>';
-    }).join('');
+    const base = 2;
+    const servings = state.servings[r.id] || base;
+    const f = servings / base;
     const nut = [];
-    if (r.kcal) nut.push('<span>열량 ' + esc(r.kcal) + 'kcal</span>');
-    if (r.na) nut.push('<span>나트륨 ' + esc(r.na) + 'mg</span>');
-    if (r.kind) nut.push('<span>' + esc(r.kind) + '</span>');
-    if (r.method) nut.push('<span>' + esc(r.method) + '</span>');
+    if (r.kcal) nut.push('열량 ' + esc(r.kcal) + 'kcal');
+    if (r.na) nut.push('나트륨 ' + esc(r.na) + 'mg');
+    if (r.kind) nut.push(esc(r.kind));
+    if (r.method) nut.push(esc(r.method));
 
-    return '<div class="detail detail--pub">' +
-      '<div class="detail__top" id="detailTop">' +
-        '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
-        '<span class="title-mini">' + esc(r.name) + '</span>' +
-        '<span class="circle-btn" style="visibility:hidden"></span>' +
+    const ing = (r.ingredients || []).map(function (x) {
+      const t = scaleText(x, f);
+      const sauce = /양념|소스|간장|고추장|설탕|식초|소금|후추|기름|맛술|식용유|올리브 ?오일|참기름|버터|마요|케첩/.test(t);
+      return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' + esc(t) + '</span>';
+    }).join('');
+
+    const steps = (r.steps || []).map(function (s, i) {
+      return '<li class="st" data-act="step"><span class="st__n">' + (i + 1) + '</span><div class="st__b"><p class="st__d st__d--full">' + esc(s) + '</p></div></li>';
+    }).join('');
+
+    return '<div class="detail detail--one detail--pub">' +
+      compactTop(r, servings, false, (r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피' + (nut.length ? ' · ' + nut.join(' · ') : '')) +
+      (r.nameEn ? '<p class="dorig">원문 · ' + esc(r.nameEn) + '</p>' : '') +
+
+      '<div class="dsec">' +
+        '<div class="dsec__h"><h2>재료</h2><span>한국어 번역 · ' + servings + '인분 기준</span></div>' +
+        '<div class="ing2">' + (ing || '<span class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</span>') + '</div>' +
+        ((r.steps || []).length > 9 ? '' : '<p class="dguide">인분을 바꾸면 재료의 수량이 함께 바뀝니다.</p>') +
       '</div>' +
-      '<div class="pubhead">' +
-        '<span class="pubchip">' + esc(r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피</span>' +
-        '<h1>' + esc(r.name) + '</h1>' +
-        '<div class="metarow">' + nut.join('') + '</div>' +
+
+      '<div class="dsec dsec--steps">' +
+        '<div class="dsec__h"><h2>조리 순서</h2><span>' + (r.steps || []).length + '단계</span></div>' +
+        '<ol class="steps2' + ((r.steps || []).length > 9 ? ' steps2--dense' : '') + '">' + steps + '</ol>' +
       '</div>' +
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>재료</h2><span class="hint">원문 표기</span></div>' +
-        (ing ? '<div class="ing-group">' + ing + '</div>' : '<p class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</p>') +
-      '</div>' +
-      '<div class="panel">' +
-        '<div class="panel__head"><h2>조리 순서</h2><span class="hint">' + (r.steps || []).length + '단계</span></div>' +
-        '<div class="steps">' + steps + '</div>' +
-      '</div>' +
-      (r.tip ? '<div class="handling">' + I.leaf + '<p><b>저감 조리 팁</b>' + esc(r.tip) + '</p></div>' : '') +
-      watchCard(r.name, true) +
-      '<div class="srcline"><p>출처 · ' + esc(r.source) + '</p>' +
+
+      '<details class="dmore"><summary>원문 출처 · 더 보기</summary><div class="dpanel">' +
+        '<div class="srcline"><p>출처 · ' + esc(r.source) + '</p>' +
         '<a href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">원문 보기' + I.arrow + '</a>' +
-        '<p class="note-line">이 레시피는 공개 데이터를 그대로 옮긴 것입니다. 사진·3합 팁은 제공되지 않습니다.</p></div>' +
-      '<div class="foot"><p>삼둥이의3합 · 공개 레시피 아카이브</p></div>' +
+        '<p class="note-line">공개 데이터를 한국어로 옮긴 레시피입니다. 사진·3합 팁은 제공되지 않습니다.</p></div>' +
+      '</div></details>' +
+
+      ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥이의3합 · 공개 레시피(한국어 번역)</p></div>') +
     '</div>';
   }
 
@@ -705,6 +740,7 @@
     } else if (h.indexOf('p/') === 0) {
       const r = pubById(h.slice(2));
       if (r) {
+        state.detailId = r.id;
         html = viewPubDetail(r);
         isDetail = true;
         document.title = r.name + ' · 삼둥이의3합';
@@ -716,7 +752,7 @@
     } else if (h === 'types') { html = viewTypes(); tab = 'types'; document.title = '요리 종류 · 삼둥이의3합'; }
     else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥이의3합'; }
     else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥이의3합'; }
-    else { html = viewHome(); document.title = '삼둥이의3합 · 네 사람의 한 끼'; }
+    else { html = viewHome(); document.title = '삼둥이의3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
     view.className = 'view' + (isDetail ? ' view--detail' : '');
@@ -909,7 +945,7 @@
     } else {
       const page = state.page || 1;
       const pl = publicList('한식', page);
-      html = '<div class="section-head"><h2>100선 · 네 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
+      html = '<div class="section-head"><h2>100선 · 세 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
         (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요')) +
         '<div class="arch-head"><div><h2>한식 공개 레시피</h2><p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + pubCount('한식').toLocaleString() + '개</p></div>' +
           '<span class="arch-badge">공개 데이터</span></div>' +
@@ -1026,14 +1062,19 @@
       return;
     }
     if (act === 'serv') {
-      const r = byId(state.detailId);
+      const r = byId(state.detailId) || (PUB.loaded ? pubById(state.detailId) : null);
       if (!r) return;
       const base = r.baseServings || 2;
       const cur = state.servings[r.id] || base;
-      const next = Math.min(6, Math.max(1, cur + Number(el.dataset.d)));
+      const next = Math.min(8, Math.max(1, cur + Number(el.dataset.d)));
       if (next === cur) return;
       state.servings[r.id] = next;
       route(true);
+      return;
+    }
+    if (act === 'step') {
+      const li = el.closest ? el.closest('.st') : null;
+      if (li) li.classList.toggle('is-open');
       return;
     }
     if (act === 'add-shop') {
