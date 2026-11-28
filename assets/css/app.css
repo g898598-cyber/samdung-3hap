@@ -1423,12 +1423,12 @@ html.large .card__meta { -webkit-line-clamp: 3; }
 .card__hook {
   font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
   font-size: 1.5rem; line-height: 1.06; letter-spacing: -.005em;
-  color: #FFF4D6; padding: 0; max-width: 100%;
+  color: #FFE14D; padding: 0; max-width: 100%;
   text-shadow:
-    -1.3px -1.3px 0 #2A0E00, 1.3px -1.3px 0 #2A0E00,
-    -1.3px 1.3px 0 #2A0E00, 1.3px 1.3px 0 #2A0E00,
-    0 2px 3px rgba(0, 0, 0, .8);
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    -2px 0 0 #000, 2px 0 0 #000, 0 -2px 0 #000, 0 2px 0 #000,
+    0 3px 0 rgba(0, 0, 0, .6), 0 7px 12px rgba(0, 0, 0, .9);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
   overflow: hidden; word-break: keep-all; text-wrap: balance;
 }
 .card__hook--m { font-size: 1.4rem; }
