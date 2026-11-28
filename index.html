@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 3합 레시피 2,024+ | 삼둥이의3합</title>
+<title>🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 3합 레시피 2,056+ | 삼둥이의3합</title>
 <meta name="description" content="어남선생·추추·뚝딱이형 세 사람의 집밥 비법을 한눈에! 인분 자동 계산까지 무료로 바로 보는 요리 앱" />
 
 <!-- 카카오톡·SNS 공유 미리보기 (Open Graph) -->
@@ -11,8 +11,8 @@
 <meta property="og:site_name" content="삼둥이의3합" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://g898598-cyber.github.io/samdung-3hap/" />
-<meta property="og:title" content="🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 2,024개 한곳에!" />
-<meta property="og:description" content="유튜브 일일이 찾지 마세요. 2,024개 집밥 레시피 · 1~6인분 자동 계산 · 인포크 장보기까지 100% 무료" />
+<meta property="og:title" content="🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 2,056개 한곳에!" />
+<meta property="og:description" content="유튜브 일일이 찾지 마세요. 2,056개 집밥 레시피 · 1~6인분 자동 계산 · 인포크 장보기까지 100% 무료" />
 <meta property="og:image" content="https://g898598-cyber.github.io/samdung-3hap/assets/images/og-share.png?v=180" />
 <meta property="og:image:secure_url" content="https://g898598-cyber.github.io/samdung-3hap/assets/images/og-share.png?v=180" />
 <meta property="og:image:type" content="image/png" />
@@ -20,8 +20,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="노릇노릇 바삭한 황금빛 후라이드 치킨과 &quot;오늘 뭐 해먹지?&quot; 훅 카피 — 삼둥이의3합" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 2,024개 한곳에!" />
-<meta name="twitter:description" content="유튜브 일일이 찾지 마세요. 2,024개 집밥 레시피 · 1~6인분 자동 계산 · 인포크 장보기까지 100% 무료" />
+<meta name="twitter:title" content="🔥 &quot;오늘 뭐 해먹지?&quot; 어남선생·추추·뚝딱이형 2,056개 한곳에!" />
+<meta name="twitter:description" content="유튜브 일일이 찾지 마세요. 2,056개 집밥 레시피 · 1~6인분 자동 계산 · 인포크 장보기까지 100% 무료" />
 <meta name="twitter:image" content="https://g898598-cyber.github.io/samdung-3hap/assets/images/og-share.png?v=180" />
 <meta name="theme-color" content="#F1592A" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -84,6 +84,34 @@
         <button class="tbtn" id="timerPlus" type="button">+1분</button>
       </div>
       <button class="tbtn tbtn--ghost" id="timerClose" type="button">타이머 끄기</button>
+    </div>
+  </div>
+
+  <!-- ── 짧은 영상(숏폼) 모달 ──────────────────────────────── -->
+  <div class="sheet shortsheet" id="shortSheet" hidden>
+    <div class="sheet__panel shortpanel" role="dialog" aria-modal="true" aria-labelledby="shortTitle">
+      <div class="sheet__grip"></div>
+      <p class="sheet__label">짧은 영상 · 레시피 한 컷</p>
+      <p class="shortpanel__t" id="shortTitle">짧은 영상</p>
+      <p class="shortpanel__s" id="shortAuthor"></p>
+      <div class="shortpanel__frame"><iframe id="shortFrame" title="짧은 영상" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen frameborder="0"></iframe></div>
+      <div class="shortpanel__acts">
+        <a class="tbtn tbtn--main" id="shortOpen" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">유튜브에서 보기</a>
+        <button class="tbtn tbtn--ghost" id="shortClose" type="button">닫기</button>
+      </div>
+      <p class="shortpanel__note">영상은 각 제작자의 유튜브 영상입니다. 이 앱은 각 채널과 제휴 관계가 없습니다.<br>앱에서 재생이 안 되면 위 ‘유튜브에서 보기’를 눌러 주세요.</p>
+    </div>
+  </div>
+
+  <!-- ── 주방 꿀팁 카드 ──────────────────────────────────────── -->
+  <div class="sheet" id="tipCardSheet" hidden>
+    <div class="sheet__panel tipsheet" role="dialog" aria-modal="true" aria-labelledby="tipCardTitle">
+      <div class="sheet__grip"></div>
+      <p class="sheet__label" id="tipCardTag">주방 꿀팁</p>
+      <p class="tipsheet__title" id="tipCardTitle"></p>
+      <p class="tipsheet__sub" id="tipCardSub"></p>
+      <ol class="tipsteps" id="tipCardSteps"></ol>
+      <button class="tbtn tbtn--ghost tsheet__btn" id="tipCardClose" type="button">닫기</button>
     </div>
   </div>
 

@@ -2,8 +2,8 @@
  "meta": {
   "title": "삼둥이의3합",
   "subtitle": "추추 · 어남선생 · 뚝딱이형, 세 사람의 한 끼를 한 그릇에",
-  "version": "1.7.2",
-  "updated": "2026-11-28"
+  "version": "1.9.0",
+  "updated": "2026-11-29"
  },
  "people": {
   "chuchu": {
@@ -174,7 +174,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeyuk_bokkeum-01.jpg"
    },
-   "aka": "제육볶음 돼지고기볶음 제육"
+   "aka": "제육볶음 돼지고기볶음 제육",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "kimchi-jjigae",
@@ -308,7 +311,11 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-01.jpg"
    },
-   "aka": "김치찌개 김치찌개 돼지고기"
+   "aka": "김치찌개 김치찌개 돼지고기",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "dubu-jorim",
@@ -431,7 +438,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Dubu_jorim-01.jpg"
    },
-   "aka": "두부조림 두부 반찬"
+   "aka": "두부조림 두부 반찬",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "tteokbokki",
@@ -549,7 +559,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Tteokbokkgi-01.jpg"
    },
-   "aka": "떡볶이 떡볶이 분식"
+   "aka": "떡볶이 떡볶이 분식",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "gyeranmari",
@@ -648,7 +661,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gyeran-mari.jpg"
    },
-   "aka": "계란말이"
+   "aka": "계란말이",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "doenjang-jjigae",
@@ -776,7 +792,11 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_stew-Doenjang_jjigae-01.jpg"
    },
-   "aka": "된장찌개"
+   "aka": "된장찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "eomuk-bokkeum",
@@ -897,7 +917,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Eomuk-bokkeum.jpg"
    },
-   "aka": "어묵볶음"
+   "aka": "어묵볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "ganjang-gyeranbap",
@@ -1003,7 +1026,10 @@
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ganjang-gyeran-bap_3.jpg"
    },
-   "aka": "간장계란밥"
+   "aka": "간장계란밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "dakbokkeumtang",
@@ -1142,7 +1168,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Dakbokemtang-01.jpg"
    },
-   "aka": "닭볶음탕 닭볶음탕"
+   "aka": "닭볶음탕 닭볶음탕",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "sundubu-jjigae",
@@ -1270,7 +1299,11 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Sundubu.jjigae-01.jpg"
    },
-   "aka": "순두부찌개"
+   "aka": "순두부찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "japchae",
@@ -1403,7 +1436,16 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Japchae-01.jpg"
    },
-   "aka": "잡채 잡채"
+   "aka": "잡채 잡채",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "설",
+    "추석",
+    "생일"
+   ]
   },
   {
    "id": "kimchi-bokkeumbap",
@@ -1516,7 +1558,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi_bokkeumbap-01.jpg"
    },
-   "aka": "김치볶음밥 볶음밥"
+   "aka": "김치볶음밥 볶음밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "sobulgogi",
@@ -1644,7 +1689,14 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-01.jpg"
    },
-   "aka": "소불고기"
+   "aka": "소불고기",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "생일"
+   ]
   },
   {
    "id": "miyeokguk",
@@ -1751,7 +1803,14 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg"
    },
-   "aka": "미역국"
+   "aka": "미역국",
+   "cats": [
+    "국",
+    "파티"
+   ],
+   "party": [
+    "생일"
+   ]
   },
   {
    "id": "myeolchi-bokkeum",
@@ -1852,7 +1911,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Myeolchi_bokkeum-01.jpg"
    },
-   "aka": "멸치볶음"
+   "aka": "멸치볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "janchi-guksu",
@@ -1973,7 +2035,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kuksi.jpg"
    },
-   "aka": "잔치국수"
+   "aka": "잔치국수",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "gamja-jorim",
@@ -2089,7 +2154,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kkwari-gochu-gamja-jorim.jpg"
    },
-   "aka": "감자조림"
+   "aka": "감자조림",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "kongnamul-guk",
@@ -2201,7 +2269,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Kongnamul_guk-01.jpg"
    },
-   "aka": "콩나물국"
+   "aka": "콩나물국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "galbi-jjim",
@@ -2344,7 +2415,16 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Galbijjim-01.jpg"
    },
-   "aka": "갈비찜"
+   "aka": "갈비찜",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "설",
+    "추석",
+    "생일"
+   ]
   },
   {
    "id": "dakgalbi",
@@ -2482,7 +2562,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dakgalbi.jpg"
    },
-   "aka": "닭갈비 춘천닭갈비"
+   "aka": "닭갈비 춘천닭갈비",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "jjimdak",
@@ -2634,7 +2717,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg"
    },
-   "aka": "안동찜닭 찜닭"
+   "aka": "안동찜닭 찜닭",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "dwaeji-galbi-jjim",
@@ -2772,7 +2858,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Maeun-galbi-jjim.jpg"
    },
-   "aka": "돼지갈비찜"
+   "aka": "돼지갈비찜",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "bossam",
@@ -2906,7 +2995,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gwangju-Bossam.jpg"
    },
-   "aka": "보쌈수육"
+   "aka": "보쌈수육",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "tteokgalbi",
@@ -3044,7 +3136,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Tteokgalbi-01.jpg"
    },
-   "aka": "떡갈비"
+   "aka": "떡갈비",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "ori-jumulleok",
@@ -3168,7 +3263,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ssam_Trio_-_from_top,_kimchi_kabocha_and_duck_fat_fried_rice,_duck_bulgogi,_%22kalbi%22_foie_a_la_plancha_(15777792514).jpg"
    },
-   "aka": "오리주물럭"
+   "aka": "오리주물럭",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "gochujang-bulgogi",
@@ -3297,7 +3395,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pork_bulgogi.jpg"
    },
-   "aka": "고추장불고기"
+   "aka": "고추장불고기",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "dwaeji-bulbaek",
@@ -3415,7 +3516,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Pork.bulgogi-01.jpg"
    },
-   "aka": "돼지불백"
+   "aka": "돼지불백",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "cheese-buldak",
@@ -3538,7 +3642,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Cheese_dakgalbi_20200314-01.jpg"
    },
-   "aka": "치즈불닭 불닭"
+   "aka": "치즈불닭 불닭",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "samgyeopsal-kimchi",
@@ -3657,7 +3764,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Samgyeopsal_Korean_pork_belly_and_Kimchi.jpg"
    },
-   "aka": "삼겹살김치볶음"
+   "aka": "삼겹살김치볶음",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "kimchi-jjim",
@@ -3780,7 +3890,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Gimchi-jjim.jpg"
    },
-   "aka": "돼지김치찜"
+   "aka": "돼지김치찜",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "donkkaseu",
@@ -3907,7 +4020,14 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg"
    },
-   "aka": "돈가스"
+   "aka": "돈가스",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "크리스마스"
+   ]
   },
   {
    "id": "tangsuyuk",
@@ -4047,7 +4167,14 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Tangsuyuk.jpg"
    },
-   "aka": "탕수육"
+   "aka": "탕수육",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "크리스마스"
+   ]
   },
   {
    "id": "sausage-bokkeum",
@@ -4166,7 +4293,10 @@
    "photo": {
     "source": "자체 제작"
    },
-   "aka": "소시지야채볶음"
+   "aka": "소시지야채볶음",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "la-galbi",
@@ -4289,7 +4419,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg"
    },
-   "aka": "LA갈비구이"
+   "aka": "LA갈비구이",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "jjukkumi-bokkeum",
@@ -4418,7 +4551,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Jjukkumi-bokkeum.jpg"
    },
-   "aka": "쭈꾸미볶음"
+   "aka": "쭈꾸미볶음",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "ojingeo-bokkeum",
@@ -4547,7 +4683,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg"
    },
-   "aka": "오징어볶음"
+   "aka": "오징어볶음",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "hambak-steak",
@@ -4667,7 +4806,14 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hamburg_steak_(8500298988).jpg"
    },
-   "aka": "함박스테이크"
+   "aka": "함박스테이크",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "크리스마스"
+   ]
   },
   {
    "id": "kkanpunggi",
@@ -4799,7 +4945,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kkanpunggi.jpg"
    },
-   "aka": "깐풍기 깐풍기 닭튀김 꿔바로우"
+   "aka": "깐풍기 깐풍기 닭튀김 꿔바로우",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "dwaeji-duruchigi",
@@ -4933,7 +5082,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gimchi-duruchigi.jpg"
    },
-   "aka": "돼지고기두루치기"
+   "aka": "돼지고기두루치기",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "mapo-tofu",
@@ -5062,7 +5214,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Mapo_tofu_in_big_bowl.jpg"
    },
-   "aka": "마파두부"
+   "aka": "마파두부",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "budae-jjigae",
@@ -5201,7 +5356,11 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Budae.jjigae-01.jpg"
    },
-   "aka": "부대찌개"
+   "aka": "부대찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "yukgaejang",
@@ -5325,7 +5484,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Yukgaejang-02.jpg"
    },
-   "aka": "육개장"
+   "aka": "육개장",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "gamjatang",
@@ -5464,7 +5626,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Gamjatang-01.jpg"
    },
-   "aka": "감자탕"
+   "aka": "감자탕",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "galbitang",
@@ -5587,7 +5752,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Galbitang-01.jpg"
    },
-   "aka": "갈비탕"
+   "aka": "갈비탕",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "samgyetang",
@@ -5697,7 +5865,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Samgyetang-01.jpg"
    },
-   "aka": "삼계탕 삼계탕"
+   "aka": "삼계탕 삼계탕",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "sogogi-muguk",
@@ -5815,7 +5986,10 @@
     "license": "CC BY-SA 2.0 kr",
     "page": "https://commons.wikimedia.org/wiki/File:Soegogimuguk_(beef_radish_soup).jpg"
    },
-   "aka": "소고기무국"
+   "aka": "소고기무국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "bukeo-guk",
@@ -5928,7 +6102,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Bukeoguk-01.jpg"
    },
-   "aka": "북엇국"
+   "aka": "북엇국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "siraegi-guk",
@@ -6042,7 +6219,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Siraegiguk-01.jpg"
    },
-   "aka": "시래기된장국"
+   "aka": "시래기된장국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "auk-guk",
@@ -6148,7 +6328,10 @@
    "photo": {
     "source": "자체 제작"
    },
-   "aka": "아욱된장국"
+   "aka": "아욱된장국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "dongtae-jjigae",
@@ -6277,7 +6460,11 @@
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dongtae_jjigae_(pollock_stew).jpg"
    },
-   "aka": "동태찌개"
+   "aka": "동태찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "cheonggukjang",
@@ -6401,7 +6588,11 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Cheonggukjang_Jjigae.JPG"
    },
-   "aka": "청국장찌개"
+   "aka": "청국장찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "chamchi-kimchi-jjigae",
@@ -6519,7 +6710,11 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tuna_kimchi-jjigae.jpg"
    },
-   "aka": "참치김치찌개"
+   "aka": "참치김치찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "sundaeguk",
@@ -6644,7 +6839,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Sundaeguk-01.jpg"
    },
-   "aka": "순대국"
+   "aka": "순대국",
+   "cats": [
+    "국"
+   ]
   },
   {
    "id": "chadol-doenjang-jjigae",
@@ -6768,7 +6966,11 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Doenjang_jjigae_and_banchan.jpg"
    },
-   "aka": "차돌된장찌개"
+   "aka": "차돌된장찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "biji-jjigae",
@@ -6887,7 +7089,11 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Biji-jang.jpg"
    },
-   "aka": "비지찌개"
+   "aka": "비지찌개",
+   "cats": [
+    "국",
+    "찌개"
+   ]
   },
   {
    "id": "sigeumchi-namul",
@@ -6984,7 +7190,14 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sigeumchi_namul-01.jpg"
    },
-   "aka": "시금치나물"
+   "aka": "시금치나물",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "추석"
+   ]
   },
   {
    "id": "kongnamul-muchim",
@@ -7087,7 +7300,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Kongnamul-01.jpg"
    },
-   "aka": "콩나물무침"
+   "aka": "콩나물무침",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "gosari-namul",
@@ -7195,7 +7411,14 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gosari-namul_and_sigeumchi-namul.jpg"
    },
-   "aka": "고사리나물"
+   "aka": "고사리나물",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "추석"
+   ]
   },
   {
    "id": "gaji-bokkeum",
@@ -7313,7 +7536,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gajibokkeum.jpg"
    },
-   "aka": "가지볶음"
+   "aka": "가지볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "hobak-bokkeum",
@@ -7421,7 +7647,10 @@
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Saeu-aehobak-bokkeum.jpg"
    },
-   "aka": "애호박볶음"
+   "aka": "애호박볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "oi-muchim",
@@ -7529,7 +7758,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Oimuchim-01.jpg"
    },
-   "aka": "오이무침"
+   "aka": "오이무침",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "mu-saengchae",
@@ -7631,7 +7863,10 @@
     "license": "CC BY-SA 1.0",
     "page": "https://commons.wikimedia.org/wiki/File:%EC%83%9D%EC%B1%84.jpg"
    },
-   "aka": "무생채"
+   "aka": "무생채",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "gamjachae-bokkeum",
@@ -7743,7 +7978,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Diner_home_fries_(43179117911).jpg"
    },
-   "aka": "감자채볶음"
+   "aka": "감자채볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "sogogi-jangjorim",
@@ -7860,7 +8098,14 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gyeran-jang-jorim.jpg"
    },
-   "aka": "소고기장조림"
+   "aka": "소고기장조림",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "설"
+   ]
   },
   {
    "id": "jinmichae-bokkeum",
@@ -7973,7 +8218,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeochae_bokkeum-01.jpg"
    },
-   "aka": "진미채볶음"
+   "aka": "진미채볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "yeongeun-jorim",
@@ -8081,7 +8329,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:%EC%97%B0%EA%B7%BC%EC%A1%B0%EB%A6%BC01.jpg"
    },
-   "aka": "연근조림"
+   "aka": "연근조림",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "ueong-jorim",
@@ -8194,7 +8445,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ueong_jorim-01.jpg"
    },
-   "aka": "우엉조림"
+   "aka": "우엉조림",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "miyeokjulgi-bokkeum",
@@ -8307,7 +8561,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Miyeokjulgibokkeum.jpg"
    },
-   "aka": "미역줄기볶음"
+   "aka": "미역줄기볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "quail-jangjorim",
@@ -8414,7 +8671,14 @@
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Mechuri-al-jang-jorim.jpg"
    },
-   "aka": "메추리알장조림"
+   "aka": "메추리알장조림",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "설"
+   ]
   },
   {
    "id": "godeungeo-gui",
@@ -8521,7 +8785,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Godeungeo-gui.jpg"
    },
-   "aka": "고등어구이"
+   "aka": "고등어구이",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "galchi-jorim",
@@ -8644,7 +8911,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Galchi-jorim_1.jpg"
    },
-   "aka": "갈치조림"
+   "aka": "갈치조림",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "kkakdugi",
@@ -8755,7 +9025,14 @@
     "artist": "by milkchug (a flickr user)",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-kkakdugi-01.jpg"
-   }
+   },
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "설"
+   ]
   },
   {
    "id": "donggeurangttaeng",
@@ -8877,7 +9154,15 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Donggeurang-ttaeng.jpg"
    },
-   "aka": "동그랑땡"
+   "aka": "동그랑땡",
+   "cats": [
+    "반찬",
+    "파티"
+   ],
+   "party": [
+    "설",
+    "추석"
+   ]
   },
   {
    "id": "garlic-stem-bokkeum",
@@ -8995,7 +9280,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Maneuljjongjangajji_(pickled_garlic_scapes).jpg"
    },
-   "aka": "마늘쫑볶음"
+   "aka": "마늘쫑볶음",
+   "cats": [
+    "반찬"
+   ]
   },
   {
    "id": "bibim-guksu",
@@ -9124,7 +9412,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_noodles-Bibim_guksu-01.jpg"
    },
-   "aka": "비빔국수"
+   "aka": "비빔국수",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "kalguksu",
@@ -9247,7 +9538,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg"
    },
-   "aka": "칼국수"
+   "aka": "칼국수",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "sujebi",
@@ -9369,7 +9663,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sujebi-01.jpg"
    },
-   "aka": "수제비"
+   "aka": "수제비",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "kong-guksu",
@@ -9479,7 +9776,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_noodles-Kongguksu-01.jpg"
    },
-   "aka": "콩국수"
+   "aka": "콩국수",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "jjolmyeon",
@@ -9608,7 +9908,10 @@
     "license": "CC BY-SA 2.0 kr",
     "page": "https://commons.wikimedia.org/wiki/File:Jjolmyeon.jpg"
    },
-   "aka": "쫄면"
+   "aka": "쫄면",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "rabokki",
@@ -9727,7 +10030,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_food-Rabokki-01.jpg"
    },
-   "aka": "라볶이"
+   "aka": "라볶이",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "yaki-udon",
@@ -9844,7 +10150,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Yaki_udon_by_Adonis_Chen_in_Taipei.jpg"
    },
-   "aka": "야끼우동"
+   "aka": "야끼우동",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "ganjjajang",
@@ -9971,7 +10280,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Jajangmyeon-01.jpg"
    },
-   "aka": "간짜장"
+   "aka": "간짜장",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "mul-naengmyeon",
@@ -10086,7 +10398,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Mul.naengmyeon-01.jpg"
    },
-   "aka": "물냉면"
+   "aka": "물냉면",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "yeolmu-guksu",
@@ -10188,7 +10503,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gimchi-mari-guksu_1.jpg"
    },
-   "aka": "열무김치국수"
+   "aka": "열무김치국수",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "kimchi-udon",
@@ -10307,7 +10625,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Nakau_pork_kimch_udon.jpg"
    },
-   "aka": "김치볶음우동"
+   "aka": "김치볶음우동",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "bibim-naengmyeon",
@@ -10437,7 +10758,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibim.naengmyen-01.jpg"
    },
-   "aka": "비빔냉면"
+   "aka": "비빔냉면",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "tteok-ramyeon",
@@ -10539,7 +10863,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ramyeon_1.jpg"
    },
-   "aka": "떡라면"
+   "aka": "떡라면",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "bibimbap",
@@ -10674,7 +11001,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Bibimbap-01.jpg"
    },
-   "aka": "비빔밥 비빔밥"
+   "aka": "비빔밥 비빔밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "tuna-mayo-deopbap",
@@ -10787,7 +11117,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Salmon_%26_Tuna_Poke_Bowl_(M)_with_Spicy_Mayo_sauce_-_Kitokito_2025-04-25.jpg"
    },
-   "aka": "참치마요덮밥"
+   "aka": "참치마요덮밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "jeyuk-deopbap",
@@ -10916,7 +11249,10 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kal-guksu_and_jeyuk-deopbap_Moim_6XVbBVRoUFunNxNe0LCAK6viMZ9Q8q.jpg"
    },
-   "aka": "제육덮밥"
+   "aka": "제육덮밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "curry-rice",
@@ -11038,7 +11374,10 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Curry_rice_in_Korea.jpg"
    },
-   "aka": "카레라이스"
+   "aka": "카레라이스",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "omurice",
@@ -11160,7 +11499,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg"
    },
-   "aka": "오므라이스"
+   "aka": "오므라이스",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "saewoo-bokkeumbap",
@@ -11282,7 +11624,10 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Shrimp_Paste_Fried_Rice.jpg"
    },
-   "aka": "새우볶음밥"
+   "aka": "새우볶음밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "gyudon",
@@ -11394,7 +11739,10 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gyudon-withegg-top.jpg"
    },
-   "aka": "규동"
+   "aka": "규동",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "kimchi-jeon",
@@ -11501,7 +11849,14 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchijeon-02.jpg"
    },
-   "aka": "김치전"
+   "aka": "김치전",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "설"
+   ]
   },
   {
    "id": "haemul-pajeon",
@@ -11624,7 +11979,15 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_pancake-Haemul_pajeon-01.jpg"
    },
-   "aka": "해물파전"
+   "aka": "해물파전",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "설",
+    "추석"
+   ]
   },
   {
    "id": "gimbap",
@@ -11741,7 +12104,10 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimbap-03.jpg"
    },
-   "aka": "김밥"
+   "aka": "김밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "tuna-jumeokbap",
@@ -11842,7 +12208,10 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Jumeok-bap.jpg"
    },
-   "aka": "참치주먹밥"
+   "aka": "참치주먹밥",
+   "cats": [
+    "밥"
+   ]
   },
   {
    "id": "gilgeori-toast",
@@ -11957,7 +12326,11 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Toast_and_coke.jpg"
    },
-   "aka": "길거리토스트"
+   "aka": "길거리토스트",
+   "cats": [
+    "메인요리",
+    "베이커리"
+   ]
   },
   {
    "id": "dakgangjeong",
@@ -12080,7 +12453,10 @@
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Dak-gangjeong_1.jpg"
    },
-   "aka": "닭강정 닭강정 치킨"
+   "aka": "닭강정 닭강정 치킨",
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "yangnyeom-chicken",
@@ -12214,7 +12590,10 @@
     "artist": "Jinho Jung",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_Fried_Chicken_-_Chikin.jpg"
-   }
+   },
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "ganjang-chicken",
@@ -12341,7 +12720,10 @@
     "artist": "Wikimedia Commons 기여자",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kyochon_fried_chicken_seoul.jpg"
-   }
+   },
+   "cats": [
+    "메인요리"
+   ]
   },
   {
    "id": "crispy-chicken",
@@ -12441,7 +12823,14 @@
     "artist": "Wikimedia Commons 기여자",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_fried_chicken_240206.jpg"
-   }
+   },
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "party": [
+    "크리스마스"
+   ]
   },
   {
    "id": "maneul-tongdak",
@@ -12557,7 +12946,3071 @@
     "artist": "Wikimedia Commons 기여자",
     "license": "CC BY-SA 2.0 kr",
     "page": "https://commons.wikimedia.org/wiki/File:Tongdak.jpg"
-   }
+   },
+   "cats": [
+    "메인요리"
+   ]
+  },
+  {
+   "id": "chicken-mayo",
+   "name": "밥 위에 치킨 듬뿍 치킨마요덮밥",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "밥"
+   ],
+   "tagline": "치킨·마요·간장 3단",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 201,
+   "image": "assets/images/chicken-mayo.jpg",
+   "intro": "냉동 치킨으로 10분. 간장 소스는 마요 위에 살짝만 — 그래야 느끼하지 않습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "냉동 치킨",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "양배추",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "쪽파",
+      "q": 2,
+      "u": "대"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "마요네즈",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "식초",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "후춧가루",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "치킨 튀기기",
+     "desc": "에어프라이어 180도에 냉동 치킨을 10분 돌립니다. 중간에 한 번 뒤집어 주세요.",
+     "timer": 600
+    },
+    {
+     "title": "간장 소스",
+     "desc": "진간장·설탕·식초·참기름을 섞어 전자레인지에 20초 돌려 설탕을 녹입니다.",
+     "timer": null
+    },
+    {
+     "title": "계란 프라이",
+     "desc": "달걀은 흰자가 살짝 익고 노른자가 반숙이 되게 프라이합니다.",
+     "timer": 120
+    },
+    {
+     "title": "담기",
+     "desc": "따뜻한 밥 위에 채 썬 양배추, 치킨, 계란을 올리고 마요네즈를 격자로 뿌립니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "간장 소스를 한 바퀴 둘러 쪽파를 뿌립니다. 먹을 때 노른자를 터뜨려 비벼 주세요.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "마요네즈는 격자로 뿌려야 고르게 섞입니다.",
+    "간장 소스는 먹기 직전에 둘러야 밥이 질지 않습니다.",
+    "냉동 치킨은 200도 12분이 더 바삭합니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "spam-mayo",
+   "name": "아이 최애 10분 스팸마요덮밥",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "밥"
+   ],
+   "tagline": "스팸·마요·김가루",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 202,
+   "image": "assets/images/spam-mayo.jpg",
+   "intro": "재료 세 가지로 끝. 스팸을 먼저 구워 기름을 빼야 담백합니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "스팸",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "김가루",
+      "q": null,
+      "u": "약간"
+     },
+     {
+      "n": "쪽파",
+      "q": 1,
+      "u": "대"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "마요네즈",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 0.5,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "스팸 굽기",
+     "desc": "스팸을 도톰하게 썰어 마른 팬에 노릇하게 굽습니다.",
+     "timer": 240
+    },
+    {
+     "title": "소스",
+     "desc": "간장·설탕·참기름을 섞어 스팸 위에 끼얹을 소스를 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "계란",
+     "desc": "달걀을 반숙 프라이로 부칩니다.",
+     "timer": 120
+    },
+    {
+     "title": "담기",
+     "desc": "밥 위에 스팸과 계란을 올리고 마요네즈·김가루·쪽파를 뿌립니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "스팸은 마른 팬에 구워야 기름이 빠지고 짠맛이 부드러워집니다.",
+    "김가루는 먹기 직전에 뿌려야 바삭합니다.",
+    "남은 스팸은 칼집을 넣어 구우면 씹힘이 좋습니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "ganjang-egg-rice",
+   "name": "고소 짭짤 간장계란볶음밥",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "밥"
+   ],
+   "tagline": "간장 1큰술 마법",
+   "time": 12,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 203,
+   "image": "assets/images/ganjang-egg-rice.jpg",
+   "intro": "불을 세게, 밥은 찬밥으로. 간장은 가장자리에 둘러 넣어야 눋는 향이 납니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "계란",
+      "q": 3,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "당근",
+      "q": 0.3,
+      "u": "개"
+     },
+     {
+      "n": "식용유",
+      "q": 2,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "진간장",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "굴소스",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.3,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후춧가루",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "재료 준비",
+     "desc": "대파는 송송, 당근은 잘게 다집니다. 찬밥은 주걱으로 풀어 둡니다.",
+     "timer": null
+    },
+    {
+     "title": "계란 스크램블",
+     "desc": "센 불에 식용유를 두르고 계란을 넣어 반쯤 익었을 때 휘저어 건져 둡니다.",
+     "timer": 60
+    },
+    {
+     "title": "볶기",
+     "desc": "대파·당근을 볶아 향을 내고 밥을 넣어 2분간 센 불에 눌리듯 볶습니다.",
+     "timer": 120
+    },
+    {
+     "title": "간장 넣기",
+     "desc": "팬 가장자리에 간장·굴소스를 둘러 넣고 20초 눋힌 뒤 밥과 섞습니다.",
+     "timer": 20
+    },
+    {
+     "title": "마무리",
+     "desc": "계란을 다시 넣고 참기름·후춧가루로 마무리합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "찬밥이 아니면 밥을 30분 펴서 말려水分을 빼세요.",
+    "간장은 밥 위가 아니라 팬 가장자리에 넣어야 불맛이 납니다.",
+    "참기름은 불을 끈 뒤 넣어야 향이 살아 있습니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "tuna-kimchi-rice",
+   "name": "캔 하나로 참치김치볶음밥",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "밥"
+   ],
+   "tagline": "김치·참치·마요",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 204,
+   "image": "assets/images/tuna-kimchi-rice.jpg",
+   "intro": "묵은지를 잘게 썰어 먼저 볶는 것이 핵심. 김치 국물까지 한 숟갈 넣습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "참치캔",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "묵은지",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "식용유",
+      "q": 2,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고춧가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "마요네즈",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "김치 볶기",
+     "desc": "잘게 썬 묵은지를 기름에 3분 볶아 신맛을 날립니다.",
+     "timer": 180
+    },
+    {
+     "title": "참치 넣기",
+     "desc": "기름을 뺀 참치와 고춧가루·설탕을 넣고 1분 볶습니다.",
+     "timer": 60
+    },
+    {
+     "title": "밥 넣기",
+     "desc": "밥을 넣고 주걱으로 눌러 가며 고루 볶습니다.",
+     "timer": 120
+    },
+    {
+     "title": "간 맞추기",
+     "desc": "간장과 김치 국물 한 숟갈로 간을 맞춥니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "불을 끄고 참기름·마요네즈를 둘러 섞고 계란 프라이를 올립니다.",
+     "timer": 120
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "참치 기름은 따라 버려야 비린내가 없습니다.",
+    "김치 국물 한 숟갈이 감칠맛을 만듭니다.",
+    "마지막 마요네즈는 불을 끈 뒤에 넣으세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "vienna-roll",
+   "name": "바삭 쫀득 만두피 비엔나롤",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "만두피·비엔나 2개",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 3,
+   "rank": 205,
+   "image": "assets/images/vienna-roll.jpg",
+   "intro": "스레드에서 화제가 된 압구정 안주. 만두피에 비엔나를 돌돌 말아 양 끝을 사탕처럼 꼬아 튀기면 끝입니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "만두피",
+      "q": 10,
+      "u": "장"
+     },
+     {
+      "n": "비엔나소시지",
+      "q": 10,
+      "u": "개"
+     },
+     {
+      "n": "식용유",
+      "q": 3,
+      "u": "컵"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "케첩",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "마요네즈",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "겨자",
+      "q": 0.5,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "만두피 준비",
+     "desc": "만두피 가장자리에 물을 살짝 발라 잘 붙게 합니다.",
+     "timer": null
+    },
+    {
+     "title": "말기",
+     "desc": "비엔나를 올리고 돌돌 만 뒤 양 끝을 사탕처럼 꼬아 줍니다.",
+     "timer": null
+    },
+    {
+     "title": "튀기기",
+     "desc": "170도 기름에 3분, 에어프라이어는 190도에 10분 굽습니다.",
+     "timer": 180
+    },
+    {
+     "title": "소스",
+     "desc": "케첩·마요네즈·겨자를 섞어 찍어 먹을 소스를 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "키친타월에 기름을 빼고 소스와 함께 담습니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "만두피는 2장을 겹쳐야 터지지 않습니다.",
+    "양 끝을 꼬아 주면 튀길 때 소시지가 빠지지 않습니다.",
+    "에어프라이어는 앞뒤로 기름을 살짝 발라야 바삭합니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "lemon-tart",
+   "name": "상큼 달콤 레몬 타르트",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "베이커리"
+   ],
+   "tagline": "레몬커드·설탕 토치",
+   "time": 30,
+   "difficulty": "보통",
+   "baseServings": 4,
+   "rank": 206,
+   "image": "assets/images/lemon-tart.jpg",
+   "intro": "파인다이닝 디저트로 소문난 레몬 타르트. 커드는 전자레인지로 3분이면 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "타르트지",
+      "q": 4,
+      "u": "개"
+     },
+     {
+      "n": "레몬",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "버터",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "설탕",
+      "q": 80,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "레몬즙",
+      "q": 4,
+      "u": "큰술"
+     },
+     {
+      "n": "레몬제스트",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "전분",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "생크림",
+      "q": 3,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "타르트지 굽기",
+     "desc": "타르트지를 180도 오븐에 10분 구워 식힙니다.",
+     "timer": 600
+    },
+    {
+     "title": "레몬커드",
+     "desc": "레몬즙·설탕·계란·전분을 섞어 전자레인지에 1분씩 3번, 사이사이 저어 걸쭉하게 만듭니다.",
+     "timer": 180
+    },
+    {
+     "title": "버터 넣기",
+     "desc": "따뜻할 때 버터를 넣고 매끈하게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "채우기",
+     "desc": "식은 타르트지에 커드를 채웁니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "설탕을 얇게 뿌리고 토치로 태워 캐러멜을 냅니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "레몬제스트를 넣어야 향이 살아 있습니다.",
+    "커드는 끓이지 말고 걸쭉해질 때까지만 익히세요.",
+    "설탕은 아주 얇게 뿌려야 타르트가 눅눅해지지 않습니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "burrata-salad",
+   "name": "호텔식 부라타 멜론 샐러드",
+   "category": "고기",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "tagline": "부라타·하몽·루꼴라",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 207,
+   "image": "assets/images/burrata-salad.jpg",
+   "intro": "신라호텔 셰프 출신이 알려 준 홈파티 샐러드. 재료만 예쁘게 올리면 되고, 불은 쓰지 않습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "부라타 치즈",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "멜론",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "하몽",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "루꼴라",
+      "q": 2,
+      "u": "줌"
+     },
+     {
+      "n": "방울토마토",
+      "q": 6,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "올리브오일",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "발사믹",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "꿀",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "레몬제스트",
+      "q": null,
+      "u": "약간"
+     },
+     {
+      "n": "소금",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "부라타 풀기",
+     "desc": "부라타를 접시 가운데에 올리고 숟가락으로 살짝 펼칩니다.",
+     "timer": null
+    },
+    {
+     "title": "멜론·하몽",
+     "desc": "멜론을 얇게 슬라이스해 하몽과 번갈아 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "채소",
+     "desc": "루꼴라와 방울토마토를 사이사이에 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "소스",
+     "desc": "올리브오일·발사믹·꿀을 섞어 한 바퀴 둘러 뿌립니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "레몬제스트와 소금을 살짝 뿌려 완성합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "부라타는 냉장고에서 20분 빼 두어야 부드럽습니다.",
+    "발사믹과 꿀을 2:1로 섞으면 호텔 샐러드 맛이 납니다.",
+    "멜론 대신 사과·복숭아도 잘 어울립니다."
+   ],
+   "party": [
+    "크리스마스"
+   ],
+   "viral": true
+  },
+  {
+   "id": "dubai-cookie",
+   "name": "쫀득 바삭 두바이 쫀득쿠키",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "베이커리"
+   ],
+   "tagline": "피스타치오·카다이프",
+   "time": 40,
+   "difficulty": "보통",
+   "baseServings": 6,
+   "rank": 208,
+   "image": "assets/images/dubai-cookie.jpg",
+   "intro": "전 세계에서 줄 서는 두바이 초콜릿 쿠키. 카다이프 면을 버터에 볶아 넣는 것이 핵심입니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "버터",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "설탕",
+      "q": 80,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "박력분",
+      "q": 180,
+      "u": "g"
+     },
+     {
+      "n": "코코아파우더",
+      "q": 20,
+      "u": "g"
+     },
+     {
+      "n": "피스타치오",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "카다이프",
+      "q": 40,
+      "u": "g"
+     },
+     {
+      "n": "초콜릿",
+      "q": 100,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "피스타치오버터",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "베이킹소다",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "꼬집"
+     },
+     {
+      "n": "설탕",
+      "q": 20,
+      "u": "g"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "버터 풀기",
+     "desc": "실온 버터와 설탕을 크림처럼 섞고 계란을 넣어 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "가루 섞기",
+     "desc": "박력분·코코아·베이킹소다·소금을 체 쳐 넣고 한 덩이로 뭉칩니다.",
+     "timer": null
+    },
+    {
+     "title": "속 만들기",
+     "desc": "카다이프를 버터에 볶아 고소하게 만든 뒤 다진 피스타치오·피스타치오버터와 섞습니다.",
+     "timer": 180
+    },
+    {
+     "title": "빚기",
+     "desc": "반죽을 60g씩 떼어 속을 넣고 둥글게 감싼 뒤 납작하게 누릅니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "180도 오븐에 12분 구워 겉만 바삭하게 익힙니다.",
+     "timer": 720
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "카다이프를 미리 버터에 볶으면 고소함이 두 배가 됩니다.",
+    "속은 반죽의 1/3 정도만 넣어야 터지지 않습니다.",
+    "먹기 전 10초 전자레인지에 돌리면 쫀득함이 살아납니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "strawberry-tanghulu",
+   "name": "유리처럼 딸기 탕후루",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "설탕 2:물 1",
+   "time": 15,
+   "difficulty": "보통",
+   "baseServings": 3,
+   "rank": 209,
+   "image": "assets/images/strawberry-tanghulu.jpg",
+   "intro": "설탕과 물 2:1, 온도만 지키면 집에서도 유리처럼 코팅됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "딸기",
+      "q": 15,
+      "u": "개"
+     },
+     {
+      "n": "꼬치",
+      "q": 15,
+      "u": "개"
+     },
+     {
+      "n": "물",
+      "q": 100,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "설탕",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "물엿",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "식초",
+      "q": 0.5,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "딸기 씻기",
+     "desc": "딸기를 씻어 물기를 완전히 닦고 꼬치에 꽂습니다.",
+     "timer": null
+    },
+    {
+     "title": "시럽",
+     "desc": "냄비에 설탕·물·물엿을 넣고 저지 않고 중불에서 끓입니다.",
+     "timer": 240
+    },
+    {
+     "title": "온도 확인",
+     "desc": "색이 살짝 노래지고 찬물에 떨어뜨렸을 때 유리처럼 굳으면 완성입니다.",
+     "timer": 60
+    },
+    {
+     "title": "코팅",
+     "desc": "불을 약하게 줄이고 딸기를 한 바퀴 돌린 뒤 철망에 세워 굳힙니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "완전히 굳은 뒤 식용유를 살짝 발라 서로 달라붙지 않게 합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "저으면 설탕이 결정화하니 절대 젓지 않습니다.",
+    "딸기 물기를 완전히 닦아야 코팅이 붙습니다.",
+    "코팅 후 철망에 세워야 유리가 고르게 만들어집니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "croffle",
+   "name": "에어프라이어 크로플",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "베이커리"
+   ],
+   "tagline": "크루아상 생지·설탕",
+   "time": 12,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 210,
+   "image": "assets/images/croffle.jpg",
+   "intro": "냉동 크루아상 생지를 와플기에? 아니, 에어프라이어로도 바삭합니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "냉동 크루아상 생지",
+      "q": 4,
+      "u": "개"
+     },
+     {
+      "n": "버터",
+      "q": 20,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "시나몬",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "꿀",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "해동",
+     "desc": "생지를 실온에서 10분 두어 살짝 풀어 줍니다.",
+     "timer": 600
+    },
+    {
+     "title": "누르기",
+     "desc": "생지를 팬으로 눌러 얇고 넓게 펴 줍니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "에어프라이어 180도에 8분, 뒤집어 3분 더 굽습니다.",
+     "timer": 480
+    },
+    {
+     "title": "마무리",
+     "desc": "버터를 녹여 바르고 설탕·시나몬을 뿌린 뒤 꿀을 둘러 완성합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "생지를 눌러 펴야 속까지 바삭합니다.",
+    "뒤집어 굽는 3분이 겉바속촉의 비결입니다.",
+    "아이스크림을 올리면 카페 디저트가 됩니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "egg-tart",
+   "name": "에어프라이어 에그타르트",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "베이커리"
+   ],
+   "tagline": "커스터드·퍼프지",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 6,
+   "rank": 211,
+   "image": "assets/images/egg-tart.jpg",
+   "intro": "냉동 퍼프지에 커스터드를 부어 굽기만 하면 됩니다. 노른자 색을 살리려면 180도.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "냉동 퍼프지",
+      "q": 6,
+      "u": "장"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "우유",
+      "q": 150,
+      "u": "ml"
+     },
+     {
+      "n": "생크림",
+      "q": 100,
+      "u": "ml"
+     },
+     {
+      "n": "설탕",
+      "q": 50,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "바닐라에센스",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "버터",
+      "q": 10,
+      "u": "g"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "틀 준비",
+     "desc": "퍼프지를 틀에 맞춰 넣고 포크로 바닥을 몇 번 찍습니다.",
+     "timer": null
+    },
+    {
+     "title": "커스터드",
+     "desc": "계란·우유·생크림·설탕·바닐라를 섞어 체에 두 번 거릅니다.",
+     "timer": null
+    },
+    {
+     "title": "붓기",
+     "desc": "커스터드를 80%까지만 붓습니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "에어프라이어 170도에 12분, 180도에 3분 더 굽습니다.",
+     "timer": 720
+    },
+    {
+     "title": "식히기",
+     "desc": "틀에서 살짝 식힌 뒤 꺼내야 모양이 유지됩니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "커스터드를 체에 거르면 표면이 매끈합니다.",
+    "80%만 부어야 넘치지 않습니다.",
+    "오븐은 200도 15분이면 노른자색이 진해집니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "marshmallow-cookie",
+   "name": "겉바속쫀 마시멜로 초코쿠키",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "베이커리"
+   ],
+   "tagline": "마시멜로·다크초코",
+   "time": 30,
+   "difficulty": "보통",
+   "baseServings": 8,
+   "rank": 212,
+   "image": "assets/images/marshmallow-cookie.jpg",
+   "intro": "뉴욕 스타일 두꺼운 쿠키. 마시멜로를 반죽에 넣고 굽는 중간에 하나 더 올립니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "버터",
+      "q": 110,
+      "u": "g"
+     },
+     {
+      "n": "흑설탕",
+      "q": 90,
+      "u": "g"
+     },
+     {
+      "n": "흰설탕",
+      "q": 40,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "박력분",
+      "q": 190,
+      "u": "g"
+     },
+     {
+      "n": "마시멜로",
+      "q": 8,
+      "u": "개"
+     },
+     {
+      "n": "다크초콜릿",
+      "q": 100,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "베이킹소다",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "꼬집"
+     },
+     {
+      "n": "바닐라",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "버터·설탕",
+     "desc": "녹인 버터와 흑설탕·흰설탕을 섞고 계란·바닐라를 넣어 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "가루",
+     "desc": "박력분·베이킹소다·소금을 넣고 초콜릿을 섞어 반죽합니다.",
+     "timer": null
+    },
+    {
+     "title": "빚기",
+     "desc": "반죽 70g씩 떼어 마시멜로를 감싸듯 넣고 둥글게 빚습니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "180도 오븐에 9분 굽고 마시멜로를 하나씩 올려 3분 더 굽습니다.",
+     "timer": 540
+    },
+    {
+     "title": "식히기",
+     "desc": "팬 위에서 10분 식혀야 속이 쫀득하게 자리 잡습니다.",
+     "timer": 600
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "흑설탕이 쫀득함을 만듭니다.",
+    "마시멜로는 중간에 올려야 타지 않습니다.",
+    "오븐에서 꺼낸 뒤가 더 익으니 살짝 덜 구우세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "cup-tiramisu",
+   "name": "5분 컵 티라미수",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "크림치즈·커피",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 213,
+   "image": "assets/images/cup-tiramisu.jpg",
+   "intro": "컵에 층층이 쌓기만 하면 끝. 커피는 진한 아메리카노로.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "마스카포네",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "생크림",
+      "q": 100,
+      "u": "ml"
+     },
+     {
+      "n": "설탕",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "커피",
+      "q": 100,
+      "u": "ml"
+     },
+     {
+      "n": "다이제스트",
+      "q": 6,
+      "u": "장"
+     },
+     {
+      "n": "코코아파우더",
+      "q": null,
+      "u": "약간"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "바닐라",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "크림",
+     "desc": "마스카포네·생크림·설탕을 휘저어 부드러운 크림을 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "커피",
+     "desc": "진한 커피를 식혀 넓은 접시에 붓습니다.",
+     "timer": null
+    },
+    {
+     "title": "쌓기",
+     "desc": "컵에 다이제스트를 커피에 적셔 깔고 크림을 올리는 것을 두 번 반복합니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "코코아파우더를 체 쳐 올리고 냉장고에 30분 굳힙니다.",
+     "timer": 1800
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "다이제스트를 너무 적시면 흐물흐물해집니다.",
+    "크림은 설탕을 넣어 단단하게 휘핑해야 층이 무너지지 않습니다.",
+    "냉장 숙성하면 맛이 훨씬 좋아집니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "yogurt-cheesecake",
+   "name": "노오븐 요거트 치즈케이크",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "요거트·젤라틴",
+   "time": 20,
+   "difficulty": "보통",
+   "baseServings": 6,
+   "rank": 214,
+   "image": "assets/images/yogurt-cheesecake.jpg",
+   "intro": "오븐 없이 냉장고만으로 만드는 치즈케이크. 요거트를 넣어 훨씬 가볍습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "크림치즈",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "플레인 요거트",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "설탕",
+      "q": 70,
+      "u": "g"
+     },
+     {
+      "n": "생크림",
+      "q": 150,
+      "u": "ml"
+     },
+     {
+      "n": "다이제스트",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "버터",
+      "q": 50,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "젤라틴",
+      "q": 5,
+      "u": "g"
+     },
+     {
+      "n": "레몬즙",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "물",
+      "q": 3,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "바닥",
+     "desc": "다이제스트를 부숴 녹인 버터와 섞고 틀에 눌러 붙여 냉장고에 굳힙니다.",
+     "timer": 600
+    },
+    {
+     "title": "젤라틴",
+     "desc": "젤라틴을 찬물에 5분 불린 뒤 물과 함께 전자레인지에 20초 녹입니다.",
+     "timer": 300
+    },
+    {
+     "title": "치즈크림",
+     "desc": "크림치즈·설탕·요거트·레몬즙을 섞고 생크림을 넣어 부드럽게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "굳히기",
+     "desc": "녹인 젤라틴을 섞어 틀에 붓고 냉장고에 3시간 굳힙니다.",
+     "timer": 10800
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "크림치즈는 실온에 30분 두어야 덩어리가 안 집니다.",
+    "젤라틴은 녹인 뒤 한 김 식혀 섞어야 잘 섞입니다.",
+    "틀에 붓기 전 체에 거르면 결이 매끈합니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "souffle-pancake",
+   "name": "폭신 수플레 팬케이크",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "머랭·약불 10분",
+   "time": 30,
+   "difficulty": "어려움",
+   "baseServings": 2,
+   "rank": 215,
+   "image": "assets/images/souffle-pancake.jpg",
+   "intro": "머랭을 제대로 만들어야 폭신합니다. 약불에서 뚜껑을 덮고 기다리는 게 전부.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "계란",
+      "q": 3,
+      "u": "개"
+     },
+     {
+      "n": "박력분",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "우유",
+      "q": 60,
+      "u": "ml"
+     },
+     {
+      "n": "설탕",
+      "q": 40,
+      "u": "g"
+     },
+     {
+      "n": "버터",
+      "q": 10,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "바닐라",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "베이킹파우더",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "소금",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "노른자",
+     "desc": "노른자·우유·박력분·베이킹파우더를 섞어 매끈하게 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "머랭",
+     "desc": "흰자에 설탕을 3번 나눠 넣어 단단한 머랭을 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "섞기",
+     "desc": "머랭을 3번에 나눠 노른자 반죽에 주걱으로 가볍게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "약불 팬에 반죽을 높이 올리고 뚜껑을 덮어 6분, 뒤집어 4분 굽습니다.",
+     "timer": 600
+    },
+    {
+     "title": "마무리",
+     "desc": "버터와 시럽을 올려 마무리합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "머랭은 볼을 뒤집어도 흐르지 않을 만큼 쳐야 합니다.",
+    "반드시 약불, 뚜껑을 덮어야 위쪽까지 익습니다.",
+    "높이 올리려면 팬에 링 틀을 두고 굽세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "choco-strawberry",
+   "name": "발렌타인 초코 딸기",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "초코·딸기·시원한 마무리",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 216,
+   "image": "assets/images/choco-strawberry.jpg",
+   "intro": "딸기를 씻어 말리고 초코를 두 번 입히면 윤이 납니다. 미리 만든 선물용으로도 좋아요.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "딸기",
+      "q": 20,
+      "u": "개"
+     },
+     {
+      "n": "다크초콜릿",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "화이트초콜릿",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "꼬치",
+      "q": 20,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "버터",
+      "q": 10,
+      "u": "g"
+     },
+     {
+      "n": "우유",
+      "q": 2,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "딸기 준비",
+     "desc": "딸기를 씻어 물기를 완전히 닦고 꼬치에 꽂습니다.",
+     "timer": null
+    },
+    {
+     "title": "초코 녹이기",
+     "desc": "중탕에 다크초콜릿과 우유를 녹이고 버터를 넣어 매끈하게 합니다.",
+     "timer": null
+    },
+    {
+     "title": "입히기",
+     "desc": "딸기의 2/3만 초코에 담갔다 빼서 철망에 세웁니다.",
+     "timer": null
+    },
+    {
+     "title": "장식",
+     "desc": "화이트초콜릿을 녹여 얇게 둘러 냉장고에 5분 굳힙니다.",
+     "timer": 300
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "딸기 물기를 완전히 닦아야 초코가 붙습니다.",
+    "중탕 온도가 40도를 넘지 않게 하세요.",
+    "냉장 고정 5분이면 유리가 생깁니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "yakgwa",
+   "name": "꿀 향 가득 약과",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "파티"
+   ],
+   "tagline": "조청·꿀에 분신",
+   "time": 50,
+   "difficulty": "어려움",
+   "baseServings": 6,
+   "rank": 217,
+   "image": "assets/images/yakgwa.jpg",
+   "intro": "명절 다과로 사랑받는 약과. 조청을 묻혀 오래두면 쫀득하고 부드러워집니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "박력분",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "참기름",
+      "q": 50,
+      "u": "ml"
+     },
+     {
+      "n": "소금",
+      "q": 4,
+      "u": "g"
+     },
+     {
+      "n": "식용유",
+      "q": 500,
+      "u": "ml"
+     },
+     {
+      "n": "계피가루",
+      "q": 1,
+      "u": "작은술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "꿀",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "조청",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "물",
+      "q": 30,
+      "u": "ml"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "반죽",
+     "desc": "박력분·소금·계피를 체 쳐 참기름과 대목으로 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "찌기",
+     "desc": "반죽을 얇게 편 뒤 찜기에서 15분 익힙니다.",
+     "timer": 900
+    },
+    {
+     "title": "모양",
+     "desc": "찍어 편을 떼고 뒤집개로 가운데를 눌러 약과 모양을 냅니다.",
+     "timer": null
+    },
+    {
+     "title": "튀기기",
+     "desc": "140도 기름에 한 번 튀겨 익히고 160도에 한 번 더 튀겨 띄웁니다.",
+     "timer": 360
+    },
+    {
+     "title": "조청",
+     "desc": "꿀·조청·물을 데워 약과를 담갔다 바로 빼어 식힙니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "반복 튀김(2↔3번)이 약과를 어깨 띄웁니다.",
+    "찌고 나서 바로 튀기면 모양이 살아 있습니다.",
+    "조청은 60도 정도로 데워 담가야 속까지 스밉니다."
+   ],
+   "party": [
+    "추석"
+   ],
+   "viral": true
+  },
+  {
+   "id": "bungeoppang",
+   "name": "겨울 간식 붕어빵",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "팬 하나면 끝",
+   "time": 30,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 218,
+   "image": "assets/images/bungeoppang.jpg",
+   "intro": "겨울이면 생각나는 길거리 붕어빵. 집에서 만들면 팥을 가득 넣을 수 있습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "붕어빵 반죽",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "팥앙금",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "우유",
+      "q": 200,
+      "u": "ml"
+     },
+     {
+      "n": "계란",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "버터",
+      "q": 20,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "베이킹파우더",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "반죽",
+     "desc": "붕어빵 반죽·우유·계란·버터를 섞어 냉장고에 20분 둡니다.",
+     "timer": 1200
+    },
+    {
+     "title": "팬 예열",
+     "desc": "붕어빵 팬을 약불로 예열하고 기름을 얇게 바릅니다.",
+     "timer": 180
+    },
+    {
+     "title": "반죽 넣기",
+     "desc": "반죽을 60% 채우고 팥앙금을 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "덮기",
+     "desc": "반죽을 조금 더 부어 뚜껑을 덮고 앞뒤로 6분씩 굽습니다.",
+     "timer": 720
+    },
+    {
+     "title": "마무리",
+     "desc": "식힘망에서 식히면 겉이 바삭해집니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "팥앙금은 가운데에만 넣어야 넘치지 않습니다.",
+    "약불에서 뒤집어 가며 6분씩 굽습니다.",
+    "반죽을 살짝 눌러 주면 팥이 꽉 차 보입니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "hotteok",
+   "name": "길거리 호떡",
+   "category": "디저트",
+   "cats": [
+    "디저트"
+   ],
+   "tagline": "검은설탕·계피",
+   "time": 40,
+   "difficulty": "보통",
+   "baseServings": 6,
+   "rank": 219,
+   "image": "assets/images/hotteok.jpg",
+   "intro": "겨울 시장 호떡의 그 맛. 반죽은 1시간 발효, 속은 견과류와 흑설탕으로.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밀가루",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "맥주",
+      "q": 200,
+      "u": "ml"
+     },
+     {
+      "n": "드라이이스트",
+      "q": 5,
+      "u": "g"
+     },
+     {
+      "n": "흑설탕",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "호두",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "식용유",
+      "q": 3,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "계피가루",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "반죽",
+     "desc": "밀가루·이스트·설탕·소금에 맥주를 넣어 반죽하고 1시간 발효합니다.",
+     "timer": 3600
+    },
+    {
+     "title": "속",
+     "desc": "흑설탕·다진 호두·계피를 섞어 속을 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "빚기",
+     "desc": "반죽을 60g씩 떼어 속을 넣고 둥글게 여밉니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "기름 두른 팬에 넣고 뒤집개로 눌러 앞뒤로 노릇하게 굽습니다.",
+     "timer": 480
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "맥주를 넣으면 반죽이 훨씬 부드럽습니다.",
+    "속을 넣고 끝을 확실히 여며야 터지지 않습니다.",
+    "꺼낸 직후가 속이 뜨거우니 한 김 식혀 드세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "garlic-baguette",
+   "name": "마늘 바게트",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "베이커리",
+    "파티"
+   ],
+   "tagline": "마늘버터·파슬리",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 3,
+   "rank": 220,
+   "image": "assets/images/garlic-baguette.jpg",
+   "intro": "베이커리 마늘빵을 집에서. 마늘버터를 넣고 오븐이 아니라 에어프라이어로도 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "바게트",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "버터",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "마늘",
+      "q": 10,
+      "u": "쪽"
+     },
+     {
+      "n": "파슬리",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "모차렐라",
+      "q": 100,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "올리브오일",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "우유",
+      "q": 2,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "마늘 버터",
+     "desc": "버터를 실온에 두고 다진 마늘·파슬리·소금을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "자르기",
+     "desc": "바게트를 어긋나게 칼집을 넣어 벌립니다.",
+     "timer": null
+    },
+    {
+     "title": "바르기",
+     "desc": "칼집 사이사이에 마늘버터를 가득 넣고 모차렐라를 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "190도 오븐에 8분, 에어프라이어는 180도에 6분 굽습니다.",
+     "timer": 480
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "마늘버터는 30분 숙성하면 향이 깊습니다.",
+    "칼집을 어긋나게 넣어야 버터가 고루 뱄습니다.",
+    "모차렐라를 올리면 식감이 훨씬 좋아집니다."
+   ],
+   "party": [
+    "크리스마스"
+   ],
+   "viral": true
+  },
+  {
+   "id": "bread-pizza",
+   "name": "식빵 피자",
+   "category": "밥·덮밥·간식",
+   "cats": [
+    "베이커리",
+    "메인요리"
+   ],
+   "tagline": "식빵·토마토·치즈",
+   "time": 12,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 221,
+   "image": "assets/images/bread-pizza.jpg",
+   "intro": "아이 간식으로 최고. 소스는 케첩+토마토페이스트로 만들면 훨씬 낫습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "식빵",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "모차렐라 치즈",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "슬라이스 햄",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "방울토마토",
+      "q": 6,
+      "u": "개"
+     },
+     {
+      "n": "파프리카",
+      "q": 1,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "토마토 페이스트",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "케첩",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "올리브오일",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "오레가노",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.3,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "소스",
+     "desc": "토마토 페이스트·케첩·올리브오일·오레가노를 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "바르기",
+     "desc": "식빵 가장자리 1cm를 남기고 소스를 바릅니다.",
+     "timer": null
+    },
+    {
+     "title": "올리기",
+     "desc": "햄·토마토·파프리카·치즈를 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "에어프라이어 180도에 6분, 치즈가 녹고 가장자리가 바삭해질 때까지 굽습니다.",
+     "timer": 360
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "소스는 가장자리 1cm를 남겨야 눌어붙지 않습니다.",
+    "치즈를 마지막에 올려야 노릇해집니다.",
+    "식빵을 살짝 구운 뒤 올리면 눅눅하지 않습니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "scone",
+   "name": "초코칩 스콘",
+   "category": "디저트",
+   "cats": [
+    "베이커리",
+    "디저트"
+   ],
+   "tagline": "버터·생크림 3:2",
+   "time": 30,
+   "difficulty": "보통",
+   "baseServings": 6,
+   "rank": 222,
+   "image": "assets/images/scone.jpg",
+   "intro": "겉은 바삭 속은 폭신한 스콘. 버터를 아주 차게 유지하는 것이 핵심입니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "박력분",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "차가운 버터",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "생크림",
+      "q": 80,
+      "u": "ml"
+     },
+     {
+      "n": "초코칩",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 1,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "베이킹파우더",
+      "q": 8,
+      "u": "g"
+     },
+     {
+      "n": "설탕",
+      "q": 40,
+      "u": "g"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "꼬집"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "가루 섞기",
+     "desc": "박력분·베이킹파우더·설탕·소금을 체 쳐 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "버터 넣기",
+     "desc": "차가운 버터를 콩알 크기로 썰어 넣고 스크래퍼로 가볍게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "반죽",
+     "desc": "생크림과 초코칩을 넣어 한 덩이로 모으고 1시간 냉장 숙성합니다.",
+     "timer": 3600
+    },
+    {
+     "title": "만들기",
+     "desc": "1.5cm 두께로 펴서 6등분하고 계란물을 바릅니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "190도 오븐에 15분 구워 겉을 바삭하게 합니다.",
+     "timer": 900
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "버터가 녹으면 결이 죽으니 손으로 만지지 마세요.",
+    "반죽을 치대지 말고 모으기만 해야 바삭합니다.",
+    "뜨거울 때 참고 바로 식힘망에 올려야 촉촉합니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "cream-cheese-garlic-bread",
+   "name": "크림치즈 갈릭브레드",
+   "category": "디저트",
+   "cats": [
+    "베이커리",
+    "파티"
+   ],
+   "tagline": "크림치즈·마늘버터",
+   "time": 25,
+   "difficulty": "보통",
+   "baseServings": 4,
+   "rank": 223,
+   "image": "assets/images/cream-cheese-garlic-bread.jpg",
+   "intro": "요즘 베이커리 매출 1등. 식빵에 마늘버터를 넣고 크림치즈를 올려 굽습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "식빵",
+      "q": 1,
+      "u": "덩이"
+     },
+     {
+      "n": "크림치즈",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "버터",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "마늘",
+      "q": 8,
+      "u": "쪽"
+     },
+     {
+      "n": "파슬리",
+      "q": 2,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "연유",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 0.5,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "크림치즈",
+     "desc": "크림치즈·연유·설탕을 부드럽게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "마늘버터",
+     "desc": "버터에 다진 마늘·파슬리·소금을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "채우기",
+     "desc": "식빵을 격자로 칼집 내어 마늘버터를 사이사이 넣고 크림치즈를 올립니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "170도 오븐에 12분, 파슬리를 뿌려 마무리합니다.",
+     "timer": 720
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "크림치즈를 짤주머니에 넣으면 더 예쁩니다.",
+    "마늘버터를 먼저 넣고 크림치즈를 위에 올리세요.",
+    "굽고 나서 연유를 살짝 두르면 맛이 더 진합니다."
+   ],
+   "party": [
+    "크리스마스"
+   ],
+   "viral": true
+  },
+  {
+   "id": "tteokguk",
+   "name": "새해 첫 그릇 떡국",
+   "category": "국·찌개",
+   "cats": [
+    "국",
+    "파티"
+   ],
+   "tagline": "멸치육수·계란옷",
+   "time": 30,
+   "difficulty": "쉬움",
+   "baseServings": 3,
+   "rank": 224,
+   "image": "assets/images/tteokguk.jpg",
+   "intro": "설날 아침에 꼭 필요한 떡국. 육수를 미리 내고 떡은 따로 삶아야 국물이 맑습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "가래떡",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "소고기",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "계란",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "멸치",
+      "q": 10,
+      "u": "마리"
+     },
+     {
+      "n": "육수",
+      "q": 1,
+      "u": "L"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "국간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진마늘",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "떡 씻기",
+     "desc": "가래떡을 물에 10분 담갔다 씻어 물기를 뺍니다.",
+     "timer": 600
+    },
+    {
+     "title": "육수",
+     "desc": "멸치·다시마로 10분 우려 국물을 냅니다.",
+     "timer": 600
+    },
+    {
+     "title": "고기 볶기",
+     "desc": "소고기에 참기름·국간장을 넣어 볶습니다.",
+     "timer": null
+    },
+    {
+     "title": "끓이기",
+     "desc": "떡을 넣고 끓어오르면 국간장·소금으로 간을 맞춥니다.",
+     "timer": 300
+    },
+    {
+     "title": "마무리",
+     "desc": "계란 지단과 대파를 올려 완성합니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "떡을 미리 물에 담가 두면 국물이 탁해지지 않습니다.",
+    "국간장으로 간을 해야 색이 맑습니다.",
+    "고명은 먹기 직전에 올리세요."
+   ],
+   "party": [
+    "설"
+   ],
+   "viral": true
+  },
+  {
+   "id": "songpyeon",
+   "name": "추석 송편",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "파티"
+   ],
+   "tagline": "반달 모양·깨소",
+   "time": 60,
+   "difficulty": "어려움",
+   "baseServings": 6,
+   "rank": 225,
+   "image": "assets/images/songpyeon.jpg",
+   "intro": "명절 대표 간식 송편. 쌀가루 익반죽과 솔잎 쪄내기만 기억하면 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "쌀가루",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "물",
+      "q": 150,
+      "u": "ml"
+     },
+     {
+      "n": "깨",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "꿀",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "솔잎",
+      "q": 20,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "설탕",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "계피가루",
+      "q": null,
+      "u": "약간"
+     },
+     {
+      "n": "소금",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "반죽",
+     "desc": "쌀가루에 소금과 뜨거운 물을 넣어 익반죽합니다.",
+     "timer": null
+    },
+    {
+     "title": "속",
+     "desc": "볶은 깨에 꿀·설탕·계피를 섞어 속을 만듭니다.",
+     "timer": null
+    },
+    {
+     "title": "빚기",
+     "desc": "반죽을 조금 떼어 속을 넣고 반달 모양으로 빚습니다.",
+     "timer": null
+    },
+    {
+     "title": "찌기",
+     "desc": "찜기에 솔잎을 깔고 15분 찝니다.",
+     "timer": 900
+    },
+    {
+     "title": "마무리",
+     "desc": "찬물에 헹구고 참기름을 바릅니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "익반죽은 뜨거울 때 재빨리 하세요.",
+    "속을 적게 넣어야 터지지 않습니다.",
+    "찐 뒤 참기름을 발라야 윤이 납니다."
+   ],
+   "party": [
+    "추석"
+   ],
+   "viral": true
+  },
+  {
+   "id": "strawberry-cake",
+   "name": "생일 딸기 생크림 케이크",
+   "category": "디저트",
+   "cats": [
+    "디저트",
+    "파티"
+   ],
+   "tagline": "생크림·딸기",
+   "time": 60,
+   "difficulty": "보통",
+   "baseServings": 8,
+   "rank": 226,
+   "image": "assets/images/strawberry-cake.jpg",
+   "intro": "집에서 만드는 생일 케이크의 정석. 시트는 3번 나눠 구우면 높이가 살아납니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "계란",
+      "q": 4,
+      "u": "개"
+     },
+     {
+      "n": "설탕",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "박력분",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "생크림",
+      "q": 400,
+      "u": "ml"
+     },
+     {
+      "n": "딸기",
+      "q": 20,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "우유",
+      "q": 30,
+      "u": "ml"
+     },
+     {
+      "n": "식용유",
+      "q": 30,
+      "u": "ml"
+     },
+     {
+      "n": "바닐라",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "시트",
+     "desc": "계란·설탕을 흰빛이 날 때까지 휘핑하고 가루·우유·오일을 넣어 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "180도 오븐에 15분 구워 식힙니다.",
+     "timer": 900
+    },
+    {
+     "title": "생크림",
+     "desc": "생크림에 설탕을 넣고 단단하게 휘핑합니다.",
+     "timer": null
+    },
+    {
+     "title": "샌드",
+     "desc": "시트-크림-딸기 순으로 쌓고 틀에 다시 세웁니다.",
+     "timer": null
+    },
+    {
+     "title": "아이싱",
+     "desc": "겉을 크림으로 감싸고 딸기로 장식한 뒤 1시간 냉장합니다.",
+     "timer": 3600
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "시트는 완전히 식혀야 크림이 녹지 않습니다.",
+    "딸기는 키친타월로 물기를 닦아 사용하세요.",
+    "냉장 1시간이 모양을 잡아 줍니다."
+   ],
+   "party": [
+    "생일"
+   ],
+   "viral": true
+  },
+  {
+   "id": "magic-soy",
+   "name": "만능간장",
+   "category": "반찬",
+   "cats": [
+    "비법소스"
+   ],
+   "tagline": "간장 6:설탕 2:맛술 3",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 8,
+   "rank": 227,
+   "image": "assets/images/magic-soy.jpg",
+   "intro": "달걀밥·나물·구이 무엇에나. 한 번 만들어 두면 일주일이 편해집니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "진간장",
+      "q": 6,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "물",
+      "q": 4,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "다진 마늘",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "생강",
+      "q": 1,
+      "u": "쪽"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "재료 넣기",
+     "desc": "냄비에 간장·설탕·맛술·물을 넣습니다.",
+     "timer": null
+    },
+    {
+     "title": "끓이기",
+     "desc": "중불에서 3분 끓여 설탕을 녹입니다.",
+     "timer": 180
+    },
+    {
+     "title": "향 재료",
+     "desc": "불을 끄고 마늘·생강·대파를 넣어 10분 우립니다.",
+     "timer": 600
+    },
+    {
+     "title": "보관",
+     "desc": "식으면 병에 담아 냉장 보관합니다. 2주 안에 다 쓰세요.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "한 번 끓여야 오래갑니다.",
+    "생강을 넣으면 잡내가 사라집니다.",
+    "구이에는 마지막에 한 티스푼만 넣어야 짜지 않습니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "jeyuk-sauce",
+   "name": "제육양념장",
+   "category": "반찬",
+   "cats": [
+    "비법소스"
+   ],
+   "tagline": "고추장 2:간장 2:설탕 1.5",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 228,
+   "image": "assets/images/jeyuk-sauce.jpg",
+   "intro": "제육·불고기·닭갈비에 두루 쓰는 매콤 달콤 양념. 숟가락 계량만 기억하세요.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "고추장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 2,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후춧가루",
+      "q": null,
+      "u": "약간"
+     },
+     {
+      "n": "배즙",
+      "q": 3,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "섞기",
+     "desc": "모든 재료를 볼에 넣고 매끈하게 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "숙성",
+     "desc": "냉장고에 30분 두면 맛이 어우러집니다.",
+     "timer": 1800
+    },
+    {
+     "title": "쓰기",
+     "desc": "고기 600g에 양념 4큰술이 기본 비율입니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "배즙을 넣으면 고기가 부드러워집니다.",
+    "고춧가루를 먼저 넣고 섞어야 색이 곱습니다.",
+    "냉장 1주 안에 쓰세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "tteokbokki-sauce",
+   "name": "떡볶이양념장",
+   "category": "반찬",
+   "cats": [
+    "비법소스"
+   ],
+   "tagline": "고추장 3:고춧가루 1:설탕 2",
+   "time": 8,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 229,
+   "image": "assets/images/tteokbokki-sauce.jpg",
+   "intro": "떡볶이 국물이 밍밍할 때 넣는 양념장. 미리 만들어 두면 5분 떡볶이.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "고추장",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "물엿",
+      "q": 1,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "다진 마늘",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후춧가루",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "섞기",
+     "desc": "모든 재료를 한 볼에 넣고 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "숙성",
+     "desc": "냉장고에 20분 두면 깊은 맛이 납니다.",
+     "timer": 1200
+    },
+    {
+     "title": "쓰기",
+     "desc": "떡볶이 2인분에 양념 3큰술이 알맞습니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "설탕 대신 물엿을 늘리면 윤기가 납니다.",
+    "어묵 육수를 쓰면 훨씬 감칠맛납니다.",
+    "매운맛은 고춧가루로 조절하세요."
+   ],
+   "viral": true
+  },
+  {
+   "id": "sesame-salt-sauce",
+   "name": "참기름장",
+   "category": "반찬",
+   "cats": [
+    "비법소스"
+   ],
+   "tagline": "참기름 2:소금 1",
+   "time": 3,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 230,
+   "image": "assets/images/sesame-salt-sauce.jpg",
+   "intro": "나물·구이·고기에 한 숟갈. 소금과 참기름만으로도 이렇게 맛있다는 걸 알려 주는 소스.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "참기름",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "통깨",
+      "q": 1,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "다진 마늘",
+      "q": 0.3,
+      "u": "작은술"
+     },
+     {
+      "n": "쪽파",
+      "q": 1,
+      "u": "대"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "섞기",
+     "desc": "참기름에 소금을 넣고 녹을 때까지 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "통깨와 다진 마늘을 넣어 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "쓰기",
+     "desc": "구운 고기·나물에 먹기 직전에 한 숟갈 얹습니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "소금은 굵은소금을 쓰면 알갱이가 살아 있습니다.",
+    "먹기 직전에 만들어야 향이 좋습니다.",
+    "쪽파를 넣으면 색이 예쁩니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "garlic-sauce",
+   "name": "갈릭버터소스",
+   "category": "반찬",
+   "cats": [
+    "비법소스"
+   ],
+   "tagline": "마늘·버터·레몬",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 231,
+   "image": "assets/images/garlic-sauce.jpg",
+   "intro": "빵·스테이크·새우구이에 두루. 마늘을 약불에 천천히 익혀 단맛을 냅니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "버터",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "마늘",
+      "q": 8,
+      "u": "쪽"
+     },
+     {
+      "n": "올리브오일",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "레몬즙",
+      "q": 1,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "소금",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "파슬리",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후춧가루",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "마늘 다지기",
+     "desc": "마늘을 잘게 다집니다.",
+     "timer": null
+    },
+    {
+     "title": "볶기",
+     "desc": "올리브오일과 버터에 마늘을 넣고 약불에서 3분 익힙니다.",
+     "timer": 180
+    },
+    {
+     "title": "간 맞추기",
+     "desc": "레몬즙·소금·후춧가루를 넣고 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "불을 끄고 파슬리를 넣습니다.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "마늘은 약불에서 익혀야 쓰지 않습니다.",
+    "레몬즙이 느끼함을 잡아 줍니다.",
+    "빵에 발라 구우면 마늘빵이 됩니다."
+   ],
+   "viral": true
+  },
+  {
+   "id": "mayak-egg",
+   "name": "마약계란장",
+   "category": "반찬",
+   "cats": [
+    "비법소스",
+    "반찬"
+   ],
+   "tagline": "6분 반숙·간장장",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 4,
+   "rank": 232,
+   "image": "assets/images/mayak-egg.jpg",
+   "intro": "한 번 만들면 밥 두 공기는 기본. 계란은 6분 30초 삶아 반숙으로.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "계란",
+      "q": 8,
+      "u": "개"
+     },
+     {
+      "n": "진간장",
+      "q": 4,
+      "u": "큰술"
+     },
+     {
+      "n": "물",
+      "q": 1,
+      "u": "컵"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "청양고추",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "설탕",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "통깨",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "계란 삶기",
+     "desc": "끓는 물에 계란을 넣고 6분 30초 삶아 찬물에 식힙니다.",
+     "timer": 390
+    },
+    {
+     "title": "장 만들기",
+     "desc": "간장·물·설탕·맛술·마늘을 섞고 채 썬 양파·고추·대파를 넣습니다.",
+     "timer": null
+    },
+    {
+     "title": "담그기",
+     "desc": "삶은 계란을 넣고 냉장고에서 12시간 숙성합니다.",
+     "timer": 43200
+    },
+    {
+     "title": "마무리",
+     "desc": "먹을 때 통깨를 뿌리고 장을 밥에 올려 비벼 드세요.",
+     "timer": null
+    }
+   ],
+   "tipsFrom": "바이럴",
+   "tipPoints": [
+    "찬물에 바로 담아야 껍질이 잘 벗겨집니다.",
+    "간장장은 끓이지 않아도 되지만 하루면 진해집니다.",
+    "3일 안에 드세요."
+   ],
+   "viral": true
   }
  ]
 }
