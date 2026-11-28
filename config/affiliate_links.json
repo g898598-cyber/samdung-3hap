@@ -110,10 +110,9 @@
   },
   "showcase": {
     "_readme": [
-      "장보기 탭의 '한 줄 4칸 바둑판' 상품관. items 를 4개 단위로 끊어 한 줄에 4개씩 그린다.",
-      "가격(price)은 네이버 쇼핑 커넥트 '발급 링크 관리'에 뜬 할인가(2026-11-28 기준)다.",
-      "url 은 branding 링크가 아니라 개인에게 발급된 https://naver.me/... 제휴 링크만 넣는다.",
-      "고지 문구는 disclosure 를 그대로 쓰고, 상품관 바로 위에 표시한다."
+      "장보기 탭 '한 줄 4칸 바둑판' + 레시피 상세 '추천 상품'이 함께 쓰는 데이터.",
+      "photo: assets/images/shop/pXX.jpg (600x600). price 가 null 이면 카드에 '가격 보기'로 표시한다.",
+      "tags: 레시피 재료·이름과 매칭되는 낱말. 상세 화면은 이 낱말 점수로 상품 4개를 자동 선택한다."
     ],
     "title": "삼둥이의 집밥 장보기 특가",
     "subtitle": "레시피에 쓰는 양념부터 살림템까지 · 4개씩 한눈에",
@@ -121,164 +120,370 @@
     "priceNote": "가격은 2026년 11월 28일 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "items": [
       {
-        "id": "soy4",
+        "id": "p01",
         "name": "해찬들 간장 4종",
         "sub": "진간장·국간장·맛간장·양조간장",
         "price": 4490,
-        "emoji": "🍶",
-        "tint": "#F6EBDC",
+        "photo": "assets/images/shop/p01.jpg",
         "url": "https://naver.me/FP8HRJi0",
-        "store": "CJ제일제당"
+        "store": "CJ제일당",
+        "tags": [
+          "간장",
+          "국간장",
+          "진간장",
+          "양조간장",
+          "맛간장",
+          "장조림",
+          "불고기"
+        ]
       },
       {
-        "id": "sesame",
+        "id": "p02",
         "name": "국산 참기름 180ml",
         "sub": "저온압착 진한 참기름",
         "price": 27900,
-        "emoji": "🫙",
-        "tint": "#F4EEDC",
+        "photo": "assets/images/shop/p02.jpg",
         "url": "https://naver.me/GT48rYKd",
-        "store": "농부창고"
+        "store": "농부창고",
+        "tags": [
+          "참기름",
+          "나물",
+          "무침",
+          "비빔",
+          "미역국"
+        ]
       },
       {
-        "id": "gochugaru",
+        "id": "p03",
         "name": "국산 고춧가루 500g",
         "sub": "한근 · 보통맛",
         "price": 13900,
-        "emoji": "🌶️",
-        "tint": "#FCE7E1",
+        "photo": "assets/images/shop/p03.jpg",
         "url": "https://naver.me/5YopZY5V",
-        "store": "상주이장님농장"
+        "store": "상주이장님농장",
+        "tags": [
+          "고춧가루",
+          "고추가루",
+          "김치",
+          "매운",
+          "양념"
+        ]
       },
       {
-        "id": "garlic",
+        "id": "p04",
         "name": "국내산 다진마늘 1kg",
         "sub": "냉장 · 손질 없이",
         "price": 8900,
-        "emoji": "🧄",
-        "tint": "#F0F3E6",
+        "photo": "assets/images/shop/p04.jpg",
         "url": "https://naver.me/Fjm6ykAF",
-        "store": "더싱싱"
+        "store": "더싱싱",
+        "tags": [
+          "마늘",
+          "다진 마늘"
+        ]
       },
       {
-        "id": "olive",
-        "name": "엑스트라버진 올리브오일 1L",
+        "id": "p05",
+        "name": "올리브오일 1L",
         "sub": "냉압착 유리병",
         "price": 12330,
-        "emoji": "🫒",
-        "tint": "#F3F0DE",
+        "photo": "assets/images/shop/p05.jpg",
         "url": "https://naver.me/50BPhWfR",
-        "store": "위레스코"
+        "store": "위레스코",
+        "tags": [
+          "올리브",
+          "오일",
+          "식용유",
+          "기름",
+          "파스타"
+        ]
       },
       {
-        "id": "spam",
-        "name": "스팸 클래식 340g×9",
+        "id": "p06",
+        "name": "스팸 340g×9",
         "sub": "통조림 햄 · 대용량",
         "price": 41300,
-        "emoji": "🥫",
-        "tint": "#FBE8E7",
+        "photo": "assets/images/shop/p06.jpg",
         "url": "https://naver.me/FlBEy69m",
-        "store": "코어링크스토어"
+        "store": "코어링크스토어",
+        "tags": [
+          "스팸",
+          "햄",
+          "부대찌개",
+          "김치볶음밥"
+        ]
       },
       {
-        "id": "dasida",
+        "id": "p07",
         "name": "다시다 쇠고기골드 1kg",
         "sub": "국물·만능 조미료",
         "price": 20480,
-        "emoji": "🍲",
-        "tint": "#F6EAD8",
+        "photo": "assets/images/shop/p07.jpg",
         "url": "https://naver.me/Fc6DZE5J",
-        "store": "CJ제일제당"
+        "store": "CJ제일당",
+        "tags": [
+          "다시다",
+          "조미료",
+          "국물",
+          "소고기",
+          "무침"
+        ]
       },
       {
-        "id": "foil",
+        "id": "p08",
         "name": "에어프라이어 종이호일 150매",
         "sub": "원형·사각 무표백",
         "price": 9900,
-        "emoji": "📄",
-        "tint": "#EDF1F5",
+        "photo": "assets/images/shop/p08.jpg",
         "url": "https://naver.me/xwoAxU0i",
-        "store": "이놀"
+        "store": "이놀",
+        "tags": [
+          "호일",
+          "에어프라이어",
+          "종이호일"
+        ]
       },
       {
-        "id": "gim",
+        "id": "p09",
         "name": "한나네김 조미김 8봉",
         "sub": "구운김 · 밥도둑",
         "price": 18800,
-        "emoji": "🍙",
-        "tint": "#E9F1E4",
+        "photo": "assets/images/shop/p09.jpg",
         "url": "https://naver.me/IGsNoTI0",
-        "store": "한나네김"
+        "store": "한나네김",
+        "tags": [
+          "김",
+          "김가루",
+          "주먹밥",
+          "김밥"
+        ]
       },
       {
-        "id": "chicken",
+        "id": "p10",
         "name": "단백질 닭가슴살",
         "sub": "메이크샐러드 · 100g",
         "price": 4900,
-        "emoji": "🍗",
-        "tint": "#FBEAE2",
+        "photo": "assets/images/shop/p10.jpg",
         "url": "https://naver.me/Gpri4U2b",
-        "store": "메이크샐러드"
+        "store": "메이크샐러드",
+        "tags": [
+          "닭가슴살",
+          "닭",
+          "샐러드",
+          "단백질"
+        ]
       },
       {
-        "id": "tangerine",
+        "id": "p11",
         "name": "제주 노지 감귤",
         "sub": "겨울 귤 · 3kg",
         "price": 14900,
-        "emoji": "🍊",
-        "tint": "#FFF1D9",
+        "photo": "assets/images/shop/p11.jpg",
         "url": "https://naver.me/5xgrzbRe",
-        "store": "인하네"
+        "store": "인하네",
+        "tags": [
+          "감귤",
+          "귤",
+          "과일",
+          "샐러드"
+        ]
       },
       {
-        "id": "beef",
+        "id": "p12",
         "name": "투뿔 한우 갈비살",
         "sub": "숙성 · 구이용",
         "price": 31900,
-        "emoji": "🥩",
-        "tint": "#F9E5E3",
+        "photo": "assets/images/shop/p12.jpg",
         "url": "https://naver.me/xiLJKQeR",
-        "store": "화려한우"
+        "store": "화려한우",
+        "tags": [
+          "소고기",
+          "한우",
+          "갈비",
+          "불고기",
+          "구이",
+          "국거리"
+        ]
       },
       {
-        "id": "pan",
+        "id": "p13",
+        "name": "다진채소 큐브",
+        "sub": "양파·당근·대파 한번에",
+        "price": null,
+        "photo": "assets/images/shop/p13.jpg",
+        "url": "https://naver.me/xEXclN9P",
+        "store": "에브리유",
+        "tags": [
+          "양파",
+          "당근",
+          "대파",
+          "채소",
+          "다진",
+          "야채"
+        ]
+      },
+      {
+        "id": "p14",
+        "name": "김보람 생초콜릿 150g",
+        "sub": "수제 초콜릿",
+        "price": 8400,
+        "photo": "assets/images/shop/p14.jpg",
+        "url": "https://naver.me/GUTI6Elx",
+        "store": "김보람초콜릿",
+        "tags": [
+          "초콜릿",
+          "디저트",
+          "간식"
+        ]
+      },
+      {
+        "id": "p15",
+        "name": "구운 병아리콩 330g",
+        "sub": "고소한 구운 콩",
+        "price": null,
+        "photo": "assets/images/shop/p15.jpg",
+        "url": "https://naver.me/FFqBcyRS",
+        "store": "하루한콩",
+        "tags": [
+          "콩",
+          "병아리콩",
+          "샐러드",
+          "간식"
+        ]
+      },
+      {
+        "id": "p16",
+        "name": "유기농 야채큐브",
+        "sub": "베리네이처 45g",
+        "price": 2600,
+        "photo": "assets/images/shop/p16.jpg",
+        "url": "https://naver.me/GSQ0hGxr",
+        "store": "베리네이처",
+        "tags": [
+          "야채",
+          "채소",
+          "큐브",
+          "이유식",
+          "국"
+        ]
+      },
+      {
+        "id": "p17",
         "name": "테팔 프라이팬 20cm",
-        "sub": "인덕션 겸용 · 티타늄",
+        "sub": "인덕션 겸용",
         "price": 24900,
-        "emoji": "🍳",
-        "tint": "#ECEFF3",
+        "photo": "assets/images/shop/p17.jpg",
         "url": "https://naver.me/5PWL7UiX",
-        "store": "테팔"
+        "store": "테팔",
+        "tags": [
+          "프라이팬",
+          "팬",
+          "볶음",
+          "구이",
+          "부침",
+          "계란"
+        ]
       },
       {
-        "id": "towel",
+        "id": "p18",
         "name": "호텔 수건 200g",
         "sub": "코튼클라우드 40수",
         "price": 4390,
-        "emoji": "🧺",
-        "tint": "#E9F1F1",
+        "photo": "assets/images/shop/p18.jpg",
         "url": "https://naver.me/GKIiTnwu",
-        "store": "코튼클라우드"
+        "store": "코튼클라우드",
+        "tags": [
+          "수건",
+          "타월"
+        ]
       },
       {
-        "id": "mask",
+        "id": "p19",
         "name": "KF94 마스크 100매",
         "sub": "데일리핏 새부리형",
         "price": 15800,
-        "emoji": "😷",
-        "tint": "#ECF0F7",
+        "photo": "assets/images/shop/p19.jpg",
         "url": "https://naver.me/5T0WkZRd",
-        "store": "메디케이알"
+        "store": "메디케이알",
+        "tags": [
+          "마스크"
+        ]
       },
       {
-        "id": "wipes",
+        "id": "p20",
         "name": "미엘 물티슈 100매×20",
         "sub": "캡형 · 아기 물티슈",
         "price": 23900,
-        "emoji": "🧻",
-        "tint": "#EDF3EE",
+        "photo": "assets/images/shop/p20.jpg",
         "url": "https://naver.me/GtYKSc19",
-        "store": "미엘물티슈"
+        "store": "미엘물티슈",
+        "tags": [
+          "물티슈",
+          "티슈",
+          "아기"
+        ]
+      },
+      {
+        "id": "p21",
+        "name": "윤도자기 저당밥솥 4인용",
+        "sub": "전자레인지용",
+        "price": null,
+        "photo": "assets/images/shop/p21.jpg",
+        "url": "https://naver.me/FTduCGOK",
+        "store": "윤도자기",
+        "tags": [
+          "밥",
+          "밥솥",
+          "저당",
+          "잡곡"
+        ]
+      },
+      {
+        "id": "p22",
+        "name": "알룰로스 1.35kg",
+        "sub": "제로칼로리 단맛",
+        "price": null,
+        "photo": "assets/images/shop/p22.jpg",
+        "url": "https://naver.me/5zUKZxUm",
+        "store": "그레이스랩",
+        "tags": [
+          "설탕",
+          "단맛",
+          "알룰로스",
+          "조림",
+          "불고기"
+        ]
+      },
+      {
+        "id": "p23",
+        "name": "바겐슈타이거 오일 스프레이",
+        "sub": "기름 적게 · 골고루",
+        "price": null,
+        "photo": "assets/images/shop/p23.jpg",
+        "url": "https://naver.me/FRoxy0Pf",
+        "store": "바겐슈타이거",
+        "tags": [
+          "기름",
+          "오일",
+          "식용유",
+          "에어프라이어",
+          "구이"
+        ]
+      },
+      {
+        "id": "p24",
+        "name": "바이퀸 오일 디스펜서 500ml",
+        "sub": "2way 오일병",
+        "price": null,
+        "photo": "assets/images/shop/p24.jpg",
+        "url": "https://naver.me/FsoZyeV7",
+        "store": "바이퀸",
+        "tags": [
+          "기름",
+          "오일",
+          "식용유",
+          "양념"
+        ]
       }
     ]
   }
