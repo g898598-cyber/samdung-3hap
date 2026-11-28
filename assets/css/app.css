@@ -1047,3 +1047,110 @@ html.large .bigbtn__txt b { font-size: 1.3rem; }
 .ingc { font-size: 1.16rem; line-height: 1.5; }
 .ingc b { font-size: 1.02em; }
 html.large .ingc { font-size: 1.28rem; }
+
+/* ══ v1.7.1 ══════════════════════════════════════════════════ */
+/* ① 홈 카드 제목 — 캘리그라피(손붓) 굵은 제목 + 진한 그라데이션·그림자 */
+@font-face { font-family: 'Bagel'; font-weight: 400; font-style: normal; font-display: swap;
+  src: url('../fonts/bagel-fat-one.woff2') format('woff2'); }
+.card__hook { font-family: 'Bagel', 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.14rem; line-height: 1.12; letter-spacing: -0.012em; color: #FFE071;
+  text-shadow: 0 1px 0 rgba(58, 18, 0, .95), 0 2px 2px rgba(0, 0, 0, .85),
+               0 3px 0 rgba(58, 18, 0, .55), 0 8px 18px rgba(0, 0, 0, .75);
+  padding-right: 4px; }
+.card__pop { padding: 30px 9px 8px;
+  background: linear-gradient(180deg, rgba(8, 5, 3, 0) 0%, rgba(8, 5, 3, .48) 38%, rgba(8, 5, 3, .82) 72%, rgba(8, 5, 3, .93) 100%); }
+.card__dish { font-weight: 700; font-size: .75rem; letter-spacing: -0.02em; color: #FFF6E2;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .95); }
+html.large .card__hook { font-size: 1.22rem; }
+
+/* ② 상세 상단 2단 — 왼쪽 작은 음식 사진(38%) + 오른쪽 재료 */
+.dsplit { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr); gap: 10px;
+  margin: 8px 12px 0; align-items: start; }
+.dsplit__pic { min-width: 0; }
+.dsplit__pic img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
+  border-radius: 15px; background: #E9E3D6; box-shadow: 0 6px 16px -10px rgba(22, 21, 15, .5); }
+.dsplit__noimg { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1/1;
+  border-radius: 15px; background: #EFEAE0; color: var(--ink-3); }
+.dsplit__noimg svg { width: 26px; height: 26px; }
+.dsplit .photo-cr { margin: 4px 0 0; font-size: .56rem; line-height: 1.3; color: var(--ink-3);
+  overflow-wrap: anywhere; }
+.dsplit .photo-cr a { color: var(--ink-3); text-decoration: underline; text-underline-offset: 1px; }
+.dsplit__ing { min-width: 0; display: flex; flex-direction: column; }
+.dsplit__tag { margin: 0 0 3px; font-size: .68rem; font-weight: 800; letter-spacing: -0.03em;
+  color: var(--brand-deep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dsec__h--ing { margin-bottom: 3px; align-items: baseline; }
+.dsec__h--ing h2 { font-size: 1.02rem; }
+.dsec__h--ing span { font-size: .64rem; }
+/* 재료 한 줄씩: 이름 왼쪽 · 양 오른쪽 정렬 (스크롤 최소화) */
+.ingcol { display: flex; flex-direction: column; gap: 0; }
+.ingcol .ingc { display: flex; align-items: baseline; gap: 4px; width: 100%;
+  font-family: 'Gaegu', 'Pretendard', sans-serif; font-size: .99rem; line-height: 1.4;
+  letter-spacing: -0.03em; color: #23221C; white-space: nowrap; }
+.ingcol .ingc .ingi { flex: none; font-size: .94em; }
+.ingcol .ingc .ingt { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ingcol .ingc b { flex: none; margin-left: 2px; font-size: .95em; font-weight: 700;
+  color: #23221C; font-variant-numeric: tabular-nums; }
+html.large .ingcol .ingc { font-size: 1.12rem; }
+/* 재료 담기 버튼 — 2단 아래 한 줄 */
+.ing-add--line { display: flex; width: calc(100% - 24px); margin: 8px 12px 0; justify-content: center;
+  min-height: 34px; }
+@media (max-width: 359px) {
+  .dsplit { grid-template-columns: minmax(0, 40%) minmax(0, 1fr); gap: 8px; }
+  .ingcol .ingc { font-size: .92rem; }
+}
+
+/* ③ 원본영상 — 4명 채널 버튼 카드(2×2, 실제 채널 로고) */
+.dsec--videos { margin-top: 16px; }
+.vch { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.vch__card { position: relative; display: flex; flex-direction: column; gap: 6px;
+  padding: 10px 10px 9px; border-radius: 16px; background: var(--surface);
+  border: 1px solid var(--line); box-shadow: var(--shadow-1);
+  text-decoration: none; color: var(--ink); min-height: 118px; }
+.vch__card:active { transform: translateY(1px); }
+.vch__card--ref { background: #FFFDF8; border-color: #F0E4D6; }
+.vch__top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.vch__logo { flex: none; width: 40px; height: 40px; border-radius: 12px; object-fit: cover;
+  background: #F1EDE5; box-shadow: 0 0 0 1px rgba(22, 21, 15, .08); }
+.vch__who { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.vch__who b { font-size: .95rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1.12;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vch__who i { font-style: normal; font-size: .58rem; font-weight: 600; color: var(--ink-3);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vch__play { flex: none; width: 27px; height: 27px; border-radius: 50%; background: #FFEEE9;
+  color: #E5342B; display: flex; align-items: center; justify-content: center; }
+.vch__play svg { width: 12px; height: 12px; fill: currentColor; stroke: none; margin-left: 1px; }
+.vch__title { font-size: .75rem; line-height: 1.36; font-weight: 600; color: var(--ink-2);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.vch__badge { align-self: flex-start; margin-top: auto; padding: 1px 6px; border-radius: 6px;
+  background: var(--surface-2); border: 1px solid var(--line); font-size: .58rem;
+  font-weight: 800; color: var(--ink-3); }
+.vch__badge--on { background: var(--brand-soft); border-color: #F7C7B5; color: var(--brand-deep); }
+html.large .vch { grid-template-columns: 1fr; }
+html.large .vch__who b { font-size: 1.06rem; }
+html.large .vch__title { font-size: .84rem; -webkit-line-clamp: 2; }
+
+/* ④ 소개 · 사진 출처 — 아주 작은 한 줄 링크 */
+.dmore2 { margin: 12px 14px 0; }
+.dmore2 > summary { list-style: none; display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 2px; font-size: .72rem; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--ink-3); cursor: pointer; }
+.dmore2 > summary::-webkit-details-marker { display: none; }
+.dmore2 > summary svg { width: 13px; height: 13px; stroke-width: 2; color: var(--ink-3); }
+.dmore2 .dpanel--flat { margin: 6px 0 0; padding: 12px 13px; border-radius: 13px;
+  background: var(--surface-2); box-shadow: none; }
+
+/* ⑤ 상세 하단 큰 버튼 — 새 이모티콘 컷이 잘 보이게 조금 크게 */
+.bigbtn__art { width: 86px; height: 68px; }
+.bigbtn__art img { height: 68px; }
+
+/* v1.7.1 · 아주 좁은 화면(320px)에서 채널 카드 이름이 잘리지 않게 */
+@media (max-width: 344px) {
+  .vch { gap: 7px; }
+  .vch__card { padding: 9px 8px; min-height: 0; }
+  .vch__logo { width: 32px; height: 32px; border-radius: 10px; }
+  .vch__who b { font-size: .86rem; }
+  .vch__who i { font-size: .54rem; }
+  .vch__play { display: none; }
+  .vch__title { font-size: .7rem; }
+}
+html.large .vch__card { min-height: 0; }
