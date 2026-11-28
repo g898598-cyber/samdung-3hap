@@ -752,4 +752,5 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 
 /* 큰 글씨 모드에서도 한 화면 유지에 가깝게 */
 html.large .st__d { font-size: .84rem; }
-html.large .ingc { font-size: .85rem; }
+html.large .ingc { font-size: .9rem; }
+html.large .ing4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 10px; }
