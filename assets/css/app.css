@@ -1154,3 +1154,7 @@ html.large .vch__title { font-size: .84rem; -webkit-line-clamp: 2; }
   .vch__title { font-size: .7rem; }
 }
 html.large .vch__card { min-height: 0; }
+
+/* 채널 검색으로 연결되는 카드의 돋보기 아이콘은 선으로 그린다 */
+.vch__play--search { background: #EEF3FF; color: #2563EB; }
+.vch__play--search svg { fill: none; stroke: currentColor; stroke-width: 2.2; margin-left: 0; }

@@ -855,7 +855,7 @@
         '<span class="vch__top">' +
           '<img class="vch__logo" src="' + ch.img + '" alt="' + esc(p.name) + ' 유튜브 채널 로고" loading="lazy" />' +
           '<span class="vch__who"><b>' + esc(p.short || p.name || '') + '</b><i>' + esc(ch.handle || '') + '</i></span>' +
-          '<span class="vch__play">' + (isSearch ? I.search : I.play) + '</span>' +
+          '<span class="vch__play' + (isSearch ? ' vch__play--search' : '') + '">' + (isSearch ? I.search : I.play) + '</span>' +
         '</span>' +
         '<span class="vch__title">' + esc(title) + '</span>' +
         (isRef ? '<span class="vch__badge">참고 영상</span>' : (isSearch ? '<span class="vch__badge vch__badge--on">채널 검색</span>' : '')) +
