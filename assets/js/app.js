@@ -60,6 +60,7 @@
     copy: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 6.5V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1.5"/></svg>',
     pot: '<svg viewBox="0 0 24 24"><path d="M4 10h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M3 10h18M8 6.5c0-1 1-1.4 1-2.5M12 6.5c0-1 1-1.4 1-2.5M16 6.5c0-1 1-1.4 1-2.5"/></svg>',
     bag: '<svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>',
+    tag: '<svg viewBox="0 0 24 24"><path d="M4 11.4V5.6A1.6 1.6 0 0 1 5.6 4h5.8c.4 0 .8.2 1.1.5l6.9 6.9a1.6 1.6 0 0 1 0 2.2l-5.6 5.6a1.6 1.6 0 0 1-2.2 0L4.5 12.5A1.6 1.6 0 0 1 4 11.4Z"/><circle cx="8.7" cy="8.7" r="1.35"/></svg>',
     grid: '<svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>',
     meat: '<svg viewBox="0 0 24 24"><path d="M15.5 4.5a5 5 0 0 1 3.9 8.1c-1.6 2-4.9 2.4-6.7 2.2l-3 3a2.5 2.5 0 0 1-3.5-3.5l3-3c-.2-1.8.2-5.1 2.2-6.7a5 5 0 0 1 4.1.9Z"/><circle cx="16.5" cy="9" r="1.4"/></svg>',
     bowl: '<svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M4 11a8 8 0 0 1 16 0"/><path d="M9 4.5c0 1-.8 1.4-.8 2.2M13 4.5c0 1-.8 1.4-.8 2.2"/></svg>',
@@ -846,11 +847,7 @@
         '</li>';
     }).join('');
 
-    const tipPills = PERSON_ORDER.map(function (k) {
-      const p = PEOPLE[k] || {};
-      return '<button class="person' + (tipKey === k ? ' is-on' : '') + '" type="button" data-act="tip" data-p="' + k + '" style="' + (tipKey === k ? '' : '--tip-color:' + p.color) + '">' +
-        '<span class="person__dot" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.short || p.name || '') + '</button>';
-    }).join('');
+    const tipPills = tipPillHtml(tipKey, 'data-act="tip"');
 
     const refTips = REF_ORDER.map(function (k) {
       const p = PEOPLE[k] || {};
@@ -910,7 +907,7 @@
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      /* v1.7.1 · 상단: 왼쪽 작은 음식 사진(43%) + 오른쪽 세로 3버튼 (사진 높이와 꼭 맞춤) */
+      /* v1.7.9 · 상단: 왼쪽 음식 사진(60%) + 오른쪽 슬림 4버튼 (사진 높이와 꼭 맞춤) */
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
           (r.image ? '<img src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="dtop2__noimg">' + I.pot + '</span>') +
@@ -919,10 +916,12 @@
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
           '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
             '<span class="dact__ico">' + I.play + '</span><b>원본영상</b></button>' +
-          '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips">' +
+          '<button class="dact dact--tip" type="button" data-act="tip-sheet">' +
             '<span class="dact__ico">' + I.spark + '</span><b>3합 비법</b></button>' +
           '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop">' +
-            '<span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b></button>' +
+            '<span class="dact__ico">' + I.cart + '</span><b>추천 상품</b></button>' +
+          '<a class="dact dact--deal" href="' + SHOP_URL + '" target="_blank" rel="noopener sponsored nofollow" aria-label="쌈둥하우스 인포크링크에서 최저가로 장보기">' +
+            '<span class="dact__ico">' + I.tag + '</span><b>최저가</b></a>' +
         '</div>' +
       '</div>' +
 
@@ -1299,6 +1298,64 @@
     clearInterval(timer.tick); timer.running = false; sheet.hidden = true;
   }
 
+  /* ── 3합 비법 시트 (상세 상단 ‘3합 비법’ 버튼) ────────────
+     조리 순서를 위로 올리려고 사진·버튼을 줄인 대신, 비법은 화면을 밀지 않고
+     아래에서 시트로 바로 띄운다. 사람을 눌러 바꾸면 뒤의 3합 비법 섹션도 같이 맞춘다. */
+  const tipSheet = $('#tipSheet');
+  function tipKeyOf(r) { return (state.tipOf && state.tipOf[r.id]) || 'chuchu'; }
+  function tipPillHtml(key, actAttr) {
+    return PERSON_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      const on = key === k;
+      return '<button class="person' + (on ? ' is-on' : '') + '" type="button" ' + actAttr + ' data-p="' + k + '" style="' + (on ? '' : '--tip-color:' + p.color) + '">' +
+        '<span class="person__dot" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.short || p.name || '') + '</button>';
+    }).join('');
+  }
+  function paintTipSheet() {
+    const r = byId(state.detailId);
+    if (!r) return;
+    const key = tipKeyOf(r);
+    const p = PEOPLE[key] || {};
+    $('#tipSheetTitle').textContent = r.name;
+    $('#tipSheetPeople').innerHTML = tipPillHtml(key, 'data-tip-p');
+    const box = $('#tipSheetBox');
+    box.style.setProperty('--tip-color', p.color || '#F1592A');
+    $('#tipSheetWho').textContent = (p.name || '세 사람') + '의 비법';
+    $('#tipSheetTxt').textContent = (r.tips && r.tips[key]) || '이 사람의 비법은 아직 정리하지 못했어요.';
+  }
+  function syncTipSection(r, key) {
+    const p = PEOPLE[key] || {};
+    $$('#view .dsec--tips .people .person').forEach(function (b) {
+      const on = b.dataset.p === key;
+      b.classList.toggle('is-on', on);
+      if (on) b.style.removeProperty('--tip-color');
+      else b.style.setProperty('--tip-color', (PEOPLE[b.dataset.p] || {}).color);
+    });
+    const box = $('#view .dsec--tips .tipbox');
+    if (!box) return;
+    box.style.setProperty('--tip-color', p.color || '#F1592A');
+    const who = box.querySelector('.tipbox__who');
+    const txt = box.querySelector('.tipbox__txt');
+    if (who) who.textContent = (p.name || '') + '의 비법';
+    if (txt) txt.textContent = (r.tips && r.tips[key]) || '이 사람의 비법은 아직 정리하지 못했어요.';
+  }
+  function openTipSheet() {
+    const r = byId(state.detailId);
+    if (!r || !tipSheet) return;
+    paintTipSheet();
+    tipSheet.hidden = false;
+  }
+  function closeTipSheet() { if (tipSheet) tipSheet.hidden = true; }
+  function jumpToTips() {
+    const t = document.getElementById('secTips');
+    if (!t) return;
+    const y = Math.max(0, t.getBoundingClientRect().top + window.scrollY - 58);
+    window.scrollTo({ top: y, behavior: 'smooth' });
+    t.classList.remove('is-flash');
+    void t.offsetWidth;
+    t.classList.add('is-flash');
+  }
+
   /* ── 토스트 ─────────────────────────────────────────────── */
   let toastT = null;
   function toast(msg) {
@@ -1587,6 +1644,7 @@
       route(true);
       return;
     }
+    if (act === 'tip-sheet') { openTipSheet(); return; }
     if (act === 'back') {
       if (history.length > 1) history.back(); else location.hash = '#home';
       return;
@@ -1655,6 +1713,26 @@
   $('#timerMinus').addEventListener('click', function () { timer.left = Math.max(0, timer.left - 60); renderTimer(); });
   $('#timerClose').addEventListener('click', stopTimer);
   sheet.addEventListener('click', function (e) { if (e.target === sheet) stopTimer(); });
+
+  /* ── 3합 비법 시트 이벤트 ────────────────────────────────── */
+  if (tipSheet) {
+    tipSheet.addEventListener('click', function (e) {
+      if (e.target === tipSheet) { closeTipSheet(); return; }
+      const p = e.target.closest ? e.target.closest('[data-tip-p]') : null;
+      if (!p) return;
+      const r = byId(state.detailId);
+      if (!r) return;
+      state.tipOf = state.tipOf || {};
+      state.tipOf[r.id] = p.dataset.p;
+      paintTipSheet();
+      syncTipSection(r, p.dataset.p);
+    });
+    $('#tipSheetClose').addEventListener('click', closeTipSheet);
+    $('#tipSheetGo').addEventListener('click', function () { closeTipSheet(); jumpToTips(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !tipSheet.hidden) closeTipSheet();
+    });
+  }
 
   /* ── 부팅 ───────────────────────────────────────────────── */
   loadStore();
