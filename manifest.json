@@ -1,0 +1,52 @@
+{
+  "name": "삼둥이의3합",
+  "short_name": "3합",
+  "description": "추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형 · 옥주부(정종철). 네 사람의 비법을 담은 집밥 100선 + 공개 레시피 1,920선.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F7F5F1",
+  "theme_color": "#F1592A",
+  "categories": [
+    "food",
+    "lifestyle",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "장보기",
+      "url": "./index.html#shop"
+    },
+    {
+      "name": "내 레시피",
+      "url": "./index.html#my"
+    }
+  ]
+}

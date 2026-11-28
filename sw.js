@@ -1,0 +1,78 @@
+/* 삼둥이의3합 · Service Worker
+   앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
+   파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
+const VERSION = 's3hap-v1.1.0';
+const SHELL = [
+  './',
+  './index.html',
+  './manifest.json',
+  './assets/css/app.css',
+  './assets/js/data.js',
+  './assets/js/app.js',
+  './assets/fonts/Pretendard-Regular.woff2',
+  './assets/fonts/Pretendard-Medium.woff2',
+  './assets/fonts/Pretendard-SemiBold.woff2',
+  './assets/fonts/Pretendard-Bold.woff2',
+  './assets/fonts/Pretendard-ExtraBold.woff2',
+  './config/affiliate_links.json',
+  './assets/images/icon-192.png',
+  './assets/images/icon-512.png',
+  './assets/images/icon-maskable-512.png',
+  './assets/images/apple-touch-icon.png'
+];
+
+const PHOTOS = [
+  'app-icon', 'jeyuk', 'kimchi-jjigae', 'dubu-jorim', 'tteokbokki', 'gyeranmari',
+  'doenjang-jjigae', 'eomuk-bokkeum', 'ganjang-gyeranbap', 'dakbokkeumtang',
+  'sundubu-jjigae', 'japchae', 'kimchi-bokkeumbap', 'sobulgogi', 'miyeokguk',
+  'myeolchi-bokkeum', 'janchi-guksu', 'gamja-jorim', 'kongnamul-guk'
+].map(function (n) { return './assets/images/' + n + '.jpg'; });
+
+self.addEventListener('install', function (e) {
+  e.waitUntil(
+    caches.open(VERSION).then(function (c) {
+      return c.addAll(SHELL.concat(PHOTOS)).catch(function () {
+        // 일부 파일이 없어도 설치는 계속한다.
+        return Promise.all(SHELL.concat(PHOTOS).map(function (u) {
+          return c.add(u).catch(function () { });
+        }));
+      });
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+self.addEventListener('fetch', function (e) {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== location.origin) return; // 유튜브·네이버 등 외부 링크는 그대로 통과
+
+  e.respondWith(
+    caches.match(req, { ignoreSearch: true }).then(function (hit) {
+      if (hit) {
+        // 캐시 우선 + 뒤에서 갱신
+        fetch(req).then(function (res) {
+          if (res && res.ok) caches.open(VERSION).then(function (c) { c.put(req, res.clone()); });
+        }).catch(function () { });
+        return hit;
+      }
+      return fetch(req).then(function (res) {
+        if (res && res.ok && (req.destination === 'image' || req.destination === 'style' || req.destination === 'script')) {
+          const copy = res.clone();
+          caches.open(VERSION).then(function (c) { c.put(req, copy); });
+        }
+        return res;
+      }).catch(function () {
+        return caches.match('./index.html');
+      });
+    })
+  );
+});

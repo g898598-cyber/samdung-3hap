@@ -1,0 +1,1136 @@
+/* ══════════════════════════════════════════════════════════════
+   삼둥이의3합 · app.js  (v1.1)
+   추추 · 어남선생 · 뚝딱이형 · 옥주부 — 네 사람의 한 끼
+   + 공개 레시피 아카이브(식약처·TheMealDB) + 없는 요리 영상 바로찾기
+   ══════════════════════════════════════════════════════════════ */
+(function () {
+  'use strict';
+
+  const DATA = window.APP_DATA || { meta: {}, people: {}, recipes: [] };
+  const RECIPES = DATA.recipes || [];
+  const PEOPLE = DATA.people || {};
+  const PERSON_ORDER = ['chuchu', 'eonam', 'ttakdaki', 'okjubu'];
+  let CFG = window.__AFFILIATE__ || { items: {}, disclosure: '', tv: {}, program: {} };
+
+  const CATS = [
+    { id: '전체', label: '전체' },
+    { id: '고기', label: '고기·메인' },
+    { id: '국·찌개', label: '국·찌개' },
+    { id: '반찬', label: '반찬' },
+    { id: '면·분식', label: '면·분식' },
+    { id: '밥·덮밥·간식', label: '밥·간식' }
+  ];
+  // 세계 요리는 '작게' — 큰 탭으로 세우지 않고 보조 칩으로만
+  const WORLD = [
+    { id: '중식', label: '중식' },
+    { id: '일식', label: '일식' },
+    { id: '양식', label: '양식' },
+    { id: '기타', label: '기타' }
+  ];
+  const SORTS = ['추천 순', '시간 짧은 순', '가나다 순'];
+
+  /* ── 아이콘 ─────────────────────────────────────────────── */
+  const I = {
+    search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>',
+    close: '<svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>',
+    clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.2l2.6 1.6"/></svg>',
+    heart: '<svg viewBox="0 0 24 24"><path d="M12 20.2S4.4 15.6 4.4 10.6A4.4 4.4 0 0 1 12 7.8a4.4 4.4 0 0 1 7.6 2.8c0 5-7.6 9.6-7.6 9.6Z"/></svg>',
+    spark: '<svg viewBox="0 0 24 24"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.7L4.5 10.9 10.1 9 12 3.5Z"/></svg>',
+    arrow: '<svg viewBox="0 0 24 24"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg>',
+    back: '<svg viewBox="0 0 24 24"><path d="M15 5.5 8.5 12 15 18.5"/></svg>',
+    plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+    minus: '<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>',
+    cart: '<svg viewBox="0 0 24 24"><path d="M6 8h12l-1.2 11.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 8Z"/><path d="M9.2 8V6.6a2.8 2.8 0 0 1 5.6 0V8"/></svg>',
+    timer: '<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 9.5V13l2.4 1.5M9.5 3h5"/></svg>',
+    play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',
+    leaf: '<svg viewBox="0 0 24 24"><path d="M5 19c0-7 4.5-12 14-13 0 8.5-5 13-12 13"/><path d="M9 15c1.8-2.4 4-4 7-5"/></svg>',
+    check: '<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+    trash: '<svg viewBox="0 0 24 24"><path d="M5.5 7h13M9.5 7V5.5h5V7M7 7l.8 12h8.4L17 7"/></svg>',
+    copy: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 6.5V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1.5"/></svg>',
+    pot: '<svg viewBox="0 0 24 24"><path d="M4 10h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M3 10h18M8 6.5c0-1 1-1.4 1-2.5M12 6.5c0-1 1-1.4 1-2.5M16 6.5c0-1 1-1.4 1-2.5"/></svg>',
+    bag: '<svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>',
+    grid: '<svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>',
+    meat: '<svg viewBox="0 0 24 24"><path d="M15.5 4.5a5 5 0 0 1 3.9 8.1c-1.6 2-4.9 2.4-6.7 2.2l-3 3a2.5 2.5 0 0 1-3.5-3.5l3-3c-.2-1.8.2-5.1 2.2-6.7a5 5 0 0 1 4.1.9Z"/><circle cx="16.5" cy="9" r="1.4"/></svg>',
+    bowl: '<svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M4 11a8 8 0 0 1 16 0"/><path d="M9 4.5c0 1-.8 1.4-.8 2.2M13 4.5c0 1-.8 1.4-.8 2.2"/></svg>',
+    noodle: '<svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M8 11V7.5M12 11V6.5M16 11V7.5"/></svg>',
+    rice: '<svg viewBox="0 0 24 24"><path d="M4 12h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M7.5 12c0-3 2-5 4.5-5s4.5 2 4.5 5"/><path d="M12 3.5v1.5"/></svg>',
+    plate: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg>',
+    globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.2 3.3 5 3.3 8S14.2 17.8 12 20c-2.2-2.2-3.3-5-3.3-8S9.8 6.2 12 4Z"/></svg>',
+    empty: '<svg viewBox="0 0 24 24"><path d="M4 9h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 9a8 8 0 0 1 16 0"/><path d="M9 4v2M15 4v2"/></svg>'
+  };
+  const CAT_ICON = {
+    '전체': I.plate, '고기': I.meat, '국·찌개': I.pot, '반찬': I.bowl,
+    '면·분식': I.noodle, '밥·덮밥·간식': I.rice
+  };
+
+  /* ── 저장소 ─────────────────────────────────────────────── */
+  const KEY = 's3hap.v1';
+  const store = { fav: [], recent: [], shop: [], memo: '', scale: 'normal' };
+  function loadStore() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) Object.assign(store, JSON.parse(raw));
+    } catch (e) { }
+    if (!Array.isArray(store.fav)) store.fav = [];
+    if (!Array.isArray(store.recent)) store.recent = [];
+    if (!Array.isArray(store.shop)) store.shop = [];
+  }
+  let saveTimer = null;
+  function saveStore() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () {
+      try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { }
+    }, 120);
+  }
+
+  /* ── 공개 레시피 아카이브(지연 로드) ─────────────────────── */
+  const PUB = { loaded: false, loading: false, recipes: [], meta: null, error: false };
+  const PUB_PAGE = 24;
+  function loadPublic() {
+    if (PUB.loaded || PUB.loading) return;
+    PUB.loading = true;
+    fetch('data/public_recipes.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.recipes) { PUB.error = true; PUB.loading = false; return; }
+        PUB.recipes = d.recipes;
+        PUB.meta = d.meta;
+        PUB.loaded = true;
+        PUB.loading = false;
+        route(true);
+      })
+      .catch(function () { PUB.error = true; PUB.loading = false; });
+  }
+  function pubById(id) {
+    for (let i = 0; i < PUB.recipes.length; i++) if (PUB.recipes[i].id === id) return PUB.recipes[i];
+    return null;
+  }
+  function pubCountry(r) {
+    return r.country === '동남아·기타' ? '기타' : r.country;
+  }
+  function pubCount(country) {
+    return PUB.recipes.filter(function (r) { return pubCountry(r) === country; }).length;
+  }
+
+  /* ── 상태 ───────────────────────────────────────────────── */
+  const state = {
+    q: '',
+    cat: '전체',
+    fast: false,
+    sort: '추천 순',
+    world: null,        // null=한식 중심, '중식'|'일식'|'양식'|'기타'
+    page: 1,
+    spage: 1,
+    detailId: null,
+    servings: {}
+  };
+
+  const $ = function (sel, root) { return (root || document).querySelector(sel); };
+  const $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+  const esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  };
+  const byId = function (id) {
+    for (let i = 0; i < RECIPES.length; i++) if (RECIPES[i].id === id) return RECIPES[i];
+    return null;
+  };
+
+  /* ── 수량 계산 ──────────────────────────────────────────── */
+  // 0.33개, 66.67g 같은 지저분한 소수 대신 단위에 맞춰 깔끔하게 보여 준다.
+  const COUNT_UNITS = ['개', '모', '대', '쪽', '장', '마리', '봉', '캔', '알', '토막', '뿌리', '컵', '인분', '줄기', '팩'];
+  const FRACTIONS = [[0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
+
+  function fmtQty(v, unit) {
+    const u = unit || '';
+    if (u === 'g' || u === 'ml' || u === 'mL') {
+      const n = v >= 100 ? Math.round(v / 10) * 10 : Math.max(5, Math.round(v / 5) * 5);
+      return n + u;
+    }
+    if (u === '큰술' || u === '작은술') {
+      const n = Math.round(v * 2) / 2;              // 0.5 단위
+      if (n < 0.5) return '약간';
+      return (Number.isInteger(n) ? n : n.toFixed(1)) + u;
+    }
+    if (COUNT_UNITS.indexOf(u) > -1) {
+      if (Math.abs(v - Math.round(v)) < 0.08) return Math.round(v) + u;
+      let best = FRACTIONS[0], diff = 9;
+      FRACTIONS.forEach(function (f) {
+        const d = Math.abs(v - f[0]);
+        if (d < diff) { diff = d; best = f; }
+      });
+      if (Math.abs(v - 1) < 0.1) return '1' + u;
+      return best[1] + u;
+    }
+    // 단위가 없는 경우(약간 등)
+    if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
+    return String(Math.round(v * 10) / 10);
+  }
+
+  function qtyText(item, base, servings) {
+    if (item.q == null) return item.u || '약간';
+    const v = servings === base ? item.q : item.q * servings / base;
+    const out = fmtQty(v, item.u);
+    if (out === '약간') return '약간';
+    return out;
+  }
+
+  /* ── 검색 ───────────────────────────────────────────────── */
+  function tokens() {
+    return state.q.trim().toLowerCase().split(/[\s,]+/).filter(Boolean);
+  }
+  function haystack(r) {
+    const ing = [].concat(r.ingredients.main || [], r.ingredients.sauce || []).map(function (x) { return x.n; }).join(' ');
+    return (r.name + ' ' + r.tagline + ' ' + r.intro + ' ' + r.category + ' ' + ing).toLowerCase();
+  }
+  function pubHay(r) {
+    return (r.name + ' ' + (r.kind || '') + ' ' + (r.method || '') + ' ' + (r.ingredients || []).join(' ') + ' ' + (r.tags || []).join(' ')).toLowerCase();
+  }
+  function listRecipes() {
+    const tk = tokens();
+    let out = RECIPES.filter(function (r) {
+      if (state.cat !== '전체' && r.category !== state.cat) return false;
+      if (state.fast && r.time > 20) return false;
+      if (tk.length) {
+        const hay = haystack(r);
+        for (let i = 0; i < tk.length; i++) if (hay.indexOf(tk[i]) === -1) return false;
+      }
+      return true;
+    });
+    if (tk.length) {
+      out = out.map(function (r) {
+        const hay = haystack(r);
+        let score = 0;
+        tk.forEach(function (t) {
+          if (r.name.toLowerCase().indexOf(t) > -1) score += 3;
+          if (hay.indexOf(t) > -1) score += 1;
+        });
+        return { r: r, s: score };
+      }).sort(function (a, b) { return b.s - a.s || a.r.rank - b.r.rank; }).map(function (x) { return x.r; });
+    } else if (state.sort === '시간 짧은 순') {
+      out = out.slice().sort(function (a, b) { return a.time - b.time || a.rank - b.rank; });
+    } else if (state.sort === '가나다 순') {
+      out = out.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
+    } else {
+      out = out.slice().sort(function (a, b) { return a.rank - b.rank; });
+    }
+    return out;
+  }
+  function searchPublic(limit) {
+    const tk = tokens();
+    if (!tk.length || !PUB.loaded) return [];
+    const out = [];
+    for (let i = 0; i < PUB.recipes.length; i++) {
+      const r = PUB.recipes[i];
+      const hay = pubHay(r);
+      let ok = true, score = 0;
+      for (let j = 0; j < tk.length; j++) {
+        const at = hay.indexOf(tk[j]);
+        if (at === -1) { ok = false; break; }
+        if (r.name.toLowerCase().indexOf(tk[j]) > -1) score += 3;
+      }
+      if (ok) out.push({ r: r, s: score });
+      if (out.length > 400) break;
+    }
+    return out.sort(function (a, b) { return b.s - a.s; }).slice(0, limit || 60).map(function (x) { return x.r; });
+  }
+  function publicList(country, page, per) {
+    const arr = PUB.recipes.filter(function (r) { return pubCountry(r) === country; });
+    const end = (page || 1) * (per || PUB_PAGE);
+    // '더 보기'는 누적: 앞 페이지를 그대로 두고 아래에 이어 붙인다
+    return { items: arr.slice(0, end), total: arr.length };
+  }
+  // 100선에 없는 요리인지 (이름이 겹치지 않으면 '영상으로 바로' 카드를 띄운다)
+  function nameHit() {
+    const q = state.q.trim().toLowerCase();
+    if (!q) return true;
+    return RECIPES.some(function (r) { return r.name.toLowerCase().indexOf(q) > -1; });
+  }
+
+  /* ── 공통 조각 ──────────────────────────────────────────── */
+  function cardHTML(r) {
+    const on = store.fav.indexOf(r.id) > -1;
+    return (
+      '<div class="card">' +
+        '<a class="card__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
+          '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
+          '<span class="card__badge">' + I.spark + '3합 레시피</span>' +
+        '</a>' +
+        '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+        '<div class="card__body">' +
+          '<a href="#r/' + r.id + '"><p class="card__name">' + esc(r.name) + '</p>' +
+          '<p class="card__tag">' + esc(r.tagline) + '</p></a>' +
+          '<p class="card__meta">' + I.clock + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function emptyHTML(title, sub) {
+    return '<div class="empty">' + I.empty + '<p>' + esc(title) + '</p><span>' + esc(sub) + '</span></div>';
+  }
+
+  // 공개 레시피는 사진 없이 작은 타일 + 한 줄 목록으로 (가볍고 빠르게)
+  function pubRow(r) {
+    const ch = (r.name || '?').trim().charAt(0);
+    const tone = (r.country === '한식' ? 'han' : r.country === '중식' ? 'cn' : r.country === '일식' ? 'jp' : r.country === '양식' ? 'eu' : 'etc');
+    const bits = [];
+    if (r.kind) bits.push(r.kind);
+    if (r.method) bits.push(r.method);
+    if (r.kcal) bits.push(String(r.kcal).replace(/[^0-9.]/g, '') + 'kcal');
+    return '<a class="prow" href="#p/' + r.id + '">' +
+      '<span class="prow__tile is-' + tone + '">' + esc(ch) + '</span>' +
+      '<span class="prow__body"><strong>' + esc(r.name) + '</strong><em>' + esc(bits.join(' · ')) + '</em></span>' +
+      '<span class="prow__go">' + I.arrow + '</span></a>';
+  }
+
+  function watchCard(q, compact) {
+    const rows = PERSON_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      return '<a class="video-row" href="' + esc(searchUrl(k, q)) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="video-row__ava" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' +
+        '<span class="video-row__body"><span class="video-row__who">' + esc(p.name) + '<span class="badge">채널 검색</span></span>' +
+        '<span class="video-row__title">‘' + esc(q) + '’ 영상 바로 보기</span></span>' +
+        '<span class="video-row__play">' + I.play + '</span></a>';
+    }).join('');
+    const tv = CFG.tv || {};
+    const tvRow = tv.url ? '<a class="video-row" href="' + esc(tv.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="video-row__ava" style="background:#E5342B">' + esc((tv.name || '요리건강tv').charAt(0)) + '</span>' +
+      '<span class="video-row__body"><span class="video-row__who">' + esc(tv.name || '요리건강tv') + '<span class="badge">채널</span></span>' +
+      '<span class="video-row__title">' + esc(tv.name || '요리건강tv') + '에서 요리 영상 보기</span></span>' +
+      '<span class="video-row__play">' + I.play + '</span></a>' : '';
+    return '<div class="watchcard' + (compact ? ' watchcard--compact' : '') + '">' +
+      '<div class="watchcard__head"><span class="watchcard__ico">' + I.play + '</span>' +
+        '<div><strong>‘' + esc(q) + '’ 4인 원본영상 바로 보기</strong>' +
+        '<em>100선에 없는 요리도 네 사람 채널에서 바로 찾아 드려요</em></div></div>' +
+      '<div class="videos">' + rows + tvRow + '</div>' +
+      '<p class="note-line">채널 검색 결과가 새 창에서 열립니다. 영상이 없으면 그 채널의 다른 요리를 보여 줍니다.</p>' +
+      '</div>';
+  }
+
+  function watchStrip(q) {
+    const chips = PERSON_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      return '<a class="wlink" href="' + esc(searchUrl(k, q)) + '" target="_blank" rel="noopener noreferrer" style="--c:' + p.color + '">' +
+        '<i></i>' + esc(p.short || '') + I.arrow + '</a>';
+    }).join('');
+    return '<div class="watchstrip"><p>' + I.play + '‘' + esc(q) + '’ 4인 채널 영상으로 바로 보기</p><div class="wlinks">' + chips + '</div></div>';
+  }
+
+  function searchUrl(person, q) {
+    if (person === 'eonam') return 'https://www.youtube.com/results?search_query=' + encodeURIComponent('어남선생 류수영 ' + q + ' 레시피');
+    const handle = person === 'chuchu' ? '@chuchu_cook' : person === 'ttakdaki' ? '@1mincook' : '@옥주부-odj';
+    return 'https://www.youtube.com/' + handle + '/search?query=' + encodeURIComponent(q);
+  }
+
+  /* ── 화면: 둘러보기 ─────────────────────────────────────── */
+  function viewHome() {
+    const list = listRecipes();
+    const tk = tokens();
+    const cats = CATS.map(function (c) {
+      return '<button class="cat' + (state.cat === c.id ? ' is-on' : '') + '" type="button" data-act="cat" data-cat="' + esc(c.id) + '" aria-pressed="' + (state.cat === c.id) + '">' +
+        '<span class="cat__ico">' + CAT_ICON[c.id] + '</span><span class="cat__label">' + esc(c.label) + '</span></button>';
+    }).join('');
+
+    const people = PERSON_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      return '<span class="person" style="pointer-events:none">' +
+        '<span class="person__dot" style="background:' + (p.color || '#888') + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.short || '') + '</span>';
+    }).join('');
+
+    const worldChips = WORLD.map(function (w) {
+      const n = PUB.loaded ? pubCount(w.id) : '';
+      return '<button class="wchip' + (state.world === w.id ? ' is-on' : '') + '" type="button" data-act="world" data-world="' + esc(w.id) + '">' +
+        esc(w.label) + (n !== '' ? '<i>' + n + '</i>' : '') + '</button>';
+    }).join('');
+
+    let body = '';
+    if (state.world) {
+      // 세계요리 — 작게, 한 줄 목록
+      const page = state.page || 1;
+      const pl = publicList(state.world === '기타' ? '동남아·기타' : state.world, page);
+      body = '<button class="backchip" type="button" data-act="world" data-world="">' + I.back + '한식·분식으로 돌아가기</button>' +
+        '<div class="wchips wchips--top">' + worldChips + '</div>' +
+        '<div class="publist">' + (PUB.loaded ? pl.items.map(pubRow).join('') : loadingRow()) + '</div>' +
+        (PUB.loaded && pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '');
+    } else if (tk.length) {
+      // 검색: 100선 + 아카이브
+      const pubs = searchPublic(state.spage * 30);
+      const shownPub = pubs.slice(0, state.spage * 30);
+      body = (list.length === 0 ? watchCard(state.q.trim(), false) : '') +
+        '<div class="section-head"><h2>100선 레시피</h2><span class="count">' + list.length + '개</span></div>' +
+        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : '<p class="note-line">100선에는 없어요. 아래 공개 레시피에서 찾아보세요.</p>') +
+        '<div class="section-head"><h2>공개 레시피</h2><span class="count">' + (PUB.loaded ? shownPub.length : '') + '개</span></div>' +
+        (PUB.loaded ? (shownPub.length ? '<div class="publist">' + shownPub.map(pubRow).join('') + '</div>' : '<p class="note-line">공개 레시피에서도 찾지 못했어요. 위 ‘원본영상 바로 보기’로 유튜브에서 확인해 보세요.</p>')
+          : loadingRow()) +
+        (PUB.loaded && shownPub.length >= state.spage * 30 ? '<button class="pmore" type="button" data-act="smore">공개 레시피 더 보기</button>' : '') +
+        (!nameHit() && list.length ? watchStrip(state.q.trim()) : '');
+    } else {
+      // 기본: 한식·분식이 주력 — 큰 카테고리 + 100선, 그 아래 공개 아카이브
+      const page = state.page || 1;
+      const pl = publicList('한식', page);
+      body =
+        '<div class="section-head"><h2>100선 · 네 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
+        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요')) +
+        '<div class="arch-head"><div><h2>한식 공개 레시피</h2>' +
+          '<p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + (PUB.loaded ? pubCount('한식').toLocaleString() + '개' : '약 1,000개') + '</p></div>' +
+          '<span class="arch-badge">공개 데이터</span></div>' +
+        '<div class="publist">' + (PUB.loaded ? pl.items.map(pubRow).join('') : loadingRow()) + '</div>' +
+        (PUB.loaded && pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '') +
+        '<div class="worldbox"><p class="worldbox__t">' + I.globe + '세계요리도 있어요 <em>중식·일식·양식·기타</em></p><div class="wchips">' + worldChips + '</div></div>';
+    }
+
+    return '' +
+      '<div class="page">' +
+        '<div class="search' + (state.q ? ' is-filled' : '') + '" id="searchBox">' +
+          I.search +
+          '<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="요리명·재료 검색  (없는 요리도 영상으로)" value="' + esc(state.q) + '" aria-label="요리명·재료 검색" />' +
+          '<button class="search__clear" type="button" data-act="clear-q" aria-label="검색어 지우기">' + I.close + '</button>' +
+        '</div>' +
+
+        '<div class="fourline">' +
+          '<span class="fourline__t">네 사람의 한 끼</span>' +
+          PERSON_ORDER.map(function (k) {
+            const p = PEOPLE[k] || {};
+            return '<b><i style="background:' + (p.color || '#888') + '"></i>' + esc(p.short || '') + '</b>';
+          }).join('') +
+        '</div>' +
+        (!tk.length && !state.world ? '<div class="cats">' + cats + '</div>' : '') +
+
+        '<div class="filterbar">' +
+          '<h2 class="filterbar__title">' + (state.world ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>' : '요리 <span>' + (tk.length ? list.length + (PUB.loaded ? searchPublic(60).length : 0) : list.length) + '</span>') + '</h2>' +
+          '<div class="filters">' +
+            (!state.world && !tk.length ? '<button class="chip' + (state.fast ? ' is-on' : '') + '" type="button" data-act="fast" aria-pressed="' + state.fast + '">' + I.clock + '20분 이내</button>' : '') +
+            (!state.world && !tk.length ? '<button class="chip chip--select" type="button" data-act="sort">' + esc(state.sort) + '</button>' : '') +
+          '</div>' +
+        '</div>' +
+        '<div id="resultArea">' + body + '</div>' +
+      '</div>' +
+      '<div class="foot">' +
+        '<div class="people" style="justify-content:center">' + people + '</div>' +
+        '<p style="margin-top:10px">' + esc(DATA.meta.subtitle || '') + ' · v' + esc(DATA.meta.version || '') + '</p>' +
+      '</div>';
+  }
+
+  function loadingRow() {
+    return '<div class="publoading">' + I.clock + '<span>공개 레시피를 불러오는 중…</span></div>';
+  }
+
+  /* ── 화면: 요리 종류 ────────────────────────────────────── */
+  function viewTypes() {
+    const picks = { '고기': 'jeyuk', '국·찌개': 'kimchi-jjigae', '반찬': 'dubu-jorim', '면·분식': 'tteokbokki', '밥·덮밥·간식': 'bibimbap' };
+    const cards = CATS.filter(function (c) { return c.id !== '전체'; }).map(function (c) {
+      const r = byId(picks[c.id]) || RECIPES[0];
+      const n = RECIPES.filter(function (x) { return x.category === c.id; }).length;
+      return '<a class="type-card" href="#home" data-act="cat" data-cat="' + esc(c.id) + '">' +
+        '<img src="' + r.image + '" alt="" loading="lazy" />' +
+        '<span class="type-card__txt"><strong>' + esc(c.label) + '</strong><span>레시피 ' + n + '개</span></span>' +
+        '<span class="type-card__go">' + I.arrow + '</span></a>';
+    }).join('');
+
+    const worldRows = WORLD.map(function (w) {
+      const n = PUB.loaded ? pubCount(w.id) : '';
+      return '<button class="wrow" type="button" data-act="world" data-world="' + esc(w.id) + '">' +
+        '<span class="wrow__name">' + esc(w.label) + '</span><span class="wrow__n">' + (n !== '' ? n.toLocaleString() : '') + '</span>' + I.arrow + '</button>';
+    }).join('');
+
+    return '<div class="page">' +
+      '<div class="types-hero"><h1>요리 종류</h1><p>오늘 기분에 맞는 한 그릇부터 골라 보세요.<br>' + '4명의 비법이 메뉴마다 들어 있습니다.</p></div>' +
+      '<div class="section-head"><h2>집밥 카테고리</h2><span class="count">' + RECIPES.length + '개 레시피</span></div>' +
+      cards +
+      '<div class="section-head"><h2>시간으로 찾기</h2></div>' +
+      '<div class="quick">' +
+        '<button type="button" data-act="time" data-max="15"><strong>15분</strong><span>초간단</span></button>' +
+        '<button type="button" data-act="time" data-max="20"><strong>20분</strong><span>퇴근 후</span></button>' +
+        '<button type="button" data-act="time" data-max="45"><strong>45분</strong><span>주말 한 끼</span></button>' +
+      '</div>' +
+      '<div class="worldsmall"><h3>' + I.globe + '세계요리 (작게)</h3><div class="wrows">' + worldRows + '</div></div>' +
+      '<div class="foot"><p>레시피의 팁은 네 사람이 공개한 영상의 방식을 참고해 재구성한 것입니다.<br>정확한 원본은 레시피의 ‘원본영상보기’에서 확인하세요.</p></div>' +
+    '</div>';
+  }
+
+  /* ── 화면: 장보기 ───────────────────────────────────────── */
+  function viewShop() {
+    const items = store.shop;
+    if (!items.length) {
+      return '<div class="page"><div class="shop-head"><h1>장보기</h1><p>레시피에서 담은 재료가 여기에 모입니다.</p></div>' +
+        emptyHTML('장보기 목록이 비어 있어요', '레시피 상세에서 ‘장보기에 담기’를 눌러 보세요') + '</div>';
+    }
+    const groups = {};
+    items.forEach(function (it) { (groups[it.recipeName] = groups[it.recipeName] || []).push(it); });
+    const doneN = items.filter(function (i) { return i.done; }).length;
+    const groupHTML = Object.keys(groups).map(function (name) {
+      const rows = groups[name].map(function (it) {
+        return '<div class="shop-item' + (it.done ? ' is-done' : '') + '">' +
+          '<button class="shop-check" type="button" data-act="shop-toggle" data-key="' + esc(it.key) + '" aria-label="' + esc(it.name) + ' 체크" aria-pressed="' + it.done + '">' + I.check + '</button>' +
+          '<span class="shop-item__name">' + esc(it.name) + '</span>' +
+          '<span class="shop-item__qty' + (it.sauce ? ' is-sauce' : '') + '">' + esc(it.qty) + '</span>' +
+          '<button class="shop-del" type="button" data-act="shop-del" data-key="' + esc(it.key) + '" aria-label="' + esc(it.name) + ' 삭제">' + I.trash + '</button>' +
+        '</div>';
+      }).join('');
+      return '<div class="shop-group"><div class="shop-group__head">' + I.bag + '<strong>' + esc(name) + '</strong><span>' + groups[name].length + '개</span></div>' + rows + '</div>';
+    }).join('');
+
+    return '<div class="page">' +
+      '<div class="shop-head"><h1>장보기</h1><p>' + items.length + '개 담음 · ' + doneN + '개 완료</p></div>' +
+      groupHTML +
+      '<div class="shop-bar">' +
+        '<button type="button" data-act="copy-shop">목록 복사</button>' +
+        '<button type="button" class="primary" data-act="clear-done">완료 항목 지우기</button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  /* ── 화면: 내 레시피 ────────────────────────────────────── */
+  function viewMy() {
+    const favs = store.fav.map(byId).filter(Boolean);
+    const recent = store.recent.map(byId).filter(Boolean).slice(0, 6);
+    const mini = function (r) {
+      return '<a class="mini" href="#r/' + r.id + '">' +
+        '<img src="' + r.image + '" alt="" loading="lazy" />' +
+        '<span class="mini__txt"><strong>' + esc(r.name) + '</strong><span>' + esc(r.tagline) + ' · ' + r.time + '분</span></span>' +
+        '<span class="mini__arrow">' + I.arrow + '</span></a>';
+    };
+    return '<div class="page">' +
+      '<div class="my-head"><h1>내 레시피</h1><p>찜한 요리와 최근에 본 요리, 나만의 메모.</p></div>' +
+      '<div class="section-head"><h2>찜한 레시피</h2><span class="count">' + favs.length + '개</span></div>' +
+      (favs.length ? '<div class="grid">' + favs.map(cardHTML).join('') + '</div>' : emptyHTML('아직 찜한 요리가 없어요', '카드의 하트를 눌러 모아 보세요')) +
+      '<div class="section-head"><h2>최근 본 레시피</h2><span class="count">' + recent.length + '개</span></div>' +
+      (recent.length ? '<div class="mini-list">' + recent.map(mini).join('') + '</div>' : emptyHTML('최근 본 요리가 없어요', '레시피를 열면 자동으로 기록됩니다')) +
+      '<div class="section-head"><h2>내 메모</h2></div>' +
+      '<textarea class="memo" id="memo" placeholder="이번 주 장보기, 아이들이 좋아한 요리, 조절한 양념 비율을 적어 두세요.">' + esc(store.memo) + '</textarea>' +
+      '<p class="memo-hint" id="memoHint">자동 저장</p>' +
+      '<div class="foot"><p>삼둥이의3합 v' + esc(DATA.meta.version || '1.1.0') + ' · 레시피 ' + RECIPES.length + '선' + (PUB.loaded ? ' + 공개 ' + PUB.recipes.length.toLocaleString() + '선' : '') + '</p></div>' +
+    '</div>';
+  }
+
+  /* ── 화면: 레시피 상세(3합) ─────────────────────────────── */
+  function viewDetail(r) {
+    const on = store.fav.indexOf(r.id) > -1;
+    const base = r.baseServings || 2;
+    const servings = state.servings[r.id] || base;
+    const tipKey = state.tipOf && state.tipOf[r.id] ? state.tipOf[r.id] : 'chuchu';
+
+    const ingRows = function (arr) {
+      return arr.map(function (x) {
+        return '<div class="ing-row"><span class="ing-row__name">' + esc(x.n) + '</span>' +
+          '<span class="ing-row__dots"></span>' +
+          '<span class="ing-row__qty">' + esc(qtyText(x, base, servings)) + '</span></div>';
+      }).join('');
+    };
+
+    const steps = r.steps.map(function (s, i) {
+      return '<div class="step"><span class="step__no">' + (i + 1) + '</span><div class="step__body">' +
+        '<p class="step__title">' + esc(s.title) + '</p>' +
+        '<p class="step__desc">' + esc(s.desc) + '</p>' +
+        (s.timer ? '<button class="timer-btn" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '">' + I.timer + fmtDur(s.timer) + ' 타이머</button>' : '') +
+        '</div></div>';
+    }).join('');
+
+    const tipPills = PERSON_ORDER.map(function (k) {
+      const p = PEOPLE[k] || {};
+      return '<button class="person' + (tipKey === k ? ' is-on' : '') + '" type="button" data-act="tip" data-p="' + k + '" style="' + (tipKey === k ? '' : '--tip-color:' + p.color) + '">' +
+        '<span class="person__dot" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' + esc(p.name) + '</button>';
+    }).join('');
+    const tipPerson = PEOPLE[tipKey] || {};
+    const tipText = (r.tips && r.tips[tipKey]) || '';
+
+    const videos = PERSON_ORDER.map(function (k) {
+      const v = (r.videos || {})[k];
+      const p = PEOPLE[k] || {};
+      if (!v) return '';
+      const isSearch = v.type !== 'video';
+      return '<a class="video-row" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="video-row__ava" style="background:' + p.color + '">' + esc((p.short || '')[0]) + '</span>' +
+        '<span class="video-row__body">' +
+          '<span class="video-row__who">' + esc(p.name) + '<span class="badge">' + (isSearch ? '채널 검색' : '영상') + '</span></span>' +
+          '<span class="video-row__title">' + esc(isSearch
+            ? String(v.title || '').replace((p.name || '') + '에서 ', '') || (r.name + ' 영상 찾기')
+            : (v.title || (r.name + ' 영상'))) + '</span>' +
+        '</span>' +
+        '<span class="video-row__play">' + (isSearch ? I.search : I.play) + '</span>' +
+      '</a>';
+    }).join('');
+
+    const buyIds = (r.tools || []).concat(r.shopping || []);
+    const buyRows = buyIds.map(function (id) {
+      const it = (CFG.items || {})[id];
+      if (!it) return '';
+      return '<a class="buy-row" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="buy-row__ico">' + (it.type === '도구' ? I.pot : I.bag) + '</span>' +
+        '<span class="buy-row__txt"><strong>' + esc(it.label) + '</strong><span>' + esc(it.type) + ' · 네이버 쇼핑</span></span>' +
+        '<span class="buy-row__go">최저가</span></a>';
+    }).join('');
+    const tv = CFG.tv || {};
+    const tvRow = tv.url ? '<a class="buy-row" href="' + esc(tv.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="buy-row__ico">' + I.play + '</span>' +
+      '<span class="buy-row__txt"><strong>' + esc(tv.name || '요리건강tv') + '에서 보기</strong><span>이 요리 영상 모아 보기</span></span>' +
+      '<span class="buy-row__go is-tv">보기</span></a>' : '';
+
+    return '<div class="detail">' +
+      '<div class="detail__top" id="detailTop">' +
+        '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
+        '<span class="title-mini">' + esc(r.name) + '</span>' +
+        '<div class="servpill servpill--mini" role="group" aria-label="인분 조절">' +
+          '<button type="button" data-act="serv" data-d="-1" aria-label="인분 줄이기"' + (servings <= 1 ? ' disabled' : '') + '>' + I.minus + '</button>' +
+          '<span class="servpill__val"><b>' + servings + '</b>인분</span>' +
+          '<button type="button" data-act="serv" data-d="1" aria-label="인분 늘리기"' + (servings >= 6 ? ' disabled' : '') + '>' + I.plus + '</button>' +
+        '</div>' +
+        '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+      '</div>' +
+
+      '<div class="hero"><img src="' + r.image + '" alt="' + esc(r.name) + '" />' +
+        '<span class="hero__tag">' + I.spark + '3합 레시피</span></div>' +
+
+      '<div class="detail__head">' +
+        '<div class="titleline">' +
+          '<h1>' + esc(r.name) + '</h1>' +
+          '<div class="servpill" role="group" aria-label="인분 조절">' +
+            '<button type="button" data-act="serv" data-d="-1" aria-label="인분 줄이기"' + (servings <= 1 ? ' disabled' : '') + '>' + I.minus + '</button>' +
+            '<span class="servpill__val"><b>' + servings + '</b>인분</span>' +
+            '<button type="button" data-act="serv" data-d="1" aria-label="인분 늘리기"' + (servings >= 6 ? ' disabled' : '') + '>' + I.plus + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<p class="tagline">' + esc(r.tagline) + '</p>' +
+        '<div class="metarow">' +
+          '<span>' + I.clock + r.time + '분</span>' +
+          '<span>' + esc(r.category) + '</span>' +
+          '<span>' + esc(r.difficulty) + '</span>' +
+          '<span>' + ((r.ingredients.main || []).length + (r.ingredients.sauce || []).length) + '가지 재료</span>' +
+        '</div>' +
+        '<p class="intro">' + esc(r.intro) + '</p>' +
+      '</div>' +
+
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>재료</h2><span class="hint"><b class="hint__serv">' + servings + '인분</b> 기준 · 양념은 <b style="color:#D92D20">빨간 글씨</b></span></div>' +
+        '<div class="ing-group"><div class="ing-group__title"><i></i>주재료</div>' + ingRows(r.ingredients.main || []) + '</div>' +
+        '<div class="ing-group ing-group--sauce"><div class="ing-group__title"><i></i>양념</div>' + ingRows(r.ingredients.sauce || []) + '</div>' +
+        '<button class="btn-wide" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.cart + '장보기에 담기</button>' +
+      '</div>' +
+
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>조리 순서</h2><span class="hint">버튼을 누르면 타이머</span></div>' +
+        '<div class="steps">' + steps + '</div>' +
+      '</div>' +
+
+      '<div class="panel panel--flat">' +
+        '<div class="panel__head"><h2>네 사람의 3합 팁</h2></div>' +
+        '<div class="people" style="margin-top:10px">' + tipPills + '</div>' +
+        '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '">' +
+          '<p class="tipbox__who">' + esc(tipPerson.name || '') + '의 팁</p>' +
+          '<p class="tipbox__txt">' + esc(tipText) + '</p>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling || '') + '</p></div>' +
+
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>원본영상보기</h2><span class="hint">유튜브로 열립니다</span></div>' +
+        '<div class="videos" style="margin-top:10px">' + videos + '</div>' +
+        '<p class="note-line">네 사람의 실제 채널 영상으로 연결됩니다. 영상이 내려갔거나 검색으로 표시된 경우에는 유튜브에서 ‘' + esc(r.name) + '’ 검색 결과가 열립니다.</p>' +
+      '</div>' +
+
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>도구·재료 사기</h2><span class="hint">' + esc((CFG.program || {}).name || '네이버 쇼핑') + '</span></div>' +
+        '<div class="buy-list" style="margin-top:10px">' + tvRow + buyRows + '</div>' +
+        '<p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' +
+      '</div>' +
+
+      '<div class="foot"><p>삼둥이의3합 · 추추의 한끼식사 + 어남선생 류수영 + 1분요리 뚝딱이형 + 옥주부(정종철)</p></div>' +
+    '</div>';
+  }
+
+  /* ── 화면: 공개 레시피 상세 ─────────────────────────────── */
+  function viewPubDetail(r) {
+    const ing = (r.ingredients || []).map(function (x) {
+      return '<div class="ing-row"><span class="ing-row__name">' + esc(x) + '</span></div>';
+    }).join('');
+    const steps = (r.steps || []).map(function (s, i) {
+      return '<div class="step"><span class="step__no">' + (i + 1) + '</span><div class="step__body">' +
+        '<p class="step__desc">' + esc(s) + '</p></div></div>';
+    }).join('');
+    const nut = [];
+    if (r.kcal) nut.push('<span>열량 ' + esc(r.kcal) + 'kcal</span>');
+    if (r.na) nut.push('<span>나트륨 ' + esc(r.na) + 'mg</span>');
+    if (r.kind) nut.push('<span>' + esc(r.kind) + '</span>');
+    if (r.method) nut.push('<span>' + esc(r.method) + '</span>');
+
+    return '<div class="detail detail--pub">' +
+      '<div class="detail__top" id="detailTop">' +
+        '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
+        '<span class="title-mini">' + esc(r.name) + '</span>' +
+        '<span class="circle-btn" style="visibility:hidden"></span>' +
+      '</div>' +
+      '<div class="pubhead">' +
+        '<span class="pubchip">' + esc(r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피</span>' +
+        '<h1>' + esc(r.name) + '</h1>' +
+        '<div class="metarow">' + nut.join('') + '</div>' +
+      '</div>' +
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>재료</h2><span class="hint">원문 표기</span></div>' +
+        (ing ? '<div class="ing-group">' + ing + '</div>' : '<p class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</p>') +
+      '</div>' +
+      '<div class="panel">' +
+        '<div class="panel__head"><h2>조리 순서</h2><span class="hint">' + (r.steps || []).length + '단계</span></div>' +
+        '<div class="steps">' + steps + '</div>' +
+      '</div>' +
+      (r.tip ? '<div class="handling">' + I.leaf + '<p><b>저감 조리 팁</b>' + esc(r.tip) + '</p></div>' : '') +
+      watchCard(r.name, true) +
+      '<div class="srcline"><p>출처 · ' + esc(r.source) + '</p>' +
+        '<a href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">원문 보기' + I.arrow + '</a>' +
+        '<p class="note-line">이 레시피는 공개 데이터를 그대로 옮긴 것입니다. 사진·3합 팁은 제공되지 않습니다.</p></div>' +
+      '<div class="foot"><p>삼둥이의3합 · 공개 레시피 아카이브</p></div>' +
+    '</div>';
+  }
+
+  /* ── 렌더 ───────────────────────────────────────────────── */
+  const view = $('#view');
+  const appbar = $('#appbar');
+  const tabbar = $('#tabbar');
+
+  function route(keepScroll) {
+    const keepY = keepScroll ? window.scrollY : 0;
+    const h = location.hash.replace(/^#/, '') || 'home';
+    let html = '', tab = 'home', isDetail = false;
+    if (h.indexOf('r/') === 0) {
+      const r = byId(h.slice(2));
+      if (r) {
+        state.detailId = r.id;
+        touchRecent(r.id);
+        html = viewDetail(r);
+        isDetail = true;
+        document.title = r.name + ' · 삼둥이의3합';
+      } else { location.hash = '#home'; return; }
+    } else if (h.indexOf('p/') === 0) {
+      const r = pubById(h.slice(2));
+      if (r) {
+        html = viewPubDetail(r);
+        isDetail = true;
+        document.title = r.name + ' · 삼둥이의3합';
+      } else if (!PUB.loaded) {
+        // 공개 데이터를 아직 안 불러온 상태(새로고침 후 딥링크)
+        html = '<div class="page">' + loadingRow() + '</div>';
+        loadPublic();
+      } else { location.hash = '#home'; return; }
+    } else if (h === 'types') { html = viewTypes(); tab = 'types'; document.title = '요리 종류 · 삼둥이의3합'; }
+    else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥이의3합'; }
+    else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥이의3합'; }
+    else { html = viewHome(); document.title = '삼둥이의3합 · 네 사람의 한 끼'; }
+
+    view.innerHTML = html;
+    view.className = 'view' + (isDetail ? ' view--detail' : '');
+    appbar.style.display = isDetail ? 'none' : '';
+    $$('.tab').forEach(function (t) { t.classList.toggle('is-on', t.dataset.tab === tab && !isDetail); });
+    tabbar.style.display = isDetail ? 'none' : '';
+    window.scrollTo(0, keepY);
+    refreshShopDot();
+
+    if (isDetail) {
+      bindDetailScroll();
+      const s = $('#searchBox'); if (s) s.classList.remove('is-filled');
+    } else if (tab === 'home') {
+      bindSearch();
+    } else if (tab === 'my') {
+      bindMemo();
+    }
+    // 공개 데이터는 첫 화면을 그린 뒤 천천히 불러온다
+    if (!PUB.loaded && !PUB.loading) setTimeout(loadPublic, 120);
+  }
+
+  function touchRecent(id) {
+    store.recent = [id].concat(store.recent.filter(function (x) { return x !== id; })).slice(0, 12);
+    saveStore();
+  }
+
+  function refreshShopDot() {
+    const dot = $('#shopDot');
+    if (!dot) return;
+    const n = store.shop.filter(function (i) { return !i.done; }).length;
+    dot.hidden = n === 0;
+  }
+
+  /* ── 타이머 ─────────────────────────────────────────────── */
+  const timer = { total: 0, left: 0, tick: null, running: false, label: '' };
+  const sheet = $('#timerSheet');
+
+  function fmtDur(sec) {
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  function beep(times) {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      const ctx = new AC();
+      let t = ctx.currentTime;
+      for (let i = 0; i < (times || 3); i++) {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.25, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
+        o.connect(g); g.connect(ctx.destination);
+        o.start(t); o.stop(t + 0.32);
+        t += 0.42;
+      }
+      setTimeout(function () { try { ctx.close(); } catch (e) { } }, 2200);
+    } catch (e) { }
+  }
+  function askNotify() {
+    try {
+      if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission();
+    } catch (e) { }
+  }
+  function startTimer(sec, label) {
+    timer.total = sec; timer.left = sec; timer.label = label || '조리 타이머';
+    timer.running = true;
+    $('#timerStep').textContent = timer.label;
+    $('#timerToggle').textContent = '일시정지';
+    sheet.hidden = false;
+    renderTimer();
+    clearInterval(timer.tick);
+    timer.tick = setInterval(function () {
+      if (!timer.running) return;
+      timer.left -= 1;
+      if (timer.left <= 0) { timer.left = 0; finishTimer(); }
+      renderTimer();
+    }, 1000);
+    askNotify();
+    if (navigator.vibrate) navigator.vibrate(12);
+  }
+  function renderTimer() {
+    $('#timerTitle').textContent = fmtDur(timer.left);
+    $('#timerTitle').classList.toggle('is-done', timer.left === 0);
+    const pct = timer.total ? (timer.left / timer.total) * 100 : 0;
+    $('#timerBar').style.width = pct + '%';
+  }
+  function finishTimer() {
+    timer.running = false;
+    clearInterval(timer.tick);
+    $('#timerTitle').textContent = '완료!';
+    $('#timerTitle').classList.add('is-done');
+    $('#timerBar').style.width = '0%';
+    $('#timerToggle').textContent = '다시 시작';
+    beep(4);
+    if (navigator.vibrate) navigator.vibrate([260, 120, 260]);
+    toast('타이머가 끝났어요 · ' + timer.label);
+    try {
+      if ('Notification' in window && Notification.permission === 'granted') {
+        new Notification('삼둥이의3합 · 타이머 완료', { body: timer.label, icon: 'assets/images/icon-192.png' });
+      }
+    } catch (e) { }
+  }
+  function stopTimer() {
+    clearInterval(timer.tick); timer.running = false; sheet.hidden = true;
+  }
+
+  /* ── 토스트 ─────────────────────────────────────────────── */
+  let toastT = null;
+  function toast(msg) {
+    const el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('is-on');
+    clearTimeout(toastT);
+    toastT = setTimeout(function () { el.classList.remove('is-on'); }, 2200);
+  }
+
+  /* ── 장보기 담기 ────────────────────────────────────────── */
+  function addToShop(r) {
+    const base = r.baseServings || 2;
+    const servings = state.servings[r.id] || base;
+    const all = [].concat(
+      (r.ingredients.main || []).map(function (x) { return { x: x, sauce: false }; }),
+      (r.ingredients.sauce || []).map(function (x) { return { x: x, sauce: true }; })
+    );
+    let added = 0;
+    all.forEach(function (o) {
+      const key = r.id + '|' + o.x.n;
+      if (store.shop.some(function (i) { return i.key === key; })) return;
+      store.shop.push({
+        key: key, name: o.x.n, qty: qtyText(o.x, base, servings),
+        recipeId: r.id, recipeName: r.name, sauce: o.sauce, done: false
+      });
+      added++;
+    });
+    saveStore();
+    refreshShopDot();
+    toast(added ? added + '개 재료를 장보기에 담았어요' : '이미 장보기에 담겨 있어요');
+  }
+
+  /* ── 이벤트 ─────────────────────────────────────────────── */
+  function bindSearch() {
+    const input = $('#q');
+    if (!input) return;
+    let t = null;
+    input.addEventListener('input', function () {
+      const box = $('#searchBox');
+      box.classList.toggle('is-filled', !!input.value);
+      clearTimeout(t);
+      t = setTimeout(function () {
+        state.q = input.value;
+        state.spage = 1;
+        buildResults();
+      }, 140);
+    });
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') input.blur(); });
+  }
+
+  // 검색 중에는 포커스를 유지한 채 결과 영역만 다시 그린다.
+  function buildResults() {
+    const list = listRecipes();
+    const pubs = searchPublic(30);
+    const nameOk = nameHit();
+    const tk = tokens();
+    const wrap = $('#view .page');
+    if (!wrap) return;
+    const title = $('.filterbar__title span');
+    if (title) title.textContent = tk.length ? (list.length + (PUB.loaded ? pubs.length : 0)) : list.length;
+
+    const host = $('#resultArea');
+    if (!host) { route(true); return; }
+
+    let html = '';
+    if (state.world) {
+      const page = state.page || 1;
+      const pl = publicList(state.world === '기타' ? '동남아·기타' : state.world, page);
+      html = '<div class="section-head"><h2>' + esc(state.world) + ' 요리</h2><span class="count">' + pl.total + '개</span></div>' +
+        '<div class="publist">' + pl.items.map(pubRow).join('') + '</div>' +
+        (pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '');
+    } else if (tk.length) {
+      const shown = pubs.slice(0, (state.spage || 1) * 30);
+      html = (list.length === 0 ? watchCard(state.q.trim(), false) : '') +
+        '<div class="section-head"><h2>100선 레시피</h2><span class="count">' + list.length + '개</span></div>' +
+        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : '<p class="note-line">100선에는 없어요. 아래 공개 레시피에서 찾아보세요.</p>') +
+        '<div class="section-head"><h2>공개 레시피</h2><span class="count">' + (PUB.loaded ? shown.length : '') + '개</span></div>' +
+        (PUB.loaded ? (shown.length ? '<div class="publist">' + shown.map(pubRow).join('') + '</div>' : '<p class="note-line">공개 레시피에서도 찾지 못했어요.</p>') : loadingRow()) +
+        (PUB.loaded && shown.length >= (state.spage || 1) * 30 ? '<button class="pmore" type="button" data-act="smore">공개 레시피 더 보기</button>' : '') +
+        (!nameOk && list.length ? watchStrip(state.q.trim()) : '');
+    } else {
+      const page = state.page || 1;
+      const pl = publicList('한식', page);
+      html = '<div class="section-head"><h2>100선 · 네 사람의 3합</h2><span class="count">' + list.length + '개</span></div>' +
+        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요')) +
+        '<div class="arch-head"><div><h2>한식 공개 레시피</h2><p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + pubCount('한식').toLocaleString() + '개</p></div>' +
+          '<span class="arch-badge">공개 데이터</span></div>' +
+        '<div class="publist">' + pl.items.map(pubRow).join('') + '</div>' +
+        (pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '');
+    }
+    host.innerHTML = html;
+    const note = $('.search-note');
+    if (note) note.remove();
+  }
+
+  function bindMemo() {
+    const memo = $('#memo');
+    if (!memo) return;
+    memo.addEventListener('input', function () {
+      store.memo = memo.value;
+      saveStore();
+      const h = $('#memoHint');
+      if (h) { h.textContent = '저장 중…'; clearTimeout(h._t); h._t = setTimeout(function () { h.textContent = '자동 저장됨'; }, 500); }
+    });
+  }
+
+  function bindDetailScroll() {
+    const top = $('#detailTop');
+    if (!top) return;
+    const onScroll = function () { top.classList.toggle('is-scrolled', window.scrollY > 150); };
+    window.removeEventListener('scroll', window._ds || function () { });
+    window._ds = onScroll;
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('[data-act]');
+    if (!el) return;
+    const act = el.dataset.act;
+
+    if (act === 'fav') {
+      e.preventDefault();
+      const id = el.dataset.id;
+      const i = store.fav.indexOf(id);
+      if (i > -1) { store.fav.splice(i, 1); toast('찜을 해제했어요'); }
+      else { store.fav.push(id); toast('찜한 레시피에 담았어요'); }
+      saveStore();
+      el.classList.toggle('is-on', i === -1);
+      el.setAttribute('aria-pressed', String(i === -1));
+      return;
+    }
+    if (act === 'cat') {
+      e.preventDefault();
+      state.cat = el.dataset.cat;
+      state.page = 1;
+      if (location.hash !== '#home') location.hash = '#home';
+      else route();
+      return;
+    }
+    if (act === 'world') {
+      e.preventDefault();
+      const w = el.dataset.world;
+      state.world = w || null;
+      state.page = 1;
+      state.q = '';
+      state.fast = false;
+      state.cat = '전체';
+      if (!PUB.loaded) loadPublic();
+      if (location.hash !== '#home') location.hash = '#home';
+      else route();
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (act === 'more') {
+      state.page = (state.page || 1) + 1;
+      route(true);
+      return;
+    }
+    if (act === 'smore') {
+      state.spage = (state.spage || 1) + 1;
+      route(true);
+      return;
+    }
+    if (act === 'fast') {
+      state.fast = !state.fast;
+      state.page = 1;
+      route(true);
+      return;
+    }
+    if (act === 'sort') {
+      const i = SORTS.indexOf(state.sort);
+      state.sort = SORTS[(i + 1) % SORTS.length];
+      route(true);
+      toast(state.sort + '으로 정렬했어요');
+      return;
+    }
+    if (act === 'clear-q') {
+      state.q = '';
+      state.spage = 1;
+      const input = $('#q');
+      if (input) { input.value = ''; input.focus(); }
+      $('#searchBox').classList.remove('is-filled');
+      route();
+      return;
+    }
+    if (act === 'time') {
+      const max = Number(el.dataset.max);
+      state.fast = max <= 20;
+      state.cat = '전체';
+      state.sort = '추천 순';
+      state.world = null;
+      location.hash = '#home';
+      setTimeout(function () {
+        const list = listRecipes().filter(function (r) { return r.time <= max; });
+        toast(max + '분 안에 되는 요리 ' + list.length + '개');
+      }, 60);
+      return;
+    }
+    if (act === 'serv') {
+      const r = byId(state.detailId);
+      if (!r) return;
+      const base = r.baseServings || 2;
+      const cur = state.servings[r.id] || base;
+      const next = Math.min(6, Math.max(1, cur + Number(el.dataset.d)));
+      if (next === cur) return;
+      state.servings[r.id] = next;
+      route(true);
+      return;
+    }
+    if (act === 'add-shop') {
+      const r = byId(el.dataset.id);
+      if (r) addToShop(r);
+      return;
+    }
+    if (act === 'timer') {
+      startTimer(Number(el.dataset.sec), el.dataset.step);
+      return;
+    }
+    if (act === 'tip') {
+      state.tipOf = state.tipOf || {};
+      state.tipOf[state.detailId] = el.dataset.p;
+      route(true);
+      return;
+    }
+    if (act === 'back') {
+      if (history.length > 1) history.back(); else location.hash = '#home';
+      return;
+    }
+    if (act === 'shop-toggle') {
+      const key = el.dataset.key;
+      store.shop.forEach(function (i) { if (i.key === key) i.done = !i.done; });
+      saveStore(); refreshShopDot(); route(true);
+      return;
+    }
+    if (act === 'shop-del') {
+      const key = el.dataset.key;
+      store.shop = store.shop.filter(function (i) { return i.key !== key; });
+      saveStore(); refreshShopDot(); route(true);
+      return;
+    }
+    if (act === 'clear-done') {
+      const before = store.shop.length;
+      store.shop = store.shop.filter(function (i) { return !i.done; });
+      saveStore(); refreshShopDot(); route(true);
+      toast(before === store.shop.length ? '완료된 항목이 없어요' : (before - store.shop.length) + '개를 지웠어요');
+      return;
+    }
+    if (act === 'copy-shop') {
+      const txt = store.shop.filter(function (i) { return !i.done; })
+        .map(function (i) { return '- ' + i.name + ' ' + i.qty; }).join('\n');
+      const done = function () { toast('장보기 목록을 복사했어요'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt || '장보기 목록이 비어 있어요').then(done).catch(function () { toast('복사할 수 없는 환경이에요'); });
+      } else { toast('복사할 수 없는 환경이에요'); }
+      return;
+    }
+  });
+
+  /* ── 글씨 크기 ──────────────────────────────────────────── */
+  const scaleBtn = $('#scaleToggle');
+  function applyScale() {
+    document.documentElement.classList.toggle('large', store.scale === 'large');
+    scaleBtn.setAttribute('aria-pressed', String(store.scale === 'large'));
+    scaleBtn.querySelector('.scale-btn__txt').textContent = store.scale === 'large' ? '원래 크기' : '큰 글씨';
+  }
+  scaleBtn.addEventListener('click', function () {
+    store.scale = store.scale === 'large' ? 'normal' : 'large';
+    saveStore(); applyScale();
+    toast(store.scale === 'large' ? '글씨를 크게 했어요' : '글씨를 원래 크기로 했어요');
+  });
+
+  /* ── 타이머 시트 이벤트 ─────────────────────────────────── */
+  $('#timerToggle').addEventListener('click', function () {
+    if (timer.left === 0) { startTimer(timer.total, timer.label); return; }
+    timer.running = !timer.running;
+    this.textContent = timer.running ? '일시정지' : '계속';
+  });
+  $('#timerPlus').addEventListener('click', function () { timer.left += 60; timer.total = Math.max(timer.total, timer.left); renderTimer(); });
+  $('#timerMinus').addEventListener('click', function () { timer.left = Math.max(0, timer.left - 60); renderTimer(); });
+  $('#timerClose').addEventListener('click', stopTimer);
+  sheet.addEventListener('click', function (e) { if (e.target === sheet) stopTimer(); });
+
+  /* ── 부팅 ───────────────────────────────────────────────── */
+  loadStore();
+  applyScale();
+  window.addEventListener('hashchange', route);
+  route();
+  setTimeout(loadPublic, 400);
+
+  // config/affiliate_links.json 이 있으면 읽어서 최신 설정으로 다시 그린다.
+  var canFetchCfg = location.protocol.indexOf('http') === 0;
+  if (canFetchCfg) fetch('config/affiliate_links.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (cfg) {
+      if (!cfg || !cfg.items) return;
+      CFG = cfg;
+      if (state.detailId && location.hash.indexOf('#r/') === 0) route();
+    })
+    .catch(function () { });
+
+  // 서비스워커 (http/https 에서만)
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { });
+    });
+  }
+})();
