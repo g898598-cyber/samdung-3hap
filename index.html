@@ -88,6 +88,19 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ── 3합 비법 시트 (상세 상단 ‘3합 비법’ 버튼) ──────────────── -->
+  <div class="sheet" id="tipSheet" hidden>
+    <div class="sheet__panel tsheet" role="dialog" aria-modal="true" aria-labelledby="tipSheetTitle">
+      <div class="sheet__grip"></div>
+      <p class="sheet__label">세 사람의 한 끼 비법</p>
+      <p class="tsheet__title" id="tipSheetTitle">3합 비법</p>
+      <div class="people tsheet__people" id="tipSheetPeople"></div>
+      <div class="tipbox" id="tipSheetBox"><p class="tipbox__who" id="tipSheetWho"></p><p class="tipbox__txt" id="tipSheetTxt"></p></div>
+      <button class="tbtn tbtn--main tsheet__btn" id="tipSheetGo" type="button">3합 비법 전체 보기</button>
+      <button class="tbtn tbtn--ghost tsheet__btn" id="tipSheetClose" type="button">닫기</button>
+    </div>
+  </div>
 </div>
 
 <script src="assets/js/data.js"></script>
