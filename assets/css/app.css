@@ -166,23 +166,35 @@ html.large .chip--chicken { padding: 8px 12px; }
 html.large .creators__t { font-size: 1.45rem; }
 html.large .creator__t { font-size: .92rem; }
 
-/* ── 카테고리 타일 ────────────────────────────────────────── */
+/* ── 카테고리 타일 (v1.6 · 눌러 보고 싶은 버튼) ───────────── */
 .cats {
-  display: flex; gap: 8px; margin: 14px -18px 0; padding: 0 18px 2px;
+  display: flex; gap: 6px; margin: 12px -18px 0; padding: 2px 18px 4px;
   overflow-x: auto; scrollbar-width: none;
 }
 .cats::-webkit-scrollbar { display: none; }
 .cat {
-  flex: 1 1 0; min-width: 0; padding: 11px 0 9px;
-  display: flex; flex-direction: column; align-items: center; gap: 6px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md);
-  color: var(--ink-2);
-  transition: all .16s;
+  --c: #6B655C; --t: #F4F1EA; --b: rgba(107, 101, 92, .20);
+  flex: 1 1 0; min-width: 0; padding: 9px 1px 8px;
+  display: flex; flex-direction: column; align-items: center; gap: 5px;
+  background: var(--t); border: 1.5px solid var(--b); border-radius: 16px;
+  color: #2B261F;
+  box-shadow: 0 4px 9px -3px rgba(74, 56, 36, .16), inset 0 1px 0 rgba(255, 255, 255, .85);
+  transition: transform .14s ease, box-shadow .14s ease, background .14s ease;
 }
-.cat__ico { width: 22px; height: 22px; }
-.cat__label { font-size: .72rem; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
-.cat.is-on { background: #23211B; border-color: #23211B; color: #fff; }
+.cat:active { transform: translateY(1px) scale(.965); }
+.cat__ico { width: 23px; height: 23px; color: var(--c); }
+.cat__ico svg { stroke-width: 2.1; }
+.cat__label { font-size: .7rem; font-weight: 800; letter-spacing: -0.045em; white-space: nowrap; color: #2B261F; }
+.cat[data-cat="전체"] { --c: #3D362C; --t: #F1EDE4; --b: rgba(61, 54, 44, .22); }
+.cat[data-cat="고기"] { --c: #D8453A; --t: #FDECE9; --b: rgba(216, 69, 58, .26); }
+.cat[data-cat="국·찌개"] { --c: #E07A1C; --t: #FFF1E0; --b: rgba(224, 122, 28, .28); }
+.cat[data-cat="반찬"] { --c: #2C9A58; --t: #E9F7EE; --b: rgba(44, 154, 88, .26); }
+.cat[data-cat="면·분식"] { --c: #2C77D0; --t: #E9F1FC; --b: rgba(44, 119, 208, .26); }
+.cat[data-cat="밥·덮밥·간식"] { --c: #8558D2; --t: #F2ECFC; --b: rgba(133, 88, 210, .26); }
+.cat.is-on { background: var(--c); border-color: var(--c); color: #fff;
+  box-shadow: 0 8px 16px -6px var(--c), inset 0 1px 0 rgba(255, 255, 255, .28); }
 .cat.is-on .cat__ico { color: #fff; }
+.cat.is-on .cat__label { color: #fff; }
 
 /* ── 필터 라인 ────────────────────────────────────────────── */
 .filterbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 8px; margin: 20px 0 12px; }
@@ -748,6 +760,14 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 .trio strong { display: block; margin-top: 2px; font-size: 1.16rem; font-weight: 800; letter-spacing: -0.04em; color: #2A2018; line-height: 1.24; }
 .trio__sub { margin-top: 5px; font-size: .76rem; font-weight: 600; color: #7C6455; line-height: 1.5; }
 .trio > img { flex: none; width: 48%; max-width: 210px; height: auto; margin-bottom: -2px; filter: drop-shadow(0 8px 12px rgba(150, 84, 44, .16)); }
+/* v1.6 · 홈 상단 배너는 상반신만 잘라 슬림하게 */
+.trio--home { align-items: center; padding: 7px 0 7px 16px; }
+.trio--home .trio__copy { padding-bottom: 0; }
+.trio--home .trio__eyebrow { font-size: .64rem; }
+.trio--home strong { font-size: 1.08rem; margin-top: 1px; }
+.trio--home .trio__sub { margin-top: 2px; font-size: .7rem; line-height: 1.32; }
+.trio--home .trio__pic { flex: none; width: 45%; max-width: 186px; height: 64px; margin-right: 2px; display: flex; align-items: flex-start; justify-content: center; overflow: hidden; }
+.trio--home .trio__pic img { width: auto; height: 112px; max-width: none; margin: 0; filter: drop-shadow(0 6px 10px rgba(150, 84, 44, .16)); }
 
 /* 상세 하단: 손으로 붙인 사진 같은 컷 */
 .trio--eatsign { display: block; margin: 16px 12px 0; padding: 12px 14px 10px; text-align: center;
