@@ -398,9 +398,11 @@
   /* 세쌍둥이 3명을 각각 다른 박자로 움직이게 (한 장 통째로 흔들지 않는다) */
   function trioLayers(set, cls) {
     // 한 그림을 잘라 흔들면 팔·어깨가 찢어져 보인다 → 한 장 그대로, 아주 살짝만.
-    const anim = { s02: 'a02', s05: 'a05', s13: 'a13', s16: 'a16' }[set];
-    const src = anim ? 'assets/images/stickers/' + anim + '.webp' : 'assets/images/stickers/' + set + '.png';
-    return '<span class="trio3 ' + (cls || '') + '"><img class="stk" src="' + src + '" alt="" loading="lazy" /></span>';
+    // 따로 그린 캐릭터 3명을 각자 다른 박자로 (한 그림을 자르지 않는다 → 찢어짐 없음)
+    return '<span class="trio3 ' + (cls || '') + '">' +
+      ['c1', 'c2', 'c3'].map(function (k, i) {
+        return '<img class="stk" style="animation-delay:' + (i * 0.35) + 's" src="assets/images/stickers/' + k + '.webp" alt="" loading="lazy" />';
+      }).join('') + '</span>';
   }
 
   /* v1.7 · 상세 하단 큰 버튼 2개 (원본영상 · 최저가 구매) + 캐릭터 */
@@ -409,11 +411,11 @@
     return '<div class="bigacts" role="group" aria-label="바로 가기">' +
       '<button class="bigbtn bigbtn--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
         '<span class="bigbtn__txt"><b>원본영상</b><span>' + videoCount + '개 영상 보기</span></span>' +
-        '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/a02.webp" alt="" loading="lazy" /></span>' +
+        '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/c2.webp" alt="" loading="lazy" /></span>' +
       '</button>' +
       '<button class="bigbtn bigbtn--shop" type="button" data-act="jump" data-to="secShop">' +
         '<span class="bigbtn__txt"><b>최저가 구매</b><span>추천 상품 4개 보기</span></span>' +
-        '<span class="bigbtn__art"><img class="stk stk--wiggle" src="assets/images/stickers/' + (spicy ? 's04' : 'a05') + (((spicy) ? '.png' : '.webp')) + '" alt="" loading="lazy" /></span>' +
+        '<span class="bigbtn__art"><img class="stk stk--wiggle" src="assets/images/stickers/' + (spicy ? 'c1' : 'c3') + '.webp" alt="" loading="lazy" /></span>' +
       '</button>' +
     '</div>';
   }
