@@ -18,56 +18,77 @@
     });
   }
 
-  /* ── 재료 이름 → 작은 그림 아이콘 (앞에서부터 먼저 맞는 규칙) ── */
-  var RULES = [
-    [/마늘쫑|마늘종/, '🌱'], [/마늘/, '🧄'],
-    [/고춧가루|고추장|청양고추|건고추|꽈리고추|고추/, '🌶️'],
-    [/후춧가루|통후추|후추/, '🧂'],
-    [/대파|쪽파|실파|부추|파무침|^파$|파 /, '🌿'],
-    [/양파/, '🧅'],
-    [/달걀|계란/, '🥚'],
-    [/소금/, '🧂'],
-    [/설탕|물엿|꿀/, '🍬'],
-    [/맛술|미림|청주|요리주|와인/, '🍶'],
-    [/참기름|식용유|들기름|올리브유|기름/, '🫗'],
-    [/진간장|국간장|간장|춘장|굴소스|우스터|쌈장|된장|고추장|케첩|마요|소스/, '🥣'],
-    [/통깨|깨가루|들깨|깨|견과|땅콩/, '🥜'],
-    [/돼지|앞다리|목살|삼겹|등심|등뼈|갈비|불백|차돌|사태|양지|다짐육|머릿고기/, '🥩'],
-    [/소고기|쇠고기/, '🥩'],
+  /* ── 재료 → 그림 (v1.7.10 · 핵심 주재료만) ─────────────────────
+     "핵심 재료 몇 개만 스티커 그림 있고 나머지는 그냥 써. 어지러워." (전상숙 님)
+     · 양념·기름·물·향채(간장·고추장·고춧가루·설탕·마늘·대파·양파·후추·소금·식용유·물 …)는
+       그림 없이 글씨만 쓴다 → NEVER
+     · 레시피마다 핵심 주재료 2~4개만 그림을 붙인다 → plan()
+     · 안드로이드에서 □로 깨지던 글자(⬜ 등)는 쓰지 않는다. 두부는 인라인 그림(SVG). */
+
+  /* 두부 — 이모지 대신 그림이라 어느 기기에서도 깨지지 않는다 */
+  var TOFU = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<path d="M12 3.2l8.9 4.5L12 12.2 3.1 7.7z" fill="#FFFDF4" stroke="#B0722A" stroke-width="2.2" stroke-linejoin="round"/>' +
+    '<path d="M3.1 7.7v8.2L12 20.4v-8.2z" fill="#F6DFA6" stroke="#B0722A" stroke-width="2.2" stroke-linejoin="round"/>' +
+    '<path d="M20.9 7.7v8.2L12 20.4v-8.2z" fill="#FCEFC5" stroke="#B0722A" stroke-width="2.2" stroke-linejoin="round"/>' +
+    '<path d="M8.2 5.9l3.8 1.9" stroke="#4E9B3E" stroke-width="2.4" stroke-linecap="round"/>' +
+    '</svg>';
+
+  /* 그림을 절대 붙이지 않는 말 — 양념·조미료·향채·기름·물 */
+  var NEVER = /새우젓|액젓|젓갈|참치액|굴소스|간장|고추장|된장|쌈장|춘장|고춧가루|청양고추|건고추|꽈리고추|고추|마늘|대파|쪽파|실파|부추|파슬리|양파|당근|생강|후추|소금|설탕|물엿|꿀|맛술|미림|청주|요리주|와인|식용유|참기름|들기름|올리브유|카놀라유|포도씨유|기름|멸치|다시마|통깨|깨|견과|땅콩|버터|치즈|우유|생크림|크림|밀가루|전분|빵가루|카레가루|김가루|케첩|마요|소스|스프/;
+  /* 물·육수는 '나물'·'콩나물' 속 '물'과 구분해서 거른다 */
+  var WATER_RE = /(^|[\s(])물($|[\s)])|찬물|끓는 ?물|따뜻한 ?물|미지근한 ?물|얼음물|얼음|국물|육수/;
+
+  /* 핵심 주재료 → 그림 (앞에서부터 먼저 맞는 규칙) */
+  var CORE = [
+    [/묵은지|김치|깍두기|열무|시래기|우거지/, '🥬'],
+    [/돼지|앞다리|목살|삼겹|등심|등뼈|갈비|불백|차돌|사태|양지|다짐육|머릿고기|제육|족발|돈육/, '🥩'],
+    [/소고기|쇠고기|한우|우삼겹/, '🥩'],
     [/닭|영계|치킨/, '🍗'],
     [/오리/, '🦆'],
-    [/스팸|햄|소시지/, '🥓'],
-    [/어묵/, '🍢'],
-    [/새우|맛살/, '🦐'],
-    [/오징어|쭈꾸미|낙지/, '🦑'],
-    [/고등어|갈치|동태|황태|명태|멸치|참치|바지락|해물|생선/, '🐟'],
-    [/순대/, '🌭'],
-    [/묵은지|김치|배추김치|깍두기/, '🥬'],
-    [/두부|비지|묵/, '⬜'],          /* 어묵 소용돌이(🍥)에서 두부 블록으로 */
-    [/치즈|버터|우유|생크림/, '🧀'],
-    [/밀가루|전분|빵가루|찹쌀|카레가루|찹쌀풀/, '🌾'],
-    [/떡|당면|면|국수|라면|우동|소면|쫄면|사리/, '🍜'],
+    [/오징어|쭈꾸미|낙지|한치|문어/, '🦑'],
+    [/새우|맛살|꽃게|대게/, '🦐'],
+    [/어묵|오뎅/, '🍢'],
+    [/두부|비지|묵/, TOFU],
+    [/달걀|계란|반숙란|메추리알/, '🥚'],
+    [/떡/, '🍡'],
+    [/당면|면|국수|라면|우동|소면|쫄면|수제비|칼국수/, '🍜'],
     [/밥/, '🍚'],
-    [/김치|배추|깍두기|열무|우거지|시래기/, '🥬'],
-    [/미역|다시마|김가루|^김$/, '🌊'],
-    [/버섯/, '🍄'],
     [/감자/, '🥔'],
     [/고구마/, '🍠'],
-    [/당근/, '🥕'],
-    [/오이/, '🥒'],
-    [/호박|애호박/, '🥒'],
+    [/스팸|햄|소시지|베이컨/, '🥓'],
+    [/순대/, '🌭'],
+    [/만두/, '🥟'],
+    [/바지락|조개|홍합|전복|굴/, '🐚'],
+    [/고등어|갈치|동태|황태|명태|조기|연어|삼치|꽁치|임연수|참치|생선|해물/, '🐟'],
+    [/버섯/, '🍄'],
     [/가지/, '🍆'],
-    [/무우|^무$|무 /, '⬜'],
-    [/시금치|콩나물|고사리|나물|양배추|상추|깻잎|토마토|피망|아욱|연근|우엉|생강|수삼|대추|레몬|배즙|^배$|콩$|옥수수/, '🥬'],
-    [/물|육수|국물|얼음/, '💧']
+    [/애호박|호박|오이/, '🥒'],
+    [/콩나물|시금치|고사리|취나물|나물/, '🥬']
   ];
 
   function icon(name) {
     var n = String(name || '');
-    for (var i = 0; i < RULES.length; i++) {
-      if (RULES[i][0].test(n)) return RULES[i][1];
+    if (!n) return '';
+    var probe = n.replace(/콩나물|숙주나물|나물/g, '');   // '나물' 속 '물'은 물이 아니다
+    if (NEVER.test(probe) || WATER_RE.test(probe)) return '';   // 양념·기름·물은 그림 없이 글씨만
+    for (var i = 0; i < CORE.length; i++) {
+      if (CORE[i][0].test(n)) return CORE[i][1];
     }
-    return '🥄';
+    return '';
+  }
+
+  /* 한 레시피에서 그림을 붙일 핵심 재료 (최대 4개) — 재료 칸과 조리 순서가 같은 그림을 쓴다 */
+  function plan(recipe) {
+    var main = (recipe && recipe.ingredients && recipe.ingredients.main) || [];
+    var out = {}, used = 0;
+    for (var i = 0; i < main.length && used < 4; i++) {
+      var n = String((main[i] && main[i].n) || '');
+      if (!n || out[n]) continue;
+      var ic = icon(n);
+      if (!ic) continue;
+      out[n] = ic; used++;
+    }
+    return out;
   }
 
   /* ── 재료 이름의 다른 부름(문장에 쓰인 말) ────────────────── */
@@ -198,8 +219,9 @@
     return p;
   }
 
-  function chip(x, base, servings, qtyText) {
-    return '<i class="si" aria-hidden="true">' + icon(x.n) + '</i>' +
+  function chip(x, base, servings, qtyText, planMap) {
+    var ic = (planMap && planMap[x.n]) || '';
+    return (ic ? '<i class="si" aria-hidden="true">' + ic + '</i>' : '') +
       esc(clean(x.n)) + ' <b class="qv">' + esc(qtyText(x, base, servings)) + '</b>';
   }
 
@@ -226,6 +248,7 @@
     var main = (recipe.ingredients && recipe.ingredients.main) || [];
     var sauce = (recipe.ingredients && recipe.ingredients.sauce) || [];
     var all = main.concat(sauce);
+    var planMap = plan(recipe);     // 이 레시피에서 그림을 붙일 핵심 재료만
     var edits = [];
     var seenBefore = {};
     Object.keys(seen).forEach(function (k) { seenBefore[k] = true; });
@@ -263,7 +286,7 @@
       }
       var ed = {
         i: c.i, len: c.len,
-        html: '<i class="si" aria-hidden="true">' + icon(c.x.n) + '</i>' +
+        html: (planMap[c.x.n] ? '<i class="si" aria-hidden="true">' + planMap[c.x.n] + '</i>' : '') +
           esc(displayName(c.x, c.key)) + ' <b class="qv">' + esc(q) + '</b>'
       };
       // 바로 뒤에 조사가 붙어 있으면 양에 맞게 고친다 (밀가루를 → 밀가루 2큰술을)
@@ -285,7 +308,7 @@
       var rest = sauce.filter(function (x) { return !seen[x.n]; });
       if (rest.length) {
         var html = esc(sw.word) + '(<span class="sauce-in">' + rest.map(function (x) {
-          return '<span class="sw">' + chip(x, base, servings, qtyText) + '</span>';
+          return '<span class="sw">' + chip(x, base, servings, qtyText, planMap) + '</span>';
         }).join(', ') + '</span>)';
         var e = { i: sw.i, len: sw.word.length, html: html };
         var clash = false;
@@ -310,5 +333,5 @@
     return out;
   }
 
-  global.StepInline = { render: render, icon: icon };
+  global.StepInline = { render: render, icon: icon, plan: plan };
 })(typeof window !== 'undefined' ? window : globalThis);
