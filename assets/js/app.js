@@ -404,6 +404,21 @@
       }).join('') + '</span>';
   }
 
+  /* v1.7 · 상세 하단 큰 버튼 2개 (원본영상 · 최저가 구매) + 캐릭터 */
+  function bigActions(r, videoCount) {
+    const spicy = /떡볶이|마라|매운|청양|불닭|짬뽕|고추장/.test([r && r.name, r && r.tagline].join(' '));
+    return '<div class="bigacts" role="group" aria-label="바로 가기">' +
+      '<button class="bigbtn bigbtn--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
+        '<span class="bigbtn__txt"><b>원본영상</b><span>' + videoCount + '개 영상 보기</span></span>' +
+        '<span class="bigbtn__art"><img class="stk stk--bob" src="assets/images/stickers/t02_b.png" alt="" loading="lazy" /></span>' +
+      '</button>' +
+      '<button class="bigbtn bigbtn--shop" type="button" data-act="jump" data-to="secShop">' +
+        '<span class="bigbtn__txt"><b>최저가 구매</b><span>추천 상품 4개 보기</span></span>' +
+        '<span class="bigbtn__art"><img class="stk stk--wiggle" src="assets/images/stickers/' + (spicy ? 't04_c' : 't05_c') + '.png" alt="" loading="lazy" /></span>' +
+      '</button>' +
+    '</div>';
+  }
+
   function trioBanner(kind, r) {
     if (kind === 'home') {
       return '<div class="trio trio--home">' +
@@ -910,7 +925,7 @@
         '<div class="srcline"><p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
       '</div></details>' +
 
-      trioBanner('detail', r) +
+      bigActions(r, videoCount) +
       recipeShopSec(r) +
       '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
     '</div>';

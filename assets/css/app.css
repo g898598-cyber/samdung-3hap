@@ -995,3 +995,19 @@ html.large .card__dish { font-size: .78rem; }
 .dsec__h--shop { align-items: center; gap: 7px; flex-wrap: wrap; }
 .dsec__h--shop h2 { display: inline-flex; align-items: center; gap: 6px; }
 .lowtag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 7px; background: linear-gradient(180deg, #F1592A 0%, #C9421A 100%); color: #FFF4EC; font-size: .68rem; font-weight: 800; letter-spacing: -0.02em; box-shadow: 0 2px 6px rgba(201, 66, 26, .28); }
+
+/* ══ v1.7 · 상세 하단 큰 버튼 2개 ════════════════════════════ */
+.bigacts { display: flex; flex-direction: column; gap: 10px; margin: 16px 12px 0; }
+.bigbtn { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 84px; padding: 12px 14px; border-radius: 18px; text-align: left; overflow: hidden; }
+.bigbtn__txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.bigbtn__txt b { font-size: 1.18rem; font-weight: 800; letter-spacing: -0.045em; }
+.bigbtn__txt span { font-size: .8rem; font-weight: 700; opacity: .9; letter-spacing: -0.02em; }
+.bigbtn__art { flex: none; display: flex; align-items: flex-end; justify-content: center; width: 78px; height: 62px; }
+.bigbtn__art img { height: 62px; width: auto; filter: drop-shadow(0 4px 7px rgba(90, 50, 30, .22)); }
+.bigbtn--video { background: linear-gradient(150deg, #FFF6EA 0%, #FDEBD8 100%); border: 2px solid #F3D6B8; color: #7A3A12; box-shadow: 0 6px 16px -10px rgba(140, 80, 30, .45); }
+.bigbtn--video svg { color: #C9421A; }
+.bigbtn--shop { background: linear-gradient(150deg, #F1592A 0%, #C9421A 100%); color: #FFF7F1; box-shadow: 0 10px 22px -12px rgba(201, 66, 26, .9); }
+.bigbtn--shop .bigbtn__txt b { color: #FFF7F1; }
+.bigbtn:active { transform: translateY(1px); }
+html.large .bigbtn { min-height: 92px; }
+html.large .bigbtn__txt b { font-size: 1.3rem; }
