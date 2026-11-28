@@ -67,6 +67,16 @@
   /* 2등신 세쌍둥이 (먹는 모습) */
   .art { position: absolute; right: 6px; bottom: 6px; width: 380px;
     filter: drop-shadow(0 12px 26px rgba(0,0,0,.62)) drop-shadow(0 2px 4px rgba(0,0,0,.5)); }
+
+  /* 세 사람 유튜브 채널 로고 버튼 3개 (v1.7.1) */
+  .chans { position: absolute; left: 58px; bottom: 116px; display: flex; align-items: center; gap: 12px; }
+  .chan { display: flex; align-items: center; gap: 10px; height: 62px; padding: 0 18px 0 11px;
+    border-radius: 16px; background: rgba(12,6,4,.72); border: 1.5px solid rgba(255,255,255,.24);
+    box-shadow: 0 10px 24px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.10); }
+  .chan img { width: 40px; height: 40px; border-radius: 12px; object-fit: cover; flex: none;
+    box-shadow: 0 0 0 1.5px rgba(255,255,255,.28); background: #241812; }
+  .chan .nm { font-weight: 800; font-size: 25px; letter-spacing: -0.04em; color: #fff;
+    white-space: nowrap; text-shadow: 0 2px 4px rgba(0,0,0,.6); }
 </style>
 </head>
 <body>
@@ -90,6 +100,12 @@
       <div class="q">"오늘 뭐 해먹지?"</div>
       <div class="l2">어남·추추·뚝딱 <em><span id="cnt">2,024</span>개</em></div>
       <div class="l3">싹 다 모았다<span>!</span></div>
+    </div>
+
+    <div class="chans">
+      <div class="chan"><img src="../assets/images/creators/chuchu.jpg" alt="" /><span class="nm">추추</span></div>
+      <div class="chan"><img src="../assets/images/creators/eonam.svg" alt="" /><span class="nm">어남선생</span></div>
+      <div class="chan"><img src="../assets/images/creators/ttakdaki.jpg" alt="" /><span class="nm">뚝딱이형</span></div>
     </div>
 
     <div class="points">
