@@ -206,3 +206,32 @@ python3 tools/screenshot.py
 - 공개 아카이브 레시피는 식품의약품안전처·TheMealDB의 **공개 데이터를 원문 그대로** 옮긴 것이며, 사진·3합 팁은 제공하지 않습니다.
 - 음식 사진 100장은 이 앱을 위해 생성한 이미지입니다.
 - 폰트: Pretendard (SIL Open Font License 1.1).
+
+---
+
+## 11. 배포 (2026-11-28)
+
+| 항목 | 값 |
+|---|---|
+| **웹 앱(설치 없이 바로)** | <https://g898598-cyber.github.io/samdung-3hap/> |
+| 저장소 | <https://github.com/g898598-cyber/samdung-3hap> (public) |
+| 웹 배포 브랜치 | `gh-pages` — `www/` 빌드 결과가 **루트**에 있습니다 (GitHub Pages 소스) |
+| 소스 브랜치 | `main` — 이 폴더 전체 (Capacitor 프로젝트 포함) |
+
+**웹 앱 갱신 순서**
+
+```bash
+python3 tools/build.py          # data/*.json → assets/js/data.js
+python3 tools/make_www.py       # www/ 재생성
+# www/ 내용을 gh-pages 브랜치 루트에 반영 후 push (GitHub Pages 자동 재배포)
+```
+
+**안드로이드 APK/AAB 빌드** — `ci/android-build.yml` 은 GitHub Actions 워크플로입니다.
+지금 연결된 GitHub 앱에는 `workflows` 권한이 없어 `.github/workflows/` 로 직접 올릴 수 없습니다.
+둘 중 하나로 켜면 됩니다.
+
+1. GitHub 웹에서 `Add file → Create new file` → 파일 이름 `.github/workflows/android-build.yml` → `ci/android-build.yml` 내용을 붙여넣고 커밋
+2. 또는 Pickle의 GitHub 연결 권한에 `Workflows` 쓰기를 추가한 뒤 `.github/workflows/` 로 옮겨 커밋
+
+켜진 뒤에는 Actions 탭에서 **Android build (APK / AAB)** → `Run workflow` 를 누르면
+`samdung-3hap-debug-apk`(설치용)와 `samdung-3hap-release-aab`(Play Console 업로드용) 아티팩트가 생성됩니다.
