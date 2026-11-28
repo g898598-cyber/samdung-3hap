@@ -650,7 +650,7 @@
     const items = shopForRecipe(r);
     if (!items.length) return '';
     return '<div class="dsec dsec--shoprec" id="secShop">' +
-      '<div class="dsec__h"><h2>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>누르면 네이버로</span></div>' +
+      '<div class="dsec__h dsec__h--shop"><h2><span class="lowtag">최저가</span>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>누르면 네이버로</span></div>' +
       '<p class="pshow__ad">' + esc((SHOW && SHOW.disclosure) || CFG.disclosure || '') + '</p>' +
       '<div class="pquad-grid">' + items.map(shopCard).join('') + '</div>' +
       '<a class="shoprec__more" href="#shop">장보기 특가 ' + ((SHOW && SHOW.items.length) || 0) + '개 전체 보기 ' + I.arrow + '</a>' +
@@ -876,7 +876,7 @@
       '<div class="dacts" role="group" aria-label="빠른 실행">' +
         '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="원본영상 ' + videoCount + '개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">' + videoCount + '개 영상</span></button>' +
         '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
-        '<a class="dact dact--shop" href="#secShop" data-act="jump" data-to="secShop" aria-label="이 요리 추천 상품 4개 보기"><span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b><span class="dact__sub">추천 상품 4개</span></a>' +
+        '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop" aria-label="이 요리 추천 상품 4개로 바로 가기"><span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b><span class="dact__sub">추천 상품 4개</span></button>' +
       '</div>' +
 
       '<div class="dsec">' +
@@ -1352,6 +1352,7 @@
       return;
     }
     if (act === 'jump') {
+      e.preventDefault();
       const target = document.getElementById(el.dataset.to);
       if (!target) return;
       if (el.dataset.open && target.tagName === 'DETAILS') target.open = true;

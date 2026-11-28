@@ -990,3 +990,8 @@ html.large .card__dish { font-size: .78rem; }
 .trio--eatsign .trio3 img { height: 88px; }
 .trio--shop .trio3 img { height: 96px; }
 @media (max-width: 359px) { .trio3 img { height: 78px; } }
+
+/* v1.7 추천 상품 제목 [최저가] 배지 */
+.dsec__h--shop { align-items: center; gap: 7px; flex-wrap: wrap; }
+.dsec__h--shop h2 { display: inline-flex; align-items: center; gap: 6px; }
+.lowtag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 7px; background: linear-gradient(180deg, #F1592A 0%, #C9421A 100%); color: #FFF4EC; font-size: .68rem; font-weight: 800; letter-spacing: -0.02em; box-shadow: 0 2px 6px rgba(201, 66, 26, .28); }
