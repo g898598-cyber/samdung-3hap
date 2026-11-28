@@ -842,6 +842,9 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   white-space: nowrap;
 }
 .ingc .ingi { flex: none; width: auto; margin: 0; font-size: .92em; line-height: 1.45; font-style: normal; text-align: center; overflow: visible; }
+/* 두부처럼 이모지가 없는 재료는 인라인 그림 — 글씨 높이에 맞춘다 */
+.ingc .ingi svg { width: 1.1em; height: 1.1em; display: inline-block; vertical-align: -.16em; }
+.st__d .si svg { width: 1.1em; height: 1.1em; display: inline-block; vertical-align: -.16em; }
 .ingc .ingt { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .ingc b { margin-left: 0; font-weight: 700; color: #23221C; font-size: .93em; letter-spacing: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
 /* 양념도 같은 진한 색 — 빨간 글씨 없이 정갈하게 */
@@ -1263,21 +1266,21 @@ html.large .dtop2__acts .dact b { font-size: .9rem; }
 /* 재료는 전체 가로폭에서 콤팩트하게 — 손글씨(Gaegu) 크게 (조리 중 한눈에) */
 .dsec--ing { margin-top: 12px; }
 .dtag { margin: 0 0 3px; font-size: .74rem; font-weight: 800; letter-spacing: -.03em; color: var(--brand-deep); }
-.dsec--ing .ing4 { gap: 0 7px; }
-.dsec--ing .ingc { font-size: 1.02rem; line-height: 1.4; letter-spacing: -.01em; }
+.dsec--ing .ing4 { gap: 0 10px; }
+.dsec--ing .ingc { font-size: 1.22rem; line-height: 1.45; letter-spacing: -.01em; }
 .dsec--ing .ingc .ingi { font-size: .94em; }
 .dsec--ing .ingc b { font-size: .95em; }
 .dsec--ing .ing-add { margin-top: 9px; }
-html.large .dsec--ing .ingc { font-size: 1.12rem; }
+html.large .dsec--ing .ingc { font-size: 1.34rem; }
 @media (max-width: 374px) {
-  .dsec--ing .ing4 { gap: 0 5px; }
-  .dsec--ing .ingc { letter-spacing: -.035em; }
+  .dsec--ing .ing4 { gap: 0 8px; }
+  .dsec--ing .ingc { letter-spacing: -.025em; }
 }
 @media (max-width: 359px) {
   .dtop2 { --dtop-h: 164px; grid-template-columns: minmax(0, 58%) minmax(0, 1fr); gap: 7px; }
   .dtop2__acts .dact b { font-size: .79rem; letter-spacing: -.05em; }
   .dtop2__acts .dact__ico { width: 18px; height: 18px; }
-  .dsec--ing .ingc { font-size: .98rem; }
+  .dsec--ing .ingc { font-size: 1.14rem; }
 }
 
 /* ══ v1.7.9 · 3합 비법 시트 ══ */

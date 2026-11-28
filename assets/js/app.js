@@ -797,8 +797,8 @@
     return '<p class="dguide">손으로 적은 재료와 양 — 인분을 바꾸면 양이 함께 바뀝니다.</p>';
   }
 
-  /* 재료 그림 아이콘은 step-inline.js 한 곳에서 관리한다 */
-  function ingIcon(name) { return (window.StepInline ? window.StepInline.icon(name) : '🥄'); }
+  /* 재료 그림 아이콘은 step-inline.js 한 곳에서 관리한다 (v1.7.10 · 핵심 재료만) */
+  function ingIcon(name) { return (window.StepInline ? window.StepInline.icon(name) : ''); }
 
   /* ── 화면: 레시피 상세(3합) ─────────────────────────────── */
   /* 사진 출처(자유 이용 사진은 저작자·라이선스 표시) */
@@ -826,9 +826,11 @@
     const tipPerson = PEOPLE[tipKey] || {};
     const tipText = (r.tips && r.tips[tipKey]) || '';
 
-    const ingChip = function (x, sauce) {
+    /* v1.7.10 · 그림은 핵심 주재료 2~4개에만. 양념·기름·물은 글씨만 */
+    const ingIcons = (window.StepInline && window.StepInline.plan) ? window.StepInline.plan(r) : {};
+    const ingChip = function (x, sauce, ic) {
       return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' +
-        '<i class="ingi" aria-hidden="true">' + ingIcon(x.n) + '</i>' +
+        (ic ? '<i class="ingi" aria-hidden="true">' + ic + '</i>' : '') +
         '<span class="ingt">' + esc(x.n) + '</span>' +
         '<b>' + esc(qtyText(x, base, servings)) + '</b></span>';
     };
@@ -929,8 +931,8 @@
         (r.tagline ? '<p class="dtag">' + esc(r.tagline) + '</p>' : '') +
         '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지 (양념 포함)</span></div>' +
         '<div class="ing4">' +
-          (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
-          (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') +
+          (r.ingredients.main || []).map(function (x) { return ingChip(x, false, ingIcons[x.n]); }).join('') +
+          (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true, ''); }).join('') +
         '</div>' +
         '<button class="ing-add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
       '</div>' +
