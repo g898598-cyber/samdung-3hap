@@ -224,7 +224,7 @@
   function listRecipes() {
     const tk = tokens();
     let out = RECIPES.filter(function (r) {
-      if (state.cat !== '전체' && (r.cats || []).indexOf(state.cat) === -1 && r.category !== state.cat) return false;
+      if (state.cat !== '전체' && (r.cats || []).indexOf(state.cat) === -1) return false;
       if (state.cat === '파티' && state.party && (r.party || []).indexOf(state.party) === -1) return false;
       if (state.fast && r.time > 20) return false;
       if (tk.length) {
