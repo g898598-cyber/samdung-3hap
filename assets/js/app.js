@@ -552,7 +552,66 @@
     return '<p class="dguide">손으로 적은 재료와 양 — 인분을 바꾸면 양이 함께 바뀝니다.</p>';
   }
 
+  /* 재료 이름 → 작은 그림 아이콘 (앞에서부터 먼저 맞는 규칙) */
+  var ING_RULES = [
+    [/마늘쫑|마늘종/, '🌱'], [/마늘/, '🧄'],
+    [/고춧가루|고추장|청양고추|건고추|꽈리고추|고추/, '🌶️'],
+    [/후춧가루|통후추|후추/, '🧂'],
+    [/대파|쪽파|실파|부추|파무침|^파$|파 /, '🌿'],
+    [/양파/, '🧅'],
+    [/달걀|계란/, '🥚'],
+    [/소금/, '🧂'],
+    [/설탕|물엿|꿀/, '🍬'],
+    [/참기름|식용유|들기름|올리브유|기름/, '🫗'],
+    [/진간장|국간장|간장|춘장|굴소스|우스터|쌈장|된장|고추장|케첩|마요|소스/, '🥣'],
+    [/통깨|깨가루|들깨|깨|견과|땅콩/, '🥜'],
+    [/돼지|앞다리|목살|삼겹|등심|등뼈|갈비|불백|차돌|사태|양지|다짐육|다진 소고기|머릿고기/, '🥩'],
+    [/소고기|쇠고기/, '🥩'],
+    [/닭|영계|치킨/, '🍗'],
+    [/오리/, '🦆'],
+    [/스팸|햄|소시지/, '🥓'],
+    [/어묵/, '🍢'],
+    [/새우|맛살/, '🦐'],
+    [/오징어|쭈꾸미|낙지/, '🦑'],
+    [/고등어|갈치|동태|황태|명태|멸치|참치|바지락|해물|생선/, '🐟'],
+    [/순대/, '🌭'],
+    [/두부|비지|묵/, '🍥'],
+    [/치즈|버터|우유|생크림/, '🧀'],
+    [/밀가루|전분|빵가루|찹쌀|카레가루|찹쌀풀/, '🌾'],
+    [/떡|당면|면|국수|라면|우동|소면|쫄면|사리/, '🍜'],
+    [/밥/, '🍚'],
+    [/김치|배추|깍두기|열무|우거지|시래기/, '🥬'],
+    [/미역|다시마|김가루|^김$/, '🌊'],
+    [/버섯/, '🍄'],
+    [/감자/, '🥔'],
+    [/고구마/, '🍠'],
+    [/당근/, '🥕'],
+    [/오이/, '🥒'],
+    [/호박|애호박/, '🥒'],
+    [/가지/, '🍆'],
+    [/무우|^무$|무 /, '🥕'],
+    [/시금치|콩나물|고사리|나물|양배추|상추|깻잎|토마토|피망|아욱|연근|우엉|생강|수삼|대추|레몬|배즙|^배$|콩$|옥수수/, '🥬'],
+    [/물|육수|국물|얼음/, '💧']
+  ];
+  function ingIcon(name) {
+    var n = String(name || '');
+    for (var i = 0; i < ING_RULES.length; i++) {
+      if (ING_RULES[i][0].test(n)) return ING_RULES[i][1];
+    }
+    return '🥄';
+  }
+
   /* ── 화면: 레시피 상세(3합) ─────────────────────────────── */
+  /* 사진 출처(자유 이용 사진은 저작자·라이선스 표시) */
+  function photoLine(r) {
+    const p = r.photo;
+    if (!p) return '';
+    if (p.source === '자체 제작') return '<p class="photo-cr">사진 · 삼둥이의3합 제작</p>';
+    const who = p.artist ? esc(p.artist) : 'Wikimedia Commons';
+    const lic = p.license ? ' · ' + esc(p.license) : '';
+    return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + ' (Wikimedia Commons)</p>';
+  }
+
   function viewDetail(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const base = r.baseServings || 2;
@@ -562,7 +621,9 @@
     const tipText = (r.tips && r.tips[tipKey]) || '';
 
     const ingChip = function (x, sauce) {
-      return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' + esc(x.n) + ' <b>' + esc(qtyText(x, base, servings)) + '</b></span>';
+      return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' +
+        '<i class="ingi" aria-hidden="true">' + ingIcon(x.n) + '</i>' +
+        '<span class="ingt">' + esc(x.n) + ' <b>' + esc(qtyText(x, base, servings)) + '</b></span></span>';
     };
     const allIng = [].concat(r.ingredients.main || [], r.ingredients.sauce || []);
 
@@ -652,8 +713,8 @@
       '</div>' +
 
       '<div class="dsec">' +
-        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 기준 · <b class="sauce-t">양념</b>은 빨간 글씨</span></div>' +
-        '<div class="ing2">' + (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
+        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · <b class="sauce-t">양념</b>은 빨간 글씨</span></div>' +
+        '<div class="ing4">' + (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
           (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') + '</div>' +
       '</div>' +
 
@@ -666,6 +727,7 @@
         (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
         (r.handling ? '<div class="handling" style="margin:10px 0 0">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div>' : '') +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
+        photoLine(r) +
         '<div class="srcline"><p>출처 · 삼둥이의3합 100선 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
       '</div></details>' +
 
