@@ -361,8 +361,8 @@
     if (kind === 'home') {
       return '<div class="trio trio--home">' +
         '<div class="trio__copy"><p class="trio__eyebrow">세쌍둥이의 부엌</p><strong>오늘 뭐 먹지?</strong>' +
-        '<p class="trio__sub">세 사람의 비법에서 골라 보세요.<br>세쌍둥이도 잘 먹는 한 그릇.</p></div>' +
-        '<img src="assets/images/trio-hero.png" alt="앞치마와 요리 모자를 쓰고 환하게 웃는 세쌍둥이" loading="lazy" />' +
+        '<p class="trio__sub">세 사람의 비법에서 골라 보세요.</p></div>' +
+        '<div class="trio__pic"><img src="assets/images/trio-hero.png" alt="앞치마와 요리 모자를 쓰고 환하게 웃는 세쌍둥이" loading="lazy" /></div>' +
         '</div>';
     }
     if (kind === 'detail') {
