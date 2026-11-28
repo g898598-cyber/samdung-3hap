@@ -1015,3 +1015,10 @@ html.large .bigbtn__txt b { font-size: 1.3rem; }
 .trio3 img { height: 86px; }
 .trio--home .trio3 img { height: 80px; }
 .trio--shop .trio3 img { height: 92px; }
+.trio--home { padding: 8px 10px 8px 14px; gap: 8px; align-items: center; }
+.trio--home .trio__copy { flex: 1 1 auto; min-width: 0; }
+.trio--home strong { font-size: 1.12rem; white-space: nowrap; }
+.trio--home .trio__sub { margin-top: 3px; font-size: .72rem; line-height: 1.35; word-break: keep-all; }
+.trio--home .trio__pic { flex: 0 0 auto; }
+.trio--home .trio3 img { height: 74px; }
+.trio--home .trio3 img { height: 86px; }

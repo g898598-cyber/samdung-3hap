@@ -398,11 +398,9 @@
   /* 세쌍둥이 3명을 각각 다른 박자로 움직이게 (한 장 통째로 흔들지 않는다) */
   function trioLayers(set, cls) {
     // 한 그림을 잘라 흔들면 팔·어깨가 찢어져 보인다 → 한 장 그대로, 아주 살짝만.
-    // 따로 그린 캐릭터 3명을 각자 다른 박자로 (한 그림을 자르지 않는다 → 찢어짐 없음)
-    return '<span class="trio3 ' + (cls || '') + '">' +
-      ['c1', 'c2', 'c3'].map(function (k, i) {
-        return '<img class="stk" style="animation-delay:' + (i * 0.35) + 's" src="assets/images/stickers/' + k + '.webp" alt="" loading="lazy" />';
-      }).join('') + '</span>';
+    // 세쌍둥이가 다정하게 붙어 있는 한 컷 (자르지 않는다 → 찢어짐·잔상 없음)
+    const src = (set === 'b1') ? 'assets/images/stickers/b1.webp' : 'assets/images/stickers/b1.webp';
+    return '<span class="trio3 ' + (cls || '') + '"><img class="stk" src="' + src + '" alt="" loading="lazy" /></span>';
   }
 
   /* v1.7 · 상세 하단 큰 버튼 2개 (원본영상 · 최저가 구매) + 캐릭터 */
