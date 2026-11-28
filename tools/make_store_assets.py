@@ -29,11 +29,11 @@ if os.path.isdir(_deps):
 CSS_W, CSS_H, DPR = 390, 658, 2.5          # → 975 x 1645 px (912 폭으로 축소해 얹는다)
 SHOTS = [
     # (파일명, 배너 제목, 배너 부제, 앱 캡처 이름)
-    ("screenshot_01_home.png", "집밥 2,020가지,<br>한 앱에", "추추 · 어남선생 · 뚝딱이형 · 옥주부의 3합 레시피", "home"),
+    ("screenshot_01_home.png", "집밥 2,024가지,<br>한 앱에", "추추 · 어남선생 · 뚝딱이형 · 옥주부의 3합 레시피", "home"),
     ("screenshot_02_servings.png", "1~6인분,<br>누르면 바로 계산", "요리명 옆 인분 버튼 하나로 재료 양이 바뀝니다", "detail"),
     ("screenshot_03_timer.png", "단계마다<br>타이머 한 번에", "조리 순서의 시계를 누르면 그 단계 시간이 바로 시작", "steps"),
     ("screenshot_04_search.png", "없는 요리도<br>4인 영상으로", "찾는 요리가 없으면 추추·어남선생·뚝딱이형 원본영상으로", "search"),
-    ("screenshot_05_shopping.png", "장보기 목록<br>한 번에 정리", "담은 재료를 레시피별로 모아 체크하며 장 보세요", "shop"),
+    ("screenshot_05_shopping.png", "장보기 특가<br>한 줄 4칸", "레시피에 쓰는 양념부터 살림템까지, 누르면 네이버에서 바로", "shop"),
     ("screenshot_06_large_text.png", "큰 글씨 모드로<br>더 편하게", "부모님도 읽기 편한 큰 글씨 화면", "large"),
 ]
 
@@ -95,25 +95,11 @@ def capture_app(page, base):
     }""")
     shot("steps")
 
-    # 장보기: 세 레시피 재료 담기
-    for rid in ["jeyuk", "kimchi-jjigae", "doenjang-jjigae"]:
-        page.goto(base + "/index.html#r/" + rid, wait_until="load")
-        page.wait_for_timeout(900)
-        try:
-            page.locator('[data-act="add-shop"]').first.click(timeout=5000)
-            page.wait_for_timeout(400)
-        except Exception as e:
-            print("  shop add 실패", rid, str(e)[:120])
+    # 장보기(v1.7): 맨 위 '한 줄 4칸 바둑판' 상품관을 그대로 담는다.
+    #   목록을 담지 않아 하단 고정 바(목록 복사·완료 지우기)가 상품관을 가리지 않게 한다.
     page.goto(base + "/index.html#shop", wait_until="load")
-    page.wait_for_timeout(2600)   # '장보기에 담았어요' 토스트가 사라질 때까지
+    page.wait_for_timeout(2600)
     settle_scroll("() => { window.scrollTo(0,0); return window.scrollY; }")
-    # 두 항목 체크 표시
-    for i in range(2):
-        try:
-            page.locator('[data-act="shop-toggle"]').nth(i).click()
-            page.wait_for_timeout(200)
-        except Exception:
-            pass
     shot("shop")
 
     # 검색 — 없는 요리(감바스) → 4인 원본영상 카드
@@ -206,7 +192,7 @@ h1 b{{color:#FF9257}}
 <div class="glow"></div>
 <div class="photo"></div><div class="fade"></div>
 <div class="row"><img src="/assets/images/icon-192.png"><div class="wm">삼둥이의<em>3합</em></div></div>
-<h1>집밥 <b>2,020가지</b>,<br>세 사람의 3합 레시피</h1>
+<h1>집밥 <b>2,024가지</b>,<br>세 사람의 3합 레시피</h1>
 <div class="sub">추추 · 어남선생 · 뚝딱이형 · 옥주부</div>
 <div class="chips"><div class="chip">1~6인분 자동 계산</div><div class="chip">단계별 타이머</div><div class="chip">장보기 목록</div></div>
 <div class="bar"></div>

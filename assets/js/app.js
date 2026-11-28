@@ -280,19 +280,43 @@
   }
 
   /* ── 공통 조각 ──────────────────────────────────────────── */
+  /* v1.7 · 카드 제목을 사진 위 POP 배너로 (윗줄=후킹 꾸밈말 크게, 아랫줄=요리명 작게) */
+  function popTitle(r) {
+    const name = String(r.name || '').trim();
+    const aka = String(r.aka || '').split(/\s+/).filter(Boolean);
+    let dish = '';
+    for (let i = 0; i < aka.length; i++) {
+      if (aka[i].length >= 2 && name.indexOf(aka[i]) > -1) { dish = aka[i]; break; }
+    }
+    if (!dish) {
+      // aka 가 없으면 이름의 마지막 낱말을 요리명으로 본다 (예: '불향 제육볶음' → '제육볶음')
+      const w = name.replace(/[!?~]+$/g, '').split(/\s+/);
+      if (w.length > 1) dish = w[w.length - 1];
+    }
+    let hook = name;
+    if (dish && name.indexOf(dish) > -1) {
+      hook = name.replace(dish, ' ').replace(/[!?~·,\-|]+\s*$/g, '').replace(/^[\s!?~·,]+/g, '').replace(/\s+/g, ' ').trim();
+    }
+    if (!hook) hook = r.tagline || '';
+    if (!dish) { hook = name; }
+    return { hook: hook, dish: dish };
+  }
+
   function cardHTML(r) {
     const on = store.fav.indexOf(r.id) > -1;
+    const pt = popTitle(r);
     return (
       '<div class="card">' +
         '<a class="card__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
           '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
-          '<span class="card__badge">' + I.spark + '3합 레시피</span>' +
+          '<span class="card__pop">' +
+            '<em class="card__hook">' + esc(pt.hook) + '</em>' +
+            (pt.dish ? '<b class="card__dish">' + esc(pt.dish) + '</b>' : '') +
+          '</span>' +
         '</a>' +
         '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
         '<div class="card__body">' +
-          '<a href="#r/' + r.id + '"><p class="card__name">' + esc(r.name) + '</p>' +
-          '<p class="card__tag">' + esc(r.tagline) + '</p></a>' +
-          '<p class="card__meta">' + I.clock + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p>' +
+          '<a href="#r/' + r.id + '"><p class="card__meta">' + esc(r.tagline) + ' <i>·</i> ' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p></a>' +
         '</div>' +
       '</div>'
     );
@@ -357,17 +381,31 @@
 
   /* ── 화면: 둘러보기 ─────────────────────────────────────── */
   /* ── 세쌍둥이 캐릭터 (직접 그린 그림 느낌으로 배치) ──────── */
-  function trioBanner(kind) {
+  /* 요리 성격에 맞는 세쌍둥이 이모티콘 (v1.7 · 20종) */
+  function stickerFor(r) {
+    if (!r) return 's16';
+    const ing = (r.ingredients && (r.ingredients.main || []).concat(r.ingredients.sauce || []).map(function (x) { return x.n || ''; }).join(' ')) || '';
+    const all = [r.name, r.tagline, r.category, ing, r.intro].join(' ');
+    if (/떡볶이|마라|매운|청양|닭볶음탕|불닭|짬뽕|고추장/.test(all)) return 's04';
+    if (/치킨|닭|통닭|허니콤보/.test(all)) return 's05';
+    if (/볶음|볶기|볶아|철판|구이|팬/.test(all)) return 's06';
+    if (/찌개|탕|국|사골|육개장|스프/.test(all)) return 's07';
+    if (/국수|면|라면|파스타|우동|냉면|칼국수/.test(all)) return 's08';
+    if (/밥|덮밥|김밥|죽/.test(all)) return 's02';
+    return 's16';
+  }
+
+  function trioBanner(kind, r) {
     if (kind === 'home') {
       return '<div class="trio trio--home">' +
         '<div class="trio__copy"><p class="trio__eyebrow">세쌍둥이의 부엌</p><strong>오늘 뭐 먹지?</strong>' +
         '<p class="trio__sub">세 사람의 비법에서 골라 보세요</p></div>' +
-        '<div class="trio__pic"><img src="assets/images/trio-hero.png" alt="앞치마와 요리 모자를 쓰고 손을 흔들며 웃는 2등신 세쌍둥이" loading="lazy" /></div>' +
+        '<div class="trio__pic"><img class="stk stk--bob" src="assets/images/stickers/s02.png" alt="활짝 웃는 세쌍둥이" loading="lazy" /></div>' +
         '</div>';
     }
     if (kind === 'detail') {
       return '<div class="trio trio--eatsign">' +
-        '<img src="assets/images/trio-eat.png" alt="밥상에 둘러앉아 맛있게 먹는 세쌍둥이" loading="lazy" />' +
+        '<img class="stk stk--bob" src="assets/images/stickers/' + stickerFor(r) + '.png" alt="맛있게 먹는 세쌍둥이" loading="lazy" />' +
         '<div class="trio__copy"><strong>맛있게 먹자!</strong><p class="trio__sub">오늘 한 끼, 수고했어요.</p></div>' +
         '</div>';
     }
@@ -375,7 +413,7 @@
     return '<div class="trio trio--shop">' +
       '<div class="trio__copy"><strong>' + (filled ? '장보기 완료!' : '장보러 가 볼까요?') + '</strong>' +
       '<p class="trio__sub">' + (filled ? '장바구니 들고 세쌍둥이가<br>기다리고 있어요.' : '레시피에서 재료를 담으면<br>여기에 차꼭차꼭 모여요.') + '</p></div>' +
-      '<img src="assets/images/trio-shop.png" alt="장바구니를 밀며 환호하는 세쌍둥이" loading="lazy" />' +
+      '<img class="stk stk--bob" src="assets/images/stickers/s13.png" alt="장바구니를 끄는 세쌍둥이" loading="lazy" />' +
       '</div>';
   }
 
@@ -550,14 +588,7 @@
 
   function shopShowcase() {
     if (!SHOW || !SHOW.items || !SHOW.items.length) return '';
-    const cards = SHOW.items.map(function (it) {
-      return '<a class="pquad" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" data-ext="1"' +
-        ' aria-label="' + esc(it.name + ' ' + won(it.price) + '원 — 네이버 제휴 링크(새 창)') + '">' +
-        '<span class="pquad__th" style="--tint:' + esc(it.tint || '#F4F1EA') + '"><i class="pquad__ico" aria-hidden="true">' + esc(it.emoji || '🛒') + '</i></span>' +
-        '<span class="pquad__n">' + esc(it.name) + '</span>' +
-        '<span class="pquad__p">' + won(it.price) + '<em>원</em></span>' +
-      '</a>';
-    }).join('');
+    const cards = SHOW.items.map(shopCard).join('');
     return '<section class="pshow" aria-label="' + esc(SHOW.title || '장보기 특가') + '">' +
       '<div class="pshow__head"><h2>' + esc(SHOW.title || '장보기 특가') + '</h2><span>' + SHOW.items.length + '개 · 한 줄 4칸</span></div>' +
       (SHOW.subtitle ? '<p class="pshow__sub">' + esc(SHOW.subtitle) + '</p>' : '') +
@@ -565,6 +596,56 @@
       '<div class="pquad-grid">' + cards + '</div>' +
       (SHOW.priceNote ? '<p class="pshow__note">' + esc(SHOW.priceNote) + '</p>' : '') +
     '</section>';
+  }
+
+  /* 상품 카드 1개 (사진 + 이름 2줄 + 가격) */
+  function shopCard(it) {
+    const price = (it.price === null || it.price === undefined || it.price === '') ?
+      '<span class="pquad__ask">가격 보기 ›</span>' :
+      '<span class="pquad__p">' + won(it.price) + '<em>원</em></span>';
+    const th = it.photo ?
+      '<img src="' + esc(it.photo) + '" alt="" loading="lazy" decoding="async" />' :
+      '<i class="pquad__ico" aria-hidden="true">' + esc(it.emoji || '🛒') + '</i>';
+    return '<a class="pquad" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" data-ext="1"' +
+      ' aria-label="' + esc(it.name + (it.price ? ' ' + won(it.price) + '원' : '') + ' — 네이버 제휴 링크(새 창)') + '">' +
+      '<span class="pquad__th">' + th + '</span>' +
+      '<span class="pquad__n">' + esc(it.name) + '</span>' + price + '</a>';
+  }
+
+  /* 레시피 한 건에 어울리는 상품 4개 (재료·이름 매칭 → 부족하면 기본 인기 상품) */
+  function shopForRecipe(r) {
+    if (!SHOW || !SHOW.items) return [];
+    const ingTxt = Array.isArray(r.ingredients)
+      ? r.ingredients.join(' ')
+      : ((r.ingredients && (r.ingredients.main || []).concat(r.ingredients.sauce || [])) || []).map(function (x) { return (x.n || '') + ' ' + (x.q || ''); }).join(' ');
+    const stepTxt = (r.steps || []).map(function (s) { return typeof s === 'string' ? s : ((s.title || '') + ' ' + (s.desc || '')); }).join(' ');
+    const txt = [r.name, r.tagline, r.category, r.aka, ingTxt, stepTxt, r.intro || ''].join(' ');
+    const scored = SHOW.items.map(function (it) {
+      let sc = 0;
+      (it.tags || []).forEach(function (t) { if (t && txt.indexOf(t) > -1) sc += t.length > 1 ? 2 : 1; });
+      return { it: it, sc: sc };
+    }).filter(function (x) { return x.sc > 0; });
+    scored.sort(function (a, b) { return b.sc - a.sc; });
+    const out = scored.slice(0, 4).map(function (x) { return x.it; });
+    const fallback = ['p01', 'p03', 'p04', 'p02'];
+    let i = 0;
+    while (out.length < 4 && i < fallback.length) {
+      const f = SHOW.items.filter(function (it) { return it.id === fallback[i]; })[0];
+      if (f && out.indexOf(f) === -1) out.push(f);
+      i++;
+    }
+    return out;
+  }
+
+  function recipeShopSec(r) {
+    const items = shopForRecipe(r);
+    if (!items.length) return '';
+    return '<div class="dsec dsec--shoprec" id="secShop">' +
+      '<div class="dsec__h"><h2>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>누르면 네이버로</span></div>' +
+      '<p class="pshow__ad">' + esc((SHOW && SHOW.disclosure) || CFG.disclosure || '') + '</p>' +
+      '<div class="pquad-grid">' + items.map(shopCard).join('') + '</div>' +
+      '<a class="shoprec__more" href="#shop">장보기 특가 ' + ((SHOW && SHOW.items.length) || 0) + '개 전체 보기 ' + I.arrow + '</a>' +
+      '</div>';
   }
 
   function viewShop() {
@@ -786,7 +867,7 @@
       '<div class="dacts" role="group" aria-label="빠른 실행">' +
         '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="원본영상 ' + videoCount + '개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">' + videoCount + '개 영상</span></button>' +
         '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
-        '<a class="dact dact--shop" href="' + SHOP_URL + '" target="_blank" rel="noopener noreferrer" data-ext="1" aria-label="쌈둥하우스 장보기 — 추천 식재료 보기(새 창)"><span class="dact__ico">' + I.cart + '</span><b>장보기</b><span class="dact__sub">쌈둥하우스 최저가</span></a>' +
+        '<a class="dact dact--shop" href="#secShop" data-act="jump" data-to="secShop" aria-label="이 요리 추천 상품 4개 보기"><span class="dact__ico">' + I.cart + '</span><b>최저가 구매</b><span class="dact__sub">추천 상품 4개</span></a>' +
       '</div>' +
 
       '<div class="dsec">' +
@@ -814,13 +895,14 @@
       '<details class="dfold" id="secVideos"><summary>' + I.play + '<span>원본영상</span><i class="dfold__cnt">' + videoCount + '개</i>' + '<span class="dfold__arrow">' + I.arrow + '</span></summary><div class="dpanel"><div class="videos">' + videos + refVideos + '</div>' +
         '<p class="note-line">세 사람의 채널 영상으로 연결됩니다. 옥주부는 참고 영상으로만 담았습니다.</p></div></details>' +
 
-      '<details class="dfold">' + '<summary>' + I.pot + '<span>소개 · 도구 사기 · 사진 출처</span><span class="dfold__arrow">' + I.arrow + '</span></summary><div class="dpanel">' +
+      '<details class="dfold">' + '<summary>' + I.pot + '<span>소개 · 최저가 구매 · 사진 출처</span><span class="dfold__arrow">' + I.arrow + '</span></summary><div class="dpanel">' +
         (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
         '<div class="srcline"><p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
       '</div></details>' +
 
-      trioBanner('detail') +
+      trioBanner('detail', r) +
+      recipeShopSec(r) +
       '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
     '</div>';
   }
@@ -867,6 +949,7 @@
         '<p class="note-line">공개 데이터를 한국어로 옮긴 레시피입니다. 사진·3합 팁은 제공되지 않습니다.</p></div>' +
       '</div></details>' +
 
+      recipeShopSec(r) +
       ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥이의3합 · 공개 레시피(한국어 번역)</p></div>') +
     '</div>';
   }
