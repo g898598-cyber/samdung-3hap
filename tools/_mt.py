@@ -52,6 +52,12 @@ def translate_many(texts, cache, batch_chars=1800, log=None):
     for b in batches:
         out = _get(b)
         for src, dst in zip(b, out):
+            if not (dst or "").strip():
+                # 빈 응답은 한 건씩 다시 시도
+                try:
+                    dst = _get([src], tries=3)[0]
+                except Exception:
+                    dst = ""
             cache[src] = dst
         done += len(b)
         if log and done % 400 < len(b):

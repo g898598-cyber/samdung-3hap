@@ -12,10 +12,11 @@ import kcook  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "public_recipes.json")
+SRC = os.path.join(ROOT, "data", "public_recipes.en.json")
 
 
 def main():
-    d = json.load(open(DATA, encoding="utf-8"))
+    d = json.load(open(SRC, encoding="utf-8"))
     cache = _mt.load_cache()
 
     # 1) 'To serve X' 같은 껍데기 줄의 알맹이부터 번역
@@ -40,7 +41,7 @@ def main():
         n += 1
         en_name = x.get("nameEn") or x["name"]
         x["nameEn"] = en_name
-        x["name"] = kcook.name(cache.get(en_name, en_name), en_name)
+        x["name"] = kcook.name(cache.get(en_name) or en_name, en_name)
 
         new_ing = []
         for i in x["ingredients"]:
@@ -49,14 +50,14 @@ def main():
                 fmt, core = sp
                 line = fmt.format(kcook.ingredient(cache.get(core, core), core))
             else:
-                line = kcook.ingredient(cache.get(i, i), i)
+                line = kcook.ingredient(cache.get(i) or i, i)
             new_ing.append(line)
         x["ingredients"] = new_ing
 
-        x["steps"] = [kcook.polish(cache.get(s, s), s) for s in x["steps"]]
+        x["steps"] = [kcook.polish(cache.get(s) or s, s) for s in x["steps"]]
         if x.get("tip"):
             x["tipEn"] = x["tip"]
-            x["tip"] = kcook.polish(cache.get(x["tip"], x["tip"]), x["tip"])
+            x["tip"] = kcook.polish(cache.get(x["tip"]) or x["tip"], x["tip"])
         if x.get("tags"):
             x["tags"] = [kcook.TAGS.get(t, t) for t in x["tags"]]
 
