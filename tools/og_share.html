@@ -2,16 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8" />
-<!-- 카카오톡·SNS 공유 미리보기 카드 (1200×630) — v1.8.0 '가운데 글씨 + 아래 치킨 + 옥철이 감성 세쌍둥이' 버전.
+<!-- 카카오톡·SNS 공유 미리보기 카드 (1200×630) — v1.8.2 '글씨 1.5배 · 접시에 담긴 치킨 · 삼둥이 상체'
      tools/make_og_share.py 가 이 파일을 헤드리스 크로미움으로 찍어
      assets/images/og-share.png 를 만든다. 여기서 직접 열어도 미리보기 된다.
-     배경 사진: assets/images/og-chicken-band.jpg
-       원본 Pexels #32067295 "Delicious Crispy Fried Chicken Wings on Plate" (Miro Vrlik, Pexels License — 출처 표기 불필요, 상업적 사용 가능)
-       크롭(나무 바닥을 덜어내고 접시·치킨만) + 밝기·채도 보정본. AI 생성 아님(실사).
-     글씨는 전부 가운데 정렬. 치킨은 아래쪽으로 줄여 배치하고
-     위·왼쪽 가장자리를 부드러운 그라데이션으로 지워 크림색 바탕과 한 화면처럼 잇는다.
-     가운데 아래에는 전상숙 님이 고정한 세쌍둥이(여2·남1) — 왼쪽 여아는 치킨을 먹고,
-     가운데 남아는 포크로 집으려 하고, 오른쪽 여아는 군침을 흘린다. 얼굴·머리·화풍은 고정 원본 그대로. -->
+     배경 접시: assets/images/og-chicken-plate.png
+       흰 접시에 담긴 황금빛 프라이드치킨(접시 테두리 전체가 보이는 사진). 바탕을 카드 크림색(#FFF9F0)에
+       맞춰 두어 카드에 그대로 얹으면 이음매가 보이지 않는다.
+     삼둥이: assets/images/chars/triplets-chicken-bust.png
+       고정 원본(assets/images/chars/triplets-chicken.png)에서 허리 위 상체만 잘라낸 것.
+       얼굴·머리·화풍은 원본 그대로, 발·신발은 잘라 카드 아래 테두리에서 상체가 끝난다. -->
 <style>
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-ExtraBold.woff2"); font-weight: 800; }
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-Bold.woff2"); font-weight: 700; }
@@ -21,104 +20,87 @@
   html, body { width: 1200px; height: 630px; }
   body { font-family: P, 'Noto Color Emoji', sans-serif; -webkit-font-smoothing: antialiased; }
 
-  .card { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #FFF9F0;
-    display: flex; flex-direction: column; align-items: center; }
+  .card { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #FFF9F0; }
 
-  /* 따뜻한 크림 바탕 — 위쪽에 은은한 빛 번짐 */
+  /* 바탕 — 위쪽만 은은한 빛, 아래는 접시 사진 바탕색과 같은 #FFF9F0 */
   .bg { position: absolute; inset: 0;
     background:
-      radial-gradient(60% 62% at 50% -8%, rgba(255,214,150,.34), rgba(255,214,150,0) 72%),
-      radial-gradient(42% 46% at 4% 96%, rgba(255,186,92,.16), rgba(255,186,92,0) 70%),
-      radial-gradient(42% 46% at 98% 96%, rgba(255,196,110,.14), rgba(255,196,110,0) 70%),
-      linear-gradient(180deg, #FFFBF4 0%, #FFF8EE 62%, #FFF4E4 100%); }
+      radial-gradient(58% 54% at 50% -10%, rgba(255,206,140,.40), rgba(255,214,150,0) 72%),
+      linear-gradient(180deg, #FFFCF5 0%, #FFF9F0 42%, #FFF9F0 100%); }
 
-  /* 1) 아래쪽 실사 치킨 — 위쪽 가장자리를 크림색으로 부드럽게 녹여 한 화면처럼 잇는다 */
-  .food { position: absolute; left: -20px; right: -20px; bottom: 0; height: 252px;
-    background: url("../assets/images/og-chicken-band.jpg") 58% 30% / 1260px auto no-repeat;
-    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.45) 4%, rgba(0,0,0,.9) 8%, #000 12%);
-    mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.45) 4%, rgba(0,0,0,.9) 8%, #000 12%);
-    filter: saturate(.99) brightness(1.05) contrast(1.03); }
-  /* 치킨 위쪽에 크림색을 살짝 겹쳐 색을 잇는다 */
-  .melt { position: absolute; left: 0; right: 0; bottom: 0; height: 252px;
-    background: linear-gradient(180deg, #FFF8EF 0%, rgba(255,248,239,.55) 3%, rgba(255,246,234,.18) 8%,
-        rgba(255,244,229,.04) 14%, rgba(255,243,227,0) 22%);
-    pointer-events: none; }
-  /* 세쌍둥이 뒤로 은은한 크림빛 — 복잡한 치킨 위에서도 얼굴이 또렷하게 */
-  .halo { position: absolute; left: 50%; transform: translateX(-50%); bottom: -30px; width: 660px; height: 300px;
-    background: radial-gradient(closest-side, rgba(255,251,244,.88) 0%, rgba(255,250,242,.62) 40%,
-      rgba(255,248,238,.24) 66%, rgba(255,247,236,0) 88%);
-    pointer-events: none; }
+  /* 1) 접시에 담긴 치킨 — 접시 한 개가 형태째 보이게 (사진 위 여백은 크림색이라 글씨 뒤에 깔아도 된다) */
+  .plate { position: absolute; left: 50%; transform: translateX(-50%); bottom: -280px; width: 920px; z-index: 1;
+    filter: saturate(1.04) brightness(1.03); }
 
-  /* 2) 가운데 정렬 글자 묶음 */
+  /* 2) 삼둥이 — 접시 앞, 카드 아래 테두리에서 상체가 끝난다 */
+  .kids { position: absolute; left: 50%; transform: translateX(-50%); bottom: -12px; width: 470px; z-index: 4;
+    filter: drop-shadow(0 10px 16px rgba(96,40,6,.30)); }
+
+  /* 3) 글씨 묶음 */
   .stack { position: relative; z-index: 3; width: 100%; display: flex; flex-direction: column; align-items: center; }
 
-  .brand { margin-top: 20px; display: flex; align-items: center; gap: 10px; }
-  .brand img { width: 44px; height: 44px; border-radius: 13px;
-    box-shadow: 0 5px 14px rgba(120,52,10,.24), 0 0 0 2px rgba(255,255,255,.9); }
-  .brand .word { font-weight: 800; font-size: 27px; letter-spacing: -0.03em; color: #2B1508; }
+  .brand { position: absolute; top: 14px; left: 26px;
+    display: flex; align-items: center; gap: 9px; z-index: 5; }
+  .brand img { width: 42px; height: 42px; border-radius: 13px;
+    box-shadow: 0 6px 16px rgba(120,52,10,.24), 0 0 0 2px rgba(255,255,255,.9); }
+  .brand .word { font-weight: 800; font-size: 26px; letter-spacing: -0.03em; color: #2B1508; }
   .brand .word em { font-style: normal; color: #E23A0B; }
 
-  .badge { margin-top: 8px; display: inline-flex; align-items: center; gap: 10px;
-    height: 50px; padding: 0 22px 0 18px; border-radius: 999px;
+  .badge { margin-top: 12px; display: inline-flex; align-items: center; gap: 11px;
+    height: 64px; padding: 0 27px 0 23px; border-radius: 999px;
     background: linear-gradient(180deg, #FF4326 0%, #DE1700 100%);
-    box-shadow: 0 9px 20px rgba(196,28,0,.28), 0 0 0 3px rgba(255,197,45,.95), inset 0 2px 0 rgba(255,255,255,.32);
-    font-weight: 800; font-size: 25px; letter-spacing: -0.035em; color: #fff; white-space: nowrap; }
-  .badge .fire { font-size: 26px; filter: drop-shadow(0 1px 2px rgba(120,20,0,.35)); }
+    box-shadow: 0 11px 24px rgba(196,28,0,.30), 0 0 0 4px rgba(255,197,45,.95), inset 0 2px 0 rgba(255,255,255,.32);
+    font-weight: 800; font-size: 34px; letter-spacing: -0.035em; color: #fff; white-space: nowrap; }
+  .badge .fire { font-size: 33px; filter: drop-shadow(0 1px 2px rgba(120,20,0,.35)); }
   .badge .free { color: #FFE14D; }
 
-  .hook { margin-top: 10px; position: relative; font-weight: 800; font-size: 88px; line-height: .98;
-    letter-spacing: -0.058em; text-align: center;
-    filter: drop-shadow(0 4px 0 rgba(92,30,0,.30)) drop-shadow(0 10px 16px rgba(140,45,0,.18)); }
+  .hook { margin-top: 6px; position: relative; font-weight: 800; font-size: 124px; line-height: 1.0;
+    letter-spacing: -0.058em; text-align: center; white-space: nowrap;
+    filter: drop-shadow(0 5px 0 rgba(92,30,0,.30)) drop-shadow(0 12px 18px rgba(140,45,0,.18)); }
   .hook .out { position: absolute; left: 0; right: 0; top: 0; color: #3C1A00;
-    -webkit-text-stroke: 10px #3C1A00; }
+    -webkit-text-stroke: 13px #3C1A00; }
   .hook .fill { position: relative; display: block;
     background: linear-gradient(178deg, #FFF06B 4%, #FFE14D 38%, #FFD426 72%, #FFC400 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-  .l2 { margin-top: 8px; font-weight: 800; font-size: 40px; line-height: 1.14; letter-spacing: -0.05em;
-    color: #26120A; text-shadow: 0 1px 0 rgba(255,255,255,.65); }
+  .l2 { margin-top: 6px; font-weight: 800; font-size: 56px; line-height: 1.08; letter-spacing: -0.05em;
+    color: #26120A; text-shadow: 0 1px 0 rgba(255,255,255,.75); white-space: nowrap; }
   .l2 em { font-style: normal; color: #E23A0B; }
-  .l2 .l3 { font-size: 46px; color: #E8560C; }
+  .l2 .l3 { font-size: 62px; color: #E8560C; }
   .l2 .l3 span { color: #26120A; }
 
   /* 세 사람 유튜브 채널 로고 버튼 3개 */
-  .chans { margin-top: 9px; display: flex; align-items: center; gap: 10px; }
-  .chan { display: flex; align-items: center; gap: 8px; height: 50px; padding: 0 15px 0 9px;
-    border-radius: 14px; background: rgba(255,255,255,.95); border: 1.5px solid rgba(238,198,152,.9);
-    box-shadow: 0 7px 16px rgba(120,58,10,.14), inset 0 1px 0 rgba(255,255,255,.9); }
-  .chan img { width: 34px; height: 34px; border-radius: 10px; object-fit: cover; flex: none;
-    box-shadow: 0 0 0 1.5px rgba(214,170,120,.55); background: #FFF4E4; }
-  .chan .nm { font-weight: 800; font-size: 22px; letter-spacing: -0.04em; color: #33190B; white-space: nowrap; }
+  .chans { margin-top: 10px; display: flex; align-items: center; gap: 12px; }
+  .chan { display: flex; align-items: center; gap: 10px; height: 68px; padding: 0 21px 0 11px;
+    border-radius: 17px; background: rgba(255,255,255,.97); border: 2px solid rgba(238,198,152,.95);
+    box-shadow: 0 9px 20px rgba(120,58,10,.16), inset 0 1px 0 rgba(255,255,255,.9); }
+  .chan img { width: 47px; height: 47px; border-radius: 13px; object-fit: cover; flex: none;
+    box-shadow: 0 0 0 2px rgba(214,170,120,.55); background: #FFF4E4; }
+  .chan .nm { font-weight: 800; font-size: 31px; letter-spacing: -0.04em; color: #33190B; white-space: nowrap; }
 
   /* 아래 포인트 */
-  .points { margin-top: 6px; display: flex; align-items: center; gap: 9px; }
-  .pt { display: inline-flex; align-items: center; gap: 7px; height: 42px; padding: 0 15px; border-radius: 12px;
-    background: rgba(255,244,226,.96); border: 1.5px solid rgba(240,206,162,.95);
-    font-weight: 700; font-size: 21px; color: #4A2A12; letter-spacing: -0.03em; white-space: nowrap;
-    box-shadow: 0 6px 14px rgba(120,58,10,.12); }
+  .points { margin-top: 10px; display: flex; align-items: center; gap: 12px; }
+  .pt { display: inline-flex; align-items: center; gap: 9px; height: 58px; padding: 0 21px; border-radius: 16px;
+    background: rgba(255,244,226,.98); border: 2px solid rgba(240,206,162,.95);
+    font-weight: 700; font-size: 29px; color: #4A2A12; letter-spacing: -0.03em; white-space: nowrap;
+    box-shadow: 0 8px 18px rgba(120,58,10,.14); }
   .pt b { color: #C41D02; font-weight: 800; }
-  .pt .ck { display: inline-flex; align-items: center; justify-content: center; width: 23px; height: 23px; border-radius: 50%;
-    background: linear-gradient(180deg, #FFD34A 0%, #FFAE00 100%); color: #3A1F00; font-size: 15px; font-weight: 800;
+  .pt .ck { display: inline-flex; align-items: center; justify-content: center; width: 31px; height: 31px; border-radius: 50%;
+    background: linear-gradient(180deg, #FFD34A 0%, #FFAE00 100%); color: #3A1F00; font-size: 18px; font-weight: 800;
     box-shadow: inset 0 -1px 0 rgba(160,90,0,.35); }
-
-  /* 3) 가운데 아래 — 고정 삼둥이(치킨 먹기·포크로 집기·군침) v1.8.1 */
-  .kids { position: absolute; left: 50%; transform: translateX(-50%); bottom: 2px; width: 410px; z-index: 4;
-    filter: drop-shadow(0 10px 18px rgba(84,30,0,.26)); }
 </style>
 </head>
 <body>
   <div class="card">
     <div class="bg"></div>
-    <div class="food"></div>
-    <div class="melt"></div>
-    <div class="halo"></div>
+    <img class="plate" src="../assets/images/og-chicken-plate.png" alt="" />
+
+    <div class="brand">
+      <img src="../assets/images/icon-192.png" alt="" />
+      <span class="word">삼둥이의<em>3합</em></span>
+    </div>
 
     <div class="stack">
-      <div class="brand">
-        <img src="../assets/images/icon-192.png" alt="" />
-        <span class="word">삼둥이의<em>3합</em></span>
-      </div>
-
       <div class="badge">
         <span class="fire">🔥</span>
         <span>아직도 유튜브 일일이 찾아보세요?</span>
@@ -141,11 +123,12 @@
       </div>
     </div>
 
-    <img class="kids" src="../assets/images/chars/triplets-chicken.png" alt="" />
+    <img class="kids" src="../assets/images/chars/triplets-chicken-bust.png" alt="" />
   </div>
 <script>
   (function () {
-    var n = new URLSearchParams(location.search).get('count');
+    var q = new URLSearchParams(location.search);
+    var n = q.get('count');
     if (n && !isNaN(Number(n))) document.getElementById('cnt').textContent = Number(n).toLocaleString('ko-KR');
   })();
 </script>
