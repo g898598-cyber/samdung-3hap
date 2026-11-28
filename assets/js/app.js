@@ -142,7 +142,7 @@
 
   /* ── 수량 계산 ──────────────────────────────────────────── */
   // 0.33개, 66.67g 같은 지저분한 소수 대신 단위에 맞춰 깔끔하게 보여 준다.
-  const COUNT_UNITS = ['개', '모', '대', '쪽', '장', '마리', '봉', '캔', '알', '토막', '뿌리', '컵', '인분', '줄기', '팩'];
+  const COUNT_UNITS = ['개', '모', '대', '쪽', '장', '마리', '봉', '캔', '알', '토막', '뿌리', '컵', '인분', '줄기', '팩', 'L', '공기', '줌'];
   const FRACTIONS = [[0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
 
   function fmtQty(v, unit) {
@@ -166,9 +166,9 @@
       if (Math.abs(v - 1) < 0.1) return '1' + u;
       return best[1] + u;
     }
-    // 단위가 없는 경우(약간 등)
-    if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
-    return String(Math.round(v * 10) / 10);
+    // 그 밖의 단위(줌·공기·L 등)는 수치 뒤에 단위를 붙인다
+    if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v)) + u;
+    return String(Math.round(v * 10) / 10) + u;
   }
 
   function qtyText(item, base, servings) {
@@ -328,6 +328,29 @@
   }
 
   /* ── 화면: 둘러보기 ─────────────────────────────────────── */
+  /* ── 세쌍둥이 캐릭터 (직접 그린 그림 느낌으로 배치) ──────── */
+  function trioBanner(kind) {
+    if (kind === 'home') {
+      return '<div class="trio trio--home">' +
+        '<div class="trio__copy"><p class="trio__eyebrow">세쌍둥이의 부엌</p><strong>오늘 뭐 먹지?</strong>' +
+        '<p class="trio__sub">세 사람의 비법에서 골라 보세요.<br>세쌍둥이도 잘 먹는 한 그릇.</p></div>' +
+        '<img src="assets/images/trio-hero.png" alt="앞치마와 요리 모자를 쓰고 환하게 웃는 세쌍둥이" loading="lazy" />' +
+        '</div>';
+    }
+    if (kind === 'detail') {
+      return '<div class="trio trio--eatsign">' +
+        '<img src="assets/images/trio-eat.png" alt="밥상에 둘러앉아 맛있게 먹는 세쌍둥이" loading="lazy" />' +
+        '<div class="trio__copy"><strong>맛있게 먹자!</strong><p class="trio__sub">오늘 한 끼, 수고했어요.</p></div>' +
+        '</div>';
+    }
+    const filled = kind === 'shop-filled';
+    return '<div class="trio trio--shop">' +
+      '<div class="trio__copy"><strong>' + (filled ? '장보기 완료!' : '장보러 가 볼까요?') + '</strong>' +
+      '<p class="trio__sub">' + (filled ? '장바구니 들고 세쌍둥이가<br>기다리고 있어요.' : '레시피에서 재료를 담으면<br>여기에 차꼭차꼭 모여요.') + '</p></div>' +
+      '<img src="assets/images/trio-shop.png" alt="장바구니를 밀며 환호하는 세쌍둥이" loading="lazy" />' +
+      '</div>';
+  }
+
   function viewHome() {
     const list = listRecipes();
     const tk = tokens();
@@ -391,6 +414,8 @@
           '<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="요리명·재료 검색  (없는 요리도 영상으로)" value="' + esc(state.q) + '" aria-label="요리명·재료 검색" />' +
           '<button class="search__clear" type="button" data-act="clear-q" aria-label="검색어 지우기">' + I.close + '</button>' +
         '</div>' +
+
+        trioBanner('home') +
 
         '<div class="fourline">' +
           '<span class="fourline__t">세 사람의 한 끼</span>' +
@@ -458,6 +483,7 @@
     const items = store.shop;
     if (!items.length) {
       return '<div class="page"><div class="shop-head"><h1>장보기</h1><p>레시피에서 담은 재료가 여기에 모입니다.</p></div>' +
+        trioBanner('shop-empty') +
         emptyHTML('장보기 목록이 비어 있어요', '레시피 상세에서 ‘장보기에 담기’를 눌러 보세요') + '</div>';
     }
     const groups = {};
@@ -477,6 +503,7 @@
 
     return '<div class="page">' +
       '<div class="shop-head"><h1>장보기</h1><p>' + items.length + '개 담음 · ' + doneN + '개 완료</p></div>' +
+      trioBanner('shop-filled') +
       groupHTML +
       '<div class="shop-bar">' +
         '<button type="button" data-act="copy-shop">목록 복사</button>' +
@@ -575,6 +602,7 @@
     [/오징어|쭈꾸미|낙지/, '🦑'],
     [/고등어|갈치|동태|황태|명태|멸치|참치|바지락|해물|생선/, '🐟'],
     [/순대/, '🌭'],
+    [/묵은지|김치|배추김치|깍두기/, '🥬'],
     [/두부|비지|묵/, '🍥'],
     [/치즈|버터|우유|생크림/, '🧀'],
     [/밀가루|전분|빵가루|찹쌀|카레가루|찹쌀풀/, '🌾'],
@@ -612,6 +640,89 @@
     return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + ' (Wikimedia Commons)</p>';
   }
 
+  /* ── 단계별 재료 스티커: 단계 글에서 재료를 찾아 인분에 맞춰 보여 준다 ── */
+  var ING_SYN = [
+    [/김치|묵은지/, ['김치', '묵은지', '배추김치']],
+    [/돼지|앞다리|목살|삼겹|다짐육|등심|사태|양지|갈비|불고기용/, ['돼지고기', '고기', '앞다리살', '목살', '삼겹살', '다짐육', '등심']],
+    [/소고기|쇠고기|한우/, ['소고기', '쇠고기', '고기']],
+    [/닭|영계/, ['닭', '닭고기', '닭다리살']],
+    [/달걀|계란/, ['달걀', '계란']],
+    [/간장/, ['간장']],
+    [/대파|쪽파|실파/, ['대파', '쪽파', '실파']],
+    [/마늘/, ['마늘']],
+    [/양파/, ['양파']],
+    [/설탕/, ['설탕']],
+    [/물엿/, ['물엿']],
+    [/맛술|미림|청주/, ['맛술', '미림']],
+    [/참기름|들기름/, ['참기름']],
+    [/고춧가루/, ['고춧가루']],
+    [/고추장/, ['고추장']],
+    [/된장/, ['된장']],
+    [/두부/, ['두부']],
+    [/어묵/, ['어묵']],
+    [/떡/, ['떡', '떡볶이떡']],
+    [/멸치/, ['멸치', '잔멸치']],
+    [/미역/, ['미역', '건미역']],
+    [/버섯/, ['버섯']],
+    [/새우젓/, ['새우젓']],
+    [/깨/, ['깨']],
+    [/식용유|올리브유|포도씨유|카놀라유|^기름$/, ['기름', '식용유']],
+    [/후추/, ['후추', '후춧가루']]
+  ];
+  var ING_PREFIX = ['다진', '삶은', '익은', '국물용', '볶음탕용', '불고기용', '국거리', '채썬', '다짐', '잘게', '통'];
+
+  function hitKey(t, k) {
+    if (!k) return false;
+    if (k.length >= 2) return t.indexOf(k) > -1;
+    return new RegExp(k + '(?=$|[\\s0-9]|[을은이가과를도와서만에한])').test(t);
+  }
+
+  function bareName(n) {
+    for (var i = 0; i < ING_PREFIX.length; i++) {
+      var p = ING_PREFIX[i];
+      if (n.indexOf(p) === 0) return { p: p, bare: n.slice(p.length).replace(/^\s+/, '') };
+    }
+    return null;
+  }
+
+  function ingHit(t, x) {
+    var n = String(x.n || '');
+    if (n === '물') return /(^|[^가-힣])물(?=$|[\s0-9]|[을은이과를만도])/.test(t);
+    if (t.indexOf(n) > -1) return true;
+    var b = bareName(n);
+    if (b) {
+      if (!b.bare || !hitKey(t, b.bare)) return false;
+      return !ING_PREFIX.some(function (p) {
+        return p !== b.p && (t.indexOf(p + ' ' + b.bare) > -1 || t.indexOf(p + b.bare) > -1);
+      });
+    }
+    var keys = ingKeys(x);
+    for (var i = 0; i < keys.length; i++) {
+      if (keys[i] !== n && hitKey(t, keys[i])) return true;
+    }
+    return false;
+  }
+  var ING_MOD = /(다진|삶은|익은|잘 익은|국물용|볶음탕용|불고기용|국거리|채썬|다짐|잘게|얇게|큼직하게|통)/g;
+
+  function ingKeys(x) {
+    var n = String((x && x.n) || '');
+    var keys = [];
+    var add = function (k) { if (k && keys.indexOf(k) < 0) keys.push(k); };
+    add(n);
+    var flat = n.replace(/[()]/g, ' ').replace(ING_MOD, ' ').replace(/\s+/g, ' ').trim();
+    add(flat);
+    flat.split(' ').forEach(add);
+    ING_SYN.forEach(function (p) { if (p[0].test(n)) p[1].forEach(add); });
+    return keys;
+  }
+
+  function stepIngredients(r, step) {
+    var t = String((step && (step.title + ' ' + step.desc)) || '');
+    var all = (r.ingredients.main || []).map(function (x) { return { x: x, sauce: false }; })
+      .concat((r.ingredients.sauce || []).map(function (x) { return { x: x, sauce: true }; }));
+    return all.filter(function (o) { return ingHit(t, o.x); });
+  }
+
   function viewDetail(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const base = r.baseServings || 2;
@@ -623,22 +734,23 @@
     const ingChip = function (x, sauce) {
       return '<span class="ingc' + (sauce ? ' ingc--sauce' : '') + '">' +
         '<i class="ingi" aria-hidden="true">' + ingIcon(x.n) + '</i>' +
-        '<span class="ingt">' + esc(x.n) + ' <b>' + esc(qtyText(x, base, servings)) + '</b></span></span>';
+        '<span class="ingt">' + esc(x.n) + '</span>' +
+        '<b>' + esc(qtyText(x, base, servings)) + '</b></span>';
     };
     const allIng = [].concat(r.ingredients.main || [], r.ingredients.sauce || []);
 
     const steps = (r.steps || []).map(function (s, i) {
+      const mine = stepIngredients(r, s).slice(0, 6);
+      const stickers = mine.length ? '<div class="stin">' + mine.map(function (o) {
+        return '<span class="stin__chip' + (o.sauce ? ' is-sauce' : '') + '"><i aria-hidden="true">' + ingIcon(o.x.n) + '</i>' + esc(String(o.x.n).replace(/\s*\([^)]*\)/g, '')) + '<b>' + esc(qtyText(o.x, base, servings)) + '</b></span>';
+      }).join('') + '</div>' : '';
       return '<li class="st" data-act="step">' +
         '<span class="st__n">' + (i + 1) + '</span>' +
         '<div class="st__b"><p class="st__t">' + esc(s.title) + '</p>' +
-        '<p class="st__d">' + esc(s.desc) + '</p></div>' +
+        '<p class="st__d">' + esc(s.desc) + '</p>' + stickers + '</div>' +
         (s.timer ? '<button class="st__timer" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '" aria-label="' + fmtDur(s.timer) + ' 타이머">' + I.timer + fmtDur(s.timer) + '</button>' : '') +
         '</li>';
     }).join('');
-
-    const timerList = (r.steps || []).filter(function (s) { return s.timer; }).map(function (s) {
-      return '<button class="tline" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '">' + I.timer + '<span>' + esc(s.title) + '</span><b>' + fmtDur(s.timer) + '</b></button>';
-    }).join('') || '<p class="note-line">이 요리는 단계별 타이머가 없어요. 위 조리 순서의 시계 아이콘을 눌러 직접 맞출 수 있어요.</p>';
 
     const tipPills = PERSON_ORDER.map(function (k) {
       const p = PEOPLE[k] || {};
@@ -697,25 +809,29 @@
       '<span class="buy-row__txt"><strong>' + esc(tv.name || '요리건강tv') + '에서 보기</strong><span>이 요리 영상 모아 보기</span></span>' +
       '<span class="buy-row__go is-tv">보기</span></a>' : '';
 
+    const videoCount = PERSON_ORDER.concat(REF_ORDER).filter(function (k) { return (r.videos || {})[k]; }).length;
+
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      '<div class="dchips">' +
-        '<details class="dchip"><summary>' + I.play + '원본영상</summary><div class="dpanel"><div class="videos">' + videos + refVideos + '</div>' +
-          '<p class="note-line">세 사람의 채널 영상으로 연결됩니다. 옥주부는 참고 영상으로만 담았습니다.</p></div></details>' +
-        '<details class="dchip"><summary>' + I.spark + '3합 비법</summary><div class="dpanel">' +
-          '<div class="people">' + tipPills + '</div>' +
-          '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '"><p class="tipbox__who">' + esc(tipPerson.name || '') + '의 비법</p><p class="tipbox__txt">' + esc(tipText) + '</p></div>' +
-          refTips + '</div></details>' +
-        '<details class="dchip"><summary>' + I.timer + '타이머</summary><div class="dpanel"><div class="tlines">' + timerList + '</div></div></details>' +
-        '<details class="dchip"><summary>' + I.cart + '장보기</summary><div class="dpanel"><button class="btn-wide" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.cart + '장보기에 담기</button>' +
-          '<p class="note-line">재료 ' + allIng.length + '가지를 지금 인분(' + servings + '인분) 기준으로 담습니다.</p></div></details>' +
+      '<div class="dhero">' +
+        (r.image ? '<img src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '') +
+        '<span class="dhero__shade" aria-hidden="true"></span>' +
+        (r.tagline ? '<span class="dhero__tag">' + esc(r.tagline) + '</span>' : '') +
+      '</div>' +
+      photoLine(r) +
+
+      '<div class="dacts" role="group" aria-label="빠른 실행">' +
+        '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1" aria-label="원본영상 ' + videoCount + '개 보기"><span class="dact__ico">' + I.play + '</span><b>원본영상</b><span class="dact__sub">' + videoCount + '개 영상</span></button>' +
+        '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips" aria-label="3합 비법 보기"><span class="dact__ico">' + I.spark + '</span><b>3합 비법</b><span class="dact__sub">세 사람 팁</span></button>' +
+        '<button class="dact dact--shop" type="button" data-act="add-shop" data-id="' + r.id + '" aria-label="재료 ' + allIng.length + '가지 장보기에 담기"><span class="dact__ico">' + I.cart + '</span><b>장보기</b><span class="dact__sub">재료 ' + allIng.length + '가지</span></button>' +
       '</div>' +
 
       '<div class="dsec">' +
         '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · <b class="sauce-t">양념</b>은 빨간 글씨</span></div>' +
         '<div class="ing4">' + (r.ingredients.main || []).map(function (x) { return ingChip(x, false); }).join('') +
           (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true); }).join('') + '</div>' +
+        '<p class="dguide">인분을 바꾸면 양이 함께 바뀝니다 · 재료 ' + allIng.length + '가지</p>' +
       '</div>' +
 
       '<div class="dsec dsec--steps">' +
@@ -723,14 +839,25 @@
         '<ol class="steps2' + ((r.steps || []).length > 9 ? ' steps2--dense' : '') + '">' + steps + '</ol>' +
       '</div>' +
 
-      '<details class="dmore"><summary>손질 팁 · 도구 사기 · 소개 더 보기</summary><div class="dpanel">' +
+      '<div class="dsec dsec--tips" id="secTips">' +
+        '<div class="dsec__h"><h2>3합 비법</h2><span>' + esc(tipPerson.short || '세 사람') + '의 한 끼 비법 · 이름을 눌러 바꿔요</span></div>' +
+        '<div class="people">' + tipPills + '</div>' +
+        '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '"><p class="tipbox__who">' + esc(tipPerson.name || '') + '의 비법</p><p class="tipbox__txt">' + esc(tipText || '이 사람의 비법은 아직 정리하지 못했어요.') + '</p></div>' +
+        refTips +
+      '</div>' +
+
+      (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
+
+      '<details class="dfold" id="secVideos"><summary>' + I.play + '<span>원본영상</span><i class="dfold__cnt">' + videoCount + '개</i>' + '<span class="dfold__arrow">' + I.arrow + '</span></summary><div class="dpanel"><div class="videos">' + videos + refVideos + '</div>' +
+        '<p class="note-line">세 사람의 채널 영상으로 연결됩니다. 옥주부는 참고 영상으로만 담았습니다.</p></div></details>' +
+
+      '<details class="dfold">' + '<summary>' + I.pot + '<span>소개 · 도구 사기 · 사진 출처</span><span class="dfold__arrow">' + I.arrow + '</span></summary><div class="dpanel">' +
         (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
-        (r.handling ? '<div class="handling" style="margin:10px 0 0">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div>' : '') +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
-        photoLine(r) +
         '<div class="srcline"><p>출처 · 삼둥이의3합 100선 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
       '</div></details>' +
 
+      trioBanner('detail') +
       '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
     '</div>';
   }
@@ -1146,6 +1273,17 @@
     }
     if (act === 'timer') {
       startTimer(Number(el.dataset.sec), el.dataset.step);
+      return;
+    }
+    if (act === 'jump') {
+      const target = document.getElementById(el.dataset.to);
+      if (!target) return;
+      if (el.dataset.open && target.tagName === 'DETAILS') target.open = true;
+      const y = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 58);
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      target.classList.remove('is-flash');
+      void target.offsetWidth;
+      target.classList.add('is-flash');
       return;
     }
     if (act === 'tip') {
