@@ -1037,3 +1037,13 @@ html.large .bigbtn__txt b { font-size: 1.3rem; }
 .trio--home { background: linear-gradient(135deg, #EAF7F1 0%, #E7F2FB 48%, #FDEFE2 100%); box-shadow: inset 0 0 0 1px rgba(120, 170, 160, .14); }
 .trio--home .trio__eyebrow { color: #2E8B72; }
 .trio--home .trio3 img { height: 96px; }
+/* v1.7 final · 상단 3버튼 가로 한 줄 슬림 */
+.dacts .dact { flex-direction: row; align-items: center; justify-content: center; gap: 5px; min-height: 44px; padding: 0 6px; border-radius: 12px; }
+.dacts .dact__ico { width: 20px; height: 20px; border-radius: 7px; }
+.dacts .dact__ico svg { width: 12px; height: 12px; }
+.dacts .dact b { font-size: .8rem; letter-spacing: -0.03em; }
+.dacts .dact__sub { display: none; }
+/* 재료 글씨 크게 (요리하며 읽기 쉽게) */
+.ingc { font-size: 1.16rem; line-height: 1.5; }
+.ingc b { font-size: 1.02em; }
+html.large .ingc { font-size: 1.28rem; }
