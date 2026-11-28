@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>삼둥이의3합 · 네 사람의 한 끼</title>
+<meta name="description" content="추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형 · 옥주부(정종철). 네 사람의 비법을 한 그릇에 담은 집밥 100선 + 공개 레시피 1,900선. 없는 요리도 4인 채널 영상으로 바로 찾습니다." />
+<meta name="theme-color" content="#F1592A" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="삼둥이의3합" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="assets/images/icon-192.png" />
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+<link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ── 상단 헤더 (홈/장보기/내 레시피 공통) ───────────────────── -->
+  <header class="appbar" id="appbar">
+    <a class="brand" href="#home" aria-label="삼둥이의3합 홈">
+      <span class="brand__mark"><img src="assets/images/icon-192.png" alt="" /></span>
+      <span class="brand__word">삼둥이의<em>3합</em></span>
+    </a>
+    <button class="scale-btn" id="scaleToggle" type="button" aria-pressed="false" aria-label="글씨 크게 보기">
+      <span class="scale-btn__ga">가</span>
+      <span class="scale-btn__txt">큰 글씨</span>
+    </button>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <!-- ── 하단 탭 ────────────────────────────────────────────── -->
+  <nav class="tabbar" id="tabbar" aria-label="주요 메뉴">
+    <a class="tab" data-tab="home" href="#home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+      <span>둘러보기</span>
+    </a>
+    <a class="tab" data-tab="types" href="#types">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
+      <span>요리 종류</span>
+    </a>
+    <a class="tab" data-tab="shop" href="#shop">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span>장보기</span>
+      <i class="tab__dot" id="shopDot" hidden></i>
+    </a>
+    <a class="tab" data-tab="my" href="#my">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.2-4.4-7.2-9.2A4.3 4.3 0 0 1 12 7.8a4.3 4.3 0 0 1 7.2 3c0 4.8-7.2 9.2-7.2 9.2Z"/></svg>
+      <span>내 레시피</span>
+    </a>
+  </nav>
+
+  <!-- ── 타이머 시트 ────────────────────────────────────────── -->
+  <div class="sheet" id="timerSheet" hidden>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="timerTitle">
+      <div class="sheet__grip"></div>
+      <p class="sheet__label" id="timerStep">조리 타이머</p>
+      <p class="sheet__title" id="timerTitle">0:00</p>
+      <div class="timer-bar"><i id="timerBar"></i></div>
+      <div class="timer-actions">
+        <button class="tbtn" id="timerMinus" type="button">−1분</button>
+        <button class="tbtn tbtn--main" id="timerToggle" type="button">일시정지</button>
+        <button class="tbtn" id="timerPlus" type="button">+1분</button>
+      </div>
+      <button class="tbtn tbtn--ghost" id="timerClose" type="button">타이머 끄기</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

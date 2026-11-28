@@ -1,0 +1,9 @@
+node_modules/
+android/
+www/
+.DS_Store
+.cache_yt/
+.cache_fs/
+.tmp_img/
+*.keystore
+*.jks

@@ -1,0 +1,111 @@
+{
+  "_readme": [
+    "삼둥이의3합 수익화 링크 설정 파일입니다. 앱은 이 파일을 그대로 읽어 '도구·재료' 버튼을 만듭니다.",
+    "1) 네이버 브랜드 커넥트(쇼핑 커넥트)에서 상품별 '링크 발급'을 받습니다.",
+    "   스페이스: 빛든강 (ID 1022104429006912) → 쇼핑 커넥트 → 상품 찾기 → 링크 발급",
+    "2) 발급받은 링크를 items 안 해당 상품의 url 에 붙여넣고 status 를 'connected' 로 바꿉니다.",
+    "3) 새 상품을 추가하려면 items 에 같은 형식으로 한 줄 추가하고, data/recipes.json 의",
+    "   recipes[].tools / recipes[].shopping 배열에 그 id 를 적습니다.",
+    "4) 요리건강tv 연동: tv.url 에 채널 주소를 넣으면 레시피마다 '요리건강tv에서 보기' 버튼이 나타납니다.",
+    "5) status 가 pending 이면 url 은 일반 네이버쇼핑 검색으로 열립니다(수수료 없음). 대가성 문구는 항상 표시됩니다."
+  ],
+  "program": {
+    "name": "네이버 쇼핑 커넥트",
+    "spaceName": "빛든강",
+    "spaceId": "1022104429006912",
+    "campaignSearch": "https://brandconnect.naver.com/1022104429006912/campaign/search",
+    "issuedLinks": "https://brandconnect.naver.com/1022104429006912/affiliate/products-link"
+  },
+  "tv": {
+    "name": "요리건강tv",
+    "url": "https://www.youtube.com/@요리건강tv",
+    "note": "유튜브 @요리건강tv 채널(확인됨). 레시피 상세의 구매 영역 위에 '요리건강tv에서 보기' 카드가 표시됩니다."
+  },
+  "disclosure": "이 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매 시 일정액의 수수료를 받을 수 있습니다. 가격과 재고는 판매처 기준입니다.",
+  "items": {
+    "wok": {
+      "label": "무쇠 궁중팬 28cm",
+      "type": "도구",
+      "query": "무쇠 궁중팬 28cm",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EB%AC%B4%EC%87%A0%20%EA%B6%81%EC%A4%91%ED%8C%AC%2028cm"
+    },
+    "pan": {
+      "label": "코팅 프라이팬 24cm",
+      "type": "도구",
+      "query": "코팅 프라이팬 24cm",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%BD%94%ED%8C%85%20%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8C%AC%2024cm"
+    },
+    "pot": {
+      "label": "스테인리스 냄비 20cm",
+      "type": "도구",
+      "query": "스테인리스 냄비 20cm",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4%20%EB%83%84%EB%B9%84%2020cm"
+    },
+    "claypot": {
+      "label": "뚝배기 2인용",
+      "type": "도구",
+      "query": "뚝배기 2인용",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EB%9A%9D%EB%B0%B0%EA%B8%B0%202%EC%9D%B8%EC%9A%A9"
+    },
+    "spoon": {
+      "label": "계량스푼 세트",
+      "type": "도구",
+      "query": "계량스푼 세트",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EA%B3%84%EB%9F%89%EC%8A%A4%ED%91%BC%20%EC%84%B8%ED%8A%B8"
+    },
+    "gochujang": {
+      "label": "태양초 고추장 1kg",
+      "type": "재료",
+      "query": "태양초 고추장 1kg",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%ED%83%9C%EC%96%91%EC%B4%88%20%EA%B3%A0%EC%B6%94%EC%9E%A5%201kg"
+    },
+    "gochugaru": {
+      "label": "국산 고춧가루 500g",
+      "type": "재료",
+      "query": "국산 고춧가루 500g",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EA%B5%AD%EC%82%B0%20%EA%B3%A0%EC%B6%94%EA%B0%80%EB%A3%A8%20500g"
+    },
+    "soy": {
+      "label": "양조 진간장 1.7L",
+      "type": "재료",
+      "query": "양조 진간장 1.7L",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%96%91%EC%A1%B0%20%EC%A7%84%EA%B0%84%EC%9E%A5%201.7L"
+    },
+    "sesame-oil": {
+      "label": "저온압착 참기름 350ml",
+      "type": "재료",
+      "query": "저온압착 참기름 350ml",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%A0%80%EC%98%A8%EC%95%95%EC%B0%A9%20%EC%B0%B8%EA%B8%B0%EB%A6%84%20350ml"
+    },
+    "doenjang": {
+      "label": "재래식 된장 1kg",
+      "type": "재료",
+      "query": "재래식 된장 1kg",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%9E%AC%EB%9E%98%EC%8B%9D%20%EB%90%9C%EC%9E%A5%201kg"
+    },
+    "ssamjang": {
+      "label": "쌈장 500g",
+      "type": "재료",
+      "query": "쌈장 500g",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%8C%88%EC%9E%A5%20500g"
+    },
+    "saeujeot": {
+      "label": "새우젓 500g",
+      "type": "재료",
+      "query": "새우젓 500g",
+      "status": "pending",
+      "url": "https://search.shopping.naver.com/search/all?query=%EC%83%88%EC%9A%B0%EC%A0%93%20500g"
+    }
+  }
+}
