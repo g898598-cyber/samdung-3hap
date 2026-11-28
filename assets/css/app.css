@@ -1022,3 +1022,15 @@ html.large .bigbtn__txt b { font-size: 1.3rem; }
 .trio--home .trio__pic { flex: 0 0 auto; }
 .trio--home .trio3 img { height: 74px; }
 .trio--home .trio3 img { height: 86px; }
+/* v1.7 상단 3버튼 슬림화 */
+.dacts { gap: 6px; }
+.dact { min-height: 54px; padding: 6px 6px 7px; border-radius: 13px; }
+.dact__ico { width: 26px; height: 26px; border-radius: 9px; }
+.dact__ico svg { width: 14px; height: 14px; }
+.dact b { font-size: .84rem; }
+.dact__sub { font-size: .62rem; margin-top: 1px; }
+.dacts .dact { min-height: 56px; padding: 6px 4px 7px; border-radius: 13px; gap: 1px; }
+.dacts .dact__ico { width: 26px; height: 26px; border-radius: 9px; }
+.dacts .dact__ico svg { width: 14px; height: 14px; }
+.dacts .dact b { font-size: .82rem; }
+.dacts .dact__sub { font-size: .6rem; margin-top: 0; }
