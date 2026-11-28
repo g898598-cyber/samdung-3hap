@@ -7,7 +7,7 @@ import os, shutil, sys, filecmp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = sys.argv[sys.argv.index("--dest") + 1] if "--dest" in sys.argv else "/workspace/work/samdung-3hap-git"
 
-TOP_FILES = ["index.html", "manifest.json", "sw.js", "README.md", "package.json",
+TOP_FILES = ["index.html", "privacy.html", "manifest.json", "sw.js", "README.md", "package.json",
              "capacitor.config.json", ".gitignore"]
 DIRS = ["assets", "config", "tools", "ci", "data"]
 DATA_SKIP = {"photo_candidates.json", "photo_picks.json", "photo_deep.json",

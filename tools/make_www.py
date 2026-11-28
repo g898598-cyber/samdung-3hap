@@ -7,7 +7,7 @@ import os, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "www")
-ITEMS = ["index.html", "manifest.json", "sw.js", "assets", "config", "data"]
+ITEMS = ["index.html", "privacy.html", "manifest.json", "sw.js", "assets", "config", "data"]
 # 앱이 실행 중에 쓰지 않는 개발용 파일은 빼고 복사한다
 SKIP = ["data/new_recipes", "data/image_prompts.json", "data/image_prompts_extra.json", "data/translation_cache.json", "data/public_recipes.en.json"]
 
