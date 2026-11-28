@@ -1413,16 +1413,16 @@ html.large .card__meta { -webkit-line-clamp: 3; }
 .card__pop {
   position: absolute; inset: auto 0 0 0; top: auto; bottom: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
-  gap: 2px; padding: 28px 8px 22px; text-align: center;
+  gap: 3px; padding: 18px 8px 14px; text-align: center;
   background: linear-gradient(to top,
-    rgba(0, 0, 0, .50) 0%,
-    rgba(0, 0, 0, .15) 55%,
+    rgba(0, 0, 0, .42) 0%,
+    rgba(0, 0, 0, .12) 55%,
     rgba(0, 0, 0, 0) 100%);
 }
 
 .card__hook {
   font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
-  font-size: .96rem; line-height: 1.1; letter-spacing: -.005em;
+  font-size: 1.5rem; line-height: 1.06; letter-spacing: -.005em;
   color: #FFF4D6; padding: 0; max-width: 100%;
   text-shadow:
     -1.3px -1.3px 0 #2A0E00, 1.3px -1.3px 0 #2A0E00,
@@ -1431,14 +1431,14 @@ html.large .card__meta { -webkit-line-clamp: 3; }
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
   overflow: hidden; word-break: keep-all; text-wrap: balance;
 }
-.card__hook--m { font-size: .94rem; }
-.card__hook--s { font-size: .88rem; }
-.card__hook--xs { font-size: .82rem; }
+.card__hook--m { font-size: 1.4rem; }
+.card__hook--s { font-size: 1.32rem; }
+.card__hook--xs { font-size: 1.24rem; }
 
 .card__dish {
   align-self: center; margin-top: 3px; padding: 0 8px 1px;
   font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
-  font-size: .8rem; line-height: 1.22; letter-spacing: 0; color: #FFF8F2;
+  font-size: 1.08rem; line-height: 1.24; letter-spacing: 0; color: #FFF8F2;
   background: linear-gradient(180deg, #FF4326 0%, #D2150A 100%);
   border: 1px solid rgba(46, 8, 0, .85); border-radius: 7px;
   box-shadow: 0 2px 0 rgba(46, 8, 0, .45), 0 4px 10px rgba(0, 0, 0, .35);
@@ -1447,17 +1447,26 @@ html.large .card__meta { -webkit-line-clamp: 3; }
   white-space: normal; text-align: center;
 }
 
-html.large .card__hook { font-size: 1.08rem; }
-html.large .card__hook--m { font-size: 1.0rem; }
-html.large .card__hook--s { font-size: .94rem; }
-html.large .card__hook--xs { font-size: .88rem; }
-html.large .card__dish { font-size: .9rem; }
+html.large .card__hook { font-size: 1.6rem; }
+html.large .card__hook--m { font-size: 1.5rem; }
+html.large .card__hook--s { font-size: 1.4rem; }
+html.large .card__hook--xs { font-size: 1.32rem; }
+html.large .card__dish { font-size: 1.16rem; }
 
 @media (max-width: 359px) {
-  .card__hook { font-size: .94rem; }
-  .card__hook--m { font-size: .88rem; }
-  .card__hook--s { font-size: .82rem; }
-  .card__hook--xs { font-size: .78rem; }
-  .card__dish { font-size: .8rem; padding: 0 6px 1px; }
-  .card__pop { padding: 22px 6px 16px; }
+  .card__hook { font-size: 1.18rem; }
+  .card__hook--m { font-size: 1.12rem; }
+  .card__hook--s { font-size: 1.06rem; }
+  .card__hook--xs { font-size: .98rem; }
+  .card__dish { font-size: .9rem; padding: 0 6px 1px; }
+  .card__pop { padding: 16px 6px 12px; }
+}
+
+/* 아주 좁은 화면 + 큰 글씨: 카드 제목이 잘리지 않는 선에서 */
+@media (max-width: 359px) {
+  html.large .card__hook { font-size: 1.24rem; }
+  html.large .card__hook--m { font-size: 1.18rem; }
+  html.large .card__hook--s { font-size: 1.12rem; }
+  html.large .card__hook--xs { font-size: 1.04rem; }
+  html.large .card__dish { font-size: .95rem; }
 }
