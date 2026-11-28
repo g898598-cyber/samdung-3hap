@@ -1,0 +1,800 @@
+{
+ "jeyuk": {
+  "name": "제육볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Jeyuk_bokkeum-01.jpg",
+  "artist": "buncheduptv",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeyuk_bokkeum-01.jpg"
+ },
+ "kimchi-jjigae": {
+  "name": "김치찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_stew-Kimchi_jjigae-01.jpg",
+  "artist": "by miyagawa",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-01.jpg"
+ },
+ "dubu-jorim": {
+  "name": "두부조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Dubu_jorim-01.jpg",
+  "artist": "angela n. at Flickr",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Dubu_jorim-01.jpg"
+ },
+ "tteokbokki": {
+  "name": "떡볶이",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Tteokbokkgi-01.jpg",
+  "artist": "by ayustety",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Tteokbokkgi-01.jpg"
+ },
+ "gyeranmari": {
+  "name": "계란말이",
+  "source": "Wikimedia Commons",
+  "file": "File:Gyeran-mari.jpg",
+  "artist": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gyeran-mari.jpg"
+ },
+ "doenjang-jjigae": {
+  "name": "된장찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_stew-Doenjang_jjigae-01.jpg",
+  "artist": "Alpha",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_stew-Doenjang_jjigae-01.jpg"
+ },
+ "eomuk-bokkeum": {
+  "name": "어묵볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Eomuk-bokkeum.jpg",
+  "artist": "Eunyoung Lee",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eomuk-bokkeum.jpg"
+ },
+ "ganjang-gyeranbap": {
+  "name": "간장계란밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Ganjang-gyeran-bap 3.jpg",
+  "artist": "건강한 레시피",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ganjang-gyeran-bap_3.jpg"
+ },
+ "dakbokkeumtang": {
+  "name": "닭볶음탕",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Dakbokemtang-01.jpg",
+  "artist": "stuart_spivack (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Dakbokemtang-01.jpg"
+ },
+ "sundubu-jjigae": {
+  "name": "순두부찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Sundubu.jjigae-01.jpg",
+  "artist": "titanium22 (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Sundubu.jjigae-01.jpg"
+ },
+ "japchae": {
+  "name": "잡채",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Japchae-01.jpg",
+  "artist": "Alpha",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Japchae-01.jpg"
+ },
+ "kimchi-bokkeumbap": {
+  "name": "김치볶음밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Kimchi_bokkeumbap-01.jpg",
+  "artist": "Jerine Lay",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi_bokkeumbap-01.jpg"
+ },
+ "sobulgogi": {
+  "name": "소불고기",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Bulgogi-01.jpg",
+  "artist": "brappy! (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-01.jpg"
+ },
+ "miyeokguk": {
+  "name": "미역국",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Miyeokguk-01.jpg",
+  "artist": "karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg"
+ },
+ "myeolchi-bokkeum": {
+  "name": "멸치볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Myeolchi_bokkeum-01.jpg",
+  "artist": "Jess Lander",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Myeolchi_bokkeum-01.jpg"
+ },
+ "janchi-guksu": {
+  "name": "잔치국수",
+  "source": "Wikimedia Commons",
+  "file": "File:Kuksi.jpg",
+  "artist": "Jeonghyeonseo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuksi.jpg"
+ },
+ "gamja-jorim": {
+  "name": "감자조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Kkwari-gochu-gamja-jorim.jpg",
+  "artist": "Scudsvlad",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kkwari-gochu-gamja-jorim.jpg"
+ },
+ "kongnamul-guk": {
+  "name": "콩나물국",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Kongnamul_guk-01.jpg",
+  "artist": "by denver935",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Kongnamul_guk-01.jpg"
+ },
+ "galbi-jjim": {
+  "name": "갈비찜",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Galbijjim-01.jpg",
+  "artist": "John",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Galbijjim-01.jpg"
+ },
+ "dakgalbi": {
+  "name": "닭갈비",
+  "source": "Wikimedia Commons",
+  "file": "File:Dakgalbi.jpg",
+  "artist": "Nagyman, a flickr user",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dakgalbi.jpg"
+ },
+ "jjimdak": {
+  "name": "안동찜닭",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Andong_jjimdak-01.jpg",
+  "artist": "by shizu k (shezzz) at Flickr",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg"
+ },
+ "dwaeji-galbi-jjim": {
+  "name": "돼지갈비찜",
+  "source": "Wikimedia Commons",
+  "file": "File:Maeun-galbi-jjim.jpg",
+  "artist": "happy11u",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maeun-galbi-jjim.jpg"
+ },
+ "bossam": {
+  "name": "보쌈수육",
+  "source": "Wikimedia Commons",
+  "file": "File:Gwangju-Bossam.jpg",
+  "artist": "tecking (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gwangju-Bossam.jpg"
+ },
+ "tteokgalbi": {
+  "name": "떡갈비",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Tteokgalbi-01.jpg",
+  "artist": "by Rhett Sutphin",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Tteokgalbi-01.jpg"
+ },
+ "ori-jumulleok": {
+  "name": "오리주물럭",
+  "source": "Wikimedia Commons",
+  "file": "File:Ssam Trio - from top, kimchi kabocha and duck fat fried rice, duck bulgogi, \"kalbi\" foie a la plancha (15777792514).jpg",
+  "artist": "Arnold Gatilao from Oakland, CA, USA",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ssam_Trio_-_from_top,_kimchi_kabocha_and_duck_fat_fried_rice,_duck_bulgogi,_%22kalbi%22_foie_a_la_plancha_(15777792514).jpg"
+ },
+ "gochujang-bulgogi": {
+  "name": "고추장불고기",
+  "source": "Wikimedia Commons",
+  "file": "File:Pork bulgogi.jpg",
+  "artist": "Chloe Lim",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pork_bulgogi.jpg"
+ },
+ "dwaeji-bulbaek": {
+  "name": "돼지불백",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Pork.bulgogi-01.jpg",
+  "artist": "by avlxyz",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Pork.bulgogi-01.jpg"
+ },
+ "cheese-buldak": {
+  "name": "치즈불닭",
+  "source": "Wikimedia Commons",
+  "file": "File:Cheese_dakgalbi_20200314-01.jpg",
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheese_dakgalbi_20200314-01.jpg"
+ },
+ "samgyeopsal-kimchi": {
+  "name": "삼겹살김치볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Samgyeopsal Korean pork belly and Kimchi.jpg",
+  "artist": "Startandstar",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Samgyeopsal_Korean_pork_belly_and_Kimchi.jpg"
+ },
+ "kimchi-jjim": {
+  "name": "돼지김치찜",
+  "source": "Wikimedia Commons",
+  "file": "File:Gimchi-jjim.jpg",
+  "artist": "I. H Cho",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gimchi-jjim.jpg"
+ },
+ "donkkaseu": {
+  "name": "돈가스",
+  "source": "Wikimedia Commons",
+  "file": "File:Tonkatsu by ayustety in Tokyo.jpg",
+  "artist": "ayustety from Tokyo, Japan",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg"
+ },
+ "tangsuyuk": {
+  "name": "탕수육",
+  "source": "Wikimedia Commons",
+  "file": "File:Tangsuyuk.jpg",
+  "artist": "최광모",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tangsuyuk.jpg"
+ },
+ "sausage-bokkeum": {
+  "name": "소시지야채볶음",
+  "source": "생성 이미지(AI)",
+  "artist": "삼둥이의3합",
+  "license": "앱 자체 제작",
+  "page": ""
+ },
+ "la-galbi": {
+  "name": "LA갈비구이",
+  "source": "Wikimedia Commons",
+  "file": "File:Dwaeji-galbi-gui.jpg",
+  "artist": "lazy fri13th",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg"
+ },
+ "jjukkumi-bokkeum": {
+  "name": "쭈꾸미볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Jjukkumi-bokkeum.jpg",
+  "artist": "대경라이프",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jjukkumi-bokkeum.jpg"
+ },
+ "ojingeo-bokkeum": {
+  "name": "오징어볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean cuisine-Ojingeo bokkeum-01.jpg",
+  "artist": "Tammy Green from Chicago, USA",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg"
+ },
+ "hambak-steak": {
+  "name": "함박스테이크",
+  "source": "Wikimedia Commons",
+  "file": "File:Hamburg steak (8500298988).jpg",
+  "artist": "pelican from Tokyo, Japan",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg_steak_(8500298988).jpg"
+ },
+ "kkanpunggi": {
+  "name": "깐풍기",
+  "source": "Wikimedia Commons",
+  "file": "File:Kkanpunggi.jpg",
+  "artist": "erin",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kkanpunggi.jpg"
+ },
+ "dwaeji-duruchigi": {
+  "name": "돼지고기두루치기",
+  "source": "Wikimedia Commons",
+  "file": "File:Gimchi-duruchigi.jpg",
+  "artist": "대경라이프",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gimchi-duruchigi.jpg"
+ },
+ "mapo-tofu": {
+  "name": "마파두부",
+  "source": "Wikimedia Commons",
+  "file": "File:Mapo tofu in big bowl.jpg",
+  "artist": "Richard923888",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mapo_tofu_in_big_bowl.jpg"
+ },
+ "budae-jjigae": {
+  "name": "부대찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Budae.jjigae-01.jpg",
+  "artist": "by LWY at flickr",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Budae.jjigae-01.jpg"
+ },
+ "yukgaejang": {
+  "name": "육개장",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Yukgaejang-02.jpg",
+  "artist": "by avlxyz",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Yukgaejang-02.jpg"
+ },
+ "gamjatang": {
+  "name": "감자탕",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Gamjatang-01.jpg",
+  "artist": "Nagarazoku",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Gamjatang-01.jpg"
+ },
+ "galbitang": {
+  "name": "갈비탕",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Galbitang-01.jpg",
+  "artist": "stu_spivack",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Galbitang-01.jpg"
+ },
+ "samgyetang": {
+  "name": "삼계탕",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Samgyetang-01.jpg",
+  "artist": "by ayustety (flickr)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Samgyetang-01.jpg"
+ },
+ "sogogi-muguk": {
+  "name": "소고기무국",
+  "source": "Wikimedia Commons",
+  "file": "File:Soegogimuguk (beef radish soup).jpg",
+  "artist": "국립국어원",
+  "license": "CC BY-SA 2.0 kr",
+  "page": "https://commons.wikimedia.org/wiki/File:Soegogimuguk_(beef_radish_soup).jpg"
+ },
+ "bukeo-guk": {
+  "name": "북엇국",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Bukeoguk-01.jpg",
+  "artist": "Yoshiaki Sano",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Bukeoguk-01.jpg"
+ },
+ "siraegi-guk": {
+  "name": "시래기된장국",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Siraegiguk-01.jpg",
+  "artist": "by linlilian at Flickr",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Siraegiguk-01.jpg"
+ },
+ "auk-guk": {
+  "name": "아욱된장국",
+  "source": "생성 이미지(AI)",
+  "artist": "삼둥이의3합",
+  "license": "앱 자체 제작",
+  "page": ""
+ },
+ "dongtae-jjigae": {
+  "name": "동태찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Dongtae jjigae (pollock stew).jpg",
+  "artist": "cryb9191",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dongtae_jjigae_(pollock_stew).jpg"
+ },
+ "cheonggukjang": {
+  "name": "청국장찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Cheonggukjang Jjigae.JPG",
+  "artist": "Dalgial",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheonggukjang_Jjigae.JPG"
+ },
+ "chamchi-kimchi-jjigae": {
+  "name": "참치김치찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Tuna kimchi-jjigae.jpg",
+  "artist": "Chloe Lim",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tuna_kimchi-jjigae.jpg"
+ },
+ "sundaeguk": {
+  "name": "순대국",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_soup-Sundaeguk-01.jpg",
+  "artist": "pcamp",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Sundaeguk-01.jpg"
+ },
+ "chadol-doenjang-jjigae": {
+  "name": "차돌된장찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Doenjang_jjigae_and_banchan.jpg",
+  "artist": "egg (Hong, Yun Seon)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Doenjang_jjigae_and_banchan.jpg"
+ },
+ "biji-jjigae": {
+  "name": "비지찌개",
+  "source": "Wikimedia Commons",
+  "file": "File:Biji-jang.jpg",
+  "artist": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Biji-jang.jpg"
+ },
+ "sigeumchi-namul": {
+  "name": "시금치나물",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Sigeumchi_namul-01.jpg",
+  "artist": "by karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sigeumchi_namul-01.jpg"
+ },
+ "kongnamul-muchim": {
+  "name": "콩나물무침",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Kongnamul-01.jpg",
+  "artist": "by karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Kongnamul-01.jpg"
+ },
+ "gosari-namul": {
+  "name": "고사리나물",
+  "source": "Wikimedia Commons",
+  "file": "File:Gosari-namul and sigeumchi-namul.jpg",
+  "artist": "최광모",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gosari-namul_and_sigeumchi-namul.jpg"
+ },
+ "gaji-bokkeum": {
+  "name": "가지볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Gajibokkeum.jpg",
+  "artist": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gajibokkeum.jpg"
+ },
+ "hobak-bokkeum": {
+  "name": "애호박볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Saeu-aehobak-bokkeum.jpg",
+  "artist": "Dr 방원장",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saeu-aehobak-bokkeum.jpg"
+ },
+ "oi-muchim": {
+  "name": "오이무침",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Oimuchim-01.jpg",
+  "artist": "by ~Nisa at Flickr",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Oimuchim-01.jpg"
+ },
+ "mu-saengchae": {
+  "name": "무생채",
+  "source": "Wikimedia Commons",
+  "file": "File:생채.jpg",
+  "artist": "메이",
+  "license": "CC BY-SA 1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%EC%83%9D%EC%B1%84.jpg"
+ },
+ "gamjachae-bokkeum": {
+  "name": "감자채볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Diner home fries (43179117911).jpg",
+  "artist": "Joey Doll",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Diner_home_fries_(43179117911).jpg"
+ },
+ "sogogi-jangjorim": {
+  "name": "소고기장조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Gyeran-jang-jorim.jpg",
+  "artist": "Chloe Lim",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gyeran-jang-jorim.jpg"
+ },
+ "jinmichae-bokkeum": {
+  "name": "진미채볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Ojingeochae_bokkeum-01.jpg",
+  "artist": "by Joseph Steinberg (Baltimoron in Korea) at Flickr",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeochae_bokkeum-01.jpg"
+ },
+ "yeongeun-jorim": {
+  "name": "연근조림",
+  "source": "Wikimedia Commons",
+  "file": "File:연근조림01.jpg",
+  "artist": "EAT&amp;ART TARO",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%EC%97%B0%EA%B7%BC%EC%A1%B0%EB%A6%BC01.jpg"
+ },
+ "ueong-jorim": {
+  "name": "우엉조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Ueong_jorim-01.jpg",
+  "artist": "by ~Nisa at Flickr",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ueong_jorim-01.jpg"
+ },
+ "miyeokjulgi-bokkeum": {
+  "name": "미역줄기볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Miyeokjulgibokkeum.jpg",
+  "artist": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Miyeokjulgibokkeum.jpg"
+ },
+ "quail-jangjorim": {
+  "name": "메추리알장조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Mechuri-al-jang-jorim.jpg",
+  "artist": "Dr 방원장",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mechuri-al-jang-jorim.jpg"
+ },
+ "godeungeo-gui": {
+  "name": "고등어구이",
+  "source": "Wikimedia Commons",
+  "file": "File:Godeungeo-gui.jpg",
+  "artist": "Daniel Moskowitz",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Godeungeo-gui.jpg"
+ },
+ "galchi-jorim": {
+  "name": "갈치조림",
+  "source": "Wikimedia Commons",
+  "file": "File:Galchi-jorim 1.jpg",
+  "artist": "lazy fri13th",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galchi-jorim_1.jpg"
+ },
+ "kkakdugi": {
+  "name": "깍두기",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-kkakdugi-01.jpg",
+  "artist": "by milkchug (a flickr user)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-kkakdugi-01.jpg"
+ },
+ "donggeurangttaeng": {
+  "name": "동그랑땡",
+  "source": "Wikimedia Commons",
+  "file": "File:Donggeurang-ttaeng.jpg",
+  "artist": "Chloe Lim",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Donggeurang-ttaeng.jpg"
+ },
+ "garlic-stem-bokkeum": {
+  "name": "마늘쫑볶음",
+  "source": "Wikimedia Commons",
+  "file": "File:Maneuljjongjangajji (pickled garlic scapes).jpg",
+  "artist": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maneuljjongjangajji_(pickled_garlic_scapes).jpg"
+ },
+ "bibim-guksu": {
+  "name": "비빔국수",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_noodles-Bibim_guksu-01.jpg",
+  "artist": "Jun",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_noodles-Bibim_guksu-01.jpg"
+ },
+ "kalguksu": {
+  "name": "칼국수",
+  "source": "Wikimedia Commons",
+  "file": "File:Kalguksu with Gamja-Ongsimi 20220430 001.jpg",
+  "artist": "Mobius6",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg"
+ },
+ "sujebi": {
+  "name": "수제비",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Sujebi-01.jpg",
+  "artist": "Steve Longus",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sujebi-01.jpg"
+ },
+ "kong-guksu": {
+  "name": "콩국수",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_noodles-Kongguksu-01.jpg",
+  "artist": "egg (Hong, Yun Seon)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_noodles-Kongguksu-01.jpg"
+ },
+ "jjolmyeon": {
+  "name": "쫄면",
+  "source": "Wikimedia Commons",
+  "file": "File:Jjolmyeon.jpg",
+  "artist": "국립국어원",
+  "license": "CC BY-SA 2.0 kr",
+  "page": "https://commons.wikimedia.org/wiki/File:Jjolmyeon.jpg"
+ },
+ "rabokki": {
+  "name": "라볶이",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_food-Rabokki-01.jpg",
+  "artist": "karendotcom127",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_food-Rabokki-01.jpg"
+ },
+ "yaki-udon": {
+  "name": "야끼우동",
+  "source": "Wikimedia Commons",
+  "file": "File:Yaki udon by Adonis Chen in Taipei.jpg",
+  "artist": "Adonis Chen from Taiwan台北市萬華區貴陽街二段 三味食堂",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yaki_udon_by_Adonis_Chen_in_Taipei.jpg"
+ },
+ "ganjjajang": {
+  "name": "간짜장",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Jajangmyeon-01.jpg",
+  "artist": "by moriza",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Jajangmyeon-01.jpg"
+ },
+ "mul-naengmyeon": {
+  "name": "물냉면",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.cuisine-Mul.naengmyeon-01.jpg",
+  "artist": "by 南宮博士",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Mul.naengmyeon-01.jpg"
+ },
+ "yeolmu-guksu": {
+  "name": "열무김치국수",
+  "source": "Wikimedia Commons",
+  "file": "File:Gimchi-mari-guksu_1.jpg",
+  "artist": "대경라이프",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gimchi-mari-guksu_1.jpg"
+ },
+ "kimchi-udon": {
+  "name": "김치볶음우동",
+  "source": "Wikimedia Commons",
+  "file": "File:Nakau pork kimch udon.jpg",
+  "artist": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nakau_pork_kimch_udon.jpg"
+ },
+ "bibim-naengmyeon": {
+  "name": "비빔냉면",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Bibim.naengmyen-01.jpg",
+  "artist": "ayustety (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibim.naengmyen-01.jpg"
+ },
+ "tteok-ramyeon": {
+  "name": "떡라면",
+  "source": "Wikimedia Commons",
+  "file": "File:Ramyeon 1.jpg",
+  "artist": "stu_spivack",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramyeon_1.jpg"
+ },
+ "bibimbap": {
+  "name": "비빔밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_cuisine-Bibimbap-01.jpg",
+  "artist": "Jerine Lay",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Bibimbap-01.jpg"
+ },
+ "tuna-mayo-deopbap": {
+  "name": "참치마요덮밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Salmon & Tuna Poke Bowl (M) with Spicy Mayo sauce - Kitokito 2025-04-25.jpg",
+  "artist": "Andy Li",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salmon_%26_Tuna_Poke_Bowl_(M)_with_Spicy_Mayo_sauce_-_Kitokito_2025-04-25.jpg"
+ },
+ "jeyuk-deopbap": {
+  "name": "제육덮밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Kal-guksu and jeyuk-deopbap Moim 6XVbBVRoUFunNxNe0LCAK6viMZ9Q8q.jpg",
+  "artist": "Hsk10271",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kal-guksu_and_jeyuk-deopbap_Moim_6XVbBVRoUFunNxNe0LCAK6viMZ9Q8q.jpg"
+ },
+ "curry-rice": {
+  "name": "카레라이스",
+  "source": "Wikimedia Commons",
+  "file": "File:Curry rice in Korea.jpg",
+  "artist": "User:Piotrus",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Curry_rice_in_Korea.jpg"
+ },
+ "omurice": {
+  "name": "오므라이스",
+  "source": "Wikimedia Commons",
+  "file": "File:Omurice by Taimeiken.jpg",
+  "artist": "Kanesue",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg"
+ },
+ "saewoo-bokkeumbap": {
+  "name": "새우볶음밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Shrimp Paste Fried Rice.jpg",
+  "artist": "Ceeseven",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shrimp_Paste_Fried_Rice.jpg"
+ },
+ "gyudon": {
+  "name": "규동",
+  "source": "Wikimedia Commons",
+  "file": "File:Gyudon-withegg-top.jpg",
+  "artist": "Nesnad",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gyudon-withegg-top.jpg"
+ },
+ "kimchi-jeon": {
+  "name": "김치전",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Kimchijeon-02.jpg",
+  "artist": "stuart_spivack",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchijeon-02.jpg"
+ },
+ "haemul-pajeon": {
+  "name": "해물파전",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean_pancake-Haemul_pajeon-01.jpg",
+  "artist": "by Adonis Chen",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_pancake-Haemul_pajeon-01.jpg"
+ },
+ "gimbap": {
+  "name": "김밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Korean.food-Kimbap-03.jpg",
+  "artist": "jqn (a flickr user)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimbap-03.jpg"
+ },
+ "tuna-jumeokbap": {
+  "name": "참치주먹밥",
+  "source": "Wikimedia Commons",
+  "file": "File:Jumeok-bap.jpg",
+  "artist": "Chloe Lim",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jumeok-bap.jpg"
+ },
+ "gilgeori-toast": {
+  "name": "길거리토스트",
+  "source": "Wikimedia Commons",
+  "file": "File:Toast and coke.jpg",
+  "artist": "~Mers",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toast_and_coke.jpg"
+ },
+ "dakgangjeong": {
+  "name": "닭강정",
+  "source": "Wikimedia Commons",
+  "file": "File:Dak-gangjeong 1.jpg",
+  "artist": "Ajumeoni",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dak-gangjeong_1.jpg"
+ }
+}
