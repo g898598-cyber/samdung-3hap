@@ -13060,7 +13060,13 @@
     "냉동 치킨은 200도 12분이 더 바삭합니다."
    ],
    "viral": true,
-   "aka": "치킨마요덮밥"
+   "aka": "치킨마요덮밥",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Banej",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tori_Karaage_Don_With_Onsen_Tamago_by_Banej.jpg"
+   }
   },
   {
    "id": "spam-mayo",
@@ -13156,7 +13162,13 @@
     "남은 스팸은 칼집을 넣어 구우면 씹힘이 좋습니다."
    ],
    "viral": true,
-   "aka": "스팸마요덮밥"
+   "aka": "스팸마요덮밥",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "stef yau from Seattle, USA",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spam_served_with_rice.jpg"
+   }
   },
   {
    "id": "ganjang-egg-rice",
@@ -13262,7 +13274,13 @@
     "참기름은 불을 끈 뒤 넣어야 향이 살아 있습니다."
    ],
    "viral": true,
-   "aka": "간장계란볶음밥"
+   "aka": "간장계란볶음밥",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "chomjong",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_Chinese_fried_rice_3.jpg"
+   }
   },
   {
    "id": "tuna-kimchi-rice",
@@ -13373,7 +13391,13 @@
     "마지막 마요네즈는 불을 끈 뒤에 넣으세요."
    ],
    "viral": true,
-   "aka": "참치김치볶음밥"
+   "aka": "참치김치볶음밥",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Edogang1",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_Kimchi_fried_rice.jpg"
+   }
   },
   {
    "id": "vienna-roll",
@@ -13459,7 +13483,13 @@
     "에어프라이어는 앞뒤로 기름을 살짝 발라야 바삭합니다."
    ],
    "viral": true,
-   "aka": "비엔나롤 만두피"
+   "aka": "비엔나롤 만두피",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "AlphaLemur",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Australian_sausage_roll_02.jpg"
+   }
   },
   {
    "id": "lemon-tart",
@@ -13561,7 +13591,13 @@
     "설탕은 아주 얇게 뿌려야 타르트가 눅눅해지지 않습니다."
    ],
    "viral": true,
-   "aka": "레몬 타르트"
+   "aka": "레몬 타르트",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Oskordion",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon_Tart_With_Plate_And_Spoon.jpg"
+   }
   },
   {
    "id": "burrata-salad",
@@ -13671,7 +13707,13 @@
     "크리스마스"
    ],
    "viral": true,
-   "aka": "부라타 멜론 샐러드 부라타샐러드"
+   "aka": "부라타 멜론 샐러드 부라타샐러드",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Peachyeung316",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Burrata_salad_with_cherry_tomatoes_and_rocket_from_La_Mensa_Grill_and_Bar_Plaza88.jpg"
+   }
   },
   {
    "id": "dubai-cookie",
@@ -13788,7 +13830,13 @@
     "먹기 전 10초 전자레인지에 돌리면 쫀득함이 살아납니다."
    ],
    "viral": true,
-   "aka": "두바이 쫀득쿠키 쫀득쿠키"
+   "aka": "두바이 쫀득쿠키 쫀득쿠키",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Ionenlaser",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dubai_chocolate_on_a_plate_01.jpg"
+   }
   },
   {
    "id": "strawberry-tanghulu",
@@ -13874,7 +13922,13 @@
     "코팅 후 철망에 세워야 유리가 고르게 만들어집니다."
    ],
    "viral": true,
-   "aka": "딸기 탕후루"
+   "aka": "딸기 탕후루",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "The original uploader was Theodoranian at Chinese Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bingtanghulu.JPG"
+   }
   },
   {
    "id": "croffle",
@@ -13951,7 +14005,13 @@
     "아이스크림을 올리면 카페 디저트가 됩니다."
    ],
    "viral": true,
-   "aka": "크로플"
+   "aka": "크로플",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Scudsvlad",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Croffle_1.jpg"
+   }
   },
   {
    "id": "egg-tart",
@@ -14043,7 +14103,13 @@
     "오븐은 200도 15분이면 노른자색이 진해집니다."
    ],
    "viral": true,
-   "aka": "에그타르트"
+   "aka": "에그타르트",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Addshore",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_-_Nazare_2021.jpg"
+   }
   },
   {
    "id": "marshmallow-cookie",
@@ -14150,7 +14216,13 @@
     "오븐에서 꺼낸 뒤가 더 익으니 살짝 덜 구우세요."
    ],
    "viral": true,
-   "aka": "마시멜로 초코쿠키"
+   "aka": "마시멜로 초코쿠키",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Mshuang2",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg"
+   }
   },
   {
    "id": "cup-tiramisu",
@@ -14241,7 +14313,13 @@
     "냉장 숙성하면 맛이 훨씬 좋아집니다."
    ],
    "viral": true,
-   "aka": "컵 티라미수"
+   "aka": "컵 티라미수",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Syced",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_at_Italian_restaurant_in_Japan.jpg"
+   }
   },
   {
    "id": "yogurt-cheesecake",
@@ -14337,7 +14415,13 @@
     "틀에 붓기 전 체에 거르면 결이 매끈합니다."
    ],
    "viral": true,
-   "aka": "요거트 치즈케이크"
+   "aka": "요거트 치즈케이크",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_Oreo_-_Spring_Cafe_2026-11-16.jpg"
+   }
   },
   {
    "id": "souffle-pancake",
@@ -14433,7 +14517,13 @@
     "높이 올리려면 팬에 링 틀을 두고 굽세요."
    ],
    "viral": true,
-   "aka": "수플레 팬케이크"
+   "aka": "수플레 팬케이크",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Souffe_pancakes_(76651).jpg"
+   }
   },
   {
    "id": "choco-strawberry",
@@ -14514,7 +14604,13 @@
     "냉장 고정 5분이면 유리가 생깁니다."
    ],
    "viral": true,
-   "aka": "초코 딸기"
+   "aka": "초코 딸기",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Sandy Austin",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christmas_fare_-_mince_pies,_chocolate_biscuits_and_chocolate-dipped_strawberries.jpg"
+   }
   },
   {
    "id": "yakgwa",
@@ -14614,7 +14710,13 @@
     "추석"
    ],
    "viral": true,
-   "aka": "약과"
+   "aka": "약과",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Hyeon-Jeong Suk",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yakgwa_1.jpg"
+   }
   },
   {
    "id": "bungeoppang",
@@ -14710,7 +14812,13 @@
     "반죽을 살짝 눌러 주면 팥이 꽉 차 보입니다."
    ],
    "viral": true,
-   "aka": "붕어빵"
+   "aka": "붕어빵",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Penny Richards",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boong_o_bbang.jpg"
+   }
   },
   {
    "id": "hotteok",
@@ -14806,7 +14914,13 @@
     "꺼낸 직후가 속이 뜨거우니 한 김 식혀 드세요."
    ],
    "viral": true,
-   "aka": "호떡"
+   "aka": "호떡",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Sandra Vallaure",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotteok_2.jpg"
+   }
   },
   {
    "id": "garlic-baguette",
@@ -14906,7 +15020,13 @@
     "크리스마스"
    ],
    "viral": true,
-   "aka": "마늘 바게트"
+   "aka": "마늘 바게트",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Infrogmation",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garlic_bread_baguettes_1.jpg"
+   }
   },
   {
    "id": "bread-pizza",
@@ -15008,7 +15128,13 @@
     "식빵을 살짝 구운 뒤 올리면 눅눅하지 않습니다."
    ],
    "viral": true,
-   "aka": "식빵 피자"
+   "aka": "식빵 피자",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Lombroso",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizza_toast,_at_Benisika.jpg"
+   }
   },
   {
    "id": "scone",
@@ -15105,7 +15231,13 @@
     "뜨거울 때 참고 바로 식힘망에 올려야 촉촉합니다."
    ],
    "viral": true,
-   "aka": "초코칩 스콘"
+   "aka": "초코칩 스콘",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Shoodho",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baked_scones_with_raisins.jpg"
+   }
   },
   {
    "id": "cream-cheese-garlic-bread",
@@ -15200,7 +15332,13 @@
     "크리스마스"
    ],
    "viral": true,
-   "aka": "크림치즈 갈릭브레드"
+   "aka": "크림치즈 갈릭브레드",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Asecretfanfare",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cream_cheese_garlic_bread.jpg"
+   }
   },
   {
    "id": "tteokguk",
@@ -15310,7 +15448,13 @@
     "설"
    ],
    "viral": true,
-   "aka": "떡국"
+   "aka": "떡국",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "soscs",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tteokguk.jpg"
+   }
   },
   {
    "id": "songpyeon",
@@ -15410,7 +15554,13 @@
     "추석"
    ],
    "viral": true,
-   "aka": "송편"
+   "aka": "송편",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "wizdata",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Songpyeon.jpg"
+   }
   },
   {
    "id": "strawberry-cake",
@@ -15510,7 +15660,13 @@
     "생일"
    ],
    "viral": true,
-   "aka": "딸기 생크림 케이크"
+   "aka": "딸기 생크림 케이크",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strawberry_cream_cake_-_Rawlab_2025-08-31.jpg"
+   }
   },
   {
    "id": "magic-soy",
@@ -15601,7 +15757,13 @@
     "구이에는 마지막에 한 티스푼만 넣어야 짜지 않습니다."
    ],
    "viral": true,
-   "aka": "만능간장"
+   "aka": "만능간장",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Creative Tools",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kikkoman_soysauce.jpg"
+   }
   },
   {
    "id": "jeyuk-sauce",
@@ -15692,7 +15854,13 @@
     "냉장 1주 안에 쓰세요."
    ],
    "viral": true,
-   "aka": "제육양념장"
+   "aka": "제육양념장",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "온맘으로",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gochujang_(chilli_paste).jpg"
+   }
   },
   {
    "id": "tteokbokki-sauce",
@@ -15778,7 +15946,13 @@
     "매운맛은 고춧가루로 조절하세요."
    ],
    "viral": true,
-   "aka": "떡볶이양념장"
+   "aka": "떡볶이양념장",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "by jetalone (flickr)",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg"
+   }
   },
   {
    "id": "sesame-salt-sauce",
@@ -15849,7 +16023,13 @@
     "쪽파를 넣으면 색이 예쁩니다."
    ],
    "viral": true,
-   "aka": "참기름장"
+   "aka": "참기름장",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Mariko GODA",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sesame_oil.jpg"
+   }
   },
   {
    "id": "garlic-sauce",
@@ -15935,7 +16115,13 @@
     "빵에 발라 구우면 마늘빵이 됩니다."
    ],
    "viral": true,
-   "aka": "갈릭버터소스"
+   "aka": "갈릭버터소스",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+   }
   },
   {
    "id": "mayak-egg",
@@ -16042,7 +16228,13 @@
     "3일 안에 드세요."
    ],
    "viral": true,
-   "aka": "마약계란장"
+   "aka": "마약계란장",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Chloe Lim from Seoul, South Korea",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_in_soy_sauce_-Jangjolim-_(6275954552).jpg"
+   }
   }
  ]
 }
