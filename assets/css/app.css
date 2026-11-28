@@ -760,14 +760,18 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 .trio strong { display: block; margin-top: 2px; font-size: 1.16rem; font-weight: 800; letter-spacing: -0.04em; color: #2A2018; line-height: 1.24; }
 .trio__sub { margin-top: 5px; font-size: .76rem; font-weight: 600; color: #7C6455; line-height: 1.5; }
 .trio > img { flex: none; width: 48%; max-width: 210px; height: auto; margin-bottom: -2px; filter: drop-shadow(0 8px 12px rgba(150, 84, 44, .16)); }
-/* v1.6 · 홈 상단 배너는 상반신만 잘라 슬림하게 */
-.trio--home { align-items: center; padding: 7px 0 7px 16px; }
+/* v1.6.4 · 홈 상단 배너는 목이 잘리지 않게 머리~배까지 통째로, 글자는 단어 단위로만 줄바꿈 */
+.trio--home { align-items: center; gap: 6px; padding: 9px 4px 9px 16px; }
 .trio--home .trio__copy { padding-bottom: 0; }
-.trio--home .trio__eyebrow { font-size: .64rem; }
-.trio--home strong { font-size: 1.08rem; margin-top: 1px; }
-.trio--home .trio__sub { margin-top: 2px; font-size: .7rem; line-height: 1.32; }
-.trio--home .trio__pic { flex: none; width: 45%; max-width: 186px; height: 64px; margin-right: 2px; display: flex; align-items: flex-start; justify-content: center; overflow: hidden; }
-.trio--home .trio__pic img { width: auto; height: 112px; max-width: none; margin: 0; filter: drop-shadow(0 6px 10px rgba(150, 84, 44, .16)); }
+.trio--home .trio__eyebrow { font-size: .66rem; }
+.trio--home strong { font-size: 1.1rem; margin-top: 1px; }
+.trio--home .trio__sub { margin-top: 3px; font-size: .7rem; line-height: 1.36; word-break: keep-all; overflow-wrap: normal; }
+.trio--home .trio__pic { flex: none; width: auto; max-width: none; height: auto; margin: 0 0 0 auto; display: block; overflow: visible; }
+.trio--home .trio__pic img { display: block; width: auto; height: 76px; max-width: none; margin: 0; filter: drop-shadow(0 5px 8px rgba(150, 84, 44, .18)); }
+@media (max-width: 359px) {
+  .trio--home .trio__pic img { height: 68px; }
+  .trio--home .trio__sub { font-size: .66rem; }
+}
 
 /* 상세 하단: 손으로 붙인 사진 같은 컷 */
 .trio--eatsign { display: block; margin: 16px 12px 0; padding: 12px 14px 10px; text-align: center;
