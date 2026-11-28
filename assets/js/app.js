@@ -699,7 +699,7 @@
       (r.nameEn ? '<p class="dorig">원문 · ' + esc(r.nameEn) + '</p>' : '') +
 
       '<div class="dsec">' +
-        '<div class="dsec__h"><h2>재료</h2><span>한국어 번역 · ' + servings + '인분 기준</span></div>' +
+        '<div class="dsec__h"><h2>재료</h2><span>' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기') + ' · ' + servings + '인분 기준</span></div>' +
         '<div class="ing2">' + (ing || '<span class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</span>') + '</div>' +
         ((r.steps || []).length > 9 ? '' : '<p class="dguide">인분을 바꾸면 재료의 수량이 함께 바뀝니다.</p>') +
       '</div>' +
