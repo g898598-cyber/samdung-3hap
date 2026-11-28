@@ -32,10 +32,39 @@ def main():
         "people": recipes["people"],
         "recipes": recipes["recipes"],
     }
+    # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
+    photos = []
+    for r in recipes["recipes"]:
+        p = r.get("photo") or {}
+        if not p:
+            continue
+        photos.append({
+            "name": r["name"],
+            "source": p.get("source") or "",
+            "artist": p.get("artist") or "",
+            "license": p.get("license") or "",
+            "page": p.get("page") or "",
+        })
+    by_license = {}
+    for p in photos:
+        k = p["license"] or "자체 제작"
+        by_license[k] = by_license.get(k, 0) + 1
+    credits = {
+        "version": recipes["meta"].get("version", ""),
+        "total": len(photos),
+        "byLicense": by_license,
+        "photos": photos,
+        "fonts": [
+            {"name": "Pretendard", "license": "SIL Open Font License 1.1", "url": "https://github.com/orioncactus/pretendard"},
+            {"name": "Jua(주아)", "license": "SIL Open Font License 1.1", "url": "https://fonts.google.com/specimen/Jua"},
+            {"name": "Gaegu(개구)", "license": "SIL Open Font License 1.1", "url": "https://fonts.google.com/specimen/Gaegu"},
+        ],
+    }
     out = "/* 자동 생성 파일입니다. 고치려면 data/recipes.json, data/youtube_links.json,\n" \
           "   config/affiliate_links.json 을 수정한 뒤 `python3 tools/build.py` 를 실행하세요. */\n"
     out += "window.APP_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
     out += "window.__AFFILIATE__ = " + json.dumps(aff, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    out += "window.S3HAP_CREDITS = " + json.dumps(credits, ensure_ascii=False, separators=(",", ":")) + ";\n"
     dst = os.path.join(ROOT, "assets/js/data.js")
     with open(dst, "w", encoding="utf-8") as f:
         f.write(out)

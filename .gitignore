@@ -8,3 +8,7 @@ android/
 .cache_fs/
 .tmp_img/
 keystore/
+
+# 빌드 산출물·서명 도구(공개 금지)
+.ci/
+dist/

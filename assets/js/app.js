@@ -32,6 +32,14 @@
   ];
   const SORTS = ['추천 순', '시간 짧은 순', '가나다 순'];
 
+  /* ── 고지 문구 (한 곳에서 관리) ─────────────────────────── */
+  const NOTICE = {
+    short: '공개 영상을 정리한 비공식 앱 · 각 채널과 제휴 관계 없음',
+    full: '본 앱은 추추의 한끼식사 · 어남선생(류수영) · 1분요리 뚝딱이형 · 옥주부(정종철) 채널과 제휴하거나 공식 승인을 받은 앱이 아닙니다. 공개된 유튜브 영상과 공개 자료를 정리해 안내하는 비공식 큐레이션 앱이며, 채널 이름 · 로고 · 영상의 권리는 각 채널과 제작자에게 있습니다.',
+    tip: '3합 비법은 세 사람이 공개한 영상 · 인터뷰에서 다룬 방식을 참고해 재구성한 것이며, 원작자의 공식 레시피와 다를 수 있습니다.',
+    shopPic: '상품 사진은 상품을 알아보기 쉽게 만든 연출 이미지이며, 실제 상품과 다를 수 있습니다.'
+  };
+
   /* ── 아이콘 ─────────────────────────────────────────────── */
   const I = {
     search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>',
@@ -316,7 +324,7 @@
         '</a>' +
         '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
         '<div class="card__body">' +
-          '<a href="#r/' + r.id + '"><p class="card__meta">' + esc(r.tagline) + ' <i>·</i> ' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p></a>' +
+          '<a class="card__metal" href="#r/' + r.id + '"><p class="card__meta">' + esc(r.tagline) + ' <i>·</i> ' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p></a>' +
         '</div>' +
       '</div>'
     );
@@ -471,6 +479,7 @@
       '<div class="creators__head">' +
         '<p class="creators__t">세 사람의 <em>한 끼</em></p>' +
         '<p class="creators__s">추추 · 어남선생 · 뚝딱이형의 집밥 비법</p>' +
+        '<p class="creators__n">' + NOTICE.short + '</p>' +
       '</div>' +
       '<div class="creators__row">' + cards + '</div>' +
     '</section>';
@@ -516,7 +525,8 @@
         (PUB.loaded ? (shownPub.length ? '<div class="publist">' + shownPub.map(pubRow).join('') + '</div>' : '<p class="note-line">공개 레시피에서도 찾지 못했어요. 위 ‘원본영상 바로 보기’로 유튜브에서 확인해 보세요.</p>')
           : loadingRow()) +
         (PUB.loaded && shownPub.length >= state.spage * 30 ? '<button class="pmore" type="button" data-act="smore">공개 레시피 더 보기</button>' : '') +
-        (!nameHit() && list.length ? watchStrip(state.q.trim()) : '');
+        (!nameHit() && list.length ? watchStrip(state.q.trim()) : '') +
+        (PUB.loaded && !shownPub.length && !list.length ? '<div class="emptyacts"><button type="button" data-act="clear-q">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>' : '');
     } else {
       // 기본: 세 사람의 3합 → 그 아래 공개 레시피를 이어서 (카테고리를 고르면 그 낱말로 묶어서)
       const page = state.page || 1;
@@ -524,7 +534,9 @@
       const pl = isCat ? publicByCat(state.cat, page) : publicList('한식', page);
       body =
         '<div class="section-head"><h2>추추 · 어남선생 · 뚝딱이형의 3합</h2><span class="count">' + list.length + '개</span></div>' +
-        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요')) +
+        (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>'
+          : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요') +
+            '<div class="emptyacts"><button type="button" data-act="reset-filters">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>') +
         '<div class="arch-head"><div><h2>' + (isCat ? esc(state.cat) + ' 공개 레시피' : '한식 공개 레시피') + '</h2>' +
           '<p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + (PUB.loaded ? pl.total.toLocaleString() + '개' : '약 1,000개') + '</p></div>' +
           '<span class="arch-badge">공개 데이터</span></div>' +
@@ -558,6 +570,8 @@
       '<div class="foot">' +
         '<div class="people" style="justify-content:center">' + people + '</div>' +
         '<p style="margin-top:10px">' + esc(DATA.meta.subtitle || '') + ' · v' + esc(DATA.meta.version || '') + '</p>' +
+        '<p class="footnote">' + NOTICE.short + '</p>' +
+        '<p class="footlinks"><a href="#about">소개 · 사진 출처</a><i>·</i><a href="privacy.html" rel="noopener">개인정보처리방침</a></p>' +
       '</div>';
   }
 
@@ -621,6 +635,7 @@
       '<p class="pshow__ad">' + esc(SHOW.disclosure || CFG.disclosure || '') + '</p>' +
       '<div class="pquad-grid">' + cards + '</div>' +
       (SHOW.priceNote ? '<p class="pshow__note">' + esc(SHOW.priceNote) + '</p>' : '') +
+      '<p class="pshow__note">' + NOTICE.shopPic + '</p>' +
     '</section>';
   }
 
@@ -670,6 +685,8 @@
       '<div class="dsec__h dsec__h--shop"><h2><span class="lowtag">최저가</span>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>누르면 네이버로</span></div>' +
       '<p class="pshow__ad">' + esc((SHOW && SHOW.disclosure) || CFG.disclosure || '') + '</p>' +
       '<div class="pquad-grid">' + items.map(shopCard).join('') + '</div>' +
+      (SHOW && SHOW.priceNote ? '<p class="pshow__note">' + esc(SHOW.priceNote) + '</p>' : '') +
+      '<p class="pshow__note">' + NOTICE.shopPic + '</p>' +
       '<a class="shoprec__more" href="#shop">장보기 특가 ' + ((SHOW && SHOW.items.length) || 0) + '개 전체 보기 ' + I.arrow + '</a>' +
       '</div>';
   }
@@ -730,7 +747,8 @@
       '<div class="section-head"><h2>내 메모</h2></div>' +
       '<textarea class="memo" id="memo" placeholder="이번 주 장보기, 아이들이 좋아한 요리, 조절한 양념 비율을 적어 두세요.">' + esc(store.memo) + '</textarea>' +
       '<p class="memo-hint" id="memoHint">자동 저장</p>' +
-      '<div class="foot"><p>삼둥이의3합 v' + esc(DATA.meta.version || '1.1.0') + ' · 레시피 ' + RECIPES.length + '선' + (PUB.loaded ? ' + 공개 ' + PUB.recipes.length.toLocaleString() + '선' : '') + '</p></div>' +
+      '<div class="foot"><p>삼둥이의3합 v' + esc(DATA.meta.version || '1.1.0') + ' · 레시피 ' + RECIPES.length + '선' + (PUB.loaded ? ' + 공개 ' + PUB.recipes.length.toLocaleString() + '선' : '') + '</p>' +
+        '<p class="footlinks"><a href="#about">소개 · 사진 출처</a><i>·</i><a href="privacy.html" rel="noopener">개인정보처리방침</a></p></div>' +
     '</div>';
   }
 
@@ -790,6 +808,13 @@
     const who = p.artist ? esc(p.artist) : 'Wikimedia Commons';
     const lic = p.license ? ' · ' + esc(p.license) : '';
     return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + (short ? '' : ' (Wikimedia Commons)') + '</p>';
+  }
+
+  function photoCreditText(r) {
+    const p = r.photo || {};
+    if (!p.source) return '';
+    if (p.source === '자체 제작') return '삼둥이의3합 제작(직접 촬영·제작)';
+    return (p.artist || 'Wikimedia Commons') + (p.license ? ' · ' + p.license : '') + ' · ' + p.source;
   }
 
   function viewDetail(r) {
@@ -869,7 +894,7 @@
     const buyRows = buyIds.map(function (id) {
       const it = (CFG.items || {})[id];
       if (!it) return '';
-      return '<a class="buy-row" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' +
+      return '<a class="buy-row" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' +
         '<span class="buy-row__ico">' + (it.type === '도구' ? I.pot : I.bag) + '</span>' +
         '<span class="buy-row__txt"><strong>' + esc(it.label) + '</strong><span>' + esc(it.type) + ' · 네이버 쇼핑</span></span>' +
         '<span class="buy-row__go">최저가</span></a>';
@@ -921,6 +946,7 @@
         '<div class="people">' + tipPills + '</div>' +
         '<div class="tipbox" style="--tip-color:' + (tipPerson.color || '#F1592A') + '"><p class="tipbox__who">' + esc(tipPerson.name || '') + '의 비법</p><p class="tipbox__txt">' + esc(tipText || '이 사람의 비법은 아직 정리하지 못했어요.') + '</p></div>' +
         refTips +
+        '<p class="note-line">' + NOTICE.tip + '</p>' +
       '</div>' +
 
       (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
@@ -933,13 +959,19 @@
       '<section class="dsec dsec--videos" id="secVideos">' +
         '<div class="dsec__h"><h2>원본영상</h2><span>세 사람의 영상 · 옥주부는 참고</span></div>' +
         '<div class="vch">' + chCards + '</div>' +
+        '<p class="note-line">카드를 누르면 그 채널의 공식 유튜브로 이동합니다. 채널 이름·로고는 각 채널의 것이며, 이 앱은 각 채널과 제휴 관계가 없습니다.</p>' +
       '</section>' +
 
-      /* 소개 · 사진 출처는 아주 작은 한 줄 링크로만 (큰 버튼과 겹치지 않게) */
-      '<details class="dmore2">' + '<summary>' + I.pot + '<span>소개 · 사진 출처</span>' + I.arrow + '</summary><div class="dpanel dpanel--flat">' +
-        (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
+      /* 소개 · 사진 출처 — 아주 작은 한 줄 링크 (큰 버튼과 겹치지 않게) */
+      '<details class="dmore2" id="secAbout">' + '<summary>' + I.pot + '<span>소개 · 사진 출처</span>' + I.arrow + '</summary><div class="dpanel dpanel--flat">' +
+        '<p class="legalnote">' + NOTICE.full + '</p>' +
+        (r.intro ? '<p class="dintro" style="margin-top:8px">' + esc(r.intro) + '</p>' : '') +
+        '<div class="srcline"><p>' + NOTICE.tip + '</p></div>' +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
-        '<div class="srcline"><p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
+        '<div class="srcline"><p>사진 · ' + esc(photoCreditText(r)) + '</p>' +
+        '<p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
+        '<div class="legallinks"><a href="#about">사진 출처 · 저작권 전체 보기 ' + I.arrow + '</a>' +
+        '<a href="privacy.html" rel="noopener">개인정보처리방침</a></div>' +
       '</div></details>' +
 
       '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
@@ -994,6 +1026,97 @@
   }
 
   /* ── 렌더 ───────────────────────────────────────────────── */
+  /* ── 화면: 소개 · 저작권 · 고지 ────────────────────── */
+  function viewAbout() {
+    const C = window.S3HAP_CREDITS || { photos: [], fonts: [] };
+    const photos = C.photos || [];
+    const selfMade = photos.filter(function (p) { return p.source === '자체 제작'; }).length;
+    const credits = C.byLicense || {};
+    const licRows = Object.keys(credits).sort(function (a, b) { return credits[b] - credits[a]; })
+      .map(function (k) { return '<span class="lic"><b>' + esc(k) + '</b>' + credits[k] + '장</span>'; }).join('');
+
+    const list = photos.map(function (p) {
+      const w = p.source === '자체 제작'
+        ? '삼둥이의3합 제작'
+        : '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + esc(p.artist || 'Wikimedia Commons') + '</a> · ' + esc(p.license || '');
+      return '<li><span class="crn">' + esc(p.name) + '</span><span class="crw">' + w + '</span></li>';
+    }).join('');
+
+    const fontRows = (C.fonts || []).map(function (f) {
+      return '<li><b>' + esc(f.name) + '</b> · ' + esc(f.license) + ' <a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">원문</a></li>';
+    }).join('');
+
+    return '<div class="page about">' +
+      '<div class="about-head">' +
+        '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
+        '<h1>소개 · 저작권</h1>' +
+        '<p>삼둥이의3합이 어떤 앱인지, 어떤 자료를 어떻게 썼는지 정리해 뒀습니다.</p>' +
+      '</div>' +
+
+      '<section class="legalbox">' +
+        '<h2>비공식 큐레이션 앱입니다</h2>' +
+        '<p>' + NOTICE.full + '</p>' +
+        '<p>영상은 각 채널의 공식 유튜브로 보내 드리고, 앱은 영상을 복제·재업로드하지 않습니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>앱 소개</h2>' +
+        '<p>추추의 한끼식사 · 어남선생(류수영) · 1분요리 뚝딱이형이 공개한 영상에서 다룬 집밥 요리를 한곳에 모아, 재료·분량·순서를 바로 따라 할 수 있게 정리한 앱입니다. 옥주부 채널은 참고 영상으로만 썼습니다.</p>' +
+        '<p>요리 이름으로 찾지 못하면 각 채널의 검색으로 바로 보내 드리고, 세 사람의 요리 외에 식약처 · TheMealDB의 공개 레시피도 함께 보여 줍니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>레시피와 3합 비법</h2>' +
+        '<p>' + NOTICE.tip + '</p>' +
+        '<p>요리 사진은 저작권이 자유로운 공개 사진(CC0 · CC BY · CC BY-SA 등)과 직접 만든 사진이며, 사진마다 지은이·라이선스를 표시했습니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>공개 데이터</h2>' +
+        '<ul class="plain">' +
+          '<li><b>식품의약품안전처 조리식품의 레시피 DB</b> — 공개 데이터 1,155건(이용 허락범위 제한 없음)</li>' +
+          '<li><b>TheMealDB</b> — 공개 요리 데이터 788건(한국어 번역·정리). 레시피 데이터의 출처는 TheMealDB입니다.</li>' +
+        '</ul>' +
+        '<p class="small">공개 데이터는 원문을 그대로 옮겼으며, 앱은 여기에 사진·3합 팁을 더하지 않습니다. 원문 링크는 각 레시피의 ‘원문 출처 · 더 보기’에 있습니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>사진 출처 (' + (C.total || photos.length) + '장)</h2>' +
+        '<p class="small">음식 사진은 Wikimedia Commons의 자유 이용 사진 ' + (photos.length - selfMade) + '장과 직접 제작한 사진 ' + selfMade + '장입니다. 사진을 자르고 줄인 2차적저작물은 원래 라이선스(CC BY · CC BY-SA 등)를 그대로 따릅니다.</p>' +
+        '<div class="licrow">' + licRows + '</div>' +
+        '<details class="crbox"><summary>사진별 지은이 · 라이선스 전체 보기 (' + photos.length + '장)</summary>' +
+          '<ol class="crlist">' + list + '</ol></details>' +
+        '<p class="small">사진 이름을 누르면 원본 페이지(Wikimedia Commons)로 이동합니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>그림 · 글꼴</h2>' +
+        '<p>세쌍둥이 캐릭터(이모티콘 20종·배너)는 이 앱을 위해 새로 그린 오리지널 그림이며, 다른 작가의 캐릭터를 베끼지 않았습니다.</p>' +
+        '<ul class="plain">' + fontRows + '</ul>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>제휴(광고) 고지</h2>' +
+        '<p>' + esc((SHOW && SHOW.disclosure) || CFG.disclosure || '이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.') + '</p>' +
+        '<p class="small">' + NOTICE.shopPic + ' 가격은 표시된 날짜 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 구매·배송·교환은 해당 판매처가 진행합니다. 상품을 누른 뒤 구매하지 않아도 추가 비용은 없습니다.</p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>개인정보 · 문의</h2>' +
+        '<p>회원가입이 없고, 개인정보를 서버로 보내지 않습니다. 자세한 내용은 <a href="privacy.html" rel="noopener">개인정보처리방침</a>에서 확인하실 수 있습니다.</p>' +
+        '<p class="small">문의 · <a href="mailto:pstk3@naver.com">pstk3@naver.com</a></p>' +
+      '</section>' +
+
+      '<section class="aboutsec">' +
+        '<h2>안전하게 요리하세요</h2>' +
+        '<p class="small">레시피의 시간·불 세기는 기기·조리도구에 따라 다를 수 있습니다. 고기·해산물은 속까지 익혀 주세요. 사진과 실제 요리 모양은 다를 수 있습니다.</p>' +
+      '</section>' +
+
+      '<p class="about-ver">삼둥이의3합 v' + esc(DATA.meta.version || '') + ' · ' + esc(DATA.meta.updated || '') + '</p>' +
+      '<div class="foot"><p class="footlinks"><a href="#home">둘러보기로 돌아가기</a><i>·</i><a href="privacy.html" rel="noopener">개인정보처리방침</a></p></div>' +
+    '</div>';
+  }
+
   const view = $('#view');
   const appbar = $('#appbar');
   const tabbar = $('#tabbar');
@@ -1026,6 +1149,7 @@
     } else if (h === 'types') { html = viewTypes(); tab = 'types'; document.title = '요리 종류 · 삼둥이의3합'; }
     else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥이의3합'; }
     else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥이의3합'; }
+    else if (h === 'about') { html = viewAbout(); tab = ''; document.title = '소개 · 저작권 · 삼둥이의3합'; }
     else { html = viewHome(); document.title = '삼둥이의3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
@@ -1196,8 +1320,19 @@
     const tk = tokens();
     const wrap = $('#view .page');
     if (!wrap) return;
-    const title = $('.filterbar__title span');
-    if (title) title.textContent = tk.length ? (list.length + (PUB.loaded ? pubs.length : 0)) : list.length;
+    // 제목·필터·배너를 검색 상태에 맞춰 함께 바꿔 준다 (글자만 다시 그리면 어긋나 보임)
+    const title = $('.filterbar__title');
+    if (title) {
+      title.innerHTML = tk.length
+        ? '검색 결과 <span>' + (list.length + (PUB.loaded ? pubs.length : 0)) + '</span>'
+        : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>';
+    }
+    const filters = $('.filters');
+    if (filters) filters.style.display = (tk.length || state.world) ? 'none' : '';
+    ['.trio', '.creators', '.cats'].forEach(function (sel) {
+      const els = document.querySelectorAll('#view .page > ' + sel);
+      for (let i = 0; i < els.length; i++) els[i].style.display = (tk.length || state.world) ? 'none' : '';
+    });
 
     const host = $('#resultArea');
     if (!host) { route(true); return; }
@@ -1217,7 +1352,8 @@
         '<div class="section-head"><h2>공개 레시피</h2><span class="count">' + (PUB.loaded ? shown.length : '') + '개</span></div>' +
         (PUB.loaded ? (shown.length ? '<div class="publist">' + shown.map(pubRow).join('') + '</div>' : '<p class="note-line">공개 레시피에서도 찾지 못했어요.</p>') : loadingRow()) +
         (PUB.loaded && shown.length >= (state.spage || 1) * 30 ? '<button class="pmore" type="button" data-act="smore">공개 레시피 더 보기</button>' : '') +
-        (!nameOk && list.length ? watchStrip(state.q.trim()) : '');
+        (!nameOk && list.length ? watchStrip(state.q.trim()) : '') +
+        (PUB.loaded && !shown.length && !list.length ? '<div class="emptyacts"><button type="button" data-act="clear-q">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>' : '');
     } else {
       const page = state.page || 1;
       const pl = publicList('한식', page);
@@ -1231,6 +1367,11 @@
     host.innerHTML = html;
     const note = $('.search-note');
     if (note) note.remove();
+    // 결과가 다시 그려진 뒤 제목·필터도 한 번 더 맞춘다 (PUB 로딩으로 숫자가 늦게 오는 경우)
+    const t2 = $('.filterbar__title');
+    if (t2) t2.innerHTML = tk.length
+      ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>'
+      : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>';
   }
 
   function bindMemo() {
@@ -1343,6 +1484,13 @@
       route();
       return;
     }
+    if (act === 'reset-filters') {
+      state.q = ''; state.cat = '전체'; state.fast = false; state.sort = '추천 순';
+      state.world = null; state.page = 1; state.spage = 1;
+      route();
+      toast('전체 레시피를 보여 드려요');
+      return;
+    }
     if (act === 'time') {
       const max = Number(el.dataset.max);
       state.fast = max <= 20;
@@ -1434,6 +1582,16 @@
   });
 
   /* ── 글씨 크기 ──────────────────────────────────────────── */
+  /* 하단 ‘둘러보기’를 누르면 검색·필터를 걷어내고 처음 화면으로 (다른 탭에서 돌아올 때 특히) */
+  document.addEventListener('click', function (e) {
+    const t = e.target.closest ? e.target.closest('.tab') : null;
+    if (!t || t.dataset.tab !== 'home') return;
+    if (!state.q && !state.world && !state.fast) return;
+    state.q = ''; state.world = null; state.fast = false; state.cat = '전체';
+    state.page = 1; state.spage = 1;
+    if (location.hash === '#home' || location.hash === '') { e.preventDefault(); route(); }
+  });
+
   const scaleBtn = $('#scaleToggle');
   function applyScale() {
     document.documentElement.classList.toggle('large', store.scale === 'large');

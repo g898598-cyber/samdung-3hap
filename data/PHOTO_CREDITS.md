@@ -3,6 +3,10 @@
 음식 사진은 Wikimedia Commons의 자유 이용(CC0·CC BY·CC BY-SA·KOGL) 사진을 내려받아
 앱 카드에 맞게 정사각으로 잘라 씁니다. 아래 표의 출처를 표시합니다.
 
+> 앱 안에서는 **홈 → 소개 · 사진 출처(`#about`)** 화면이 이 목록 전체(104장)를 보여 줍니다.
+> 사진을 자르고 줄인 2차적저작물은 원래 라이선스(CC BY · CC BY-SA 등)를 그대로 따릅니다.
+> 직접 제작한 2장(소시지야채볶음·아욱된장국)은 `자체 제작`으로 표시됩니다.
+
 | 요리 | 출처 | 라이선스 | 원본 |
 |---|---|---|---|
 | 제육볶음 | buncheduptv | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeyuk_bokkeum-01.jpg |
