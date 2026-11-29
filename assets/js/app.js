@@ -1359,6 +1359,7 @@
             : '<li class="is-empty">원문에 재료가 비어 있어요</li>') +
         '</ul>' +
         '<span class="phead__more" aria-hidden="true">아래로 더<svg viewBox="0 0 24 24"><path d="M6 9.5 12 15.5 18 9.5"/></svg></span>' +
+        '<span class="phead__foot">' + (ing.length ? '재료 ' + ing.length + '가지 ·' : '') + ' 인분을 바꾸면 수량도 바뀌어요</span>' +
       '</div>' +
     '</div>';
   }
@@ -1613,7 +1614,9 @@
     const list = box.querySelector('.phead__list');
     if (!list) return;
     const sync = function () {
-      box.classList.toggle('is-more', list.scrollHeight - list.clientHeight - list.scrollTop > 8);
+      const over = list.scrollHeight - list.clientHeight - list.scrollTop > 8;
+      box.classList.toggle('is-more', over);
+      box.classList.toggle('is-fit', list.scrollHeight <= list.clientHeight + 2);
     };
     sync();
     if (!list.dataset.moreBound) {

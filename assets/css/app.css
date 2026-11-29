@@ -1977,6 +1977,12 @@ html.large .cn__steps li { font-size: .9rem; }
 }
 .phead__more svg { width: 9px; height: 9px; stroke-width: 3; }
 .phead__ing.is-more .phead__more { display: inline-flex; }
+/* 재료가 적어 칸이 남을 때 — 빈 공간에 작은 안내 한 줄 */
+.phead__foot {
+  display: none; margin-top: auto; padding-top: 5px; border-top: 1px dashed #F3DCC9;
+  font-size: 10.5px; line-height: 1.3; font-weight: 600; letter-spacing: -.03em; color: #A98970;
+}
+.phead__ing.is-fit .phead__foot { display: block; }
 html.large .phead__list li { font-size: 13.4px; }
 html.large .phead__h { font-size: .8rem; }
 
