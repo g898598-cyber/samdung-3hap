@@ -1911,35 +1911,87 @@ html.large .cn__steps li { font-size: .9rem; }
   .hmedia--dyn .hmedia__poster { transition: none; }
 }
 
-/* 사진이 없는 공개 레시피 — 단계 글이 1.8초마다 올라온다 */
-.pstory {
-  position: relative; margin: 10px 2px 0; padding: 11px 12px 10px;
-  border-radius: 16px; border: 1px solid #F6D9C4; overflow: hidden;
-  background: linear-gradient(160deg, #FFF7F0, #FFEBDD 62%, #FFE2CF);
+/* v2.4.1 · 공개 레시피 상단 — 왼쪽 완성 사진 / 오른쪽 재료(작게, 스크롤) */
+.phead {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 8px;
+  margin: 10px 2px 0; height: 216px;
 }
-.pstory__bars { display: flex; gap: 3px; margin-bottom: 8px; }
-.pstory__bars i { flex: 1 1 0; height: 3px; border-radius: 2px; overflow: hidden; background: #EAD3C1; }
-.pstory__bars i b { display: block; height: 100%; width: 0; background: #E8571F; }
-.pstory__bars i.is-on b { width: 100%; transition: width 1.8s linear; }
-.pstory__bars i.is-done b { width: 100%; }
-.pstory__k {
-  display: inline-flex; align-items: center; gap: 4px;
-  font-size: .63rem; font-weight: 900; letter-spacing: -.02em; color: #B4471D;
+.phead__pic {
+  position: relative; margin: 0; min-width: 0; height: 100%; border-radius: 16px; overflow: hidden;
+  background: linear-gradient(160deg, #FDF1E6, #F6E2CE);
+  box-shadow: 0 8px 18px -14px rgba(35, 34, 28, .55);
 }
-.pstory__k svg { width: 12px; height: 12px; }
-.pstory__box { position: relative; margin-top: 6px; min-height: 42px; }
-.pstory__st {
-  position: absolute; left: 0; right: 0; top: 0; display: flex; gap: 6px;
-  opacity: 0; transform: translateY(12px);
-  transition: opacity .32s ease, transform .32s ease;
+.phead__img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.phead__noimg { display: none; }
+.phead__pic.is-noimg .phead__noimg {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  width: 100%; height: 100%; color: #C08B66;
 }
-.pstory__st.is-on { position: relative; opacity: 1; transform: none; }
-.pstory__st em {
-  flex: none; display: flex; align-items: center; justify-content: center;
-  width: 18px; height: 18px; border-radius: 50%; background: #E8571F; color: #FFF;
-  font-style: normal; font-size: .6rem; font-weight: 900;
+.phead__noimg svg { width: 26px; height: 26px; }
+.phead__noimg em { font-style: normal; font-size: .62rem; font-weight: 700; letter-spacing: -.02em; }
+.phead__tag {
+  position: absolute; left: 7px; top: 7px; padding: 2px 7px 3px; border-radius: 999px;
+  background: rgba(24, 18, 12, .58); color: #FFF; font-size: .58rem; font-weight: 800;
+  letter-spacing: -.02em; backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px);
 }
-.pstory__st p { margin: 0; font-size: .82rem; font-weight: 700; line-height: 1.38; color: #4A3527; letter-spacing: -.02em; }
+.phead__tag.is-ref { background: rgba(255, 255, 255, .82); color: #7A5A43; }
+.phead__chibi {
+  position: absolute; right: 6px; bottom: 6px; display: grid; place-items: center;
+  width: 42px; height: 42px; border-radius: 50%; background: #FFF; overflow: hidden;
+  box-shadow: 0 3px 9px rgba(24, 18, 12, .28), inset 0 0 0 1px rgba(241, 89, 42, .18);
+}
+.phead__chibi img { width: 38px; height: 38px; object-fit: contain; transform: translateY(1px); }
+.phead__ing {
+  position: relative;
+  min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; gap: 3px; overflow: hidden;
+  padding: 8px 8px 5px; border-radius: 16px; border: 1px solid #F2E1D1;
+  background: linear-gradient(180deg, #FFFDFA, #FFF6ED);
+}
+.phead__h {
+  display: flex; align-items: center; gap: 3px; margin: 0; padding-bottom: 4px;
+  border-bottom: 1px solid #F5E3D3;
+  font-size: .72rem; font-weight: 900; letter-spacing: -.03em; color: #23221C;
+}
+.phead__h img { width: 21px; height: 21px; object-fit: contain; }
+.phead__h em { margin-left: auto; font-style: normal; font-size: .62rem; font-weight: 800; color: #B4471D; }
+/* 재료 글씨는 12.5~13.5px — 큰 글씨 모드에서도 이 칸은 그대로 둔다(넘침 방지) */
+.phead__list {
+  flex: 1 1 auto; min-height: 0; margin: 0; padding: 0 1px 0 0; list-style: none;
+  overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  mask-image: linear-gradient(180deg, #000 88%, rgba(0, 0, 0, .15));
+  -webkit-mask-image: linear-gradient(180deg, #000 88%, rgba(0, 0, 0, .15));
+}
+.phead__list li {
+  padding: 2px 0; font-size: 12.8px; line-height: 1.34; font-weight: 600;
+  letter-spacing: -.035em; color: #3A3129; overflow-wrap: anywhere; word-break: keep-all;
+}
+.phead__list li + li { border-top: 1px dashed rgba(180, 71, 29, .13); }
+.phead__list li.is-empty { color: var(--ink-3); font-weight: 600; border: 0; }
+/* 스크롤되는 재료 칸에만 붙는 작은 안내 */
+.phead__more {
+  display: none; position: absolute; right: 6px; bottom: 4px; align-items: center; gap: 1px;
+  padding: 1px 5px 1px 6px; border-radius: 999px; background: rgba(255, 255, 255, .92);
+  border: 1px solid #F3D9C6; color: #B4471D; font-size: .56rem; font-weight: 800;
+  letter-spacing: -.02em; box-shadow: 0 2px 6px rgba(180, 71, 29, .12);
+}
+.phead__more svg { width: 9px; height: 9px; stroke-width: 3; }
+.phead__ing.is-more .phead__more { display: inline-flex; }
+html.large .phead__list li { font-size: 13.4px; }
+html.large .phead__h { font-size: .8rem; }
+
+/* 공개 레시피 본문 재료 — 위 반반 칸과 균형을 맞춰 크기를 낮춘다 */
+.detail--pub .dsec--ping { margin-top: 12px; }
+.detail--pub .ing2 { gap: 2px 10px; }
+.detail--pub .ing2 .ingc { font-size: .9rem; padding: 3px 6px; line-height: 1.36; color: #33312A; }
+html.large .detail--pub .ing2 .ingc { font-size: .88rem; }
+@media (max-width: 359px) {
+  .phead { height: 202px; gap: 6px; }
+  .phead__list li { font-size: 12.5px; }
+  .phead__chibi { width: 38px; height: 38px; }
+  .phead__chibi img { width: 34px; height: 34px; }
+  .detail--pub .ing2 .ingc { font-size: .92rem; }
+}
 
 /* ── 9:16 광고 없는 조리 미리보기 시트 ─────────────────────────── */
 .previewpanel { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
