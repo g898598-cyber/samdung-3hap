@@ -1247,6 +1247,9 @@ html.large .card__dish { font-size: 1.1rem; }
 html.large .card__dish { font-size: 1.12rem; }
 @media (max-width: 359px) { .card__dish { font-size: .96rem; padding: 0 7px 1px; } }
 
+/* v2.6.0 · 요리명 배지도 단어 중간에서 찢어지지 않게 (keep-all) */
+.card__dish { word-break: keep-all; overflow-wrap: break-word; }
+
 /* ══ v1.7.3 · 제목 글씨체 Jua(주아) + 카드 너비에 맞춘 크기 (…로 잘리지 않게) ══ */
 .card__hook {
   font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
