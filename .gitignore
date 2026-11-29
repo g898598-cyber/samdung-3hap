@@ -1,14 +1,7 @@
+.cache*_/
+__pycache__/
+*.pyc
 node_modules/
-www/
-android/
-.DS_Store
-.cache_yt/
-
-# 로컬 수집 캐시(공개 데이터 원본)
-.cache_fs/
-.tmp_img/
-keystore/
-
-# 빌드 산출물·서명 도구(공개 금지)
-.ci/
-dist/
+.tmp_ig/
+shots_*/
+live_*/

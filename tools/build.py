@@ -17,7 +17,7 @@ def main():
     yt = load("data/youtube_links.json")["recipes"]
     aff = load("config/affiliate_links.json")
     shorts = load("data/shorts.json") if os.path.exists(os.path.join(ROOT, "data/shorts.json")) else {}
-    tips = load("data/tips.json")["tips"] if os.path.exists(os.path.join(ROOT, "data/tips.json")) else []
+    tips = load("data/tips.json") if os.path.exists(os.path.join(ROOT, "data/tips.json")) else {"meta": {}, "tips": []}
 
     ids = [r["id"] for r in recipes["recipes"]]
     missing = [i for i in ids if i not in yt]
@@ -25,16 +25,20 @@ def main():
         print("! 유튜브 링크 없는 레시피:", missing)
 
     for r in recipes["recipes"]:
-        r["videos"] = yt.get(r["id"], {})
-        r["short"] = shorts.get(r["id"])
+        r["videos"] = yt.get(r.get("id"), {})
         r["tools"] = [t for t in r.get("tools", []) if t in aff["items"]]
         r["shopping"] = [s for s in r.get("shopping", []) if s in aff["items"]]
+        # v2.0.0 · 짧은 영상: 레시피에 직접 적힌 것(인스타 릴스)이 우선, 없으면 수집한 유튜브 숏폼
+        if not r.get("short"):
+            sh = shorts.get(r.get("id"))
+            if sh:
+                r["short"] = dict(sh, type=sh.get("type", "yt"))
 
     payload = {
         "meta": recipes["meta"],
         "people": recipes["people"],
         "recipes": recipes["recipes"],
-        "tips": tips,
+        "tips": tips.get("tips", []),
     }
     # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
     photos = []

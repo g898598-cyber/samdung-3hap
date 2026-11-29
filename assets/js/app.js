@@ -516,15 +516,53 @@
 
   /* ── 주방 꿀팁 카드 (음식이 아니라 요령 모음) ───────────── */
   const TIPS = DATA.tips || [];
+  /* v2.0.0 · 꿀팁을 카드뉴스로 — 한 장에 한 요령, 옆으로 넘겨 보는 슬라이드 */
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
   function tipsGrid() {
     if (!TIPS.length) return '<p class="note-line">꿀팁을 불러오는 중이에요.</p>';
-    return '<div class="tipgrid">' + TIPS.map(function (t, i) {
-      return '<button class="tipcard" type="button" data-act="tipcard" data-i="' + i + '">' +
-        '<span class="tipcard__emo" aria-hidden="true">' + esc(t.emoji || '🍳') + '</span>' +
-        '<span class="tipcard__b"><b>' + esc(t.title) + '</b><i>' + esc(t.sub || '') + '</i></span>' +
-        '<span class="tipcard__go" aria-hidden="true">' + I.arrow + '</span></button>';
-    }).join('') + '</div>' +
-      '<p class="note-line">꿀팁은 여러 요리 영상에서 공통으로 쓰는 방법을 정리한 것입니다. 그대로 따라 하다 불이 붙거나 넘칠 수 있으니 기름·불은 약하게 시작하세요.</p>';
+    const cards = TIPS.map(function (t, i) {
+      return '<article class="cn__card" role="listitem" aria-label="' + (i + 1) + '번째 꿀팁 ' + esc(t.title) + '">' +
+        '<div class="cn__top">' +
+          '<span class="cn__no">' + pad2(i + 1) + '</span>' +
+          '<span class="cn__tag">' + esc(t.tag || '요령') + '</span>' +
+          '<span class="cn__emo" aria-hidden="true">' + esc(t.emoji || '🍳') + '</span>' +
+        '</div>' +
+        '<h3 class="cn__t">' + esc(t.title) + '</h3>' +
+        '<p class="cn__s">' + esc(t.sub || '') + '</p>' +
+        '<ol class="cn__steps">' + (t.steps || []).map(function (s, k) {
+          return '<li><i aria-hidden="true">' + (k + 1) + '</i><span>' + esc(s) + '</span></li>';
+        }).join('') + '</ol>' +
+        '<p class="cn__page">' + (i + 1) + ' / ' + TIPS.length + '</p>' +
+      '</article>';
+    }).join('');
+    return '<div class="cn" data-cn>' +
+        '<div class="cn__rail" role="list" aria-label="주방 꿀팁 카드뉴스">' + cards + '</div>' +
+        '<div class="cn__dots" aria-hidden="true">' + TIPS.map(function (_, i) {
+          return '<i' + (i === 0 ? ' class="is-on"' : '') + '></i>';
+        }).join('') + '</div>' +
+      '</div>' +
+      '<p class="note-line">옆으로 넘기면 다음 요령이 나옵니다. 꿀팁은 여러 요리 영상에서 공통으로 쓰는 방법을 정리한 것입니다. 기름·불은 약하게 시작하세요.</p>';
+  }
+
+  /* 카드뉴스 좌우 넘김 표시(점) — 스크롤에 맞춰 현재 장을 밝힌다 */
+  function bindTipsNews() {
+    const box = $('[data-cn]');
+    if (!box) return;
+    const rail = box.querySelector('.cn__rail');
+    const dots = box.querySelectorAll('.cn__dots i');
+    if (!rail) return;
+    let raf = 0;
+    rail.addEventListener('scroll', function () {
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = 0;
+        const card = rail.querySelector('.cn__card');
+        if (!card) return;
+        const step = card.offsetWidth + 10;
+        const i = Math.max(0, Math.min(dots.length - 1, Math.round(rail.scrollLeft / step)));
+        dots.forEach(function (d, k) { d.classList.toggle('is-on', k === i); });
+      });
+    }, { passive: true });
   }
 
   function viewHome() {
@@ -966,18 +1004,20 @@
 
     const videoCount = PERSON_ORDER.concat(REF_ORDER).filter(function (k) { return (r.videos || {})[k]; }).length;
 
-    /* v1.9.0 · 짧은 영상(숏폼) — 모든 레시피에 검증된 유튜브 영상 1개 */
+    /* v1.9.0 · 짧은 영상(숏폼) — 모든 레시피에 짧은 영상 1개. v2.0.0: 인스타 릴스도 지원 */
     const sh = r.short || null;
+    const shIg = !!(sh && sh.type === 'ig');
+    const shThumb = sh ? (shIg ? (r.image || '') : ('https://i.ytimg.com/vi/' + sh.videoId + '/hqdefault.jpg')) : '';
     const shortCard = sh ?
-      '<button class="shortcard" type="button" data-act="short" aria-label="' + esc(sh.title) + ' 짧은 영상 재생">' +
-        '<span class="shortcard__th" style="background-image:url(https://i.ytimg.com/vi/' + esc(sh.videoId) + '/hqdefault.jpg)">' +
+      '<button class="shortcard' + (shIg ? ' shortcard--ig' : '') + '" type="button" data-act="short" aria-label="' + esc(sh.title || r.name) + ' 짧은 영상 재생">' +
+        '<span class="shortcard__th" style="background-image:url(' + esc(shThumb) + ')">' +
           '<i class="shortcard__play" aria-hidden="true">' + I.play + '</i>' +
-          '<i class="shortcard__dur">' + fmtDur(sh.sec || 0) + '</i>' +
+          '<i class="shortcard__dur">' + (shIg ? '릴스' : fmtDur(sh.sec || 0)) + '</i>' +
         '</span>' +
         '<span class="shortcard__b">' +
-          '<b>' + esc(sh.sec ? fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기') : '영상으로 보기') + '</b>' +
+          '<b>' + (shIg ? (((sh.sec || 0) <= 30 ? '30초 ' : '') + '짧은 릴스로 보기') : esc(sh.sec ? fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기') : '영상으로 보기')) + '</b>' +
           '<i>' + esc(sh.title || '') + '</i>' +
-          '<em>' + esc(sh.author || '유튜브') + '</em>' +
+          '<em>' + esc(sh.author || (shIg ? '인스타그램' : '유튜브')) + '</em>' +
         '</span>' +
         '<span class="shortcard__go" aria-hidden="true">' + I.arrow + '</span>' +
       '</button>' :
@@ -1003,11 +1043,17 @@
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      /* v1.7.9 · 상단: 왼쪽 음식 사진(60%) + 오른쪽 슬림 4버튼 (사진 높이와 꼭 맞춤) */
+      /* v2.0.0 · 상단 미디어: 사진 위에 짧은 영상이 먼저 — 유튜브 숏폼은 무음 자동재생,
+         인스타 릴스는 탭하면 앱 안 9:16 플레이어로 바로 재생. 실패하면 실사 사진이 그대로 남는다. */
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
-          (r.image ? '<img src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="dtop2__noimg">' + I.pot + '</span>') +
-          (sh ? '<button class="dtop2__play" type="button" data-act="short" aria-label="짧은 영상 재생">' + I.play + '<b>' + fmtDur(sh.sec || 0) + '</b></button>' : '') +
+          '<div class="hmedia" data-hero' + (sh ? ' data-kind="' + (shIg ? 'ig' : 'yt') + '"' : '') +
+            (sh && !shIg ? ' data-vid="' + esc(sh.videoId) + '"' : '') +
+            (shIg ? ' data-code="' + esc(sh.code) + '"' : '') + '>' +
+            (r.image ? '<img class="hmedia__poster" src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="hmedia__noimg">' + I.pot + '</span>') +
+            (sh ? '<button class="hmedia__play" type="button" data-act="short" aria-label="짧은 영상 재생">' + I.play + '<b>' + (shIg ? '릴스' : fmtDur(sh.sec || 0)) + '</b></button>' : '') +
+            (sh ? '<span class="hmedia__badge">' + (shIg ? '인스타 릴스' : '짧은 영상') + '</span>' : '') +
+          '</div>' +
           photoLine(r, true) +
         '</div>' +
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
@@ -1266,11 +1312,13 @@
     if (isDetail) {
       bindDetailScroll();
       const s = $('#searchBox'); if (s) s.classList.remove('is-filled');
+      requestAnimationFrame(mountHeroVideo);
     } else if (tab === 'home') {
       bindSearch();
     } else if (tab === 'my') {
       bindMemo();
     }
+    bindTipsNews();
     // v1.7.8 · 카드 제목이 찜(하트) 버튼에 가리거나 카드 밖으로 넘치지 않게 살짝 줄인다
     fitHooks();
     // 공개 데이터는 첫 화면을 그린 뒤 천천히 불러온다
@@ -1458,19 +1506,50 @@
     if (!shortSheet || !r) return;
     const sh = r.short;
     const title = (sh && sh.title) || r.name;
-    const author = (sh && sh.author) || '유튜브';
+    const isIg = !!(sh && sh.type === 'ig');
+    const author = (sh && sh.author) || (isIg ? '인스타그램' : '유튜브');
     $('#shortTitle').textContent = title;
     $('#shortAuthor').textContent = author + (sh && sh.sec ? ' · ' + fmtDur(sh.sec) : '');
     const open = $('#shortOpen');
-    if (sh && sh.videoId) {
+    if (isIg) {
+      /* 인스타 릴스: 앱 안에서 바로 재생(임베드), 막히면 ‘인스타그램에서 보기’로 넘긴다 */
+      const base = sh.url || ('https://www.instagram.com/reel/' + sh.code + '/');
+      shortFrame.src = base.replace(/\/?$/, '/') + 'embed/';
+      open.href = base;
+      open.textContent = '인스타그램에서 보기';
+    } else if (sh && sh.videoId) {
       shortFrame.src = 'https://www.youtube-nocookie.com/embed/' + sh.videoId +
         '?autoplay=1&playsinline=1&rel=0&modestbranding=1&hl=ko';
       open.href = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
+      open.textContent = '유튜브에서 보기';
     } else {
       shortFrame.src = 'about:blank';
       open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
+      open.textContent = '유튜브에서 보기';
     }
     shortSheet.hidden = false;
+  }
+
+  /* v2.0.0 · 상세 상단 미디어에 짧은 영상을 바로 띄운다(유튜브 숏폼 = 무음 자동재생)
+     인스타 릴스는 임베드를 그대로 넣으면 무거워서, 실사 사진 위 재생 버튼을 남기고
+     누를 때 앱 안 9:16 플레이어로 재생한다. */
+  function mountHeroVideo() {
+    const box = document.querySelector('[data-hero]');
+    if (!box) return;
+    if (box.getAttribute('data-kind') !== 'yt') return;
+    const vid = box.getAttribute('data-vid');
+    if (!vid || box.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.className = 'hmedia__frame';
+    f.setAttribute('title', '짧은 조리 영상');
+    f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
+    f.setAttribute('allowfullscreen', '');
+    f.setAttribute('frameborder', '0');
+    f.setAttribute('loading', 'lazy');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + vid +
+      '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + vid + '&controls=0&modestbranding=1&rel=0&iv_load_policy=3&hl=ko';
+    box.appendChild(f);
+    box.classList.add('is-video');
   }
   function closeShort() {
     if (!shortSheet) return;
@@ -1531,7 +1610,7 @@
     refreshShopDot();
     toast(added ? added + '개 재료를 장보기에 담았어요' : '이미 장보기에 담겨 있어요');
     // 담은 뒤 바로 장보기 목록을 볼 수 있게 이동한다(뒤로 가면 요리 화면으로 돌아온다)
-    setTimeout(function () { location.hash = '#shop'; }, 260);
+    setTimeout(function () { setHash('#shop'); route(); pushNav(); }, 260);
   }
 
   /* ── 이벤트 ─────────────────────────────────────────────── */
@@ -1549,7 +1628,13 @@
         buildResults();
       }, 140);
     });
-    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') input.blur(); });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        input.blur();
+        // v2.0.0 · 검색도 뒤로가기 순서에 넣는다(뒤로 = 검색 전 화면)
+        if (input.value.trim()) pushNav();
+      }
+    });
   }
 
   // 검색 중에는 포커스를 유지한 채 결과 영역만 다시 그린다.
@@ -1648,7 +1733,46 @@
     if (!w) location.href = url;   // 팝업이 막히면 현재 창에서 연다
   });
 
-  document.addEventListener('click', function (e) {
+  /* ── 화면 이동 기록 ──────────────────────────────────────────
+     v2.0.0 · 안드로이드 뒤로가기 = 앱 종료가 아니라 들어온 순서대로 한 칸씩
+     (홈 → 파티 → 크리스마스 → 상세 → 뒤로: 상세 → 크리스마스 → 파티 → 홈) */
+  function snap() {
+    return {
+      cat: state.cat, party: state.party, q: state.q, world: state.world,
+      sort: state.sort, fast: state.fast, page: state.page || 1, spage: state.spage || 1,
+      hash: location.hash || '#home', y: window.scrollY || 0
+    };
+  }
+  function navKey() {
+    return JSON.stringify([state.cat, state.party, state.q, state.world, state.sort,
+      state.fast, state.page, state.spage, location.hash]);
+  }
+  function applySnap(s) {
+    if (!s) return;
+    state.cat = s.cat || '전체';
+    state.party = s.party || null;
+    state.q = s.q || '';
+    state.world = s.world || null;
+    if (s.sort) state.sort = s.sort;
+    state.fast = !!s.fast;
+    state.page = s.page || 1;
+    state.spage = s.spage || 1;
+    if (location.hash !== (s.hash || '#home')) setHash(s.hash || '#home');
+  }
+  /* 새 기록을 쌓는다(뒤로가기 한 칸) */
+  function pushNav() {
+    try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
+  }
+  /* 주소 해시를 기록 없이 바꾼다 — 기록은 pushNav 가 한 번만 쌓는다 */
+  function setHash(h) {
+    try { history.replaceState(history.state, '', h); }
+    catch (e) { location.hash = h; }
+  }
+  const NAV_ACTS = { cat: 1, party: 1, world: 1, time: 1, chicken: 1, 'clear-q': 1,
+    'reset-filters': 1, fast: 1, sort: 1, tip: 1 };
+  const MODAL_ACTS = { short: 1, 'tip-sheet': 1, tipcard: 1, timer: 1 };
+
+  function handleClickAct(e) {
     const el = e.target.closest('[data-act]');
     if (!el) return;
     const act = el.dataset.act;
@@ -1671,8 +1795,8 @@
       state.cat = next;
       state.party = null;
       state.page = 1;
-      if (location.hash !== '#home') location.hash = '#home';
-      else route();
+      setHash('#home');
+      route();
       return;
     }
     if (act === 'world') {
@@ -1684,8 +1808,8 @@
       state.fast = false;
       state.cat = '전체';
       if (!PUB.loaded) loadPublic();
-      if (location.hash !== '#home') location.hash = '#home';
-      else route();
+      setHash('#home');
+      route();
       window.scrollTo(0, 0);
       return;
     }
@@ -1740,7 +1864,8 @@
       state.cat = '전체';
       state.sort = '추천 순';
       state.world = null;
-      location.hash = '#home';
+      setHash('#home');
+      route();
       setTimeout(function () {
         const list = listRecipes().filter(function (r) { return r.time <= max; });
         toast(max + '분 안에 되는 요리 ' + list.length + '개');
@@ -1807,7 +1932,8 @@
       return;
     }
     if (act === 'back') {
-      if (history.length > 1) history.back(); else location.hash = '#home';
+      if (history.length > 1) history.back();
+      else { setHash('#home'); route(); }
       return;
     }
     if (act === 'shop-toggle') {
@@ -1838,7 +1964,30 @@
       } else { toast('복사할 수 없는 환경이에요'); }
       return;
     }
-  });
+  }
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest ? e.target.closest('[data-act]') : null;
+    if (!el) return;
+    const act = el.dataset.act;
+    const before = navKey();
+    const wasDetail = state.detailId;
+    handleClickAct(e);
+    if (MODAL_ACTS[act]) { pushNav(); return; }
+    if (NAV_ACTS[act] && (navKey() !== before || state.detailId !== wasDetail)) pushNav();
+  }, false);
+
+  /* 카드·탭 링크(#r/…)도 같은 기록 규칙으로 쌓는다 */
+  document.addEventListener('click', function (e) {
+    const a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || a.hasAttribute('data-act')) return;
+    const h = a.getAttribute('href');
+    if (!h || h === '#') return;
+    e.preventDefault();
+    if (location.hash !== h) setHash(h);
+    route();
+    pushNav();
+  }, true);
 
   /* ── 짧은 영상·꿀팁 시트 이벤트 ──────────────────────────── */
   if (shortSheet) {
@@ -1864,7 +2013,12 @@
     if (!state.q && !state.world && !state.fast && state.cat === '전체') return;
     state.q = ''; state.world = null; state.fast = false; state.cat = '전체'; state.party = null;
     state.page = 1; state.spage = 1;
-    if (location.hash === '#home' || location.hash === '') { e.preventDefault(); route(); }
+    if (location.hash === '#home' || location.hash === '') {
+      e.preventDefault();
+      route();
+      // 지금 기록을 ‘초기화된 홈’ 상태로 바꿔 둔다(뒤로 갔을 때 어긋나지 않게)
+      try { history.replaceState({ s3: 'st', st: snap() }, '', location.href); } catch (err) { }
+    }
   });
 
   const scaleBtn = $('#scaleToggle');
@@ -1914,6 +2068,44 @@
   /* ── 부팅 ───────────────────────────────────────────────── */
   loadStore();
   applyScale();
+
+  /* v2.0.0 · 안드로이드 뒤로가기 = 앱 종료 대신 홈으로
+     WebView 는 히스토리가 남아 있으면 back 으로 보고, 없으면 액티비티를 끝낸다.
+     그래서 항상 ‘문지기’ 히스토리를 하나 쌓아 두고, 뒤로가기가 들어오면 다시 쌓아
+     앱이 끝나지 않게 한 뒤 화면을 홈으로 돌린다. */
+  (function backGuard() {
+    function closeSheets() {
+      try {
+        if (shortSheet && !shortSheet.hidden) closeShort();
+        if (tipSheet && !tipSheet.hidden) closeTipSheet();
+        if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
+        if (sheet && !sheet.hidden) stopTimer();
+      } catch (e) { }
+    }
+    try {
+      history.replaceState({ s3: 'base', st: snap() }, '', location.href);
+      history.pushState({ s3: 'st', st: snap() }, '', location.href);
+    } catch (e) { }
+    window.addEventListener('popstate', function (ev) {
+      closeSheets();
+      const st = ev.state && ev.state.st;
+      if (st) {
+        applySnap(st);
+        route();
+        if (st.y) setTimeout(function () { window.scrollTo(0, st.y); }, 30);
+      } else {
+        /* 맨 밑바닥 기록까지 왔을 때 = 앱이 꺼지지 않게 막고 홈으로 */
+        applySnap({ cat: '전체', party: null, q: '', world: null, fast: false, page: 1, spage: 1, hash: '#home' });
+        setHash('#home');
+        route();
+      }
+      /* 뒤로가기를 한 번 더 받을 수 있도록 문지기 기록을 다시 세운다 */
+      if (!history.state || !history.state.st) {
+        try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
+      }
+    });
+  })();
+
   window.addEventListener('hashchange', route);
   route();
   setTimeout(loadPublic, 400);
