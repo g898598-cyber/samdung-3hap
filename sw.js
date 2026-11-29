@@ -1,7 +1,7 @@
 /* 삼둥이의3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v1.9.0';
+const VERSION = 's3hap-v2.0.0';
 const SHELL = [
   './',
   './index.html',
