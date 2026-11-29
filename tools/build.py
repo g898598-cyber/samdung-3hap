@@ -18,6 +18,8 @@ def main():
     aff = load("config/affiliate_links.json")
     shorts = load("data/shorts.json") if os.path.exists(os.path.join(ROOT, "data/shorts.json")) else {}
     tips = load("data/tips.json") if os.path.exists(os.path.join(ROOT, "data/tips.json")) else {"meta": {}, "tips": []}
+    # v2.3.0 · 상위 요리 조리 과정 짧은 영상 목록 (tools/build_cook_videos.py 가 만든다)
+    cook = load("data/cook_videos.json") if os.path.exists(os.path.join(ROOT, "data/cook_videos.json")) else {"credit": "", "items": {}}
 
     ids = [r["id"] for r in recipes["recipes"]]
     missing = [i for i in ids if i not in yt]
@@ -39,6 +41,7 @@ def main():
         "people": recipes["people"],
         "recipes": recipes["recipes"],
         "tips": tips.get("tips", []),
+        "cookVideos": cook,
     }
     # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
     photos = []

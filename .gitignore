@@ -20,3 +20,6 @@ assets/images/og-share.nobadge.png
 # 빌드 산출물·서명 도구(공개 금지)
 .ci/
 dist/
+
+# 조리 과정 영상 빌드용 원본 클립(용량 큼, 저장소에는 산출물만)
+.tmp_video/

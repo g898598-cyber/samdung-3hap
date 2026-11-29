@@ -1,0 +1,753 @@
+{
+ "credit": "영상: Pexels 무료 라이선스 조리 클립을 조리 순서대로 6~7초로 편집",
+ "items": {
+  "jeyuk": {
+   "file": "assets/videos/jeyuk.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "고기 손질",
+     "at": 0.0
+    },
+    {
+     "t": "양념장",
+     "at": 1.65
+    },
+    {
+     "t": "센 불 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "kimchi-jjigae": {
+   "file": "assets/videos/kimchi-jjigae.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "김치 볶기",
+     "at": 0.0
+    },
+    {
+     "t": "고기 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "물 붓고 끓이기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "yangnyeom-chicken": {
+   "file": "assets/videos/yangnyeom-chicken.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 손질",
+     "at": 0.0
+    },
+    {
+     "t": "튀기기",
+     "at": 1.65
+    },
+    {
+     "t": "양념",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "ganjang-chicken": {
+   "file": "assets/videos/ganjang-chicken.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 손질",
+     "at": 0.0
+    },
+    {
+     "t": "튀기기",
+     "at": 1.65
+    },
+    {
+     "t": "간장 양념",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "crispy-chicken": {
+   "file": "assets/videos/crispy-chicken.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "핏물 빼기",
+     "at": 0.0
+    },
+    {
+     "t": "밑간",
+     "at": 1.65
+    },
+    {
+     "t": "튀기기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "maneul-tongdak": {
+   "file": "assets/videos/maneul-tongdak.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 손질",
+     "at": 0.0
+    },
+    {
+     "t": "속 채우기",
+     "at": 1.65
+    },
+    {
+     "t": "에어프라이어",
+     "at": 3.3
+    },
+    {
+     "t": "마늘버터",
+     "at": 4.95
+    }
+   ]
+  },
+  "dubu-jorim": {
+   "file": "assets/videos/dubu-jorim.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "두부 썰기",
+     "at": 0.0
+    },
+    {
+     "t": "밀가루",
+     "at": 1.65
+    },
+    {
+     "t": "노릇하게 굽기",
+     "at": 3.3
+    },
+    {
+     "t": "양념 조림",
+     "at": 4.95
+    }
+   ]
+  },
+  "tteokbokki": {
+   "file": "assets/videos/tteokbokki.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "양념 풀기",
+     "at": 0.0
+    },
+    {
+     "t": "떡 끓이기",
+     "at": 1.65
+    },
+    {
+     "t": "어묵·달걀",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "gyeranmari": {
+   "file": "assets/videos/gyeranmari.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "재료 다지기",
+     "at": 0.0
+    },
+    {
+     "t": "달걀 풀기",
+     "at": 1.65
+    },
+    {
+     "t": "말아 올리기",
+     "at": 3.3
+    },
+    {
+     "t": "모양 잡기",
+     "at": 4.95
+    }
+   ]
+  },
+  "doenjang-jjigae": {
+   "file": "assets/videos/doenjang-jjigae.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "물 끓이기",
+     "at": 0.0
+    },
+    {
+     "t": "된장 풀기",
+     "at": 1.65
+    },
+    {
+     "t": "채소 넣기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "eomuk-bokkeum": {
+   "file": "assets/videos/eomuk-bokkeum.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "어묵 데치기",
+     "at": 0.0
+    },
+    {
+     "t": "썰기",
+     "at": 1.65
+    },
+    {
+     "t": "볶기",
+     "at": 3.3
+    },
+    {
+     "t": "마무리",
+     "at": 4.95
+    }
+   ]
+  },
+  "ganjang-gyeranbap": {
+   "file": "assets/videos/ganjang-gyeranbap.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "양념장",
+     "at": 0.0
+    },
+    {
+     "t": "밥 버터",
+     "at": 1.65
+    },
+    {
+     "t": "달걀 굽기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "dakbokkeumtang": {
+   "file": "assets/videos/dakbokkeumtang.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 손질",
+     "at": 0.0
+    },
+    {
+     "t": "닭 굽기",
+     "at": 1.65
+    },
+    {
+     "t": "양념·물",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "sundubu-jjigae": {
+   "file": "assets/videos/sundubu-jjigae.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "고춧가루 기름",
+     "at": 0.0
+    },
+    {
+     "t": "고기 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "순두부 넣기",
+     "at": 3.3
+    },
+    {
+     "t": "달걀·대파",
+     "at": 4.95
+    }
+   ]
+  },
+  "japchae": {
+   "file": "assets/videos/japchae.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "당면 불리기",
+     "at": 0.0
+    },
+    {
+     "t": "양념장",
+     "at": 1.65
+    },
+    {
+     "t": "고기 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "kimchi-bokkeumbap": {
+   "file": "assets/videos/kimchi-bokkeumbap.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "재료 준비",
+     "at": 0.0
+    },
+    {
+     "t": "김치 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "밥 넣기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "sobulgogi": {
+   "file": "assets/videos/sobulgogi.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "양념장",
+     "at": 0.0
+    },
+    {
+     "t": "재우기",
+     "at": 1.65
+    },
+    {
+     "t": "채소 준비",
+     "at": 3.3
+    },
+    {
+     "t": "볶기",
+     "at": 4.95
+    }
+   ]
+  },
+  "miyeokguk": {
+   "file": "assets/videos/miyeokguk.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "미역 불리기",
+     "at": 0.0
+    },
+    {
+     "t": "소고기 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "미역 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "끓이기",
+     "at": 4.95
+    }
+   ]
+  },
+  "myeolchi-bokkeum": {
+   "file": "assets/videos/myeolchi-bokkeum.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "멸치 볶기",
+     "at": 0.0
+    },
+    {
+     "t": "양념 끓이기",
+     "at": 1.65
+    },
+    {
+     "t": "견과 넣기",
+     "at": 3.3
+    },
+    {
+     "t": "마무리",
+     "at": 4.95
+    }
+   ]
+  },
+  "janchi-guksu": {
+   "file": "assets/videos/janchi-guksu.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "육수 내기",
+     "at": 0.0
+    },
+    {
+     "t": "고명 만들기",
+     "at": 1.65
+    },
+    {
+     "t": "면 삶기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "gamja-jorim": {
+   "file": "assets/videos/gamja-jorim.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "감자 손질",
+     "at": 0.0
+    },
+    {
+     "t": "데치기",
+     "at": 1.65
+    },
+    {
+     "t": "조리기",
+     "at": 3.3
+    },
+    {
+     "t": "졸이기",
+     "at": 4.95
+    }
+   ]
+  },
+  "kongnamul-guk": {
+   "file": "assets/videos/kongnamul-guk.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "콩나물 씻기",
+     "at": 0.0
+    },
+    {
+     "t": "물 끓이기",
+     "at": 1.65
+    },
+    {
+     "t": "넣기",
+     "at": 3.3
+    },
+    {
+     "t": "간 맞추기",
+     "at": 4.95
+    }
+   ]
+  },
+  "galbi-jjim": {
+   "file": "assets/videos/galbi-jjim.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "핏물 빼기",
+     "at": 0.0
+    },
+    {
+     "t": "데치기",
+     "at": 1.65
+    },
+    {
+     "t": "양념 끓이기",
+     "at": 3.3
+    },
+    {
+     "t": "무·당근",
+     "at": 4.95
+    }
+   ]
+  },
+  "dakgalbi": {
+   "file": "assets/videos/dakgalbi.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 손질",
+     "at": 0.0
+    },
+    {
+     "t": "양념 재우기",
+     "at": 1.65
+    },
+    {
+     "t": "채소 깔기",
+     "at": 3.3
+    },
+    {
+     "t": "볶기",
+     "at": 4.95
+    }
+   ]
+  },
+  "jjimdak": {
+   "file": "assets/videos/jjimdak.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "당면 불리기",
+     "at": 0.0
+    },
+    {
+     "t": "닭 지지기",
+     "at": 1.65
+    },
+    {
+     "t": "양념 끓이기",
+     "at": 3.3
+    },
+    {
+     "t": "감자·당면",
+     "at": 4.95
+    }
+   ]
+  },
+  "dwaeji-galbi-jjim": {
+   "file": "assets/videos/dwaeji-galbi-jjim.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "핏물·데치기",
+     "at": 0.0
+    },
+    {
+     "t": "양념 버무리기",
+     "at": 1.65
+    },
+    {
+     "t": "끓이기",
+     "at": 3.3
+    },
+    {
+     "t": "무 넣기",
+     "at": 4.95
+    }
+   ]
+  },
+  "bossam": {
+   "file": "assets/videos/bossam.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "핏물 빼기",
+     "at": 0.0
+    },
+    {
+     "t": "향신채 끓이기",
+     "at": 1.65
+    },
+    {
+     "t": "고기 삶기",
+     "at": 3.3
+    },
+    {
+     "t": "뜸 들이기",
+     "at": 4.95
+    }
+   ]
+  },
+  "tteokgalbi": {
+   "file": "assets/videos/tteokgalbi.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "두부 물빼기",
+     "at": 0.0
+    },
+    {
+     "t": "재료 다지기",
+     "at": 1.65
+    },
+    {
+     "t": "반죽 치대기",
+     "at": 3.3
+    },
+    {
+     "t": "모양 만들기",
+     "at": 4.95
+    }
+   ]
+  },
+  "ori-jumulleok": {
+   "file": "assets/videos/ori-jumulleok.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "오리 데치기",
+     "at": 0.0
+    },
+    {
+     "t": "양념 만들기",
+     "at": 1.65
+    },
+    {
+     "t": "오리 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "마무리",
+     "at": 4.95
+    }
+   ]
+  },
+  "gochujang-bulgogi": {
+   "file": "assets/videos/gochujang-bulgogi.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "핏물 빼기",
+     "at": 0.0
+    },
+    {
+     "t": "양념 버무리기",
+     "at": 1.65
+    },
+    {
+     "t": "센 불 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "채소 넣기",
+     "at": 4.95
+    }
+   ]
+  },
+  "dwaeji-bulbaek": {
+   "file": "assets/videos/dwaeji-bulbaek.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "양념 만들기",
+     "at": 0.0
+    },
+    {
+     "t": "고기 재우기",
+     "at": 1.65
+    },
+    {
+     "t": "센 불 볶기",
+     "at": 3.3
+    },
+    {
+     "t": "채소 넣기",
+     "at": 4.95
+    }
+   ]
+  },
+  "cheese-buldak": {
+   "file": "assets/videos/cheese-buldak.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "닭 재우기",
+     "at": 0.0
+    },
+    {
+     "t": "닭 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "떡·채소",
+     "at": 3.3
+    },
+    {
+     "t": "치즈 올리기",
+     "at": 4.95
+    }
+   ]
+  },
+  "samgyeopsal-kimchi": {
+   "file": "assets/videos/samgyeopsal-kimchi.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "삼겹살 굽기",
+     "at": 0.0
+    },
+    {
+     "t": "김치 볶기",
+     "at": 1.65
+    },
+    {
+     "t": "양념 넣기",
+     "at": 3.3
+    },
+    {
+     "t": "완성",
+     "at": 4.95
+    }
+   ]
+  },
+  "kimchi-jjim": {
+   "file": "assets/videos/kimchi-jjim.mp4",
+   "dur": 6.85,
+   "steps": [
+    {
+     "t": "고기 밑간",
+     "at": 0.0
+    },
+    {
+     "t": "김치 깔기",
+     "at": 1.65
+    },
+    {
+     "t": "양념 붓고 끓이기",
+     "at": 3.3
+    },
+    {
+     "t": "두부 넣기",
+     "at": 4.95
+    }
+   ]
+  }
+ }
+}
