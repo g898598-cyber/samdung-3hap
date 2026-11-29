@@ -2340,3 +2340,19 @@ html.large .creators__s { font-size: .7rem; }
   .creator__play { width: 12px; height: 12px; }
   .creator__play svg { width: 7px; height: 7px; }
 }
+
+/* 8) 카톡·인앱 브라우저처럼 아주 낮은 화면(높이 660px 이하)은 한 단계 더
+   — 설명·여백만 덜어 내고 사진 카드는 건드리지 않는다 */
+@media (max-height: 660px) {
+  .search { height: 40px; }
+  .trio--home { padding: 3px 6px 3px 11px; }
+  .trio--home .trio__pic img { height: 40px; }
+  .trio--home .trio__sub { display: none; }
+  .creators { padding: 5px 8px 6px; }
+  .creators__row { margin-top: 3px; }
+  .cats--grid { margin-top: 5px; }
+  .cats--grid .cat { padding: 3px 0 3px; }
+  .cats--grid .cat__ico { width: 17px; height: 17px; }
+  .filterbar { margin: 5px 0 4px; }
+  .section-head--slim { margin: 2px 0 4px; }
+}
