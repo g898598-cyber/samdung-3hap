@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "updated": "2026-11-29",
   "title": "주방 꿀팁"
  },
@@ -326,6 +326,291 @@
     "artist": "NordWood Themes nordwood",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Preparing_food_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "🍳",
+   "tag": "팬 관리",
+   "title": "눌어붙은 프라이팬 10분에 되살리기",
+   "sub": "베이킹소다 + 물 1컵",
+   "steps": [
+    "팬에 물 1컵과 베이킹소다 2큰술을 넣습니다.",
+    "중불에서 10분 끓입니다. 눌어붙은 기름때가 일어납니다.",
+    "불을 끄고 식힌 뒤 나무 주걱으로 긁어냅니다.",
+    "설거지 후 물기를 완전히 닦고 약불에서 1분 말립니다."
+   ],
+   "image": "assets/images/tips/tip-18.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Fluous",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peppers.png"
+   }
+  },
+  {
+   "emoji": "🔪",
+   "tag": "칼 관리",
+   "title": "머그컵으로 칼 날 세우기",
+   "sub": "숫돌 없을 때 3분",
+   "steps": [
+    "머그컵을 엎어 물기 없는 행주 위에 놓습니다.",
+    "칼날을 20도 각도로 컵 바닥 거친 면에 댑니다.",
+    "한 방향으로 10번, 반대면도 10번 밀어 줍니다.",
+    "신문지로 잘라보아 걸리지 않으면 완성입니다."
+   ],
+   "image": "assets/images/tips/tip-19.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "user:WLU",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Eight_inch_Zwilling_J.A._Henckels_chef_knife.JPG"
+   }
+  },
+  {
+   "emoji": "🥩",
+   "tag": "손질",
+   "title": "고기 핏물 10분에 빼기",
+   "sub": "키친타월 + 소금 반 스푼",
+   "steps": [
+    "고기를 키친타월 위에 놓고 위를 한 장 더 덮습니다.",
+    "소금을 아주 얇게 뿌리고 10분 둡니다.",
+    "나온 물기를 키친타월로 눌러 닦아냅니다.",
+    "바로 양념하면 잡내 없이 양념이 붙습니다."
+   ],
+   "image": "assets/images/tips/tip-20.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Ceeseven",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assorted_Raw_Beef,_Pork_%26_Chicken_Slices_for_Yakiniku.jpg"
+   }
+  },
+  {
+   "emoji": "🥬",
+   "tag": "보관",
+   "title": "채소 일주일 싱싱하게 보관",
+   "sub": "키친타월 한 장이면 끝",
+   "steps": [
+    "상추·시금치는 씻지 말고 물기만 털어냅니다.",
+    "밀폐용기 바닥에 키친타월을 깔고 채소를 넣습니다.",
+    "위를 한 장 더 덮어 뚜껑을 닫습니다.",
+    "타월이 젖으면 갈아주면 일주일도 싱싱합니다."
+   ],
+   "image": "assets/images/tips/tip-21.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Alabama Extension",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetables_in_Refrigerator_Bin_-_50838442242.jpg"
+   }
+  },
+  {
+   "emoji": "🍚",
+   "tag": "보관",
+   "title": "냉동밥 1인분 3분 완성",
+   "sub": "랩 대신 밀폐용기",
+   "steps": [
+    "따뜻한 밥을 200g씩 밀폐용기에 담습니다.",
+    "가운데를 살짝 눌러 평평하게 펴고 뚜껑을 닫습니다.",
+    "완전히 식은 뒤 냉동합니다. 2주 안에 먹습니다.",
+    "먹을 때 물 1큰술을 뿌려 전자레인지 3분 돌립니다."
+   ],
+   "image": "assets/images/tips/tip-22.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Douglas Perkins",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg"
+   }
+  },
+  {
+   "emoji": "🧽",
+   "tag": "설거지",
+   "title": "설거지 전 기름 한 번 닦기",
+   "sub": "수세미가 오래갑니다",
+   "steps": [
+    "볼에 물을 받아 기름기 있는 그릇을 담급니다.",
+    "키친타월로 기름을 한 번 닦아냅니다.",
+    "그다음 수세미로 씻으면 거품이 두 배로 납니다.",
+    "수세미는 사용 후 물기를 짜서 세워 말립니다."
+   ],
+   "image": "assets/images/tips/tip-23.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Johan",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sponge-viscose.jpg"
+   }
+  },
+  {
+   "emoji": "🚿",
+   "tag": "설거지",
+   "title": "싱크대 배수구 냄새 없애기",
+   "sub": "소다 + 식초 5분",
+   "steps": [
+    "배수구에 베이킹소다 3큰술을 붓습니다.",
+    "식초 5큰술을 부으면 거품이 올라옵니다.",
+    "5분 두었다가 뜨거운 물을 1L 부어 헹굽니다.",
+    "일주일에 한 번이면 냄새가 올라오지 않습니다."
+   ],
+   "image": "assets/images/tips/tip-24.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Fructibus",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sink_drain_cover_2017_-_Af.jpg"
+   }
+  },
+  {
+   "emoji": "🪵",
+   "tag": "위생",
+   "title": "도마 냄새·세균 없애기",
+   "sub": "소금 + 레몬 10분",
+   "steps": [
+    "도마에 굵은소금을 뿌립니다.",
+    "레몬 반을 잘라 문질러 줍니다.",
+    "10분 두었다가 흐르는 물로 헹굽니다.",
+    "세워서 완전히 말려야 곰팡이가 생기지 않습니다."
+   ],
+   "image": "assets/images/tips/tip-25.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Fructibus",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wooden_cutting_board_2017.jpg"
+   }
+  },
+  {
+   "emoji": "🥘",
+   "tag": "팬 관리",
+   "title": "스테인리스 냄비 물때 지우기",
+   "sub": "식초 + 물 5분",
+   "steps": [
+    "냄비에 물 2컵과 식초 3큰술을 넣습니다.",
+    "5분 끓인 뒤 불을 끄고 10분 둡니다.",
+    "수세미로 닦으면 하얀 물때가 사라집니다.",
+    "마지막에 물기를 닦고 약불로 말립니다."
+   ],
+   "image": "assets/images/tips/tip-26.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Creator:John McMullin",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saucepan_MET_57650.jpg"
+   }
+  },
+  {
+   "emoji": "🍚",
+   "tag": "위생",
+   "title": "밥솥 냄새 잡기",
+   "sub": "식초 한 컵이면 끝",
+   "steps": [
+    "밥솥 내솥에 물 2컵과 식초 1컵을 넣습니다.",
+    "취사 버튼을 눌러 10분 끓입니다.",
+    "식힌 뒤 부드러운 수세미로 닦습니다.",
+    "뚜껑 고무패킹도 식초물로 닦아 주세요."
+   ],
+   "image": "assets/images/tips/tip-27.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panasonic_RICE_COOKER_SR-L15H8.jpg"
+   }
+  },
+  {
+   "emoji": "🥚",
+   "tag": "보관",
+   "title": "달걀 신선도 3초 확인",
+   "sub": "물에 띄워 보기",
+   "steps": [
+    "볼에 물을 7부 담습니다.",
+    "달걀을 넣어 봅니다. 가라앉으면 신선합니다.",
+    "비스듬히 서면 1~2주 된 것, 뜨면 버리세요.",
+    "달걀은 뾰족한 쪽을 아래로 두고 보관합니다."
+   ],
+   "image": "assets/images/tips/tip-28.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Edward Betts",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stack_of_egg_cartons.jpg"
+   }
+  },
+  {
+   "emoji": "🍠",
+   "tag": "조리",
+   "title": "고구마 20분에 포슬포슬",
+   "sub": "물 반 컵 + 약불",
+   "steps": [
+    "고구마를 씻어 껍질째 냄비에 담습니다.",
+    "물 반 컵만 붓고 뚜껑을 덮어 중불 10분.",
+    "약불로 줄여 10분 더 익힙니다.",
+    "젓가락이 쑥 들어가면 완성, 뚜껑을 열어 물기를 날립니다."
+   ],
+   "image": "assets/images/tips/tip-29.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "국립국어원",
+    "license": "CC BY-SA 2.0 kr",
+    "page": "https://commons.wikimedia.org/wiki/File:Gungoguma_(roasted_sweet_potatoes)_2.jpg"
+   }
+  },
+  {
+   "emoji": "🍲",
+   "tag": "위생",
+   "title": "김치 냄비 냄새 없애기",
+   "sub": "커피 찌꺼기 5분",
+   "steps": [
+    "김치를 담았던 냄비에 물 1컵을 넣습니다.",
+    "커피 찌꺼기 2큰술(또는 식초 2큰술)을 넣습니다.",
+    "5분 끓인 뒤 식혀서 씻습니다.",
+    "뚜껑까지 같은 방법으로 닦으면 냄새가 남지 않습니다."
+   ],
+   "image": "assets/images/tips/tip-30.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "국립민속박물관",
+    "license": "KOGL Type 1",
+    "page": "https://commons.wikimedia.org/wiki/File:Banchan_and_kimchi_bowl_01.jpg"
+   }
+  },
+  {
+   "emoji": "🧼",
+   "tag": "위생",
+   "title": "수세미 삶아 소독하기",
+   "sub": "전자레인지 1분",
+   "steps": [
+    "수세미를 물에 적셔 전자레인지 용기에 담습니다.",
+    "전자레인지에 1분 돌립니다.",
+    "뜨거우니 집게로 꺼내 식힙니다.",
+    "이틀에 한 번이면 냄새와 세균이 잡힙니다."
+   ],
+   "image": "assets/images/tips/tip-31.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Moebius1",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haushaltsschwaemme.jpg"
+   }
+  },
+  {
+   "emoji": "🍷",
+   "tag": "보관",
+   "title": "남은 와인 요리에 쓰기",
+   "sub": "얼려서 큐브로",
+   "steps": [
+    "남은 와인을 얼음틀에 부어 냉동합니다.",
+    "스테이크·볼로네제 소스에 큐브 2개를 넣습니다.",
+    "고기 삶을 때 넣으면 잡내가 사라집니다.",
+    "와인은 냉장에서 3일, 얼리면 3개월 씁니다."
+   ],
+   "image": "assets/images/tips/tip-32.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "André Karwath",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg"
    }
   }
  ]
