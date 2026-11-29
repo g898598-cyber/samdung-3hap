@@ -42,10 +42,18 @@
       <span class="brand__mark"><img src="assets/images/icon-192.png" alt="" /></span>
       <span class="brand__word">삼둥<em>3합</em></span>
     </a>
-    <button class="scale-btn" id="scaleToggle" type="button" aria-pressed="false" aria-label="글씨 크게 보기">
-      <span class="scale-btn__ga">가</span>
-      <span class="scale-btn__txt">큰 글씨</span>
-    </button>
+    <div class="appbar__acts">
+      <button class="hbtn hbtn--music" id="bgmToggle" type="button" aria-pressed="false" aria-label="배경음악 재생">
+        <span class="hbtn__ico" id="bgmIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M9 18V6.5l8.5-1.6v11.4"/><circle cx="6.6" cy="18" r="2.4"/><circle cx="15.1" cy="16.3" r="2.4"/></svg>
+        </span>
+        <span class="hbtn__txt" id="bgmLabel">음악</span>
+      </button>
+      <button class="hbtn hbtn--scale" id="scaleToggle" type="button" aria-pressed="false" aria-label="글씨 크게 보기">
+        <span class="hbtn__ga">가</span>
+        <span class="hbtn__txt scale-btn__txt">큰 글씨</span>
+      </button>
+    </div>
   </header>
 
   <main id="view" class="view"></main>
@@ -71,27 +79,13 @@
     </a>
   </nav>
 
-  <!-- ── 뮤직티 BGM 미니 플레이어 ──────────────────────────────
-       앱 전체에서 오디오 객체 하나만 유지한다. 첫 탭에 재생이 시작되고,
-       요리 상세·타이머 화면으로 가도 곡이 끊기지 않는다. -->
-  <div class="bgm" id="bgmBar" data-state="off">
-    <button class="bgm__main" id="bgmToggle" type="button" aria-pressed="false" aria-label="뮤직티 BGM 재생">
-      <span class="bgm__note" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M9 18V6.5l8.5-1.6v11.4"/><circle cx="6.6" cy="18" r="2.4"/><circle cx="15.1" cy="16.3" r="2.4"/></svg>
-      </span>
-      <span class="bgm__txt">
-        <b id="bgmTitle">뮤직티 BGM</b>
-        <i id="bgmSub">크리스마스 카페 연주 5곡</i>
-      </span>
-      <span class="bgm__btn" id="bgmPlay" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M9.4 6.2v11.6L19 12z" fill="currentColor" stroke="none"/></svg>
-      </span>
-    </button>
-    <button class="bgm__next" id="bgmNext" type="button" aria-label="다음 곡">
-      <svg viewBox="0 0 24 24"><path d="M7 6.5v11l8.4-5.5z" fill="currentColor" stroke="none"/><path d="M17.6 6v12"/></svg>
-    </button>
-    <a class="bgm__yt" id="bgmYt" href="https://www.youtube.com/@Musictop2010" data-ext target="_blank" rel="noopener noreferrer" aria-label="뮤직티 유튜브 채널 열기">유튜브</a>
-  </div>
+  <!-- ── 뮤직티 BGM · 요리 상세(원스크린)에서만 보이는 작은 원형 버튼 ──
+       목록 화면에서는 상단 헤더의 [🎵 음악] 버튼을 쓴다.
+       오디오 객체는 앱 전체에서 하나만 유지해 상세·타이머 화면을 오가도 곡이 끊기지 않는다.
+       한 번 누르면 재생/일시정지, 길게 누르면 다음 곡. -->
+  <button class="bgm-fab" id="bgmFab" type="button" aria-pressed="false" aria-label="배경음악 재생">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6.5l8.5-1.6v11.4"/><circle cx="6.6" cy="18" r="2.4"/><circle cx="15.1" cy="16.3" r="2.4"/></svg>
+  </button>
 
   <!-- ── 타이머 시트 ────────────────────────────────────────── -->
   <div class="sheet" id="timerSheet" hidden>
