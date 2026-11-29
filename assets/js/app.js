@@ -1511,19 +1511,37 @@
     $('#shortTitle').textContent = title;
     $('#shortAuthor').textContent = author + (sh && sh.sec ? ' · ' + fmtDur(sh.sec) : '');
     const open = $('#shortOpen');
+    const poster = $('#shortPoster');
+    const posterImg = $('#shortPosterImg');
+    const frameBox = shortFrame ? shortFrame.parentNode : null;
     if (isIg) {
-      /* 인스타 릴스: 앱 안에서 바로 재생(임베드), 막히면 ‘인스타그램에서 보기’로 넘긴다 */
+      /* 인스타 릴스: 임베드는 9:16 액자에서 깨져 보여서, 실사 사진 + 재생 버튼을 띄우고
+         누르면 인스타그램(앱)에서 바로 재생한다. */
       const base = sh.url || ('https://www.instagram.com/reel/' + sh.code + '/');
-      shortFrame.src = base.replace(/\/?$/, '/') + 'embed/';
+      shortFrame.src = 'about:blank';
+      if (frameBox) frameBox.style.display = 'none';
+      if (poster && posterImg) {
+        posterImg.src = (r.image || '');
+        poster.hidden = false;
+        poster.dataset.url = base;
+      }
       open.href = base;
       open.textContent = '인스타그램에서 보기';
     } else if (sh && sh.videoId) {
+      if (frameBox) frameBox.style.display = '';
+      if (poster) poster.hidden = true;
       shortFrame.src = 'https://www.youtube-nocookie.com/embed/' + sh.videoId +
         '?autoplay=1&playsinline=1&rel=0&modestbranding=1&hl=ko';
       open.href = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
       open.textContent = '유튜브에서 보기';
     } else {
       shortFrame.src = 'about:blank';
+      if (frameBox) frameBox.style.display = 'none';
+      if (poster) {
+        poster.hidden = false;
+        poster.dataset.url = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
+        if (posterImg) posterImg.src = (r.image || '');
+      }
       open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
       open.textContent = '유튜브에서 보기';
     }
@@ -1720,17 +1738,21 @@
     onScroll();
   }
 
-  /* 외부 링크(인포크링크 등) — 안드로이드 웹뷰·PWA에서도 새 창/브라우저로 열리게 */
+  /* 외부 링크(인포크링크·인스타 릴스 등) — 안드로이드 웹뷰·PWA에서도 새 창/브라우저로 열리게 */
+  function openExternal(url) {
+    if (!url) return;
+    const native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+    let w = null;
+    try { w = window.open(url, native ? '_system' : '_blank'); } catch (err) { w = null; }
+    if (!w) location.href = url;   // 팝업이 막히면 현재 창에서 연다
+  }
   document.addEventListener('click', function (e) {
     const a = e.target.closest ? e.target.closest('a[data-ext]') : null;
     if (!a) return;
     const url = a.getAttribute('href');
     if (!url) return;
     e.preventDefault();
-    const native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
-    let w = null;
-    try { w = window.open(url, native ? '_system' : '_blank'); } catch (err) { w = null; }
-    if (!w) location.href = url;   // 팝업이 막히면 현재 창에서 연다
+    openExternal(url);
   });
 
   /* ── 화면 이동 기록 ──────────────────────────────────────────
@@ -1991,6 +2013,11 @@
 
   /* ── 짧은 영상·꿀팁 시트 이벤트 ──────────────────────────── */
   if (shortSheet) {
+    var sp = $('#shortPoster');
+    if (sp) sp.addEventListener('click', function () {
+      const u = sp.dataset.url;
+      if (u) { closeShort(); openExternal(u); }
+    });
     shortSheet.addEventListener('click', function (e) { if (e.target === shortSheet) closeShort(); });
     $('#shortClose').addEventListener('click', closeShort);
     $('#shortOpen').addEventListener('click', function () { setTimeout(closeShort, 120); });
