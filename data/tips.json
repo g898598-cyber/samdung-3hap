@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "updated": "2026-11-29",
   "title": "주방 꿀팁"
  },
@@ -193,6 +193,139 @@
     "artist": "Colin",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Onion_on_White.JPG"
+   }
+  },
+  {
+   "emoji": "🧽",
+   "tag": "설거지",
+   "title": "기름진 그릇 3분 설거지",
+   "sub": "닦고 → 담그고 → 헹구기",
+   "steps": [
+    "기름진 그릇은 물을 붓기 전에 키친타월로 한 번 닦아냅니다. 기름이 빠지면 세제가 절반만 들어도 됩니다.",
+    "프라이팬·냄비처럼 기름이 많은 것은 뜨거운 물에 담가 두고, 컵·수저처럼 가벼운 것부터 씻습니다.",
+    "겹쳐 쌓지 말고 한 줄로 세워 두면 물이 고이지 않아 냄새가 덜 납니다.",
+    "헹굼은 받은 물에 한 번, 흐르는 물에 한 번. 물도 아끼고 세제 잔여물도 줄어듭니다."
+   ],
+   "image": "assets/images/tips/tip-11.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Jennifer Burk jenandjoon",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sturbridge_dishes_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "💨",
+   "tag": "기름때",
+   "title": "레인지 후드 5분 기름때",
+   "sub": "베이킹소다 + 뜨거운 물",
+   "steps": [
+    "베이킹소다 2큰술 + 뜨거운 물 500ml + 주방세제 1큰술을 섞습니다.",
+    "키친타월을 적셔 후드 안쪽에 붙이고 5분 둡니다. 기름때가 불어나옵니다.",
+    "따뜻한 물수건으로 한 번 닦아내고 마른 천으로 마무리합니다.",
+    "금속 필터는 한 달에 한 번 식기세척기에 넣거나 끓는 물+베이킹소다에 20분 담가 두세요."
+   ],
+   "image": "assets/images/tips/tip-12.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "NeONBRAND neonbrand",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_white_kitchen_interior_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "🍄",
+   "tag": "보관",
+   "title": "버섯·애호박 오래 보관",
+   "sub": "키친타월이 답",
+   "steps": [
+    "버섯은 씻지 말고 키친타월로 감싸 지퍼백에 넣어 공기를 빼고 냉장 보관합니다. 물에 씻으면 하루 만에 물러집니다.",
+    "애호박은 키친타월로 낱개 포장해 채소칸에 세워 두면 2주까지 갑니다.",
+    "대파는 뿌리를 잘라 물에 담가 두면 계속 자라고, 남은 잎은 송송 썰어 냉동합니다.",
+    "버섯은 먹기 직전에 마른 키친타월로 닦거나 흐르는 물에 재빨리 씻어 물기를 꼭 빼세요."
+   ],
+   "image": "assets/images/tips/tip-13.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Joanna Kosinska joannakosinska",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_Mushrooms_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "🚰",
+   "tag": "세척",
+   "title": "싱크대·수전 물때 없애기",
+   "sub": "구연산 5분",
+   "steps": [
+    "구연산 1큰술을 물 200ml에 녹여 스프레이에 담습니다.",
+    "수전과 싱크대 물때에 뿌리고 5분 둡니다. 하얀 물때가 불어오릅니다.",
+    "부드러운 수세미로 문지르고 물로 헹굽니다. 스테인리스는 결 방향으로 닦으세요.",
+    "배수구 냄새에는 베이킹소다 반 컵 + 식초 반 컵을 붓고 10분 뒤 뜨거운 물을 내립니다."
+   ],
+   "image": "assets/images/tips/tip-14.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Jim DiGritz jimdigritz",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sink_supplies_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "🥩",
+   "tag": "요리",
+   "title": "고기 굽기 전 20분 실온",
+   "sub": "속까지 고르게 익히기",
+   "steps": [
+    "냉장고에서 꺼내 20분 두면 속까지 온도가 올라가 겉만 타지 않습니다.",
+    "물기는 키친타월로 꼭 닦아냅니다. 물기가 있으면 삶아지고 불맛이 나지 않습니다.",
+    "소금은 굽기 직전에 뿌립니다. 미리 뿌리면 수분이 빠져 뻣뻣해집니다.",
+    "굽고 나서 3~5분 쉬었다가 자릅니다. 육즙이 빠지지 않습니다."
+   ],
+   "image": "assets/images/tips/tip-15.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Jez Timms jeztimms",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steak_and_Herbs_(Unsplash).jpg"
+   }
+  },
+  {
+   "emoji": "🍚",
+   "tag": "요리",
+   "title": "전자레인지로 밥 촉촉하게",
+   "sub": "물 1큰술 + 30초 뜸",
+   "steps": [
+    "찬밥 한 공기에 물 1큰술을 고루 뿌립니다.",
+    "뚜껑이나 전자레인지용 랩을 덮고 500W 기준 1분 30초 돌립니다.",
+    "꺼내서 30초 그대로 두면 김이 돌아 촉촉해집니다.",
+    "밥이 마르지 않게 냉동할 때는 한 공기씩 밀봉해 납작하게 얼리세요. 먹을 때 물 1큰술이면 갓 지은 밥입니다."
+   ],
+   "image": "assets/images/tips/tip-16.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Douglas Perkins",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg"
+   }
+  },
+  {
+   "emoji": "🔪",
+   "tag": "관리",
+   "title": "식칼 3분에 세우기",
+   "sub": "숫돌 15도",
+   "steps": [
+    "숫돌을 물에 10분 담가 충분히 적십니다.",
+    "칼날을 15도 각도로 대고 한 방향으로 10회 밀어 갈아 줍니다.",
+    "반대면은 각도를 조금 낮춰 3회만. 버(Burr)를 살짝 세워 줍니다.",
+    "가끔 종이를 세로로 눕혀 잘리면 완성. 칼은 물기 없이 세워 보관하세요."
+   ],
+   "image": "assets/images/tips/tip-17.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "NordWood Themes nordwood",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Preparing_food_(Unsplash).jpg"
    }
   }
  ]

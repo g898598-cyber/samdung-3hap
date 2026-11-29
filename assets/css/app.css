@@ -2169,3 +2169,91 @@ body.is-detail .bgm-fab { display: flex; }
   .cats--sub { gap: 4px; }
   .cats--sub .cat__label { font-size: .6rem; }
 }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.5.0 · 카테고리 6열 × 2줄 · 세 사람의 한 끼 폭 확대 · 썸네일 줄바꿈
+   ══════════════════════════════════════════════════════════════ */
+
+/* 1) 카테고리 — 윗줄 6개 · 아랫줄 6개 (360/390 모두 6열 고정) */
+.cats--grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px 5px;
+  margin: 12px 0 0;
+  padding: 0;
+  overflow: visible;
+}
+.cats--grid .cat {
+  flex: none;
+  width: 100%;
+  padding: 8px 0 7px;
+  gap: 4px;
+  border-width: 1.2px;
+  border-radius: 13px;
+}
+.cats--grid .cat__ico { width: 21px; height: 21px; }
+.cats--grid .cat__label {
+  font-size: .6rem;
+  letter-spacing: -.06em;
+  white-space: nowrap;
+}
+.cats--grid .cat[data-cat="세계요리"] { --c: #2563EB; --t: #EAF1FE; --b: rgba(37, 99, 235, .26); }
+.cats--grid .cat[data-cat="찌개"] { --c: #D8453A; --t: #FDECE9; --b: rgba(216, 69, 58, .26); }
+.cats--grid .cat[data-cat="국"] { --c: #E07A1C; --t: #FFF1E0; --b: rgba(224, 122, 28, .28); }
+.cats--grid .cat[data-cat="밥"] { --c: #8558D2; --t: #F2ECFC; --b: rgba(133, 88, 210, .26); }
+.cats--grid .cat[data-cat="면"] { --c: #2C77D0; --t: #E9F1FC; --b: rgba(44, 119, 208, .26); }
+.cats--grid .cat[data-cat="디저트"] { --c: #D63384; --t: #FCEBF3; --b: rgba(214, 51, 132, .24); }
+.cats--grid .cat[data-cat="베이커리"] { --c: #A16207; --t: #FBF1DC; --b: rgba(161, 98, 7, .26); }
+.cats--grid .cat[data-cat="비법소스"] { --c: #0E7490; --t: #E6F6FA; --b: rgba(14, 116, 144, .24); }
+.cats--grid .cat[data-cat="파티"] { --c: #C2410C; --t: #FFF0E6; --b: rgba(194, 65, 12, .26); }
+.cats--grid .cat[data-cat="꿀팁"] { --c: #2C9A58; --t: #E9F7EE; --b: rgba(44, 154, 88, .26); }
+html.large .cats--grid .cat__label { font-size: .66rem; }
+html.large .cats--grid .cat__ico { width: 22px; height: 22px; }
+@media (max-width: 359px) {
+  .cats--grid { gap: 5px 4px; }
+  .cats--grid .cat { padding: 7px 0 6px; gap: 3px; }
+  .cats--grid .cat__ico { width: 19px; height: 19px; }
+  .cats--grid .cat__label { font-size: .56rem; letter-spacing: -.065em; }
+  html.large .cats--grid .cat__label { font-size: .6rem; }
+  html.large .cats--grid .cat__ico { width: 20px; height: 20px; }
+}
+
+/* 2) 세 사람의 한 끼 — 위 배너·아래 카테고리와 같은 가로 폭, 로고 3개 확대
+   (v1.9.0 의 납작한 한 줄 띠 스타일을 되돌려 큰 로고 카드로) */
+.creators { margin: 10px 0 0; padding: 14px 13px 13px; border-radius: 18px; }
+.creators__head { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; gap: 2px; }
+.creators__t { font-size: 1.36rem; letter-spacing: -.045em; }
+.creators__s { display: block; font-size: .75rem; }
+.creators__n { flex: none; margin-top: 5px; font-size: .64rem; line-height: 1.35; color: #9A7A66; }
+.creators__row { gap: 9px; margin-top: 11px; }
+.creator {
+  flex-direction: column; justify-content: center; align-items: center;
+  gap: 4px; padding: 12px 6px 11px; border-radius: 16px;
+}
+.creator__ava { width: 78px; height: 78px; flex: none; overflow: visible; box-shadow: 0 0 0 3px #fff, 0 4px 10px -3px rgba(0, 0, 0, .32); }
+.creator__ava img { border-radius: 50%; }
+.creator__ava.is-fallback i { border-radius: 50%; }
+.creator__play { right: 0; bottom: 0; }
+.creator__play { width: 23px; height: 23px; }
+.creator__play svg { width: 11px; height: 11px; }
+.creator__t { margin-top: 5px; font-size: .96rem; white-space: nowrap; }
+.creator__h { display: block; font-size: .65rem; }
+html.large .creator__t { font-size: 1.02rem; }
+@media (max-width: 374px) {
+  .creators__t { font-size: 1.2rem; }
+  .creators__s { font-size: .7rem; }
+  .creator { padding: 11px 4px 10px; }
+  .creator__ava { width: 66px; height: 66px; }
+  .creator__play { width: 21px; height: 21px; }
+  .creator__t { font-size: .88rem; }
+  .creator__h { font-size: .6rem; }
+}
+
+/* 3) 썸네일 후킹 문구 — 한글 단어가 중간에서 절대 끊기지 않게 */
+.card__hook { word-break: keep-all; overflow-wrap: normal; }
+
+/* 4) 릴스/짧은 영상 모달 — 프레임과 포스터는 하나만 보인다 */
+.shortpanel__frame[hidden],
+.shortpanel__poster[hidden] { display: none !important; }
+.shortpanel__poster { background: #14100C; max-height: 52vh; }
+.shortpanel__poster img { object-position: center; }

@@ -17,22 +17,23 @@
   const REF_ORDER = ['okjubu'];                            // 참고 영상(공식 아님)
   let CFG = window.__AFFILIATE__ || { items: {}, disclosure: '', tv: {}, program: {} };
 
-  /* v1.9.0 카테고리 — 위 메인 줄 5개 + 아래 6개 버튼 */
+  /* v2.5.0 카테고리 — 윗줄 6개 · 아랫줄 6개 (6열 × 2줄)
+     '전체' 자리에 '세계요리'가 들어가고, 전체 목록은 홈 기본 화면이 맡는다. */
   const CATS_MAIN = [
-    { id: '전체', label: '전체' },
+    { id: '세계요리', label: '세계요리' },
     { id: '메인요리', label: '메인요리' },
     { id: '국', label: '국' },
     { id: '밥', label: '밥' },
-    { id: '반찬', label: '반찬' }
+    { id: '반찬', label: '반찬' },
+    { id: '면', label: '면' }
   ];
   const CATS_SUB = [
-    { id: '디저트', label: '디저트', sub: '바이럴 간식' },
-    { id: '찌개', label: '찌개', sub: '얼큰 보글' },
-    { id: '면', label: '면', sub: '국수·분식' },
-    { id: '비법소스', label: '비법소스', sub: '만능 양념' },
-    { id: '파티', label: '파티', sub: '설·추석·생일' },
-    { id: '베이커리', label: '베이커리', sub: '홈베이킹' },
-    { id: '꿀팁', label: '꿀팁', sub: '주방의 모든 것' }
+    { id: '찌개', label: '찌개' },
+    { id: '디저트', label: '디저트' },
+    { id: '베이커리', label: '베이커리' },
+    { id: '비법소스', label: '비법소스' },
+    { id: '파티', label: '파티' },
+    { id: '꿀팁', label: '꿀팁' }
   ];
   const CATS = CATS_MAIN.concat(CATS_SUB);
   const PARTIES = ['설', '추석', '생일', '크리스마스'];
@@ -97,7 +98,7 @@
     short: '<svg viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="3"/><path d="M10.5 8.6v6.8l5-3.4z"/></svg>'
   };
   const CAT_ICON = {
-    '전체': I.plate, '메인요리': I.meat, '국': I.pot, '밥': I.rice, '반찬': I.bowl,
+    '전체': I.plate, '세계요리': I.globe, '메인요리': I.meat, '국': I.pot, '밥': I.rice, '반찬': I.bowl,
     '디저트': I.cake, '찌개': I.pot, '면': I.noodle, '비법소스': I.sauce, '파티': I.party,
     '베이커리': I.bakery, '꿀팁': I.tip,
     '고기': I.meat, '국·찌개': I.pot, '면·분식': I.noodle, '밥·덮밥·간식': I.rice
@@ -345,6 +346,12 @@
     // '더 보기'는 누적: 앞 페이지를 그대로 두고 아래에 이어 붙인다
     return { items: arr.slice(0, end), total: arr.length };
   }
+  /* v2.5.0 · 세계요리 = 한식이 아닌 공개 레시피(중식·일식·양식·동남아) */
+  function publicWorld(page, per) {
+    const arr = PUB.recipes.filter(function (r) { return pubCountry(r) !== '한식'; });
+    const end = (page || 1) * (per || PUB_PAGE);
+    return { items: arr.slice(0, end), total: arr.length };
+  }
   // 3합 레시피에 없는 요리인지 (이름이 겹치지 않으면 '영상으로 바로' 카드를 띄운다)
   function nameHit() {
     const q = state.q.trim().toLowerCase();
@@ -355,6 +362,8 @@
   /* ── 공통 조각 ──────────────────────────────────────────── */
   /* v1.7 · 카드 제목을 사진 위 POP 배너로 (윗줄=후킹 꾸밈말 크게, 아랫줄=요리명 작게) */
   function popTitle(r) {
+    /* v2.5.0 · 레시피마다 정해 둔 바이럴 별명(hook) + 요리명 배지 */
+    if (r.hook) return { hook: String(r.hook), dish: String(r.dish || '') };
     const name = String(r.name || '').trim();
     const aka = String(r.aka || '').split(/\s+/).filter(Boolean);
     let dish = '';
@@ -603,8 +612,7 @@
       return '<button class="cat' + (sub ? ' cat--sub' : '') + (state.cat === c.id ? ' is-on' : '') + '" type="button" data-act="cat" data-cat="' + esc(c.id) + '" aria-pressed="' + (state.cat === c.id) + '" aria-label="' + esc(c.label) + ' 레시피">' +
         '<span class="cat__ico">' + (CAT_ICON[c.id] || I.plate) + '</span><span class="cat__label">' + esc(c.label) + '</span></button>';
     };
-    const catsMain = CATS_MAIN.map(function (c) { return catBtn(c, false); }).join('');
-    const catsSub = CATS_SUB.map(function (c) { return catBtn(c, true); }).join('');
+    const catsAll = CATS.map(function (c) { return catBtn(c, false); }).join('');
     const partyChips = PARTIES.map(function (p) {
       const n = RECIPES.filter(function (r) { return (r.party || []).indexOf(p) > -1; }).length;
       return '<button class="pchip' + (state.party === p ? ' is-on' : '') + '" type="button" data-act="party" data-party="' + esc(p) + '">' + esc(p) + '<i>' + n + '</i></button>';
@@ -627,7 +635,7 @@
       // 세계요리 — 작게, 한 줄 목록
       const page = state.page || 1;
       const pl = publicList(state.world === '기타' ? '동남아·기타' : state.world, page);
-      body = '<button class="backchip" type="button" data-act="world" data-world="">' + I.back + '한식·분식으로 돌아가기</button>' +
+      body = '<button class="backchip" type="button" data-act="world" data-world="">' + I.back + '세계요리 전체로 돌아가기</button>' +
         '<div class="wchips wchips--top">' + worldChips + '</div>' +
         '<div class="publist">' + (PUB.loaded ? pl.items.map(pubRow).join('') : loadingRow()) + '</div>' +
         (PUB.loaded && pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '');
@@ -650,21 +658,23 @@
       // 기본: 세 사람의 3합 → 그 아래 공개 레시피를 이어서 (카테고리를 고르면 그 낱말로 묶어서)
       const page = state.page || 1;
       const isCat = state.cat && state.cat !== '전체';
-      const pl = isCat ? publicByCat(state.cat, page) : publicList('한식', page);
+      const isWorldCat = state.cat === '세계요리';
+      const pl = isWorldCat ? publicWorld(page) : (isCat ? publicByCat(state.cat, page) : publicList('한식', page));
       const headTitle = !isCat ? '추추 · 어남선생 · 뚝딱이형의 3합'
-        : (state.cat === '파티' ? '파티 음식' + (state.party ? ' · ' + state.party : '')
-          : (state.cat === '디저트' ? '바이럴 디저트 · 간식' : state.cat + ' 레시피'));
+        : (isWorldCat ? '해외 바이럴 · 한국인이 좋아하는 세계요리'
+          : (state.cat === '파티' ? '파티 음식' + (state.party ? ' · ' + state.party : '')
+            : (state.cat === '디저트' ? '바이럴 디저트 · 간식' : state.cat + ' 레시피')));
       body =
         '<div class="section-head"><h2>' + esc(headTitle) + '</h2><span class="count">' + list.length + '개</span></div>' +
         (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>'
           : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요') +
             '<div class="emptyacts"><button type="button" data-act="reset-filters">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>') +
-        '<div class="arch-head"><div><h2>' + (isCat ? esc(state.cat) + ' 공개 레시피' : '한식 공개 레시피') + '</h2>' +
-          '<p>식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ' + (PUB.loaded ? pl.total.toLocaleString() + '개' : '약 1,000개') + '</p></div>' +
+        '<div class="arch-head"><div><h2>' + (isWorldCat ? '세계요리 공개 레시피' : (isCat ? esc(state.cat) + ' 공개 레시피' : '한식 공개 레시피')) + '</h2>' +
+          '<p>' + (isWorldCat ? '중식·일식·양식·동남아 요리를 한곳에 · ' : '식약처 조리식품 레시피 DB·TheMealDB에서 가져온 ') + (PUB.loaded ? pl.total.toLocaleString() + '개' : '약 1,000개') + '</p></div>' +
           '<span class="arch-badge">공개 데이터</span></div>' +
         '<div class="publist">' + (PUB.loaded ? pl.items.map(pubRow).join('') : loadingRow()) + '</div>' +
         (PUB.loaded && pl.total > page * PUB_PAGE ? '<button class="pmore" type="button" data-act="more">더 보기 <span>' + Math.min(pl.total, page * PUB_PAGE) + ' / ' + pl.total + '</span></button>' : '') +
-        '<div class="worldbox"><p class="worldbox__t">' + I.globe + '세계요리도 있어요 <em>중식·일식·양식·기타</em></p><div class="wchips">' + worldChips + '</div></div>';
+        '<div class="worldbox"><p class="worldbox__t">' + I.globe + (isWorldCat ? '나라별로 골라 보기' : '세계요리도 있어요') + ' <em>중식·일식·양식·기타</em></p><div class="wchips">' + worldChips + '</div></div>';
     }
 
     return '' +
@@ -677,8 +687,7 @@
 
         (tk.length || state.world ? '' : trioBanner('home')) +
         (tk.length || state.world ? '' : creatorStrip()) +
-        (!tk.length && !state.world ? '<div class="cats cats--main">' + catsMain + '</div>' : '') +
-        (!tk.length && !state.world ? '<div class="cats cats--sub">' + catsSub + '</div>' : '') +
+        (!tk.length && !state.world ? '<div class="cats cats--grid">' + catsAll + '</div>' : '') +
         (!tk.length && !state.world && state.cat === '파티' ? '<div class="pchips">' + partyChips + '</div>' : '') +
 
         '<div class="filterbar">' +
@@ -705,7 +714,7 @@
 
   /* ── 화면: 요리 종류 ────────────────────────────────────── */
   function viewTypes() {
-    const picks = { '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim',
+    const picks = { '세계요리': 'malatang', '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim',
       '디저트': 'dubai-cookie', '찌개': 'kimchi-jjigae', '면': 'janchi-guksu', '비법소스': 'magic-soy', '파티': 'galbi-jjim',
       '베이커리': 'garlic-baguette', '꿀팁': 'jeyuk' };
     const cards = CATS.filter(function (c) { return c.id !== '전체' && c.id !== '꿀팁'; }).map(function (c) {
@@ -737,7 +746,7 @@
         '<button type="button" data-act="time" data-max="20"><strong>20분</strong><span>퇴근 후</span></button>' +
         '<button type="button" data-act="time" data-max="45"><strong>45분</strong><span>주말 한 끼</span></button>' +
       '</div>' +
-      '<div class="worldsmall"><h3>' + I.globe + '세계요리 (작게)</h3><div class="wrows">' + worldRows + '</div></div>' +
+      '<div class="worldsmall"><h3>' + I.globe + '세계요리 나라별로 보기</h3><div class="wrows">' + worldRows + '</div></div>' +
       '<div class="foot"><p>레시피의 팁은 세 사람이 공개한 영상의 방식을 참고해 재구성한 것입니다.<br>정확한 원본은 레시피의 ‘원본영상보기’에서 확인하세요.</p></div>' +
     '</div>';
   }
@@ -1163,15 +1172,15 @@
     /* v1.9.0 · 짧은 영상(숏폼) — 모든 레시피에 짧은 영상 1개. v2.0.0: 인스타 릴스도 지원 */
     const sh = r.short || null;
     const shIg = !!(sh && sh.type === 'ig');
-    const shThumb = sh ? (shIg ? (r.image || '') : ('https://i.ytimg.com/vi/' + sh.videoId + '/hqdefault.jpg')) : '';
+    const shThumb = sh ? ((shIg || !sh.videoId) ? (r.image || '') : ('https://i.ytimg.com/vi/' + sh.videoId + '/hqdefault.jpg')) : '';
     const shortCard = sh ?
       '<button class="shortcard' + (shIg ? ' shortcard--ig' : '') + '" type="button" data-act="short" aria-label="' + esc(sh.title || r.name) + ' 짧은 영상 재생">' +
         '<span class="shortcard__th" style="background-image:url(' + esc(shThumb) + ')">' +
           '<i class="shortcard__play" aria-hidden="true">' + I.play + '</i>' +
-          '<i class="shortcard__dur">' + (shIg ? '릴스' : fmtDur(sh.sec || 0)) + '</i>' +
+          '<i class="shortcard__dur">' + (shIg ? '릴스' : (sh.sec ? fmtDur(sh.sec) : '검색')) + '</i>' +
         '</span>' +
         '<span class="shortcard__b">' +
-          '<b>' + (shIg ? esc((sh.sec ? sh.sec + '초 ' : '') + '짧은 릴스로 보기') : esc(sh.sec ? fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기') : '영상으로 보기')) + '</b>' +
+          '<b>' + (shIg ? esc((sh.sec ? sh.sec + '초 ' : '') + '짧은 릴스로 보기') : (sh.sec ? esc(fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기')) : '유튜브에서 영상 찾기')) + '</b>' +
           '<i>' + esc(sh.title || '') + '</i>' +
           '<em>' + esc(sh.author || (shIg ? '인스타그램' : '유튜브')) + '</em>' +
         '</span>' +
@@ -1804,6 +1813,7 @@
     const sh = r.short;
     const title = (sh && sh.title) || r.name;
     const isIg = !!(sh && sh.type === 'ig');
+    const hasVid = !!(sh && sh.videoId);
     const author = (sh && sh.author) || (isIg ? '인스타그램' : '유튜브');
     $('#shortTitle').textContent = title;
     $('#shortAuthor').textContent = author + (sh && sh.sec ? ' · ' + fmtDur(sh.sec) : '');
@@ -1811,35 +1821,52 @@
     const poster = $('#shortPoster');
     const posterImg = $('#shortPosterImg');
     const frameBox = shortFrame ? shortFrame.parentNode : null;
+
+    /* v2.5.0 · 프레임과 포스터는 반드시 하나만 보인다.
+       (예전에는 [hidden] 이 CSS display:block 에 밀려 둘 다 보여서
+        검은 화면 + 깨진 사진 아이콘이 겹쳐 나왔다) */
+    function showFrame() {
+      if (frameBox) { frameBox.hidden = false; frameBox.style.display = ''; }
+      if (poster) { poster.hidden = true; poster.style.display = 'none'; }
+    }
+    function showPoster(url, label, vid) {
+      if (frameBox) { frameBox.hidden = true; frameBox.style.display = 'none'; }
+      if (shortFrame) { try { shortFrame.src = 'about:blank'; } catch (e) { } }
+      if (!poster) return;
+      if (posterImg) {
+        posterImg.onerror = function () {
+          this.onerror = null;
+          this.src = 'assets/images/jeyuk.jpg';
+        };
+        posterImg.src = r.image || 'assets/images/jeyuk.jpg';
+        posterImg.alt = (r.name || '요리') + ' 완성 사진';
+      }
+      poster.dataset.url = url;
+      if (vid) poster.dataset.vid = vid; else delete poster.dataset.vid;
+      poster.hidden = false;
+      poster.style.display = 'block';
+      const play = poster.querySelector('.shortpanel__posterplay');
+      if (play) play.innerHTML = '<i>▶</i>' + esc(label);
+    }
+
     if (isIg) {
       /* 인스타 릴스: 임베드는 9:16 액자에서 깨져 보여서, 실사 사진 + 재생 버튼을 띄우고
          누르면 인스타그램(앱)에서 바로 재생한다. */
       const base = sh.url || ('https://www.instagram.com/reel/' + sh.code + '/');
-      shortFrame.src = 'about:blank';
-      if (frameBox) frameBox.style.display = 'none';
-      if (poster && posterImg) {
-        posterImg.src = (r.image || '');
-        poster.hidden = false;
-        poster.dataset.url = base;
-      }
+      showPoster(base, '릴스 재생');
       open.href = base;
       open.textContent = '인스타그램에서 보기';
-    } else if (sh && sh.videoId) {
-      if (frameBox) frameBox.style.display = '';
-      if (poster) poster.hidden = true;
-      shortFrame.src = 'https://www.youtube-nocookie.com/embed/' + sh.videoId +
-        '?autoplay=1&playsinline=1&rel=0&modestbranding=1&hl=ko';
-      open.href = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
+    } else if (hasVid) {
+      /* v2.5.0 · 바로 임베드를 띄우면 검은 화면·광고가 먼저 보인다.
+         완성 사진을 크게 보여 주고, '릴스 재생'을 누르면 그 자리에서 재생한다. */
+      const yurl = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
+      showPoster(yurl, '릴스 재생', sh.videoId);
+      open.href = yurl;
       open.textContent = '유튜브에서 보기';
     } else {
-      shortFrame.src = 'about:blank';
-      if (frameBox) frameBox.style.display = 'none';
-      if (poster) {
-        poster.hidden = false;
-        poster.dataset.url = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
-        if (posterImg) posterImg.src = (r.image || '');
-      }
-      open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
+      const url = (sh && sh.url) || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피'));
+      showPoster(url, '영상 찾기');
+      open.href = url;
       open.textContent = '유튜브에서 보기';
     }
     shortSheet.hidden = false;
@@ -2504,6 +2531,15 @@
   if (shortSheet) {
     var sp = $('#shortPoster');
     if (sp) sp.addEventListener('click', function () {
+      const vid = sp.dataset.vid;
+      const f = document.querySelector('.shortpanel__frame');
+      if (vid && shortFrame && f) {
+        f.hidden = false; f.style.display = '';
+        shortFrame.src = 'https://www.youtube-nocookie.com/embed/' + vid +
+          '?autoplay=1&playsinline=1&rel=0&modestbranding=1&hl=ko';
+        sp.hidden = true; sp.style.display = 'none';
+        return;
+      }
       const u = sp.dataset.url;
       if (u) { closeShort(); openExternal(u); }
     });
