@@ -2,7 +2,7 @@
  "meta": {
   "title": "삼둥3합",
   "subtitle": "추추 · 어남선생 · 뚝딱이형, 세 사람의 한 끼를 한 그릇에",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "updated": "2026-11-29"
  },
  "people": {
@@ -177,7 +177,9 @@
    "aka": "제육볶음 돼지고기볶음 제육",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "밥 두 공기 순삭",
+   "dish": "제육볶음"
   },
   {
    "id": "kimchi-jjigae",
@@ -313,9 +315,10 @@
    },
    "aka": "김치찌개 김치찌개 돼지고기",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "깊고 진한",
+   "dish": "김치찌개"
   },
   {
    "id": "dubu-jorim",
@@ -441,7 +444,9 @@
    "aka": "두부조림 두부 반찬",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "겉바속촉",
+   "dish": "두부조림"
   },
   {
    "id": "tteokbokki",
@@ -562,7 +567,9 @@
    "aka": "떡볶이 떡볶이 분식",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "인생 국물",
+   "dish": "떡볶이"
   },
   {
    "id": "gyeranmari",
@@ -664,7 +671,9 @@
    "aka": "계란말이",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "백만뷰 터진",
+   "dish": "계란말이"
   },
   {
    "id": "doenjang-jjigae",
@@ -794,9 +803,10 @@
    },
    "aka": "된장찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "황금비율",
+   "dish": "된장찌개"
   },
   {
    "id": "eomuk-bokkeum",
@@ -920,7 +930,9 @@
    "aka": "어묵볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "달큰 윤기",
+   "dish": "어묵볶음"
   },
   {
    "id": "ganjang-gyeranbap",
@@ -1029,7 +1041,9 @@
    "aka": "간장계란밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "버터 반숙란",
+   "dish": "간장계란밥"
   },
   {
    "id": "dakbokkeumtang",
@@ -1171,7 +1185,9 @@
    "aka": "닭볶음탕 닭볶음탕",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "칼칼 쫀득",
+   "dish": "닭볶음탕"
   },
   {
    "id": "sundubu-jjigae",
@@ -1301,9 +1317,10 @@
    },
    "aka": "순두부찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "얼큰보글",
+   "dish": "순두부찌개"
   },
   {
    "id": "japchae",
@@ -1445,7 +1462,9 @@
     "설",
     "추석",
     "생일"
-   ]
+   ],
+   "hook": "잔치 잡채",
+   "dish": "잡채"
   },
   {
    "id": "kimchi-bokkeumbap",
@@ -1561,7 +1580,9 @@
    "aka": "김치볶음밥 볶음밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "김치 듬뿍",
+   "dish": "김치볶음밥"
   },
   {
    "id": "sobulgogi",
@@ -1691,12 +1712,13 @@
    },
    "aka": "소불고기",
    "cats": [
-    "메인요리",
-    "파티"
+    "메인요리"
    ],
    "party": [
     "생일"
-   ]
+   ],
+   "hook": "달큰 자작",
+   "dish": "소불고기"
   },
   {
    "id": "miyeokguk",
@@ -1810,7 +1832,9 @@
    ],
    "party": [
     "생일"
-   ]
+   ],
+   "hook": "생일엔 이거",
+   "dish": "미역국"
   },
   {
    "id": "myeolchi-bokkeum",
@@ -1914,7 +1938,9 @@
    "aka": "멸치볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "바삭 견과",
+   "dish": "멸치볶음"
   },
   {
    "id": "janchi-guksu",
@@ -2038,7 +2064,9 @@
    "aka": "잔치국수",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "멸치육수",
+   "dish": "잔치국수"
   },
   {
    "id": "gamja-jorim",
@@ -2157,7 +2185,9 @@
    "aka": "감자조림",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "쫀득 짭조름",
+   "dish": "감자조림"
   },
   {
    "id": "kongnamul-guk",
@@ -2272,7 +2302,9 @@
    "aka": "콩나물국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "해장 끝판",
+   "dish": "콩나물국"
   },
   {
    "id": "galbi-jjim",
@@ -2424,7 +2456,9 @@
     "설",
     "추석",
     "생일"
-   ]
+   ],
+   "hook": "뼈까지 쏙",
+   "dish": "갈비찜"
   },
   {
    "id": "dakgalbi",
@@ -2565,7 +2599,9 @@
    "aka": "닭갈비 춘천닭갈비",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "카레 반 스푼",
+   "dish": "닭갈비"
   },
   {
    "id": "jjimdak",
@@ -2720,7 +2756,9 @@
    "aka": "안동찜닭 찜닭",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "밥도둑",
+   "dish": "안동찜닭"
   },
   {
    "id": "dwaeji-galbi-jjim",
@@ -2861,7 +2899,9 @@
    "aka": "돼지갈비찜",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "매콤달콤",
+   "dish": "돼지갈비찜"
   },
   {
    "id": "bossam",
@@ -2998,7 +3038,9 @@
    "aka": "보쌈수육",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "촉촉 수육",
+   "dish": "보쌈"
   },
   {
    "id": "tteokgalbi",
@@ -3139,7 +3181,9 @@
    "aka": "떡갈비",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "아이 최애",
+   "dish": "떡갈비"
   },
   {
    "id": "ori-jumulleok",
@@ -3266,7 +3310,9 @@
    "aka": "오리주물럭",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "15분 컷",
+   "dish": "오리주물럭"
   },
   {
    "id": "gochujang-bulgogi",
@@ -3398,7 +3444,9 @@
    "aka": "고추장불고기",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "밥반찬 1순위",
+   "dish": "고추장불고기"
   },
   {
    "id": "dwaeji-bulbaek",
@@ -3519,7 +3567,9 @@
    "aka": "돼지불백",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "간장후추",
+   "dish": "돼지불백"
   },
   {
    "id": "cheese-buldak",
@@ -3645,7 +3695,9 @@
    "aka": "치즈불닭 불닭",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "치즈 폭포",
+   "dish": "치즈불닭"
   },
   {
    "id": "samgyeopsal-kimchi",
@@ -3767,7 +3819,9 @@
    "aka": "삼겹살김치볶음",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "삼겹살 기름",
+   "dish": "김치볶음"
   },
   {
    "id": "kimchi-jjim",
@@ -3893,7 +3947,9 @@
    "aka": "돼지김치찜",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "고기 잠긴",
+   "dish": "돼지김치찜"
   },
   {
    "id": "donkkaseu",
@@ -4022,12 +4078,13 @@
    },
    "aka": "돈가스",
    "cats": [
-    "메인요리",
-    "파티"
+    "메인요리"
    ],
    "party": [
     "크리스마스"
-   ]
+   ],
+   "hook": "겉바속촉",
+   "dish": "돈가스"
   },
   {
    "id": "tangsuyuk",
@@ -4169,12 +4226,13 @@
    },
    "aka": "탕수육",
    "cats": [
-    "메인요리",
-    "파티"
+    "메인요리"
    ],
    "party": [
     "크리스마스"
-   ]
+   ],
+   "hook": "식어도 바삭",
+   "dish": "탕수육"
   },
   {
    "id": "sausage-bokkeum",
@@ -4296,7 +4354,9 @@
    "aka": "소시지야채볶음",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "15분 컷",
+   "dish": "소시지볶음"
   },
   {
    "id": "la-galbi",
@@ -4422,7 +4482,9 @@
    "aka": "LA갈비구이",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "하루 재운",
+   "dish": "LA갈비"
   },
   {
    "id": "jjukkumi-bokkeum",
@@ -4554,7 +4616,9 @@
    "aka": "쭈꾸미볶음",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "탱글 매콤",
+   "dish": "쭈꾸미볶음"
   },
   {
    "id": "ojingeo-bokkeum",
@@ -4686,7 +4750,9 @@
    "aka": "오징어볶음",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "칼집 넣어",
+   "dish": "오징어볶음"
   },
   {
    "id": "hambak-steak",
@@ -4808,12 +4874,13 @@
    },
    "aka": "함박스테이크",
    "cats": [
-    "메인요리",
-    "파티"
+    "메인요리"
    ],
    "party": [
     "크리스마스"
-   ]
+   ],
+   "hook": "소스까지 촉촉",
+   "dish": "함박스테이크"
   },
   {
    "id": "kkanpunggi",
@@ -4948,7 +5015,9 @@
    "aka": "깐풍기 깐풍기 닭튀김 꿔바로우",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "바삭 매콤달콤",
+   "dish": "깐풍기"
   },
   {
    "id": "dwaeji-duruchigi",
@@ -5085,7 +5154,9 @@
    "aka": "돼지고기두루치기",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "채소 듬뿍",
+   "dish": "두루치기"
   },
   {
    "id": "mapo-tofu",
@@ -5217,7 +5288,9 @@
    "aka": "마파두부",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "밥 두 공기 순삭",
+   "dish": "마파두부"
   },
   {
    "id": "budae-jjigae",
@@ -5358,9 +5431,10 @@
    },
    "aka": "부대찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "라면사리 듬뿍",
+   "dish": "부대찌개"
   },
   {
    "id": "yukgaejang",
@@ -5487,7 +5561,9 @@
    "aka": "육개장",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "얼큰 진한",
+   "dish": "육개장"
   },
   {
    "id": "gamjatang",
@@ -5629,7 +5705,9 @@
    "aka": "감자탕",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "등뼈 진국",
+   "dish": "감자탕"
   },
   {
    "id": "galbitang",
@@ -5755,7 +5833,9 @@
    "aka": "갈비탕",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "맑고 깊은",
+   "dish": "갈비탕"
   },
   {
    "id": "samgyetang",
@@ -5868,7 +5948,9 @@
    "aka": "삼계탕 삼계탕",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "복날엔 이거",
+   "dish": "삼계탕"
   },
   {
    "id": "sogogi-muguk",
@@ -5989,7 +6071,9 @@
    "aka": "소고기무국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "무 단맛 맑은",
+   "dish": "소고기무국"
   },
   {
    "id": "bukeo-guk",
@@ -6105,7 +6189,9 @@
    "aka": "북엇국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "해장 끝판",
+   "dish": "북엇국"
   },
   {
    "id": "siraegi-guk",
@@ -6222,7 +6308,9 @@
    "aka": "시래기된장국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "구수한",
+   "dish": "시래기된장국"
   },
   {
    "id": "auk-guk",
@@ -6331,7 +6419,9 @@
    "aka": "아욱된장국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "미끈 부드러운",
+   "dish": "아욱된장국"
   },
   {
    "id": "dongtae-jjigae",
@@ -6462,9 +6552,10 @@
    },
    "aka": "동태찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "겨울 얼큰",
+   "dish": "동태찌개"
   },
   {
    "id": "cheonggukjang",
@@ -6590,9 +6681,10 @@
    },
    "aka": "청국장찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "밥도둑",
+   "dish": "청국장찌개"
   },
   {
    "id": "chamchi-kimchi-jjigae",
@@ -6712,9 +6804,10 @@
    },
    "aka": "참치김치찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "캔 하나로 10분",
+   "dish": "참치김치찌개"
   },
   {
    "id": "sundaeguk",
@@ -6842,7 +6935,9 @@
    "aka": "순대국",
    "cats": [
     "국"
-   ]
+   ],
+   "hook": "들깨 향 가득",
+   "dish": "순대국"
   },
   {
    "id": "chadol-doenjang-jjigae",
@@ -6968,9 +7063,10 @@
    },
    "aka": "차돌된장찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "차돌 기름",
+   "dish": "차돌된장찌개"
   },
   {
    "id": "biji-jjigae",
@@ -7091,9 +7187,10 @@
    },
    "aka": "비지찌개",
    "cats": [
-    "국",
     "찌개"
-   ]
+   ],
+   "hook": "구수한 콩",
+   "dish": "비지찌개"
   },
   {
    "id": "sigeumchi-namul",
@@ -7197,7 +7294,9 @@
    ],
    "party": [
     "추석"
-   ]
+   ],
+   "hook": "3분 완성",
+   "dish": "시금치나물"
   },
   {
    "id": "kongnamul-muchim",
@@ -7303,7 +7402,9 @@
    "aka": "콩나물무침",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "아삭 아삭",
+   "dish": "콩나물무침"
   },
   {
    "id": "gosari-namul",
@@ -7418,7 +7519,9 @@
    ],
    "party": [
     "추석"
-   ]
+   ],
+   "hook": "향 가득",
+   "dish": "고사리나물"
   },
   {
    "id": "gaji-bokkeum",
@@ -7539,7 +7642,9 @@
    "aka": "가지볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "기름 덜 먹는",
+   "dish": "가지볶음"
   },
   {
    "id": "hobak-bokkeum",
@@ -7650,7 +7755,9 @@
    "aka": "애호박볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "새우젓 한 숟갈",
+   "dish": "애호박볶음"
   },
   {
    "id": "oi-muchim",
@@ -7761,7 +7868,9 @@
    "aka": "오이무침",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "새콤달콤",
+   "dish": "오이무침"
   },
   {
    "id": "mu-saengchae",
@@ -7866,7 +7975,9 @@
    "aka": "무생채",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "사각사각",
+   "dish": "무생채"
   },
   {
    "id": "gamjachae-bokkeum",
@@ -7981,7 +8092,9 @@
    "aka": "감자채볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "아삭아삭",
+   "dish": "감자채볶음"
   },
   {
    "id": "sogogi-jangjorim",
@@ -8105,7 +8218,9 @@
    ],
    "party": [
     "설"
-   ]
+   ],
+   "hook": "밥도둑",
+   "dish": "소고기장조림"
   },
   {
    "id": "jinmichae-bokkeum",
@@ -8221,7 +8336,9 @@
    "aka": "진미채볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "고추장 마요",
+   "dish": "진미채볶음"
   },
   {
    "id": "yeongeun-jorim",
@@ -8332,7 +8449,9 @@
    "aka": "연근조림",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "맑은 색",
+   "dish": "연근조림"
   },
   {
    "id": "ueong-jorim",
@@ -8448,7 +8567,9 @@
    "aka": "우엉조림",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "향긋 쫄깃",
+   "dish": "우엉조림"
   },
   {
    "id": "miyeokjulgi-bokkeum",
@@ -8564,7 +8685,9 @@
    "aka": "미역줄기볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "새콤 아삭",
+   "dish": "미역줄기볶음"
   },
   {
    "id": "quail-jangjorim",
@@ -8678,7 +8801,9 @@
    ],
    "party": [
     "설"
-   ]
+   ],
+   "hook": "꼬치에 꿰어",
+   "dish": "메추리알장조림"
   },
   {
    "id": "godeungeo-gui",
@@ -8788,7 +8913,9 @@
    "aka": "고등어구이",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "껍질 바삭",
+   "dish": "고등어구이"
   },
   {
    "id": "galchi-jorim",
@@ -8914,7 +9041,9 @@
    "aka": "갈치조림",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "무 깔고",
+   "dish": "갈치조림"
   },
   {
    "id": "kkakdugi",
@@ -9032,7 +9161,9 @@
    ],
    "party": [
     "설"
-   ]
+   ],
+   "hook": "아삭아삭",
+   "dish": "깍두기"
   },
   {
    "id": "donggeurangttaeng",
@@ -9162,7 +9293,9 @@
    "party": [
     "설",
     "추석"
-   ]
+   ],
+   "hook": "명절 대표",
+   "dish": "동그랑땡"
   },
   {
    "id": "garlic-stem-bokkeum",
@@ -9283,7 +9416,9 @@
    "aka": "마늘쫑볶음",
    "cats": [
     "반찬"
-   ]
+   ],
+   "hook": "알싸한 향",
+   "dish": "마늘쫑볶음"
   },
   {
    "id": "bibim-guksu",
@@ -9415,7 +9550,9 @@
    "aka": "비빔국수",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "새콤달콤",
+   "dish": "비빔국수"
   },
   {
    "id": "kalguksu",
@@ -9541,7 +9678,9 @@
    "aka": "칼국수",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "멸치육수",
+   "dish": "칼국수"
   },
   {
    "id": "sujebi",
@@ -9666,7 +9805,9 @@
    "aka": "수제비",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "숙성 20분",
+   "dish": "수제비"
   },
   {
    "id": "kong-guksu",
@@ -9779,7 +9920,9 @@
    "aka": "콩국수",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "여름 별미",
+   "dish": "콩국수"
   },
   {
    "id": "jjolmyeon",
@@ -9911,7 +10054,9 @@
    "aka": "쫄면",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "쫄깃 매콤",
+   "dish": "쫄면"
   },
   {
    "id": "rabokki",
@@ -10033,7 +10178,9 @@
    "aka": "라볶이",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "떡에 라면사리",
+   "dish": "라볶이"
   },
   {
    "id": "yaki-udon",
@@ -10153,7 +10300,9 @@
    "aka": "야끼우동",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "굴소스 향",
+   "dish": "야끼우동"
   },
   {
    "id": "ganjjajang",
@@ -10283,7 +10432,9 @@
    "aka": "간짜장",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "춘장 볶아",
+   "dish": "간짜장"
   },
   {
    "id": "mul-naengmyeon",
@@ -10401,7 +10552,9 @@
    "aka": "물냉면",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "시원한 육수",
+   "dish": "물냉면"
   },
   {
    "id": "yeolmu-guksu",
@@ -10506,7 +10659,9 @@
    "aka": "열무김치국수",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "열무김치로",
+   "dish": "열무국수"
   },
   {
    "id": "kimchi-udon",
@@ -10628,7 +10783,9 @@
    "aka": "김치볶음우동",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "김치와 우동",
+   "dish": "김치볶음우동"
   },
   {
    "id": "bibim-naengmyeon",
@@ -10761,7 +10918,9 @@
    "aka": "비빔냉면",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "매콤 새콤",
+   "dish": "비빔냉면"
   },
   {
    "id": "tteok-ramyeon",
@@ -10866,7 +11025,9 @@
    "aka": "떡라면",
    "cats": [
     "면"
-   ]
+   ],
+   "hook": "떡 넣어 든든",
+   "dish": "떡라면"
   },
   {
    "id": "bibimbap",
@@ -11004,7 +11165,9 @@
    "aka": "비빔밥 비빔밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "나물 다섯 색",
+   "dish": "비빔밥"
   },
   {
    "id": "tuna-mayo-deopbap",
@@ -11120,7 +11283,9 @@
    "aka": "참치마요덮밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "10분 컷",
+   "dish": "참치마요덮밥"
   },
   {
    "id": "jeyuk-deopbap",
@@ -11252,7 +11417,9 @@
    "aka": "제육덮밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "매콤 국물",
+   "dish": "제육덮밥"
   },
   {
    "id": "curry-rice",
@@ -11377,7 +11544,9 @@
    "aka": "카레라이스",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "아이 최애",
+   "dish": "카레라이스"
   },
   {
    "id": "omurice",
@@ -11502,7 +11671,9 @@
    "aka": "오므라이스",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "폭신 달걀옷",
+   "dish": "오므라이스"
   },
   {
    "id": "saewoo-bokkeumbap",
@@ -11627,7 +11798,9 @@
    "aka": "새우볶음밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "마늘버터 향",
+   "dish": "새우볶음밥"
   },
   {
    "id": "gyudon",
@@ -11742,7 +11915,9 @@
    "aka": "규동",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "달큰 간장",
+   "dish": "규동"
   },
   {
    "id": "kimchi-jeon",
@@ -11851,12 +12026,13 @@
    },
    "aka": "김치전",
    "cats": [
-    "밥",
-    "파티"
+    "반찬"
    ],
    "party": [
     "설"
-   ]
+   ],
+   "hook": "김치 국물",
+   "dish": "김치전"
   },
   {
    "id": "haemul-pajeon",
@@ -11981,13 +12157,14 @@
    },
    "aka": "해물파전",
    "cats": [
-    "밥",
-    "파티"
+    "반찬"
    ],
    "party": [
     "설",
     "추석"
-   ]
+   ],
+   "hook": "비 오는 날",
+   "dish": "해물파전"
   },
   {
    "id": "gimbap",
@@ -12107,7 +12284,9 @@
    "aka": "김밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "소금 참기름만",
+   "dish": "김밥"
   },
   {
    "id": "tuna-jumeokbap",
@@ -12211,7 +12390,9 @@
    "aka": "참치주먹밥",
    "cats": [
     "밥"
-   ]
+   ],
+   "hook": "소풍 도시락",
+   "dish": "참치주먹밥"
   },
   {
    "id": "gilgeori-toast",
@@ -12328,9 +12509,10 @@
    },
    "aka": "길거리토스트",
    "cats": [
-    "밥",
     "베이커리"
-   ]
+   ],
+   "hook": "버터에 구운",
+   "dish": "길거리토스트"
   },
   {
    "id": "dakgangjeong",
@@ -12456,7 +12638,9 @@
    "aka": "닭강정 닭강정 치킨",
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "두 번 튀겨",
+   "dish": "닭강정"
   },
   {
    "id": "yangnyeom-chicken",
@@ -12593,7 +12777,9 @@
    },
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "지코바 99%",
+   "dish": "양념치킨"
   },
   {
    "id": "ganjang-chicken",
@@ -12723,7 +12909,9 @@
    },
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "단짠 간장",
+   "dish": "간장치킨"
   },
   {
    "id": "crispy-chicken",
@@ -12825,12 +13013,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Korean_fried_chicken_240206.jpg"
    },
    "cats": [
-    "메인요리",
-    "파티"
+    "메인요리"
    ],
    "party": [
     "크리스마스"
-   ]
+   ],
+   "hook": "겉바속촉",
+   "dish": "후라이드치킨"
   },
   {
    "id": "maneul-tongdak",
@@ -12949,7 +13138,9 @@
    },
    "cats": [
     "메인요리"
-   ]
+   ],
+   "hook": "겉바속촉",
+   "dish": "마늘통닭"
   },
   {
    "id": "chicken-mayo",
@@ -13066,7 +13257,9 @@
     "artist": "Banej",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tori_Karaage_Don_With_Onsen_Tamago_by_Banej.jpg"
-   }
+   },
+   "hook": "치킨 듬뿍",
+   "dish": "치킨마요덮밥"
   },
   {
    "id": "spam-mayo",
@@ -13168,7 +13361,9 @@
     "artist": "stef yau from Seattle, USA",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Spam_served_with_rice.jpg"
-   }
+   },
+   "hook": "10분 컷",
+   "dish": "스팸마요덮밥"
   },
   {
    "id": "ganjang-egg-rice",
@@ -13280,7 +13475,9 @@
     "artist": "chomjong",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_Chinese_fried_rice_3.jpg"
-   }
+   },
+   "hook": "고소 짭짤",
+   "dish": "간장계란볶음밥"
   },
   {
    "id": "tuna-kimchi-rice",
@@ -13397,7 +13594,9 @@
     "artist": "Edogang1",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_Kimchi_fried_rice.jpg"
-   }
+   },
+   "hook": "캔 하나로",
+   "dish": "참치김치볶음밥"
   },
   {
    "id": "vienna-roll",
@@ -13489,7 +13688,9 @@
     "artist": "AlphaLemur",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Australian_sausage_roll_02.jpg"
-   }
+   },
+   "hook": "바삭 쫀득",
+   "dish": "비엔나롤"
   },
   {
    "id": "lemon-tart",
@@ -13597,7 +13798,9 @@
     "artist": "Oskordion",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Lemon_Tart_With_Plate_And_Spoon.jpg"
-   }
+   },
+   "hook": "상큼 달콤",
+   "dish": "레몬타르트"
   },
   {
    "id": "burrata-salad",
@@ -13713,7 +13916,9 @@
     "artist": "Peachyeung316",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Burrata_salad_with_cherry_tomatoes_and_rocket_from_La_Mensa_Grill_and_Bar_Plaza88.jpg"
-   }
+   },
+   "hook": "호텔식",
+   "dish": "부라타샐러드"
   },
   {
    "id": "dubai-cookie",
@@ -13836,7 +14041,9 @@
     "artist": "Ionenlaser",
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dubai_chocolate_on_a_plate_01.jpg"
-   }
+   },
+   "hook": "쫀득 바삭",
+   "dish": "두바이쿠키"
   },
   {
    "id": "strawberry-tanghulu",
@@ -13928,7 +14135,9 @@
     "artist": "The original uploader was Theodoranian at Chinese Wikipedia.",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bingtanghulu.JPG"
-   }
+   },
+   "hook": "인생 달콤",
+   "dish": "탕후루"
   },
   {
    "id": "croffle",
@@ -14011,7 +14220,9 @@
     "artist": "Scudsvlad",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Croffle_1.jpg"
-   }
+   },
+   "hook": "카페보다 맛있는",
+   "dish": "크로플"
   },
   {
    "id": "egg-tart",
@@ -14109,7 +14320,9 @@
     "artist": "Addshore",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_-_Nazare_2021.jpg"
-   }
+   },
+   "hook": "겉바속촉",
+   "dish": "에그타르트"
   },
   {
    "id": "marshmallow-cookie",
@@ -14222,7 +14435,9 @@
     "artist": "Mshuang2",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg"
-   }
+   },
+   "hook": "겉바속쫀",
+   "dish": "마시멜로쿠키"
   },
   {
    "id": "cup-tiramisu",
@@ -14319,7 +14534,9 @@
     "artist": "Syced",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_at_Italian_restaurant_in_Japan.jpg"
-   }
+   },
+   "hook": "5분 컷",
+   "dish": "티라미수"
   },
   {
    "id": "yogurt-cheesecake",
@@ -14421,7 +14638,9 @@
     "artist": "Andy Li",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_Oreo_-_Spring_Cafe_2026-11-16.jpg"
-   }
+   },
+   "hook": "노오븐",
+   "dish": "요거트케이크"
   },
   {
    "id": "souffle-pancake",
@@ -14523,7 +14742,9 @@
     "artist": "Rhododendrites",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Souffe_pancakes_(76651).jpg"
-   }
+   },
+   "hook": "폭신 수플레",
+   "dish": "팬케이크"
   },
   {
    "id": "choco-strawberry",
@@ -14610,7 +14831,9 @@
     "artist": "Sandy Austin",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Christmas_fare_-_mince_pies,_chocolate_biscuits_and_chocolate-dipped_strawberries.jpg"
-   }
+   },
+   "hook": "발렌타인",
+   "dish": "초코딸기"
   },
   {
    "id": "yakgwa",
@@ -14716,7 +14939,9 @@
     "artist": "Hyeon-Jeong Suk",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Yakgwa_1.jpg"
-   }
+   },
+   "hook": "꿀 향 가득",
+   "dish": "약과"
   },
   {
    "id": "bungeoppang",
@@ -14818,7 +15043,9 @@
     "artist": "Penny Richards",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Boong_o_bbang.jpg"
-   }
+   },
+   "hook": "겨울 간식",
+   "dish": "붕어빵"
   },
   {
    "id": "hotteok",
@@ -14920,7 +15147,9 @@
     "artist": "Sandra Vallaure",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hotteok_2.jpg"
-   }
+   },
+   "hook": "길거리",
+   "dish": "호떡"
   },
   {
    "id": "garlic-baguette",
@@ -15026,14 +15255,15 @@
     "artist": "Infrogmation",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Garlic_bread_baguettes_1.jpg"
-   }
+   },
+   "hook": "빵집 향",
+   "dish": "마늘바게트"
   },
   {
    "id": "bread-pizza",
    "name": "식빵 피자",
    "category": "밥·덮밥·간식",
    "cats": [
-    "밥",
     "베이커리"
    ],
    "tagline": "식빵·토마토·치즈",
@@ -15134,7 +15364,9 @@
     "artist": "Lombroso",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pizza_toast,_at_Benisika.jpg"
-   }
+   },
+   "hook": "식빵으로",
+   "dish": "식빵피자"
   },
   {
    "id": "scone",
@@ -15237,7 +15469,9 @@
     "artist": "Shoodho",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Baked_scones_with_raisins.jpg"
-   }
+   },
+   "hook": "초코칩",
+   "dish": "스콘"
   },
   {
    "id": "cream-cheese-garlic-bread",
@@ -15338,7 +15572,9 @@
     "artist": "Asecretfanfare",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean_cream_cheese_garlic_bread.jpg"
-   }
+   },
+   "hook": "크림치즈",
+   "dish": "갈릭브레드"
   },
   {
    "id": "tteokguk",
@@ -15454,7 +15690,9 @@
     "artist": "soscs",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Tteokguk.jpg"
-   }
+   },
+   "hook": "새해 첫 그릇",
+   "dish": "떡국"
   },
   {
    "id": "songpyeon",
@@ -15560,7 +15798,9 @@
     "artist": "wizdata",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Songpyeon.jpg"
-   }
+   },
+   "hook": "추석엔 이거",
+   "dish": "송편"
   },
   {
    "id": "strawberry-cake",
@@ -15666,7 +15906,9 @@
     "artist": "Andy Li",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Strawberry_cream_cake_-_Rawlab_2025-08-31.jpg"
-   }
+   },
+   "hook": "생일엔 이거",
+   "dish": "딸기케이크"
   },
   {
    "id": "magic-soy",
@@ -15763,7 +16005,9 @@
     "artist": "Creative Tools",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kikkoman_soysauce.jpg"
-   }
+   },
+   "hook": "밥도둑",
+   "dish": "만능간장"
   },
   {
    "id": "jeyuk-sauce",
@@ -15860,7 +16104,9 @@
     "artist": "온맘으로",
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gochujang_(chilli_paste).jpg"
-   }
+   },
+   "hook": "줄서는",
+   "dish": "제육양념"
   },
   {
    "id": "tteokbokki-sauce",
@@ -15952,7 +16198,9 @@
     "artist": "by jetalone (flickr)",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg"
-   }
+   },
+   "hook": "분식집",
+   "dish": "떡볶이양념"
   },
   {
    "id": "sesame-salt-sauce",
@@ -16029,7 +16277,9 @@
     "artist": "Mariko GODA",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Sesame_oil.jpg"
-   }
+   },
+   "hook": "고소한",
+   "dish": "참기름장"
   },
   {
    "id": "garlic-sauce",
@@ -16121,7 +16371,9 @@
     "artist": "Ivar Leidus",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
-   }
+   },
+   "hook": "빵집",
+   "dish": "갈릭버터"
   },
   {
    "id": "mayak-egg",
@@ -16234,7 +16486,9 @@
     "artist": "Chloe Lim from Seoul, South Korea",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_in_soy_sauce_-Jangjolim-_(6275954552).jpg"
-   }
+   },
+   "hook": "중독성",
+   "dish": "마약계란장"
   },
   {
    "id": "cream-wreath-dip",
@@ -16367,7 +16621,9 @@
     "author": "@yuliya.leksakova",
     "title": "크리스마스 크림치즈 화환 딥",
     "sec": 26
-   }
+   },
+   "hook": "크리스마스",
+   "dish": "크림치즈딥"
   },
   {
    "id": "red-lace-cups",
@@ -16500,7 +16756,9 @@
     "author": "@sweetbydarya",
     "title": "레드 레이스 크리스마스 디저트 컵",
     "sec": 20
-   }
+   },
+   "hook": "레이스 컵",
+   "dish": "디저트컵"
   },
   {
    "id": "santa-brownie-bites",
@@ -16643,7 +16901,9 @@
     "author": "@dessert_lovers2",
     "title": "딸기 산타 브라우니 한입",
     "sec": 21
-   }
+   },
+   "hook": "딸기 산타",
+   "dish": "브라우니"
   },
   {
    "id": "strawberry-santa",
@@ -16766,7 +17026,9 @@
     "author": "@freelyrecipes",
     "title": "생크림 딸기 산타",
     "sec": 15
-   }
+   },
+   "hook": "생크림 산타",
+   "dish": "딸기산타"
   },
   {
    "id": "cucumber-tree-skewers",
@@ -16898,7 +17160,9 @@
     "author": "@mysnackcorner1",
     "title": "오이 크리스마스 트리 꼬치",
     "sec": 16
-   }
+   },
+   "hook": "크리스마스",
+   "dish": "오이트리"
   },
   {
    "id": "hummus-wreath-toast",
@@ -17031,7 +17295,9 @@
     "author": "@kristels.kitchen",
     "title": "후무스 화환 토스트",
     "sec": 14
-   }
+   },
+   "hook": "화환 토스트",
+   "dish": "후무스"
   },
   {
    "id": "doenjang-samgyeopsal",
@@ -17163,7 +17429,9 @@
     "artist": "jinsoo jang",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Samgyeopsal-gui.jpg"
-   }
+   },
+   "hook": "구수한 된장",
+   "dish": "삼겹살구이"
   },
   {
    "id": "buchae-sal-steak",
@@ -17275,7 +17543,9 @@
     "artist": "Andy Li",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg"
-   }
+   },
+   "hook": "버터향",
+   "dish": "부채살스테이크"
   },
   {
    "id": "honey-butter-salmon",
@@ -17392,7 +17662,9 @@
     "artist": "DanaTentis",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Grilled_plated_salmon_fillet.jpg"
-   }
+   },
+   "hook": "달콤 꿀버터",
+   "dish": "연어구이"
   },
   {
    "id": "garlic-butter-shrimp",
@@ -17504,7 +17776,9 @@
     "artist": "Zheng Zhou",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg"
-   }
+   },
+   "hook": "버터 갈릭",
+   "dish": "새우구이"
   },
   {
    "id": "cream-chicken-steak",
@@ -17616,7 +17890,9 @@
     "artist": "Louiesemendez",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Chicken.jpg"
-   }
+   },
+   "hook": "크림 듬뿍",
+   "dish": "닭다리스테이크"
   },
   {
    "id": "pork-ribs-bbq",
@@ -17733,7 +18009,9 @@
     "artist": "WorldwrestlingfederationVKM",
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:BBQ_RIBS_pork_side_ribs.jpg"
-   }
+   },
+   "hook": "달콤 매콤",
+   "dish": "폭립"
   },
   {
    "id": "chadol-sukju-bokkeum",
@@ -17845,7 +18123,9 @@
     "artist": "lazy fri13th",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chadolbagi-gui.jpg"
-   }
+   },
+   "hook": "기름 없이",
+   "dish": "차돌숙주볶음"
   },
   {
    "id": "smoked-duck-buchu",
@@ -17957,7 +18237,9 @@
     "artist": "Joli Rumi",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Roasted_duck_dish.jpg"
-   }
+   },
+   "hook": "15분 컷",
+   "dish": "오리부추볶음"
   },
   {
    "id": "dakbal-bokkeum",
@@ -18074,7 +18356,9 @@
     "artist": "Fumikas Sagisavas",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Spicy_and_sour_chicken_feet.jpg"
-   }
+   },
+   "hook": "밤에 생각나는",
+   "dish": "닭발볶음"
   },
   {
    "id": "dakddongjip-bokkeum",
@@ -18191,7 +18475,9 @@
     "artist": "Chun Yip So",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dak-ttongjip.jpg"
-   }
+   },
+   "hook": "쫄깃쫄깃",
+   "dish": "닭똥집볶음"
   },
   {
    "id": "tuna-steak",
@@ -18298,7 +18584,9 @@
     "artist": "eric molina from San Francisco, United States",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Seared_Ahi_Tuna_Steak.jpg"
-   }
+   },
+   "hook": "겉만 익힌",
+   "dish": "참치스테이크"
   },
   {
    "id": "samchi-gui",
@@ -18405,7 +18693,9 @@
     "artist": "by karendotcom127",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Saengseon_gui-01.jpg"
-   }
+   },
+   "hook": "된장 발라",
+   "dish": "삼치구이"
   },
   {
    "id": "galchi-gui",
@@ -18502,7 +18792,9 @@
     "artist": "anokarina",
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Galchi-gui_1.jpg"
-   }
+   },
+   "hook": "한 번만 뒤집는",
+   "dish": "갈치구이"
   },
   {
    "id": "jogi-gui",
@@ -18589,7 +18881,9 @@
     "artist": "bunkdong yu",
     "license": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Jogi-gui.jpg"
-   }
+   },
+   "hook": "노릇노릇",
+   "dish": "조기구이"
   },
   {
    "id": "dongpoyuk",
@@ -18711,7 +19005,9 @@
     "artist": "Zheng Zhou",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Huangzhou_Dongpo_Pork_(with_chestnuts).jpg"
-   }
+   },
+   "hook": "입에서 녹는",
+   "dish": "동파육"
   },
   {
    "id": "kansho-shrimp",
@@ -18833,7 +19129,9 @@
     "artist": "Karen and Brad Emerson",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Sweet_and_sour_shrimp_(4420331244).jpg"
-   }
+   },
+   "hook": "두 번 튀긴",
+   "dish": "깐쇼새우"
   },
   {
    "id": "gopchang-gui",
@@ -18940,7 +19238,3447 @@
     "artist": "donza",
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Gopchang_closeup.jpg"
+   },
+   "hook": "불맛 가득",
+   "dish": "소곱창구이"
+  },
+  {
+   "id": "malatang",
+   "name": "중독성 최강 마라탕",
+   "category": "중식",
+   "tagline": "얼얼·고소한 마라 향",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 318,
+   "image": "assets/images/malatang.jpg",
+   "intro": "마라소스에 땅콩버터 한 숟갈이 비법. 재료는 단단한 것부터 넣어야 다 같이 익습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "청경채",
+      "q": 4,
+      "u": "줌"
+     },
+     {
+      "n": "숙주",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "표고버섯",
+      "q": 3,
+      "u": "장"
+     },
+     {
+      "n": "사각어묵",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "분모자 당면",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "소고기 불고기용",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "두부",
+      "q": 0.5,
+      "u": "모"
+     },
+     {
+      "n": "물",
+      "q": 800,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "마라소스",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "고추기름",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "땅콩버터",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "통깨",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "육수 끓이기",
+     "desc": "냄비에 물과 마라소스·고추기름을 넣고 끓입니다.",
+     "timer": 300
+    },
+    {
+     "title": "면 불리기",
+     "desc": "분모자는 미지근한 물에 10분 불려 둡니다.",
+     "timer": 600
+    },
+    {
+     "title": "단단한 재료",
+     "desc": "표고·어묵·두부를 먼저 넣고 3분 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "고기 넣기",
+     "desc": "소고기를 펼쳐 넣고 겉면이 익을 때까지 2분 끓입니다.",
+     "timer": 120
+    },
+    {
+     "title": "면·채소",
+     "desc": "분모자와 청경채·숙주를 넣고 2분만 더 끓입니다.",
+     "timer": 120
+    },
+    {
+     "title": "마무리",
+     "desc": "땅콩버터를 풀어 넣고 간을 본 뒤 통깨를 뿌립니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "마라는 한 번에 다 넣지 마세요. 맵기는 마라소스로, 향은 고추기름으로 조절합니다.",
+    "eonam": "땅콩버터 1큰술이 중국집 마라탕의 그 고소함입니다. 없으면 피넛버터·참깨로 대신하세요.",
+    "ttakdaki": "채소는 마지막 2분만. 오래 끓이면 숙주가 물러 국물이 싱거워집니다.",
+    "okjubu": "채소는 마지막 2분만. 오래 끓이면 숙주가 물러 국물이 싱거워집니다."
+   },
+   "handling": "분모자는 찬물에 불리면 탱글하고, 뜨거운 물에 불리면 퍼집니다. 청경채는 뿌리만 다듬어 통째로 넣으세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "중식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Lukas010109",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malatang2025.jpg"
+   },
+   "aka": "마라탕 마라탕 만들기 마라샹궈 중국 요리",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "중독성 최강",
+   "dish": "마라탕",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
    }
+  },
+  {
+   "id": "hotpot",
+   "name": "SNS 난리 훠궈",
+   "category": "중식",
+   "tagline": "사골 육수·두 가지 소스",
+   "time": 30,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 319,
+   "image": "assets/images/hotpot.jpg",
+   "intro": "육수를 반반으로 나눠 매운 쪽·맑은 쪽을 같이 끓이면 온 가족이 한 냄비로 먹습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "소고기 삼겹살 얇게",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "양고기 얇게",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "청경채",
+      "q": 4,
+      "u": "줌"
+     },
+     {
+      "n": "배추",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "표고버섯",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "두부",
+      "q": 1,
+      "u": "모"
+     },
+     {
+      "n": "새우",
+      "q": 8,
+      "u": "마리"
+     },
+     {
+      "n": "사골육수",
+      "q": 1.2,
+      "u": "L"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "훠궈 소스(마라)",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "참깨 소스",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "고수",
+      "q": 1,
+      "u": "줌"
+     },
+     {
+      "n": "진간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "식초",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "육수 올리기",
+     "desc": "냄비 절반에는 사골육수, 절반에는 마라육수를 넣고 끓입니다.",
+     "timer": 480
+    },
+    {
+     "title": "소스 만들기",
+     "desc": "참깨소스·간장·식초·다진 마늘·고수를 섞어 개인 그릇에 담습니다.",
+     "timer": null
+    },
+    {
+     "title": "채소 먼저",
+     "desc": "배추·표고·두부를 넣고 3분 익힙니다.",
+     "timer": 180
+    },
+    {
+     "title": "고기 넣기",
+     "desc": "고기는 한 장씩 펼쳐 10~15초만 흔들어 익혀 건집니다.",
+     "timer": 20
+    },
+    {
+     "title": "새우·면",
+     "desc": "새우와 원하는 면을 넣고 마지막에 익혀 먹습니다.",
+     "timer": 180
+    },
+    {
+     "title": "죽 마무리",
+     "desc": "남은 육수에 밥을 넣고 5분 끓이면 마무리 죽이 됩니다.",
+     "timer": 300
+    }
+   ],
+   "tips": {
+    "chuchu": "고기는 삶지 말고 흔들어 익히세요. 10초면 충분하고 오래 익히면 뻣뻣해집니다.",
+    "eonam": "소스는 참깨소스 2 : 마라소스 1이 초보도 맛있게 먹는 비율입니다.",
+    "ttakdaki": "채소를 먼저 넣어야 육수에 단맛이 돌고, 고기는 마지막에 넣어야 국물이 탁해지지 않습니다.",
+    "okjubu": "채소를 먼저 넣어야 육수에 단맛이 돌고, 고기는 마지막에 넣어야 국물이 탁해지지 않습니다."
+   },
+   "handling": "얇게 썬 고기는 냉동 상태에서 바로 넣어도 됩니다. 냄비는 가운데가 나뉜 훠궈 냄비가 아니어도 반반 냄비 두 개로 충분합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "중식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Hollyhe888",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hai_Di_Lao_Hot_Pot_Food.jpg"
+   },
+   "aka": "훠궈 중국 샤브샤브 마라 훠궈",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "SNS 난리",
+   "dish": "훠궈",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "padthai",
+   "name": "태국 국민 팟타이",
+   "category": "중식",
+   "tagline": "새콤·달콤·고소",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 320,
+   "image": "assets/images/padthai.jpg",
+   "intro": "쌀국수는 미지근한 물에 불리고, 소스는 미리 섞어 두면 5분 만에 볶습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "쌀국수(팟타이 면)",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "새우",
+      "q": 8,
+      "u": "마리"
+     },
+     {
+      "n": "달걀",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "숙주",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "부추",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "다진 땅콩",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "레몬",
+      "q": 0.5,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "타마린드 페이스트",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "피시소스",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "팜설탕",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "면 불리기",
+     "desc": "쌀국수를 미지근한 물에 20분 불려 물기를 뺍니다.",
+     "timer": 1200
+    },
+    {
+     "title": "소스 섞기",
+     "desc": "타마린드·피시소스·설탕·고춧가루를 섞어 둡니다.",
+     "timer": null
+    },
+    {
+     "title": "새우 볶기",
+     "desc": "센 불 팬에 새우를 볶아 꺼내 둡니다.",
+     "timer": 90
+    },
+    {
+     "title": "달걀·면 볶기",
+     "desc": "달걀을 풀어 볶다가 면과 소스를 넣고 재빨리 볶습니다.",
+     "timer": 180
+    },
+    {
+     "title": "채소 넣기",
+     "desc": "숙주·부추·새우를 넣고 30초만 볶습니다.",
+     "timer": 30
+    },
+    {
+     "title": "마무리",
+     "desc": "땅콩을 뿌리고 레몬을 곁들입니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "면은 삶지 말고 불리세요. 삶으면 붇고 볶을 때 끊어집니다.",
+    "eonam": "타마린드가 없으면 식초 1큰술 + 설탕 1큰술로 대신하세요. 새콤함이 팟타이의 뼈대입니다.",
+    "ttakdaki": "센 불에서 3분 안에 끝내야 면이 쫄깃합니다. 소스는 미리 섞어 두세요.",
+    "okjubu": "센 불에서 3분 안에 끝내야 면이 쫄깃합니다. 소스는 미리 섞어 두세요."
+   },
+   "handling": "쌀국수는 3~4mm 굵기가 팟타이용입니다. 새우는 등쪽 2번째 마디에 이쑤시개를 넣어 내장을 빼세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pad_Thai_Noodles_-_Little_Thai,_Brighton_2024-03-21.jpg"
+   },
+   "aka": "팟타이 태국 볶음국수 팟타이 만들기",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "태국 국민",
+   "dish": "팟타이",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "tomyum-kung",
+   "name": "새콤 얼큰 똠얌꿍",
+   "category": "중식",
+   "tagline": "레몬그라스·새우 향",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 321,
+   "image": "assets/images/tomyum-kung.jpg",
+   "intro": "레몬그라스·마카만·카피르라임 잎 세 가지 향이 똠얌의 정체입니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "새우",
+      "q": 10,
+      "u": "마리"
+     },
+     {
+      "n": "표고버섯",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "방울토마토",
+      "q": 8,
+      "u": "개"
+     },
+     {
+      "n": "물",
+      "q": 800,
+      "u": "ml"
+     },
+     {
+      "n": "레몬그라스",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "카피르라임 잎",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "고수",
+      "q": 1,
+      "u": "줌"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "톰얌 페이스트",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "피시소스",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "라임즙",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "칠리 페이스트",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "향 재료",
+     "desc": "물에 레몬그라스·카피르라임 잎을 넣고 5분 끓여 향을 냅니다.",
+     "timer": 300
+    },
+    {
+     "title": "페이스트 풀기",
+     "desc": "톰얌 페이스트를 풀어 넣고 2분 끓입니다.",
+     "timer": 120
+    },
+    {
+     "title": "새우 넣기",
+     "desc": "새우와 표고를 넣고 색이 변할 때까지 익힙니다.",
+     "timer": 180
+    },
+    {
+     "title": "간 맞추기",
+     "desc": "피시소스·설탕으로 간을 하고 라임즙은 불을 끄고 넣습니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "방울토마토와 고수를 올립니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "라임즙은 불을 끈 뒤에 넣어야 향이 살아 있습니다.",
+    "eonam": "피시소스는 끓이면 짠맛이 강해집니다. 마지막에 간을 보며 넣으세요.",
+    "ttakdaki": "향 재료는 건져 내고 먹으면 깔끔합니다. 새우는 껍질째 넣어야 국물이 깊어집니다.",
+    "okjubu": "향 재료는 건져 내고 먹으면 깔끔합니다. 새우는 껍질째 넣어야 국물이 깊어집니다."
+   },
+   "handling": "레몬그라스는 밑동을 두드려 으깨야 향이 납니다. 카피르라임 잎이 없으면 라임 껍질을 조금 넣으세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Vee Satayamas",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_1.jpg"
+   },
+   "aka": "똠얌꿍 톰얌쿵 태국 새우탕 똠양꿍",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "새콤 얼큰",
+   "dish": "똠얌꿍",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "khao-man-gai",
+   "name": "싱가포르 1등 카오만가이",
+   "category": "중식",
+   "tagline": "닭 육수 밥·진한 소스",
+   "time": 50,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 322,
+   "image": "assets/images/khao-man-gai.jpg",
+   "intro": "닭을 삶은 육수로 밥을 지으면 반찬 없이도 맛있는 닭밥이 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "닭다리살",
+      "q": 600,
+      "u": "g"
+     },
+     {
+      "n": "쌀",
+      "q": 2,
+      "u": "컵"
+     },
+     {
+      "n": "마늘",
+      "q": 6,
+      "u": "쪽"
+     },
+     {
+      "n": "생강",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "대파",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "오이",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "물",
+      "q": 1.5,
+      "u": "L"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "간장",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "생강 다진 것",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "고추 다진 것",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "닭 삶기",
+     "desc": "물에 대파·생강·마늘을 넣고 닭을 넣어 25분 약불에서 삶습니다.",
+     "timer": 1500
+    },
+    {
+     "title": "닭 건지기",
+     "desc": "닭을 건져 찬물에 담가 껍질을 탱탱하게 합니다.",
+     "timer": 300
+    },
+    {
+     "title": "밥 짓기",
+     "desc": "닭기름에 마늘·생강을 볶고 쌀과 닭육수를 넣어 밥을 짓습니다.",
+     "timer": 900
+    },
+    {
+     "title": "소스 만들기",
+     "desc": "간장·참기름·생강·고추·설탕을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "담기",
+     "desc": "밥에 닭을 썰어 올리고 오이와 소스를 곁들입니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "닭은 삶은 뒤 찬물에 담가야 껍질이 쫄깃하고 살이 촉촉합니다.",
+    "eonam": "밥은 닭육수 1.1배로 지으세요. 육수가 많으면 질척해집니다.",
+    "ttakdaki": "소스는 생강을 듬뿍 넣어야 싱가포르 현지 맛이 납니다.",
+    "okjubu": "소스는 생강을 듬뿍 넣어야 싱가포르 현지 맛이 납니다."
+   },
+   "handling": "닭다리살이 없으면 닭 한 마리를 쓰고 삶은 시간을 35분으로 늘리세요. 남은 육수는 국으로 드세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Misaochan",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hainanese_chicken_rice.jpg"
+   },
+   "aka": "카오만가이 하이난치킨라이스 닭밥 싱가포르",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "싱가포르 1등",
+   "dish": "카오만가이",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "pho",
+   "name": "베트남 국민 쌀국수",
+   "category": "중식",
+   "tagline": "맑은 소고기 육수",
+   "time": 90,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 323,
+   "image": "assets/images/pho.jpg",
+   "intro": "양파·생강을 구워 넣으면 육수가 맑고 향이 깊어집니다. 고수와 라임은 마지막에.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "소고기 사태",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "소고기 얇게",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "쌀국수 면",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "양파",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "생강",
+      "q": 50,
+      "u": "g"
+     },
+     {
+      "n": "물",
+      "q": 2.5,
+      "u": "L"
+     },
+     {
+      "n": "숙주",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "고수",
+      "q": 2,
+      "u": "줌"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "피시소스",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "정향",
+      "q": 3,
+      "u": "개"
+     },
+     {
+      "n": "팔각",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "후추",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "라임",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "고추",
+      "q": 2,
+      "u": "개"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "향 굽기",
+     "desc": "양파와 생강을 팬에 검게 그을립니다.",
+     "timer": 600
+    },
+    {
+     "title": "육수 끓이기",
+     "desc": "물에 사태·구운 양파·정향·팔각을 넣고 60분 끓입니다.",
+     "timer": 3600
+    },
+    {
+     "title": "면 삶기",
+     "desc": "쌀국수를 3분 삶아 찬물에 헹굽니다.",
+     "timer": 180
+    },
+    {
+     "title": "고기 데치기",
+     "desc": "얇은 소고기는 끓는 육수에 10초만 담가 익힙니다.",
+     "timer": 15
+    },
+    {
+     "title": "담기",
+     "desc": "면·숙주·고기를 담고 뜨거운 육수를 붓고 고수·라임을 곁들입니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "양파·생강을 구워 넣는 것이 맑은 국물의 비밀입니다.",
+    "eonam": "피시소스는 마지막에 간을 보며 넣으세요. 짠맛이 국물의 전부입니다.",
+    "ttakdaki": "고기는 얇게 썰어 뜨거운 육수에만 담가 익혀야 부드럽습니다.",
+    "okjubu": "고기는 얇게 썰어 뜨거운 육수에만 담가 익혀야 부드럽습니다."
+   },
+   "handling": "쌀국수 면은 건면 200g이면 2인분입니다. 육수는 하루 전에 끓여 두면 더 맑습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_noodle_soup_(Ph%E1%BB%9F_b%C3%B2)_-_Pho_Hanoi_Authentic_2024-12-01.jpg"
+   },
+   "aka": "쌀국수 포 베트남 쌀국수 pho",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "베트남 국민",
+   "dish": "쌀국수",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "banh-mi",
+   "name": "바삭 베트남 반미",
+   "category": "중식",
+   "tagline": "바게트·고기·산미 채소",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 324,
+   "image": "assets/images/banh-mi.jpg",
+   "intro": "바게트를 겉만 바삭하게 구우면 속은 촉촉, 겉은 쫄깃합니다. 무·당근 절임이 핵심.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "바게트",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "돼지고기 불고기용",
+      "q": 250,
+      "u": "g"
+     },
+     {
+      "n": "무",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "당근",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "오이",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "고수",
+      "q": 1,
+      "u": "줌"
+     },
+     {
+      "n": "식초",
+      "q": 3,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "피시소스",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "마요네즈",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "고수",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "절임 만들기",
+     "desc": "무·당근을 채 썰어 식초·설탕에 10분 절입니다.",
+     "timer": 600
+    },
+    {
+     "title": "고기 볶기",
+     "desc": "간장·마늘·설탕에 재운 고기를 센 불에 볶습니다.",
+     "timer": 240
+    },
+    {
+     "title": "빵 굽기",
+     "desc": "바게트를 반으로 갈라 180도에서 3분 굽습니다.",
+     "timer": 180
+    },
+    {
+     "title": "소스 바르기",
+     "desc": "마요네즈와 피시소스를 바릅니다.",
+     "timer": null
+    },
+    {
+     "title": "채우기",
+     "desc": "고기·절임·오이·고수를 채웁니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "빵을 살짝 구워야 소스가 배지 않고 겉이 바삭합니다.",
+    "eonam": "무·당근 절임에 식초를 넣어야 느끼함이 잡힙니다. 설탕은 조금만.",
+    "ttakdaki": "고수는 빼도 되지만 넣으면 베트남 현지 맛이 납니다.",
+    "okjubu": "고수는 빼도 되지만 넣으면 베트남 현지 맛이 납니다."
+   },
+   "handling": "바게트는 하루 지난 것이 오히려 좋습니다. 겉만 구우면 속이 촉촉합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "jeffreyw",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Banh_mi_sandwich.jpg"
+   },
+   "aka": "반미 반미샌드위치 베트남 샌드위치",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "바삭 베트남",
+   "dish": "반미",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "nasi-goreng",
+   "name": "인도네시아 나시고렝",
+   "category": "중식",
+   "tagline": "새우젓 향 볶음밥",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 325,
+   "image": "assets/images/nasi-goreng.jpg",
+   "intro": "찬밥에 새우젓·간장·고추를 넣고 센 불에 볶습니다. 위에 달걀프라이 하나.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "찬밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "닭가슴살",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "달걀",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "오이",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "새우젓",
+      "q": 1,
+      "u": "작은술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "진간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "고추장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "케첩",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "양념 섞기",
+     "desc": "간장·고추장·마늘·케첩·설탕을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "닭 볶기",
+     "desc": "닭가슴살을 잘게 썰어 볶습니다.",
+     "timer": 180
+    },
+    {
+     "title": "밥 볶기",
+     "desc": "양파·대파를 볶다가 밥과 양념을 넣고 센 불에 볶습니다.",
+     "timer": 240
+    },
+    {
+     "title": "달걀프라이",
+     "desc": "달걀을 반숙 프라이로 부칩니다.",
+     "timer": 120
+    },
+    {
+     "title": "담기",
+     "desc": "밥에 달걀을 올리고 오이를 곁들입니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "찬밥을 쓰세요. 갓 지은 밥은 물기가 많아 볶으면 눅눅합니다.",
+    "eonam": "새우젓 반 작은술이 인도네시아 볶음밥의 감칠맛입니다. 없으면 액젓으로.",
+    "ttakdaki": "센 불에서 2분. 밥알이 튀는 소리가 나야 제대로 볶인 것입니다.",
+    "okjubu": "센 불에서 2분. 밥알이 튀는 소리가 나야 제대로 볶인 것입니다."
+   },
+   "handling": "닭 대신 새우·오징어를 넣어도 좋습니다. 고추장이 없으면 고춧가루+설탕으로 대신하세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Supardisahabu",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Kampung.jpg"
+   },
+   "aka": "나시고렝 나시고랭 인도네시아 볶음밥",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "인도네시아",
+   "dish": "나시고렝",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "butter-chicken",
+   "name": "인도 커리 왕 버터치킨",
+   "category": "중식",
+   "tagline": "부드러운 토마토 크림",
+   "time": 40,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 326,
+   "image": "assets/images/butter-chicken.jpg",
+   "intro": "닭을 요거트에 재워 굽고, 토마토·버터·생크림 소스에 넣으면 식당 맛이 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "닭다리살",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "요거트",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "토마토홀",
+      "q": 400,
+      "u": "g"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "생크림",
+      "q": 150,
+      "u": "ml"
+     },
+     {
+      "n": "버터",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "난 또는 밥",
+      "q": 2,
+      "u": "인분"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "가람마살라",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "커리 파우더",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "생강 다진 것",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "재우기",
+     "desc": "닭에 요거트·가람마살라·소금을 넣고 20분 재웁니다.",
+     "timer": 1200
+    },
+    {
+     "title": "닭 굽기",
+     "desc": "팬에 닭을 노릇하게 굽습니다.",
+     "timer": 480
+    },
+    {
+     "title": "소스 볶기",
+     "desc": "버터에 양파·마늘·생강을 볶고 토마토홀을 넣고 10분 끓입니다.",
+     "timer": 600
+    },
+    {
+     "title": "섞기",
+     "desc": "닭을 넣고 5분 끓인 뒤 생크림을 넣습니다.",
+     "timer": 300
+    },
+    {
+     "title": "마무리",
+     "desc": "버터를 조금 더 넣고 난·밥과 함께 냅니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "닭을 요거트에 재우면 부드럽고 잡내가 없습니다.",
+    "eonam": "생크림은 마지막에 넣어야 분리되지 않습니다. 약불을 유지하세요.",
+    "ttakdaki": "가람마살라가 없으면 커리 파우더+계피 조금으로 대신하세요.",
+    "okjubu": "가람마살라가 없으면 커리 파우더+계피 조금으로 대신하세요."
+   },
+   "handling": "닭은 한 입 크기로 썰어 겉만 구우세요. 소스에서 더 익습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "동남아·기타",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg"
+   },
+   "aka": "버터치킨커리 버터치킨 인도커리",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "인도 커리 왕",
+   "dish": "버터치킨커리",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "taco",
+   "name": "멕시코 국민 타코",
+   "category": "양식",
+   "tagline": "알파스토르·라임",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 327,
+   "image": "assets/images/taco.jpg",
+   "intro": "고기를 칠리파우더에 재워 굽고, 옥수수 토르티야에 양파·고수·라임만 올립니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "돼지고기 앞다리살",
+      "q": 400,
+      "u": "g"
+     },
+     {
+      "n": "옥수수 토르티야",
+      "q": 8,
+      "u": "장"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "고수",
+      "q": 1,
+      "u": "줌"
+     },
+     {
+      "n": "라임",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "파인애플",
+      "q": 100,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "칠리파우더",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "커민",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "파프리카가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "식초",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "재우기",
+     "desc": "고기를 칠리파우더·커민·마늘·식초·소금에 15분 재웁니다.",
+     "timer": 900
+    },
+    {
+     "title": "굽기",
+     "desc": "센 불 팬에 고기를 펼쳐 굽고 한 번만 뒤집습니다.",
+     "timer": 480
+    },
+    {
+     "title": "데우기",
+     "desc": "토르티야를 마른 팬에 10초씩 데웁니다.",
+     "timer": 60
+    },
+    {
+     "title": "채소 준비",
+     "desc": "양파·고수·파인애플을 잘게 썹니다.",
+     "timer": null
+    },
+    {
+     "title": "담기",
+     "desc": "토르티야에 고기와 채소를 올리고 라임을 짜 뿌립니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "고기는 한 번만 뒤집어야 육즙이 남습니다.",
+    "eonam": "토르티야는 마른 팬에 데우면 향이 살아납니다. 기름 두르지 마세요.",
+    "ttakdaki": "라임은 먹기 직전에 짜야 상큼함이 살아 있습니다.",
+    "okjubu": "라임은 먹기 직전에 짜야 상큼함이 살아 있습니다."
+   },
+   "handling": "돼지고기 대신 닭다리살·소고기도 좋습니다. 파인애플은 알파스토르의 단맛을 대신합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "T.Tseng",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tacos_al_pastor.jpg"
+   },
+   "aka": "타코 타코스 멕시코 요리",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "멕시코 국민",
+   "dish": "타코",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "burrito",
+   "name": "한 손 한 끼 부리토",
+   "category": "양식",
+   "tagline": "밥·고기·치즈 듬뿍",
+   "time": 25,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 328,
+   "image": "assets/images/burrito.jpg",
+   "intro": "밥·콩·고기·치즈를 차곡차곡 싸면 도시락보다 든든한 한 끼가 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밀 토르티야",
+      "q": 2,
+      "u": "장"
+     },
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "소고기 다짐육",
+      "q": 250,
+      "u": "g"
+     },
+     {
+      "n": "강낭콩",
+      "q": 150,
+      "u": "g"
+     },
+     {
+      "n": "체다치즈",
+      "q": 80,
+      "u": "g"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "토마토",
+      "q": 1,
+      "u": "개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "칠리파우더",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "커민",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "토마토페이스트",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "고기 볶기",
+     "desc": "다짐육에 칠리파우더·커민·마늘·토마토페이스트를 넣고 볶습니다.",
+     "timer": 480
+    },
+    {
+     "title": "밥 준비",
+     "desc": "따뜻한 밥에 소금·라임즙을 조금 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "데우기",
+     "desc": "토르티야를 약불에서 10초씩 데웁니다.",
+     "timer": 60
+    },
+    {
+     "title": "채우기",
+     "desc": "밥·고기·콩·치즈·양파·토마토를 한쪽에 담습니다.",
+     "timer": null
+    },
+    {
+     "title": "말기",
+     "desc": "양옆을 접고 단단히 말아 겉면을 팬에 1분 굽습니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "밥은 조금 식힌 뒤 싸야 김에 빵이 눅눅해지지 않습니다.",
+    "eonam": "치즈는 뜨거울 때 넣어야 잘 녹습니다. 토르티야를 데운 뒤 채우세요.",
+    "ttakdaki": "말 때 양옆을 먼저 접어야 내용물이 새지 않습니다.",
+    "okjubu": "말 때 양옆을 먼저 접어야 내용물이 새지 않습니다."
+   },
+   "handling": "토르티야는 22~25cm가 말기 좋습니다. 남은 재료는 샐러드로 드세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "samuelfernandezrivera",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Burrito.JPG"
+   },
+   "aka": "부리토 멕시코 부리또",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "한 손 한 끼",
+   "dish": "부리토",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "vongole",
+   "name": "조개 듬뿍 봉골레 파스타",
+   "category": "양식",
+   "tagline": "마늘·화이트와인 향",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 329,
+   "image": "assets/images/vongole.jpg",
+   "intro": "조개를 먼저 데워 국물을 내고, 면수로 소스를 묶으면 기름지 않고 깔끔합니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "스파게티",
+      "q": 180,
+      "u": "g"
+     },
+     {
+      "n": "바지락",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "마늘",
+      "q": 5,
+      "u": "쪽"
+     },
+     {
+      "n": "방울토마토",
+      "q": 6,
+      "u": "개"
+     },
+     {
+      "n": "페퍼론치노",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "파슬리",
+      "q": 1,
+      "u": "줌"
+     },
+     {
+      "n": "올리브오일",
+      "q": 3,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "화이트와인",
+      "q": 100,
+      "u": "ml"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후추",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "해감",
+     "desc": "바지락을 소금물에 30분 해감합니다.",
+     "timer": 1800
+    },
+    {
+     "title": "면 삶기",
+     "desc": "소금물에 스파게티를 8분 삶습니다. 면수는 남깁니다.",
+     "timer": 480
+    },
+    {
+     "title": "마늘 볶기",
+     "desc": "올리브오일에 마늘·페퍼론치노를 약불에 볶아 향을 냅니다.",
+     "timer": 120
+    },
+    {
+     "title": "조개 열기",
+     "desc": "바지락과 화이트와인을 넣고 뚜껑을 덮어 입이 열릴 때까지 익힙니다.",
+     "timer": 240
+    },
+    {
+     "title": "마무리",
+     "desc": "면과 면수를 넣고 버무려 파슬리·후추를 뿌립니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "조개는 해감이 전부입니다. 소금물에 30분, 어두운 곳에 두세요.",
+    "eonam": "면수를 넣어야 소스가 면에 붙습니다. 면수는 1컵 정도 남기세요.",
+    "ttakdaki": "마늘은 약불에서 천천히. 타면 쓴맛이 납니다.",
+    "okjubu": "마늘은 약불에서 천천히. 타면 쓴맛이 납니다."
+   },
+   "handling": "입이 열리지 않은 조개는 버리세요. 화이트와인이 없으면 물+레몬즙으로 대신합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Jason Hutchens",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_Vongole_by_Jason_Hutchens.jpg"
+   },
+   "aka": "봉골레 봉골레파스타 조개파스타",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "조개 듬뿍",
+   "dish": "봉골레파스타",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "carbonara",
+   "name": "로마 정통 카르보나라",
+   "category": "양식",
+   "tagline": "달걀·치즈·후추",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 330,
+   "image": "assets/images/carbonara.jpg",
+   "intro": "생크림 없이 달걀노른자와 치즈만. 불을 끄고 버무려야 부드럽게 코팅됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "스파게티",
+      "q": 180,
+      "u": "g"
+     },
+     {
+      "n": "관찰레(베이컨)",
+      "q": 120,
+      "u": "g"
+     },
+     {
+      "n": "달걀노른자",
+      "q": 3,
+      "u": "개"
+     },
+     {
+      "n": "페코리노 치즈",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "파르미지아노",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "후추",
+      "q": 1,
+      "u": "작은술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "달걀 흰자",
+      "q": 1,
+      "u": "개"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "면 삶기",
+     "desc": "소금물에 스파게티를 9분 삶습니다.",
+     "timer": 540
+    },
+    {
+     "title": "베이컨 굽기",
+     "desc": "관찰레를 노릇하게 구워 기름을 냅니다.",
+     "timer": 300
+    },
+    {
+     "title": "달걀 소스",
+     "desc": "노른자·흰자·치즈·후추를 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "버무리기",
+     "desc": "불을 끄고 면을 베이컨 팬에 넣어 섞은 뒤 달걀 소스를 부어 재빨리 버무립니다.",
+     "timer": 60
+    },
+    {
+     "title": "마무리",
+     "desc": "치즈와 후추를 더 뿌립니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "불을 끄고 버무리세요. 달걀이 익어 스크램블이 되면 실패입니다.",
+    "eonam": "페코리노 치즈가 짠맛의 핵심입니다. 소금은 면 삶을 때만.",
+    "ttakdaki": "면수를 2큰술 넣으면 소스가 부드럽게 코팅됩니다.",
+    "okjubu": "면수를 2큰술 넣으면 소스가 부드럽게 코팅됩니다."
+   },
+   "handling": "관찰레가 없으면 두꺼운 베이컨으로. 치즈는 갈아서 넣어야 잘 녹습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Javier Somoza",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+   },
+   "aka": "카르보나라 까르보나라 파스타",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "로마 정통",
+   "dish": "카르보나라",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "paella",
+   "name": "스페인 국민 파에야",
+   "category": "양식",
+   "tagline": "사프란·해물·쌀",
+   "time": 45,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 331,
+   "image": "assets/images/paella.jpg",
+   "intro": "쌀을 볶은 뒤 육수를 한 번에 부으면 밥알이 살아 있는 파에야가 됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "쌀",
+      "q": 2,
+      "u": "컵"
+     },
+     {
+      "n": "새우",
+      "q": 10,
+      "u": "마리"
+     },
+     {
+      "n": "홍합",
+      "q": 300,
+      "u": "g"
+     },
+     {
+      "n": "오징어",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "토마토",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "육수",
+      "q": 5,
+      "u": "컵"
+     },
+     {
+      "n": "완두콩",
+      "q": 100,
+      "u": "g"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "사프란",
+      "q": 1,
+      "u": "꼬집"
+     },
+     {
+      "n": "파프리카가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "올리브오일",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "사프란 우리기",
+     "desc": "따뜻한 육수에 사프란을 넣어 5분 둡니다.",
+     "timer": 300
+    },
+    {
+     "title": "해물 볶기",
+     "desc": "팬에 새우·오징어를 볶아 꺼냅니다.",
+     "timer": 180
+    },
+    {
+     "title": "채소 볶기",
+     "desc": "양파·토마토·마늘·파프리카가루를 볶습니다.",
+     "timer": 300
+    },
+    {
+     "title": "쌀 볶고 육수",
+     "desc": "쌀을 넣고 2분 볶은 뒤 사프란 육수를 한 번에 부어 18분 익힙니다.",
+     "timer": 1080
+    },
+    {
+     "title": "마무리",
+     "desc": "해물·홍합·완두콩을 올리고 5분 더 익힌 뒤 불을 끄고 5분 뜸 들입니다.",
+     "timer": 600
+    }
+   ],
+   "tips": {
+    "chuchu": "육수를 부은 뒤에는 젓지 마세요. 바닥이 눌어야 파에야 특유의 누룽지가 생깁니다.",
+    "eonam": "사프란은 육수에 미리 우리세요. 색과 향이 확 살아납니다.",
+    "ttakdaki": "뚜껑을 덮지 말고 익혀야 쌀알이 살아 있습니다.",
+    "okjubu": "뚜껑을 덮지 말고 익혀야 쌀알이 살아 있습니다."
+   },
+   "handling": "쌀은 파에야용(발렌시아)이 좋지만 일반 쌀도 됩니다. 홍합은 해감 후 넣으세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Jan Harenburg",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg"
+   },
+   "aka": "파에야 빠에야 스페인 요리",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "스페인 국민",
+   "dish": "파에야",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "poke",
+   "name": "하와이 한 그릇 포케",
+   "category": "양식",
+   "tagline": "연어·아보카도·간장",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 332,
+   "image": "assets/images/poke.jpg",
+   "intro": "밥 위에 연어·아보카도·채소를 올리고 간장 소스만 두르면 끝. 불 없이 5분.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "밥",
+      "q": 2,
+      "u": "공기"
+     },
+     {
+      "n": "연어(회용)",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "아보카도",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "오이",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "적양배추",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "옥수수",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "김가루",
+      "q": null,
+      "u": "약간"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "진간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "라임즙",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "연겨자",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "소스 만들기",
+     "desc": "간장·참기름·라임즙·연겨자·설탕을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "연어 썰기",
+     "desc": "연어를 한 입 크기로 썰어 소스 2/3에 5분 버무립니다.",
+     "timer": 300
+    },
+    {
+     "title": "채소 준비",
+     "desc": "아보카도·오이·양배추를 얇게 썹니다.",
+     "timer": null
+    },
+    {
+     "title": "담기",
+     "desc": "밥에 채소와 연어를 올리고 남은 소스를 두릅니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "김가루와 통깨를 뿌립니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "연어는 차가운 상태에서 썰어야 모양이 살아 있습니다.",
+    "eonam": "소스에 연겨자를 조금 넣으면 느끼함이 잡힙니다.",
+    "ttakdaki": "밥은 따뜻한 밥보다 살짝 식힌 밥이 좋습니다. 비빔밥처럼 비벼 드세요.",
+    "okjubu": "밥은 따뜻한 밥보다 살짝 식힌 밥이 좋습니다. 비빔밥처럼 비벼 드세요."
+   },
+   "handling": "회용 연어가 없으면 훈제연어나 구운 닭가슴살로 대신하세요. 아보카도는 먹기 직전에 썹니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Daderot",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poke_bowl_-_Cambridge,_MA.jpg"
+   },
+   "aka": "포케 연어포케 하와이 음식",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "하와이 한 그릇",
+   "dish": "포케",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "buffalo-wings",
+   "name": "맥주 안주 버팔로윙",
+   "category": "양식",
+   "tagline": "매콤 새콤 소스",
+   "time": 35,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 333,
+   "image": "assets/images/buffalo-wings.jpg",
+   "intro": "닭날개를 바삭하게 굽고, 핫소스+버터 소스에 버무리면 끝. 셀러리·블루치즈 곁들임.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "닭날개",
+      "q": 800,
+      "u": "g"
+     },
+     {
+      "n": "전분",
+      "q": 3,
+      "u": "큰술"
+     },
+     {
+      "n": "셀러리",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "블루치즈 드레싱",
+      "q": 4,
+      "u": "큰술"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "핫소스",
+      "q": 4,
+      "u": "큰술"
+     },
+     {
+      "n": "버터",
+      "q": 30,
+      "u": "g"
+     },
+     {
+      "n": "꿀",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "후추",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "손질",
+     "desc": "닭날개 물기를 빼고 소금·후추·전분을 묻힙니다.",
+     "timer": null
+    },
+    {
+     "title": "굽기",
+     "desc": "200도 오븐 또는 에어프라이어에서 20분 굽습니다.",
+     "timer": 1200
+    },
+    {
+     "title": "소스",
+     "desc": "핫소스·버터·꿀·마늘을 약불에서 섞습니다.",
+     "timer": 120
+    },
+    {
+     "title": "버무리기",
+     "desc": "구운 날개를 소스에 버무립니다.",
+     "timer": null
+    },
+    {
+     "title": "담기",
+     "desc": "셀러리와 블루치즈 드레싱을 곁들입니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "전분을 얇게 묻혀야 겉이 바삭합니다. 많이 묻으면 텁텁합니다.",
+    "eonam": "버터를 넣어야 핫소스의 날카로움이 잡힙니다. 꿀 한 큰술도 좋습니다.",
+    "ttakdaki": "굽고 바로 버무려야 소스가 겉에만 입고 속은 촉촉합니다.",
+    "okjubu": "굽고 바로 버무려야 소스가 겉에만 입고 속은 촉촉합니다."
+   },
+   "handling": "닭날개는 끝 마디를 잘라내면 먹기 편합니다. 에어프라이어는 190도 18분이면 충분합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Flickr user: Andrew Nash Vienna https://www.flickr.com/people/andynash/",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Buffalo_-_Wings_at_Airport_Anchor_Bar.jpg"
+   },
+   "aka": "버팔로윙 미국 치킨 날개",
+   "cats": [
+    "세계요리"
+   ],
+   "hook": "맥주 안주",
+   "dish": "버팔로윙",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "eomuk-tang",
+   "name": "국물이 시원 어묵탕",
+   "category": "한식",
+   "tagline": "무·다시마 육수",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 334,
+   "image": "assets/images/eomuk-tang.jpg",
+   "intro": "무와 다시마로 육수를 내고 어묵은 마지막에 넣어야 국물이 탁해지지 않습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "사각어묵",
+      "q": 6,
+      "u": "장"
+     },
+     {
+      "n": "무",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "다시마",
+      "q": 1,
+      "u": "장"
+     },
+     {
+      "n": "멸치",
+      "q": 10,
+      "u": "마리"
+     },
+     {
+      "n": "물",
+      "q": 1,
+      "u": "L"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "국간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "후추",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "육수 내기",
+     "desc": "물에 무·다시마·멸치를 넣고 10분 끓인 뒤 건집니다.",
+     "timer": 600
+    },
+    {
+     "title": "어묵 넣기",
+     "desc": "어묵을 꼬치에 꿰어 넣고 3분 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "간 맞추기",
+     "desc": "국간장·소금으로 간을 합니다.",
+     "timer": null
+    },
+    {
+     "title": "마무리",
+     "desc": "대파를 넣고 한소끔 끓입니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "어묵을 오래 끓이면 국물이 탁해집니다. 마지막 3분만 끓이세요.",
+    "eonam": "무를 먼저 넣어야 시원한 단맛이 납니다. 다시마는 끓으면 건지세요.",
+    "ttakdaki": "어묵은 끓는 물에 30초 데친 뒤 넣으면 기름이 빠져 깔끔합니다.",
+    "okjubu": "어묵은 끓는 물에 30초 데친 뒤 넣으면 기름이 빠져 깔끔합니다."
+   },
+   "handling": "어묵은 냉동이면 미리 해동하세요. 무는 나박하게 썰어야 빨리 익습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Chloe Lim from Seoul, South Korea",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_fish_cake_soup-Eomuk-Tang_%EC%96%B4%EB%AC%B5%ED%83%95-_(6768498759).jpg"
+   },
+   "aka": "어묵탕 오뎅탕 어묵국",
+   "cats": [
+    "국"
+   ],
+   "hook": "국물이 시원",
+   "dish": "어묵탕",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "gyeran-guk",
+   "name": "5분 컷 계란국",
+   "category": "한식",
+   "tagline": "몽글몽글 계란·파",
+   "time": 10,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 335,
+   "image": "assets/images/gyeran-guk.jpg",
+   "intro": "육수 없이 물+국간장만으로도 충분합니다. 계란은 불을 줄이고 천천히 풀어야 몽글합니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "달걀",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 0.5,
+      "u": "대"
+     },
+     {
+      "n": "물",
+      "q": 600,
+      "u": "ml"
+     },
+     {
+      "n": "다시마",
+      "q": 1,
+      "u": "장"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "국간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 0.5,
+      "u": "작은술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "육수",
+     "desc": "물에 다시마를 넣고 끓기 시작하면 건집니다.",
+     "timer": 240
+    },
+    {
+     "title": "간하기",
+     "desc": "국간장·소금으로 간을 합니다.",
+     "timer": null
+    },
+    {
+     "title": "계란 풀기",
+     "desc": "달걀을 풀어 약불에서 젓가락으로 저으며 천천히 붓습니다.",
+     "timer": 60
+    },
+    {
+     "title": "마무리",
+     "desc": "대파·참기름을 넣고 한소끔 끓입니다.",
+     "timer": 30
+    }
+   ],
+   "tips": {
+    "chuchu": "계란은 불을 약하게 줄이고 부어야 몽글몽글합니다.",
+    "eonam": "국간장이 없으면 소금+간장 1작은술로. 참기름 마지막 한 방울이 향을 살립니다.",
+    "ttakdaki": "대파는 불을 끄고 넣어야 향이 살아 있습니다.",
+    "okjubu": "대파는 불을 끄고 넣어야 향이 살아 있습니다."
+   },
+   "handling": "달걀을 체에 걸러 넣으면 더 고운 국이 됩니다. 아이 밥반찬으로도 좋습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "OLSO OLSO",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinese_gyeran-tang.jpg"
+   },
+   "aka": "계란국 달걀국 계란탕",
+   "cats": [
+    "국"
+   ],
+   "hook": "5분 컷",
+   "dish": "계란국",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "sigeumchi-doenjangguk",
+   "name": "구수한 시금치된장국",
+   "category": "한식",
+   "tagline": "된장·시금치·두부",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 336,
+   "image": "assets/images/sigeumchi-doenjangguk.jpg",
+   "intro": "된장을 체에 풀면 알갱이 없이 깔끔하고, 시금치는 마지막에 넣어야 색이 살아 있습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "시금치",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "두부",
+      "q": 0.5,
+      "u": "모"
+     },
+     {
+      "n": "감자",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 0.5,
+      "u": "대"
+     },
+     {
+      "n": "물",
+      "q": 800,
+      "u": "ml"
+     },
+     {
+      "n": "다시마",
+      "q": 1,
+      "u": "장"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "된장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "국간장",
+      "q": 1,
+      "u": "작은술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "육수",
+     "desc": "물에 다시마·감자를 넣고 5분 끓입니다.",
+     "timer": 300
+    },
+    {
+     "title": "된장 풀기",
+     "desc": "된장을 체에 걸러 풀고 3분 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "두부 넣기",
+     "desc": "두부를 넣고 2분 끓입니다.",
+     "timer": 120
+    },
+    {
+     "title": "시금치 넣기",
+     "desc": "시금치와 다진 마늘을 넣고 1분만 끓입니다.",
+     "timer": 60
+    },
+    {
+     "title": "마무리",
+     "desc": "대파·국간장으로 간을 맞춥니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "시금치는 뿌리만 다듬고 3cm로 썰어 마지막 1분만 끓이세요. 오래 끓이면 검게 됩니다.",
+    "eonam": "된장은 체에 걸러 풀면 국물이 맑고 깔끔합니다.",
+    "ttakdaki": "감자를 넣으면 국물에 구수한 단맛이 붙습니다.",
+    "okjubu": "감자를 넣으면 국물에 구수한 단맛이 붙습니다."
+   },
+   "handling": "시금치는 데치지 말고 바로 넣으세요. 두부는 1cm로 썰어야 부서지지 않습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "쑤기언니",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sigeumchi-doenjang-guk.jpg"
+   },
+   "aka": "시금치된장국 시금치국 시금치 된장국",
+   "cats": [
+    "국"
+   ],
+   "hook": "구수한",
+   "dish": "시금치된장국",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "maeuntang",
+   "name": "얼큰 시원 매운탕",
+   "category": "한식",
+   "tagline": "생선·무·고추장",
+   "time": 30,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 337,
+   "image": "assets/images/maeuntang.jpg",
+   "intro": "무를 먼저 끓여 국물을 내고, 고추장·고춧가루를 풀어 생선을 넣으면 비린내가 없습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "생선(동태·우럭)",
+      "q": 1,
+      "u": "마리"
+     },
+     {
+      "n": "무",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "두부",
+      "q": 0.5,
+      "u": "모"
+     },
+     {
+      "n": "미나리",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "물",
+      "q": 1,
+      "u": "L"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고추장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "국간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "새우젓",
+      "q": 0.5,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "무 끓이기",
+     "desc": "물에 무를 넣고 10분 끓입니다.",
+     "timer": 600
+    },
+    {
+     "title": "양념 풀기",
+     "desc": "고추장·고춧가루·국간장·마늘을 풀어 5분 끓입니다.",
+     "timer": 300
+    },
+    {
+     "title": "생선 넣기",
+     "desc": "생선을 넣고 7분 끓입니다.",
+     "timer": 420
+    },
+    {
+     "title": "두부·채소",
+     "desc": "두부·미나리·대파를 넣고 2분 끓입니다.",
+     "timer": 120
+    },
+    {
+     "title": "간 맞추기",
+     "desc": "새우젓으로 간을 맞춥니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "생선은 마지막에 넣고 오래 끓이지 마세요. 살이 흩어집니다.",
+    "eonam": "무를 먼저 끓여야 국물이 시원하고 비린내가 잡힙니다.",
+    "ttakdaki": "새우젓 반 큰술이 매운탕의 깊은 맛입니다.",
+    "okjubu": "새우젓 반 큰술이 매운탕의 깊은 맛입니다."
+   },
+   "handling": "생선은 비늘·내장을 손질하고 끓는 국물에 넣으세요. 동태는 살을 발라 넣으면 먹기 편합니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Korea.net / Korean Culture and Information Service",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KOCIS_maeuntang,_spicy_fish_soup_(5035114001).jpg"
+   },
+   "aka": "매운탕 생선매운탕 얼큰탕",
+   "cats": [
+    "국"
+   ],
+   "hook": "얼큰 시원",
+   "dish": "매운탕",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "dwaeji-jjageuli",
+   "name": "밥도둑 돼지고기 짜글이",
+   "category": "한식",
+   "tagline": "칼칼·자작한 양념",
+   "time": 30,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 338,
+   "image": "assets/images/dwaeji-jjageuli.jpg",
+   "intro": "물을 적게 잡고 자작하게 졸여야 양념이 고기에 붙습니다. 마지막에 라면사리도 좋아요.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "돼지고기 앞다리살",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "청양고추",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "두부",
+      "q": 0.5,
+      "u": "모"
+     },
+     {
+      "n": "물",
+      "q": 300,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고추장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "양념 만들기",
+     "desc": "고추장·고춧가루·간장·설탕·맛술·마늘을 섞습니다.",
+     "timer": null
+    },
+    {
+     "title": "고기 볶기",
+     "desc": "냄비에 고기를 넣고 양념과 함께 볶습니다.",
+     "timer": 300
+    },
+    {
+     "title": "물 넣기",
+     "desc": "물 300ml를 붓고 끓어오르면 중불로 줄입니다.",
+     "timer": 600
+    },
+    {
+     "title": "채소 넣기",
+     "desc": "양파·두부·청양고추를 넣고 5분 졸입니다.",
+     "timer": 300
+    },
+    {
+     "title": "마무리",
+     "desc": "대파를 넣고 1분 더 끓입니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "물을 적게 넣고 자작하게 졸여야 밥도둑 짜글이가 됩니다.",
+    "eonam": "고추장 2 : 고춧가루 2 : 간장 2 — 숟가락 계량이면 충분합니다.",
+    "ttakdaki": "마지막에 라면사리를 넣으면 부대찌개처럼 든든합니다.",
+    "okjubu": "마지막에 라면사리를 넣으면 부대찌개처럼 든든합니다."
+   },
+   "handling": "고기는 앞다리살이 기름과 살코기 비율이 좋습니다. 두부는 마지막에 넣어 부서지지 않게.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "대경라이프",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mugeun-ji-jjim_1.jpg"
+   },
+   "aka": "돼지고기짜글이 짜글이 고기짜글이",
+   "cats": [
+    "찌개"
+   ],
+   "hook": "밥도둑",
+   "dish": "짜글이",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "spam-jjageuli",
+   "name": "10분 컷 스팸 짜글이",
+   "category": "한식",
+   "tagline": "스팸·김치·고추장",
+   "time": 15,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 339,
+   "image": "assets/images/spam-jjageuli.jpg",
+   "intro": "스팸 기름에 김치를 볶고 고추장·물만 넣으면 10분 만에 밥도둑이 완성됩니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "스팸",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "김치",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "두부",
+      "q": 0.5,
+      "u": "모"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "양파",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "물",
+      "q": 300,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고추장",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "스팸 볶기",
+     "desc": "냄비에 스팸을 넣고 기름이 돌 때까지 볶습니다.",
+     "timer": 180
+    },
+    {
+     "title": "김치 볶기",
+     "desc": "김치를 넣고 3분 볶아 신맛을 날립니다.",
+     "timer": 180
+    },
+    {
+     "title": "양념·물",
+     "desc": "고추장·고춧가루·간장·설탕·마늘과 물을 넣고 끓입니다.",
+     "timer": 300
+    },
+    {
+     "title": "두부 넣기",
+     "desc": "두부·양파를 넣고 3분 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "마무리",
+     "desc": "대파를 넣고 한소끔 끓입니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "스팸을 먼저 볶아 기름을 내야 국물이 고소합니다.",
+    "eonam": "김치를 충분히 볶아야 신맛이 날아가고 감칠맛이 남습니다.",
+    "ttakdaki": "물 대신 쌀뜨물을 쓰면 국물이 더 부드럽습니다.",
+    "okjubu": "물 대신 쌀뜨물을 쓰면 국물이 더 부드럽습니다."
+   },
+   "handling": "스팸은 1cm로 썰어 겉만 볶으세요. 짠맛이 강하니 간장은 1큰술만.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Xiaolongimnida",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budae_jjigae_being_prepared.jpg"
+   },
+   "aka": "스팸짜글이 스팸찌개 부대찌개",
+   "cats": [
+    "찌개"
+   ],
+   "hook": "10분 컷",
+   "dish": "짜글이",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "dubu-jjageuli",
+   "name": "칼칼 담백 두부 짜글이",
+   "category": "한식",
+   "tagline": "두부·고추장·파",
+   "time": 20,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 340,
+   "image": "assets/images/dubu-jjageuli.jpg",
+   "intro": "두부를 앞뒤로 지져 넣으면 부서지지 않고 양념이 겉에 붙습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "두부",
+      "q": 1,
+      "u": "모"
+     },
+     {
+      "n": "양파",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "청양고추",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "물",
+      "q": 250,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고추장",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "고춧가루",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "진간장",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 0.5,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "두부 굽기",
+     "desc": "두부를 1.5cm로 썰어 앞뒤를 노릇하게 굽습니다.",
+     "timer": 300
+    },
+    {
+     "title": "양념 볶기",
+     "desc": "양념을 넣고 1분 볶아 향을 냅니다.",
+     "timer": 60
+    },
+    {
+     "title": "물 넣기",
+     "desc": "물을 붓고 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "두부 넣기",
+     "desc": "두부·양파·청양고추를 넣고 5분 졸입니다.",
+     "timer": 300
+    },
+    {
+     "title": "마무리",
+     "desc": "대파·참기름으로 마무리합니다.",
+     "timer": null
+    }
+   ],
+   "tips": {
+    "chuchu": "두부를 먼저 구우면 부서지지 않고 양념이 잘 붙습니다.",
+    "eonam": "고추장과 간장을 반반 쓰면 칼칼하면서 짠맛이 부드럽습니다.",
+    "ttakdaki": "물을 적게 잡아 자작하게. 밥에 비벼 먹기 좋습니다.",
+    "okjubu": "물을 적게 잡아 자작하게. 밥에 비벼 먹기 좋습니다."
+   },
+   "handling": "부침용 두부가 좋습니다. 물기를 빼고 구우면 기름이 튀지 않습니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "허니스타크",
+    "license": "CC BY 2.0 kr",
+    "page": "https://commons.wikimedia.org/wiki/File:%EB%91%90%EB%B6%80%EC%A7%9C%EA%B8%80%EC%9D%B4.jpg"
+   },
+   "aka": "두부짜글이 두부찌개 두부고추장찌개",
+   "cats": [
+    "찌개"
+   ],
+   "hook": "칼칼 담백",
+   "dish": "짜글이",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   }
+  },
+  {
+   "id": "roast-chicken",
+   "name": "크리스마스 로스트치킨",
+   "category": "양식",
+   "tagline": "허브 버터·바삭 껍질",
+   "time": 90,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 341,
+   "image": "assets/images/roast-chicken.jpg",
+   "intro": "허브 버터를 껍질 아래에 넣고 고온에서 구우면 겉은 바삭, 속은 촉촉합니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "닭 한 마리",
+      "q": 1,
+      "u": "마리"
+     },
+     {
+      "n": "버터",
+      "q": 60,
+      "u": "g"
+     },
+     {
+      "n": "레몬",
+      "q": 1,
+      "u": "개"
+     },
+     {
+      "n": "마늘",
+      "q": 6,
+      "u": "쪽"
+     },
+     {
+      "n": "감자",
+      "q": 3,
+      "u": "개"
+     },
+     {
+      "n": "방울토마토",
+      "q": 10,
+      "u": "개"
+     },
+     {
+      "n": "로즈마리",
+      "q": 2,
+      "u": "줄기"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "소금",
+      "q": 2,
+      "u": "작은술"
+     },
+     {
+      "n": "후추",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "올리브오일",
+      "q": 2,
+      "u": "큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "손질",
+     "desc": "닭을 씻어 물기를 완전히 닦고 소금·후추를 골고루 뿌려 30분 둡니다.",
+     "timer": 1800
+    },
+    {
+     "title": "버터 넣기",
+     "desc": "허브 버터를 껍질 아래에 넣고 레몬·마늘을 속에 채웁니다.",
+     "timer": null
+    },
+    {
+     "title": "구기",
+     "desc": "200도 예열 오븐에서 30분 굽습니다.",
+     "timer": 1800
+    },
+    {
+     "title": "채소",
+     "desc": "감자·방울토마토를 기름에 버무려 옆에 넣고 25분 더 굽습니다.",
+     "timer": 1500
+    },
+    {
+     "title": "휴지",
+     "desc": "꺼내어 10분 두었다가 자릅니다.",
+     "timer": 600
+    }
+   ],
+   "tips": {
+    "chuchu": "물기를 완전히 닦아야 껍질이 바삭합니다. 소금은 껍질까지.",
+    "eonam": "껍질 아래 허브 버터가 촉촉함의 비밀입니다.",
+    "ttakdaki": "구운 뒤 10분 쉬어야 육즙이 빠지지 않습니다.",
+    "okjubu": "구운 뒤 10분 쉬어야 육즙이 빠지지 않습니다."
+   },
+   "handling": "닭은 냉장고에서 1시간 미리 꺼내 실온에 두세요. 1.5kg이면 200도 50분이 기준입니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "양식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roast_Chicken_-_Kitchen_Cafe_2023-06-10.jpg"
+   },
+   "aka": "로스트치킨 통닭구이 크리스마스 요리",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "hook": "크리스마스",
+   "dish": "로스트치킨",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   },
+   "party": [
+    "크리스마스"
+   ]
+  },
+  {
+   "id": "bulgogi-jeongol",
+   "name": "잔치 한 상 불고기전골",
+   "category": "한식",
+   "tagline": "달큰 국물·버섯 가득",
+   "time": 40,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 342,
+   "image": "assets/images/bulgogi-jeongol.jpg",
+   "intro": "전골은 육수를 먼저 끓이고 고기·버섯·채소를 둘레에 두면 손님상에 그대로 낼 수 있습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "소고기 불고기용",
+      "q": 500,
+      "u": "g"
+     },
+     {
+      "n": "표고버섯",
+      "q": 4,
+      "u": "장"
+     },
+     {
+      "n": "느타리버섯",
+      "q": 1,
+      "u": "줌"
+     },
+     {
+      "n": "배추",
+      "q": 200,
+      "u": "g"
+     },
+     {
+      "n": "당근",
+      "q": 0.5,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 2,
+      "u": "대"
+     },
+     {
+      "n": "당면",
+      "q": 100,
+      "u": "g"
+     },
+     {
+      "n": "육수",
+      "q": 800,
+      "u": "ml"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "진간장",
+      "q": 4,
+      "u": "큰술"
+     },
+     {
+      "n": "설탕",
+      "q": 1.5,
+      "u": "큰술"
+     },
+     {
+      "n": "맛술",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후추",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "양념",
+     "desc": "간장·설탕·맛술·마늘·참기름으로 고기를 20분 재웁니다.",
+     "timer": 1200
+    },
+    {
+     "title": "재료 담기",
+     "desc": "전골 냄비에 고기·버섯·채소·불린 당면을 보기 좋게 담습니다.",
+     "timer": null
+    },
+    {
+     "title": "육수",
+     "desc": "멸치·다시마 육수를 끓여 준비합니다.",
+     "timer": 480
+    },
+    {
+     "title": "끓이기",
+     "desc": "육수를 부어 끓어오르면 고기를 펼쳐 익힙니다.",
+     "timer": 300
+    },
+    {
+     "title": "마무리",
+     "desc": "대파를 올리고 간을 봅니다.",
+     "timer": 60
+    }
+   ],
+   "tips": {
+    "chuchu": "고기를 먼저 재워 두면 국물까지 달큰합니다.",
+    "eonam": "육수를 미리 끓여 부으면 전골이 맑고 깔끔합니다.",
+    "ttakdaki": "당면은 30분 불려 마지막에 넣어야 불지 않습니다.",
+    "okjubu": "당면은 30분 불려 마지막에 넣어야 불지 않습니다."
+   },
+   "handling": "전골 냄비가 없으면 넓은 팬에 담아도 됩니다. 손님상에는 재료를 색 맞춰 둘레에 두세요.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "hyun chun kim",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bulgogi-jeongol_1.jpg"
+   },
+   "aka": "불고기전골 소불고기전골 잔치요리",
+   "cats": [
+    "메인요리",
+    "파티"
+   ],
+   "hook": "잔치 한 상",
+   "dish": "불고기전골",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   },
+   "party": [
+    "생일",
+    "설",
+    "추석"
+   ]
+  },
+  {
+   "id": "tteok-manduguk",
+   "name": "새해 첫 그릇 떡만둣국",
+   "category": "한식",
+   "tagline": "사골 국물·만두 듬뿍",
+   "time": 40,
+   "difficulty": "쉬움",
+   "baseServings": 2,
+   "rank": 343,
+   "image": "assets/images/tteok-manduguk.jpg",
+   "intro": "떡은 찬물에 담갔다가 넣고, 만두는 마지막에 넣어야 터지지 않습니다.",
+   "ingredients": {
+    "main": [
+     {
+      "n": "떡국떡",
+      "q": 400,
+      "u": "g"
+     },
+     {
+      "n": "냉동만두",
+      "q": 8,
+      "u": "개"
+     },
+     {
+      "n": "사골육수",
+      "q": 1.2,
+      "u": "L"
+     },
+     {
+      "n": "달걀",
+      "q": 2,
+      "u": "개"
+     },
+     {
+      "n": "대파",
+      "q": 1,
+      "u": "대"
+     },
+     {
+      "n": "김가루",
+      "q": null,
+      "u": "약간"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "국간장",
+      "q": 2,
+      "u": "큰술"
+     },
+     {
+      "n": "소금",
+      "q": 1,
+      "u": "작은술"
+     },
+     {
+      "n": "참기름",
+      "q": 1,
+      "u": "큰술"
+     },
+     {
+      "n": "후추",
+      "q": null,
+      "u": "약간"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "떡 불리기",
+     "desc": "떡국떡을 찬물에 10분 담가 둡니다.",
+     "timer": 600
+    },
+    {
+     "title": "육수 끓이기",
+     "desc": "사골육수를 끓이고 국간장·소금으로 간합니다.",
+     "timer": 480
+    },
+    {
+     "title": "떡 넣기",
+     "desc": "떡을 넣고 5분 끓입니다.",
+     "timer": 300
+    },
+    {
+     "title": "만두 넣기",
+     "desc": "만두를 넣고 3분 더 끓입니다.",
+     "timer": 180
+    },
+    {
+     "title": "마무리",
+     "desc": "달걀지단·대파·김가루를 올립니다.",
+     "timer": 120
+    }
+   ],
+   "tips": {
+    "chuchu": "떡은 찬물에 담갔다가 넣어야 국물이 텁텁해지지 않습니다.",
+    "eonam": "만두는 마지막에 넣고 뚜껑을 덮어 3분. 터지지 않습니다.",
+    "ttakdaki": "달걀지단을 얇게 부쳐 채 썰어 올리면 손님상이 됩니다.",
+    "okjubu": "달걀지단을 얇게 부쳐 채 썰어 올리면 손님상이 됩니다."
+   },
+   "handling": "냉동만두는 해동하지 말고 바로 넣으세요. 떡이 불었으면 찬물에 헹궈 쓰면 됩니다.",
+   "tools": [
+    "pot",
+    "spoon"
+   ],
+   "shopping": [],
+   "country": "한식",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Melsj",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tteok-mandu-guk.jpg"
+   },
+   "aka": "떡만둣국 떡만두국 설날음식",
+   "cats": [
+    "국",
+    "파티"
+   ],
+   "hook": "새해 첫 그릇",
+   "dish": "떡만둣국",
+   "tipsFrom": "바이럴",
+   "short": {
+    "type": "search"
+   },
+   "party": [
+    "설"
+   ]
   }
  ]
 }
