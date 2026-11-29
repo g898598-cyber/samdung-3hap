@@ -1759,3 +1759,19 @@ html.large .cn__steps li { font-size: .9rem; }
 }
 .dtop2__pic .photo-cr { z-index: 4; pointer-events: none; }
 .dtop2__pic .photo-cr a { pointer-events: auto; }
+
+/* v2.0.0 · 인스타 릴스는 9:16 임베드가 깨져 보여서 사진 + 재생 버튼으로 띄운다 */
+.shortpanel__poster {
+  position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 62vh;
+  margin-top: 10px; border-radius: 18px; overflow: hidden; border: 0; padding: 0;
+  background: #14100C; cursor: pointer;
+}
+.shortpanel__poster img { width: 100%; height: 100%; object-fit: cover; opacity: .92; }
+.shortpanel__posterplay {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: inline-flex; align-items: center; gap: 7px; padding: 11px 18px;
+  border-radius: 999px; background: rgba(233, 66, 26, .95); color: #fff;
+  font-size: .95rem; font-weight: 900; letter-spacing: -.02em;
+  box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .9), 0 0 0 3px rgba(255, 255, 255, .45);
+}
+.shortpanel__posterplay i { font-style: normal; font-size: .8rem; }
