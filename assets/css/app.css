@@ -1915,3 +1915,7 @@ html.large .story__b b { font-size: 1.32rem; }
 .sortopt.is-on { border-color: #E4551F; background: #FFF3EA; }
 .sortopt.is-on .sortopt__b b { color: var(--brand-deep); }
 .sortopt.is-on .sortopt__ck { color: #E4551F; }
+
+/* 도구 사진 출처 — 긴 지은이 이름이 화면을 넘지 않게 */
+.crlist .crw { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+.crlist .crw a { overflow-wrap: anywhere; }
