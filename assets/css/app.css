@@ -1869,6 +1869,78 @@ html.large .cn__steps li { font-size: .9rem; }
 }
 .hmedia__hit:focus-visible { outline: 3px solid rgba(255, 255, 255, .85); outline-offset: -3px; }
 
+/* ══════════════════════════════════════════════════════════════
+   v2.3.0 · 상단 조리 과정 — 영상은 자동재생, 나머지는 1.8초마다 단계 전환
+   ══════════════════════════════════════════════════════════════ */
+.hmedia__vid {
+  position: absolute; inset: 0; display: block; width: 100%; height: 100%;
+  object-fit: cover; background: #14100C;
+}
+.hmedia__bars {
+  position: absolute; left: 7px; right: 7px; top: 7px; z-index: 4;
+  display: flex; gap: 3px; pointer-events: none;
+}
+.hmedia__bars i {
+  flex: 1 1 0; height: 4px; border-radius: 3px; overflow: hidden;
+  background: rgba(10, 6, 2, .58); box-shadow: 0 1px 3px rgba(0, 0, 0, .45);
+}
+.hmedia__bars i b {
+  display: block; height: 100%; width: 0; border-radius: 3px; background: #FFF;
+}
+.hmedia__bars i.is-on b { width: 100%; transition: width 1.8s linear; }
+.hmedia__bars i.is-done b { width: 100%; }
+
+/* 사진 한 장이 아니라 단계마다 다른 배율·크롭으로 움직인다 */
+.hmedia--dyn .hmedia__poster {
+  animation: none;
+  transform-origin: 50% 50%;
+  transition: transform 1.8s linear, object-position 1.8s linear;
+  will-change: transform;
+}
+.hmedia__sweep {
+  position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 34%, rgba(255, 255, 255, .2) 50%, rgba(255, 255, 255, 0) 66%);
+  animation: hSweep 1.8s linear infinite;
+}
+@keyframes hSweep {
+  from { transform: translateX(-130%); }
+  to { transform: translateX(130%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hmedia__sweep { animation: none; opacity: 0; }
+  .hmedia--dyn .hmedia__poster { transition: none; }
+}
+
+/* 사진이 없는 공개 레시피 — 단계 글이 1.8초마다 올라온다 */
+.pstory {
+  position: relative; margin: 10px 2px 0; padding: 11px 12px 10px;
+  border-radius: 16px; border: 1px solid #F6D9C4; overflow: hidden;
+  background: linear-gradient(160deg, #FFF7F0, #FFEBDD 62%, #FFE2CF);
+}
+.pstory__bars { display: flex; gap: 3px; margin-bottom: 8px; }
+.pstory__bars i { flex: 1 1 0; height: 3px; border-radius: 2px; overflow: hidden; background: #EAD3C1; }
+.pstory__bars i b { display: block; height: 100%; width: 0; background: #E8571F; }
+.pstory__bars i.is-on b { width: 100%; transition: width 1.8s linear; }
+.pstory__bars i.is-done b { width: 100%; }
+.pstory__k {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: .63rem; font-weight: 900; letter-spacing: -.02em; color: #B4471D;
+}
+.pstory__k svg { width: 12px; height: 12px; }
+.pstory__box { position: relative; margin-top: 6px; min-height: 42px; }
+.pstory__st {
+  position: absolute; left: 0; right: 0; top: 0; display: flex; gap: 6px;
+  opacity: 0; transform: translateY(12px);
+  transition: opacity .32s ease, transform .32s ease;
+}
+.pstory__st.is-on { position: relative; opacity: 1; transform: none; }
+.pstory__st em {
+  flex: none; display: flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; border-radius: 50%; background: #E8571F; color: #FFF;
+  font-style: normal; font-size: .6rem; font-weight: 900;
+}
+.pstory__st p { margin: 0; font-size: .82rem; font-weight: 700; line-height: 1.38; color: #4A3527; letter-spacing: -.02em; }
+
 /* ── 9:16 광고 없는 조리 미리보기 시트 ─────────────────────────── */
 .previewpanel { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
 .previewpanel__t {

@@ -1,0 +1,890 @@
+{
+ "note": "상위 30개 요리 '조리 과정' 짧은 영상의 원본 컷 목록. clip = .tmp_video 클립 키, at = 원본에서 1.9초를 잘라 쓸 지점(0~1 비율). 실제 파일은 tools/build_cook_videos.py 가 만든다.",
+ "credit": "영상: Pexels 무료 라이선스 조리 클립을 조리 순서대로 6~7초로 편집",
+ "items": {
+  "jeyuk": {
+   "steps": [
+    "고기 손질",
+    "양념장",
+    "센 불 볶기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-meatchop",
+     0.3
+    ],
+    [
+     "px-saucewhisk",
+     0.45
+    ],
+    [
+     "kf-stirfry",
+     0.3
+    ],
+    [
+     "px-frychicken",
+     0.55
+    ]
+   ]
+  },
+  "kimchi-jjigae": {
+   "steps": [
+    "김치 볶기",
+    "고기 볶기",
+    "물 붓고 끓이기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-kimchistir",
+     0.2
+    ],
+    [
+     "px-kimchipot",
+     0.15
+    ],
+    [
+     "kf-kimchistew",
+     0.25
+    ],
+    [
+     "kf-serving",
+     0.35
+    ]
+   ]
+  },
+  "yangnyeom-chicken": {
+   "steps": [
+    "닭 손질",
+    "튀기기",
+    "양념",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.35
+    ],
+    [
+     "px-oilpan",
+     0.3
+    ],
+    [
+     "px-frychicken",
+     0.3
+    ],
+    [
+     "kf-share",
+     0.3
+    ]
+   ]
+  },
+  "ganjang-chicken": {
+   "steps": [
+    "닭 손질",
+    "튀기기",
+    "간장 양념",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.55
+    ],
+    [
+     "px-oilpan",
+     0.55
+    ],
+    [
+     "px-saucewhisk",
+     0.65
+    ],
+    [
+     "px-frychicken",
+     0.65
+    ]
+   ]
+  },
+  "crispy-chicken": {
+   "steps": [
+    "핏물 빼기",
+    "밑간",
+    "튀기기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.2
+    ],
+    [
+     "px-soymeat",
+     0.35
+    ],
+    [
+     "px-oilpan",
+     0.45
+    ],
+    [
+     "kf-share",
+     0.5
+    ]
+   ]
+  },
+  "maneul-tongdak": {
+   "steps": [
+    "닭 손질",
+    "속 채우기",
+    "에어프라이어",
+    "마늘버터"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.7
+    ],
+    [
+     "px-sauceveg",
+     0.4
+    ],
+    [
+     "px-frychicken",
+     0.75
+    ],
+    [
+     "px-saucewhisk",
+     0.8
+    ]
+   ]
+  },
+  "dubu-jorim": {
+   "steps": [
+    "두부 썰기",
+    "밀가루",
+    "노릇하게 굽기",
+    "양념 조림"
+   ],
+   "cuts": [
+    [
+     "ch-chop11",
+     0.25
+    ],
+    [
+     "mk-40524",
+     0.3
+    ],
+    [
+     "mk-43063",
+     0.35
+    ],
+    [
+     "kf-serving",
+     0.55
+    ]
+   ]
+  },
+  "tteokbokki": {
+   "steps": [
+    "양념 풀기",
+    "떡 끓이기",
+    "어묵·달걀",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-saucewhisk",
+     0.2
+    ],
+    [
+     "kf-stirfry",
+     0.55
+    ],
+    [
+     "px-kimchipot",
+     0.45
+    ],
+    [
+     "kf-kimchistew",
+     0.6
+    ]
+   ]
+  },
+  "gyeranmari": {
+   "steps": [
+    "재료 다지기",
+    "달걀 풀기",
+    "말아 올리기",
+    "모양 잡기"
+   ],
+   "cuts": [
+    [
+     "ch-chop5",
+     0.3
+    ],
+    [
+     "mk-43011",
+     0.35
+    ],
+    [
+     "mk-42910",
+     0.2
+    ],
+    [
+     "mk-42910",
+     0.62
+    ]
+   ]
+  },
+  "doenjang-jjigae": {
+   "steps": [
+    "물 끓이기",
+    "된장 풀기",
+    "채소 넣기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-potsteam",
+     0.3
+    ],
+    [
+     "px-saucewhisk",
+     0.35
+    ],
+    [
+     "ch-chop7",
+     0.35
+    ],
+    [
+     "kf-serving",
+     0.25
+    ]
+   ]
+  },
+  "eomuk-bokkeum": {
+   "steps": [
+    "어묵 데치기",
+    "썰기",
+    "볶기",
+    "마무리"
+   ],
+   "cuts": [
+    [
+     "px-potsteam",
+     0.55
+    ],
+    [
+     "ch-chop4",
+     0.25
+    ],
+    [
+     "mk-43063",
+     0.55
+    ],
+    [
+     "kf-share",
+     0.65
+    ]
+   ]
+  },
+  "ganjang-gyeranbap": {
+   "steps": [
+    "양념장",
+    "밥 버터",
+    "달걀 굽기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-saucewhisk",
+     0.5
+    ],
+    [
+     "kf-mixing",
+     0.2
+    ],
+    [
+     "mk-42910",
+     0.55
+    ],
+    [
+     "kf-mixing",
+     0.6
+    ]
+   ]
+  },
+  "dakbokkeumtang": {
+   "steps": [
+    "닭 손질",
+    "닭 굽기",
+    "양념·물",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.45
+    ],
+    [
+     "px-frychicken",
+     0.2
+    ],
+    [
+     "px-kimchipot",
+     0.6
+    ],
+    [
+     "kf-serving",
+     0.2
+    ]
+   ]
+  },
+  "sundubu-jjigae": {
+   "steps": [
+    "고춧가루 기름",
+    "고기 볶기",
+    "순두부 넣기",
+    "달걀·대파"
+   ],
+   "cuts": [
+    [
+     "kf-stirfry",
+     0.2
+    ],
+    [
+     "px-meatseason",
+     0.3
+    ],
+    [
+     "px-kimchipot",
+     0.3
+    ],
+    [
+     "kf-kimchistew",
+     0.4
+    ]
+   ]
+  },
+  "japchae": {
+   "steps": [
+    "당면 불리기",
+    "양념장",
+    "고기 볶기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-noodlestir",
+     0.25
+    ],
+    [
+     "px-saucewhisk",
+     0.55
+    ],
+    [
+     "mk-43063",
+     0.45
+    ],
+    [
+     "px-woknoodle",
+     0.4
+    ]
+   ]
+  },
+  "kimchi-bokkeumbap": {
+   "steps": [
+    "재료 준비",
+    "김치 볶기",
+    "밥 넣기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "ch-chop3",
+     0.3
+    ],
+    [
+     "px-ricespicy",
+     0.25
+    ],
+    [
+     "px-ricechef",
+     0.3
+    ],
+    [
+     "px-friedrice",
+     0.4
+    ]
+   ]
+  },
+  "sobulgogi": {
+   "steps": [
+    "양념장",
+    "재우기",
+    "채소 준비",
+    "볶기"
+   ],
+   "cuts": [
+    [
+     "px-saucewhisk",
+     0.3
+    ],
+    [
+     "px-soymeat",
+     0.45
+    ],
+    [
+     "ch-chop4",
+     0.55
+    ],
+    [
+     "kf-stirfry",
+     0.4
+    ]
+   ]
+  },
+  "miyeokguk": {
+   "steps": [
+    "미역 불리기",
+    "소고기 볶기",
+    "미역 볶기",
+    "끓이기"
+   ],
+   "cuts": [
+    [
+     "mk-40522",
+     0.3
+    ],
+    [
+     "px-meatseason",
+     0.55
+    ],
+    [
+     "px-kimchipot",
+     0.75
+    ],
+    [
+     "kf-soupheat",
+     0.25
+    ]
+   ]
+  },
+  "myeolchi-bokkeum": {
+   "steps": [
+    "멸치 볶기",
+    "양념 끓이기",
+    "견과 넣기",
+    "마무리"
+   ],
+   "cuts": [
+    [
+     "mk-43063",
+     0.7
+    ],
+    [
+     "px-potsteam",
+     0.6
+    ],
+    [
+     "px-sauceveg",
+     0.3
+    ],
+    [
+     "kf-share",
+     0.25
+    ]
+   ]
+  },
+  "janchi-guksu": {
+   "steps": [
+    "육수 내기",
+    "고명 만들기",
+    "면 삶기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "px-potsteam",
+     0.45
+    ],
+    [
+     "ch-chop7",
+     0.55
+    ],
+    [
+     "px-noodlestir",
+     0.45
+    ],
+    [
+     "px-noodlehand",
+     0.4
+    ]
+   ]
+  },
+  "gamja-jorim": {
+   "steps": [
+    "감자 손질",
+    "데치기",
+    "조리기",
+    "졸이기"
+   ],
+   "cuts": [
+    [
+     "ch-chop4",
+     0.7
+    ],
+    [
+     "px-potsteam",
+     0.2
+    ],
+    [
+     "mk-43063",
+     0.45
+    ],
+    [
+     "kf-serving",
+     0.85
+    ]
+   ]
+  },
+  "kongnamul-guk": {
+   "steps": [
+    "콩나물 씻기",
+    "물 끓이기",
+    "넣기",
+    "간 맞추기"
+   ],
+   "cuts": [
+    [
+     "mk-40522",
+     0.55
+    ],
+    [
+     "px-potsteam",
+     0.7
+    ],
+    [
+     "kf-soupheat",
+     0.6
+    ],
+    [
+     "kf-serving",
+     0.45
+    ]
+   ]
+  },
+  "galbi-jjim": {
+   "steps": [
+    "핏물 빼기",
+    "데치기",
+    "양념 끓이기",
+    "무·당근"
+   ],
+   "cuts": [
+    [
+     "px-meatchop",
+     0.55
+    ],
+    [
+     "px-potsteam",
+     0.4
+    ],
+    [
+     "px-kimchipot",
+     0.2
+    ],
+    [
+     "kf-serving",
+     0.5
+    ]
+   ]
+  },
+  "dakgalbi": {
+   "steps": [
+    "닭 손질",
+    "양념 재우기",
+    "채소 깔기",
+    "볶기"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.6
+    ],
+    [
+     "px-meatseason",
+     0.4
+    ],
+    [
+     "ch-chop3",
+     0.55
+    ],
+    [
+     "px-frychicken",
+     0.4
+    ]
+   ]
+  },
+  "jjimdak": {
+   "steps": [
+    "당면 불리기",
+    "닭 지지기",
+    "양념 끓이기",
+    "감자·당면"
+   ],
+   "cuts": [
+    [
+     "px-noodlestir",
+     0.55
+    ],
+    [
+     "px-chickenseason",
+     0.3
+    ],
+    [
+     "px-kimchipot",
+     0.5
+    ],
+    [
+     "kf-serving",
+     0.65
+    ]
+   ]
+  },
+  "dwaeji-galbi-jjim": {
+   "steps": [
+    "핏물·데치기",
+    "양념 버무리기",
+    "끓이기",
+    "무 넣기"
+   ],
+   "cuts": [
+    [
+     "px-meatchop",
+     0.2
+    ],
+    [
+     "px-soymeat",
+     0.25
+    ],
+    [
+     "px-kimchipot",
+     0.55
+    ],
+    [
+     "kf-serving",
+     0.3
+    ]
+   ]
+  },
+  "bossam": {
+   "steps": [
+    "핏물 빼기",
+    "향신채 끓이기",
+    "고기 삶기",
+    "뜸 들이기"
+   ],
+   "cuts": [
+    [
+     "px-meatchop",
+     0.7
+    ],
+    [
+     "px-potsteam",
+     0.5
+    ],
+    [
+     "kf-porkcook",
+     0.45
+    ],
+    [
+     "kf-serving",
+     0.5
+    ]
+   ]
+  },
+  "tteokgalbi": {
+   "steps": [
+    "두부 물빼기",
+    "재료 다지기",
+    "반죽 치대기",
+    "모양 만들기"
+   ],
+   "cuts": [
+    [
+     "ch-chop11",
+     0.55
+    ],
+    [
+     "px-meatseason",
+     0.6
+    ],
+    [
+     "px-soymeat",
+     0.7
+    ],
+    [
+     "kf-grill",
+     0.4
+    ]
+   ]
+  },
+  "ori-jumulleok": {
+   "steps": [
+    "오리 데치기",
+    "양념 만들기",
+    "오리 볶기",
+    "마무리"
+   ],
+   "cuts": [
+    [
+     "px-potsteam",
+     0.65
+    ],
+    [
+     "px-saucewhisk",
+     0.7
+    ],
+    [
+     "kf-stirfry",
+     0.65
+    ],
+    [
+     "kf-share",
+     0.45
+    ]
+   ]
+  },
+  "gochujang-bulgogi": {
+   "steps": [
+    "핏물 빼기",
+    "양념 버무리기",
+    "센 불 볶기",
+    "채소 넣기"
+   ],
+   "cuts": [
+    [
+     "px-meatchop",
+     0.4
+    ],
+    [
+     "px-saucewhisk",
+     0.6
+    ],
+    [
+     "ch-chop3",
+     0.4
+    ],
+    [
+     "kf-stirfry",
+     0.5
+    ]
+   ]
+  },
+  "dwaeji-bulbaek": {
+   "steps": [
+    "양념 만들기",
+    "고기 재우기",
+    "센 불 볶기",
+    "채소 넣기"
+   ],
+   "cuts": [
+    [
+     "px-saucewhisk",
+     0.75
+    ],
+    [
+     "px-soymeat",
+     0.55
+    ],
+    [
+     "ch-chop3",
+     0.65
+    ],
+    [
+     "kf-stirfry",
+     0.45
+    ]
+   ]
+  },
+  "cheese-buldak": {
+   "steps": [
+    "닭 재우기",
+    "닭 볶기",
+    "떡·채소",
+    "치즈 올리기"
+   ],
+   "cuts": [
+    [
+     "px-chickenseason",
+     0.5
+    ],
+    [
+     "px-frychicken",
+     0.6
+    ],
+    [
+     "kf-stirfry",
+     0.7
+    ],
+    [
+     "px-frychicken",
+     0.85
+    ]
+   ]
+  },
+  "samgyeopsal-kimchi": {
+   "steps": [
+    "삼겹살 굽기",
+    "김치 볶기",
+    "양념 넣기",
+    "완성"
+   ],
+   "cuts": [
+    [
+     "kf-porkcook",
+     0.25
+    ],
+    [
+     "kf-porkkimchi",
+     0.3
+    ],
+    [
+     "px-saucewhisk",
+     0.4
+    ],
+    [
+     "kf-grill",
+     0.3
+    ]
+   ]
+  },
+  "kimchi-jjim": {
+   "steps": [
+    "고기 밑간",
+    "김치 깔기",
+    "양념 붓고 끓이기",
+    "두부 넣기"
+   ],
+   "cuts": [
+    [
+     "px-soymeat",
+     0.65
+    ],
+    [
+     "px-kimchistir",
+     0.4
+    ],
+    [
+     "px-kimchipot",
+     0.4
+    ],
+    [
+     "kf-serving",
+     0.4
+    ]
+   ]
+  }
+ }
+}

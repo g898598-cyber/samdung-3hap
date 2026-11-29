@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.2.1';
+const VERSION = 's3hap-v2.3.0';
 const SHELL = [
   './',
   './index.html',
@@ -96,7 +96,7 @@ self.addEventListener('fetch', function (e) {
       }
       return fetch(req).then(function (res) {
         // 한 번 재생한 BGM 은 다음부터 오프라인에서도 들리게 저장한다(부분 응답은 제외)
-        if (res && res.status === 200 && (req.destination === 'image' || req.destination === 'style' || req.destination === 'script' || req.destination === 'audio')) {
+        if (res && res.status === 200 && (req.destination === 'image' || req.destination === 'style' || req.destination === 'script' || req.destination === 'audio' || req.destination === 'video')) {
           const copy = res.clone();
           caches.open(VERSION).then(function (c) { c.put(req, copy); });
         }

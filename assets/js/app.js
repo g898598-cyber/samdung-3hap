@@ -10,6 +10,8 @@
 
   const DATA = window.APP_DATA || { meta: {}, people: {}, recipes: [] };
   const RECIPES = DATA.recipes || [];
+  /* v2.3.0 · 상위 요리 '조리 과정' 짧은 영상(무음 자동재생 MP4) — tools/build_cook_videos.py 가 만든다 */
+  const COOK = (DATA.cookVideos && DATA.cookVideos.items) || {};
   const PEOPLE = DATA.people || {};
   const PERSON_ORDER = ['chuchu', 'eonam', 'ttakdaki'];   // 공식 3합
   const REF_ORDER = ['okjubu'];                            // 참고 영상(공식 아님)
@@ -1166,6 +1168,40 @@
         '<span class="shortcard__b"><b>짧은 영상으로 보기</b><i>유튜브에서 이 요리 영상을 찾아 드려요</i></span>' +
         '<span class="shortcard__go" aria-hidden="true">' + I.arrow + '</span></a>';
 
+    /* v2.1.0 · 미리보기에 쓸 핵심 조리 단계 (최대 4개) */
+    const pvd = (r.steps || []).filter(function (st) { return st && st.title; }).slice(0, 4);
+
+    /* ── v2.3.0 · 상단 조리 과정 히어로 ──────────────────────────
+       영상이 있으면 MP4 자동재생, 없으면 사진을 단계마다 다르게 움직인다. */
+    function heroMedia(rr, _pv) {
+      const cv = COOK[rr.id];
+      if (cv && cv.steps && cv.steps.length) {
+        return '<div class="hmedia hmedia--vid" data-hero data-kind="video" data-dur="' + cv.dur + '">' +
+          '<video class="hmedia__vid" src="' + esc(cv.file) + '"' + (rr.image ? ' poster="' + esc(rr.image) + '"' : '') +
+            ' autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>' +
+          '<span class="hmedia__vg" aria-hidden="true"></span>' +
+          '<span class="hmedia__bars" aria-hidden="true">' + cv.steps.map(function () { return '<i><b></b></i>'; }).join('') + '</span>' +
+          '<span class="hmedia__cap">' + cv.steps.map(function (st, i) {
+            return '<i class="hmedia__step' + (i === 0 ? ' is-on' : '') + '" data-at="' + st.at + '"><em>' + (i + 1) + '</em><b>' + esc(st.t) + '</b></i>';
+          }).join('') + '</span>' +
+          '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
+          '<button class="hmedia__hit" type="button" data-act="preview" aria-label="조리 과정 영상 크게 보기"></button>' +
+        '</div>';
+      }
+      const sts = pvd;
+      return '<div class="hmedia hmedia--pv hmedia--dyn" data-hero data-kind="dyn">' +
+        (rr.image ? '<img class="hmedia__poster" src="' + esc(rr.image) + '" alt="' + esc(rr.name) + ' 완성 사진" />' : '<span class="hmedia__noimg">' + I.pot + '</span>') +
+        '<span class="hmedia__sweep" aria-hidden="true"></span>' +
+        '<span class="hmedia__vg" aria-hidden="true"></span>' +
+        (sts.length ? '<span class="hmedia__bars" aria-hidden="true">' + sts.map(function () { return '<i><b></b></i>'; }).join('') + '</span>' : '') +
+        (sts.length ? '<span class="hmedia__cap">' + sts.map(function (st, i) {
+          return '<i class="hmedia__step' + (i === 0 ? ' is-on' : '') + '"><em>' + (i + 1) + '</em><b>' + esc(st.title) + '</b>' + (st.timer ? '<u>' + fmtDur(st.timer) + '</u>' : '') + '</i>';
+        }).join('') + '</span>' : '') +
+        '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
+        '<button class="hmedia__hit" type="button" data-act="preview" aria-label="조리 미리보기 열기"></button>' +
+      '</div>';
+    }
+
     /* v2.1.0 · 광고 없는 미리보기에 쓸 핵심 조리 3단계 */
     const pv = (r.steps || []).filter(function (st) { return st && st.title; }).slice(0, 3);
 
@@ -1186,26 +1222,15 @@
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      /* v2.0.0 · 상단 미디어: 사진 위에 짧은 영상이 먼저 — 유튜브 숏폼은 무음 자동재생,
-         인스타 릴스는 탭하면 앱 안 9:16 플레이어로 바로 재생. 실패하면 실사 사진이 그대로 남는다. */
+      /* v2.3.0 · 상단 미디어 = 조리 과정이 먼저.
+         · 상위 요리: 실제 조리 과정 4컷을 이어 붙인 무음 MP4 가 들어오자마자 자동재생
+         · 나머지 요리: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다
+         누르면 예전 그대로 9:16 조리 미리보기 시트가 열린다. */
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
-          /* v2.1.0 · 상세 상단 유튜브 임베드(자동재생)를 걷어냈다 — 유튜브 프리롤 광고
-             ("광고주 페이지 방문 / 건너뛰기")가 상세 화면 위에 뜨던 원인.
-             그 자리에 광고가 절대 뜨지 않는 자체 미리보기를 둔다:
-             실사 완성 사진 + 천천히 다가가는 줌 + 핵심 조리 3단계 자막(시간 표시).
-             누르면 9:16 조리 미리보기 시트가 열린다. */
-          '<div class="hmedia hmedia--pv" data-hero>' +
-            (r.image ? '<img class="hmedia__poster" src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="hmedia__noimg">' + I.pot + '</span>') +
-            '<span class="hmedia__vg" aria-hidden="true"></span>' +
-            '<span class="hmedia__tag">광고 없음</span>' +
-            (pv.length ? '<span class="hmedia__cap">' + pv.map(function (st, i) {
-              return '<i class="hmedia__step' + (i === 0 ? ' is-on' : '') + '"><em>' + (i + 1) + '</em><b>' + esc(st.title) + '</b>' + (st.timer ? '<u>' + fmtDur(st.timer) + '</u>' : '') + '</i>';
-            }).join('') + '</span>' : '') +
-            '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
-            '<button class="hmedia__hit" type="button" data-act="preview" aria-label="광고 없는 조리 미리보기 열기"></button>' +
-          '</div>' +
-          photoLine(r, true) +
+          heroMedia(r, pv) +
+          /* 영상이 올라간 칸은 사진 출처 줄을 빼서 자막과 겹치지 않게 한다(출처는 아래 '소개·사진 출처'에 그대로 남는다) */
+          (COOK[r.id] ? '' : photoLine(r, true)) +
         '</div>' +
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
           '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
@@ -1260,6 +1285,7 @@
         (r.intro ? '<p class="dintro" style="margin-top:8px">' + esc(r.intro) + '</p>' : '') +
         '<div class="srcline"><p>' + NOTICE.tip + '</p></div>' +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
+        ((COOK[r.id]) ? '<div class="srcline"><p>조리 과정 영상 · Pexels 무료 라이선스 클립 4컷을 조리 순서대로 6~7초로 편집 (삼둥3합) · <a href="https://www.pexels.com/license/" target="_blank" rel="noopener noreferrer">Pexels 라이선스</a></p></div>' : '') +
         '<div class="srcline"><p>사진 · ' + esc(photoCreditText(r)) + '</p>' +
         '<p>출처 · 삼둥3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
         '<div class="legallinks"><a href="#about">사진 출처 · 저작권 전체 보기 ' + I.arrow + '</a>' +
@@ -1271,6 +1297,19 @@
   }
 
   /* ── 화면: 공개 레시피 상세 (v1.2 · 원스크린 + 한국어 번역) ── */
+  /* v2.3.0 · 사진이 없는 공개 레시피도 조리 단계가 1.8초마다 영상처럼 넘어간다 */
+  function pubStory(r) {
+    const st = (r.steps || []).filter(Boolean).slice(0, 4);
+    if (st.length < 2) return '';
+    return '<div class="pstory" data-hero data-kind="story" aria-label="조리 단계 자동 낭독">' +
+      '<div class="pstory__bars" aria-hidden="true">' + st.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
+      '<span class="pstory__k">' + I.pot + '조리 순서 ' + st.length + '단계</span>' +
+      '<div class="pstory__box">' + st.map(function (s, i) {
+        return '<div class="pstory__st' + (i === 0 ? ' is-on' : '') + '"><em>' + (i + 1) + '</em><p>' + esc(s) + '</p></div>';
+      }).join('') + '</div>' +
+    '</div>';
+  }
+
   function viewPubDetail(r) {
     const base = 2;
     const servings = state.servings[r.id] || base;
@@ -1293,6 +1332,7 @@
 
     return '<div class="detail detail--one detail--pub">' +
       compactTop(r, servings, false, (r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피' + (nut.length ? ' · ' + nut.join(' · ') : '')) +
+      pubStory(r) +
       (r.nameEn ? '<p class="dorig">원문 · ' + esc(r.nameEn) + '</p>' : '') +
 
       '<div class="dsec">' +
@@ -1734,24 +1774,95 @@
     shortSheet.hidden = false;
   }
 
-  /* v2.1.0 · 상세 상단 미리보기의 핵심 조리 자막을 2.6초마다 한 줄씩 바꾼다.
-     (영상 임베드가 아니라 사진과 글씨만 움직이므로 광고가 뜰 수 없다) */
-  let heroT = null, heroIdx = 0;
+  /* v2.3.0 · 상세 상단 조리 과정 히어로
+     · video : 무음 MP4 를 바로 재생하고, 영상 시간에 맞춰 단계 자막·진행바를 바꾼다
+     · dyn   : 사진을 1.8초마다 다른 크롭·배율로 움직여 단계가 넘어가는 것처럼 보이게 한다
+     · story : 사진이 없는 공개 레시피 — 단계 글이 1.8초마다 밑에서 올라온다 */
+  const HERO_STEP_MS = 1800;
+  const HERO_MOVE = [
+    { s: 1.06, x: 0, y: 0, o: '50% 50%' },
+    { s: 1.2, x: -5, y: -4, o: '34% 40%' },
+    { s: 1.12, x: 6, y: 3, o: '66% 58%' },
+    { s: 1.26, x: 0, y: -6, o: '50% 34%' }
+  ];
+  let heroT = null, heroIdx = 0, heroVideo = null, heroMoveT = null;
+
+  function stopHero() {
+    clearInterval(heroT); heroT = null;
+    clearInterval(heroMoveT); heroMoveT = null;
+    if (heroVideo) { try { heroVideo.pause(); } catch (e) { } heroVideo = null; }
+  }
+
   function startHeroPreview() {
-    clearInterval(heroT);
-    heroT = null;
+    stopHero();
     const box = document.querySelector('[data-hero]');
     if (!box) return;
-    const items = box.querySelectorAll('.hmedia__step');
-    if (items.length < 2) return;
+    const kind = box.getAttribute('data-kind') || 'dyn';
+    const steps = box.querySelectorAll('.hmedia__step, .pstory__st');
+    const bars = box.querySelectorAll('.hmedia__bars i b, .pstory__bars i b');
+    if (steps.length < 2) return;
+    const img = box.querySelector('.hmedia__poster');
     heroIdx = 0;
+
+    function paint(i) {
+      for (let k = 0; k < steps.length; k++) {
+        steps[k].classList.toggle('is-on', k === i);
+        if (bars[k]) {
+          bars[k].parentNode.classList.toggle('is-on', k === i);
+          bars[k].parentNode.classList.toggle('is-done', k < i);
+        }
+      }
+      if (kind === 'dyn' && img) {
+        const m = HERO_MOVE[i % HERO_MOVE.length];
+        img.style.transform = 'scale(' + m.s + ') translate(' + m.x + '%, ' + m.y + '%)';
+        img.style.objectPosition = m.o;
+      }
+    }
+    paint(0);
+
+    if (kind === 'video') {
+      const v = box.querySelector('video');
+      heroVideo = v;
+      const dur = parseFloat(box.getAttribute('data-dur') || '0') || steps.length * 1.7;
+      const per = dur / steps.length;
+      let started = false;
+      if (v) {
+        const kick = function () { const p = v.play(); if (p && p.catch) p.catch(function () { }); };
+        const sync = function () {
+          const t = v.currentTime || 0;
+          let idx = 0;
+          for (let k = 0; k < steps.length; k++) if (t >= k * per - 0.04) idx = k;
+          if (idx !== heroIdx) { heroIdx = idx; paint(idx); }
+          for (let k = 0; k < bars.length; k++) {
+            const p = Math.max(0, Math.min(1, (t - k * per) / per));
+            bars[k].style.transition = 'none';
+            bars[k].style.width = (p * 100) + '%';
+          }
+        };
+        v.addEventListener('playing', function () { started = true; sync(); });
+        v.addEventListener('timeupdate', sync);
+        /* timeupdate(4Hz) 만으로는 자막이 반 박자 늦게 보여서 0.2초마다 한 번 더 맞춘다 */
+        heroMoveT = setInterval(function () {
+          if (!document.body.contains(box)) { clearInterval(heroMoveT); heroMoveT = null; return; }
+          sync();
+        }, 200);
+        kick();
+        setTimeout(function () { if (!started || v.paused) kick(); }, 700);
+        /* 자동재생이 막힌 기기에서는 자막만이라도 계속 돌린다 */
+        setTimeout(function () {
+          if (v.paused) {
+            heroT = setInterval(function () { heroIdx = (heroIdx + 1) % steps.length; paint(heroIdx); }, HERO_STEP_MS);
+          }
+        }, 1500);
+      }
+      return;
+    }
+
     heroT = setInterval(function () {
-      const now = document.querySelector('[data-hero] .hmedia__step.is-on');
-      if (!now) { clearInterval(heroT); heroT = null; return; }
-      now.classList.remove('is-on');
-      heroIdx = (heroIdx + 1) % items.length;
-      items[heroIdx].classList.add('is-on');
-    }, 2600);
+      if (!document.body.contains(box)) { clearInterval(heroT); heroT = null; return; }
+      heroIdx = (heroIdx + 1) % steps.length;
+      paint(heroIdx);
+    }, HERO_STEP_MS);
   }
 
   function closeShort() {
