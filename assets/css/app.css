@@ -1742,14 +1742,14 @@ html.large .cn__steps li { font-size: .9rem; }
 .hmedia.is-video .hmedia__play,
 .hmedia.is-video .hmedia__badge { display: none; }
 .hmedia__play {
-  position: absolute; left: 8px; bottom: 8px; z-index: 3;
-  display: inline-flex; align-items: center; gap: 4px;
-  padding: 5px 9px 5px 7px; border-radius: 999px; border: 0;
-  background: rgba(233, 66, 26, .94); color: #fff; font: inherit;
-  font-size: .74rem; font-weight: 900; letter-spacing: -.02em;
-  box-shadow: 0 4px 10px -6px rgba(120, 30, 0, .9);
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 5;
+  display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+  min-width: 46px; height: 46px; padding: 0 12px; border-radius: 999px; border: 0;
+  background: rgba(233, 66, 26, .93); color: #fff; font: inherit;
+  font-size: .72rem; font-weight: 900; letter-spacing: -.02em;
+  box-shadow: 0 6px 16px -8px rgba(60, 20, 0, .95), 0 0 0 3px rgba(255, 255, 255, .5);
 }
-.hmedia__play svg { width: 12px; height: 12px; fill: #fff; stroke: none; }
+.hmedia__play svg { width: 15px; height: 15px; fill: #fff; stroke: none; }
 .hmedia__play b { font-weight: 900; }
 .hmedia__badge {
   position: absolute; right: 8px; top: 8px; z-index: 3;
@@ -1757,4 +1757,5 @@ html.large .cn__steps li { font-size: .9rem; }
   color: #fff; font-size: .64rem; font-weight: 800; letter-spacing: -.01em;
   backdrop-filter: blur(2px);
 }
-.dtop2__pic .photo-cr { z-index: 4; }
+.dtop2__pic .photo-cr { z-index: 4; pointer-events: none; }
+.dtop2__pic .photo-cr a { pointer-events: auto; }
