@@ -1416,7 +1416,7 @@
           '<li>창가의 소나무 · Pine Trees in the Window</li>' +
           '<li>느린 크리스마스 아침 · A Slow Christmas Morning</li>' +
         '</ul>' +
-        '<p class="small">음원은 용량과 데이터를 아끼려고 96kbps MP3로 줄였습니다. <a href="https://www.youtube.com/@Musictop2010" target="_blank" rel="noopener noreferrer">뮤직티 음악 유튜브 채널(Music top2010)</a>에서도 들으실 수 있습니다.</p>' +
+        '<p class="small">음원은 용량과 데이터를 아끼려고 96kbps MP3로 줄였습니다. <a href="https://www.youtube.com/@Musictop2010" data-ext target="_blank" rel="noopener noreferrer">뮤직티 음악 유튜브 채널(Music top2010)</a>에서도 들으실 수 있습니다.</p>' +
       '</section>' +
 
       '<section class="aboutsec">' +
