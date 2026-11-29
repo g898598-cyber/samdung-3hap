@@ -739,6 +739,19 @@
   const SHOP_TOTAL = (SHOW && SHOW.totalCount) || 58;
   function won(n) { return Number(n).toLocaleString('ko-KR'); }
 
+  /* v2.1.1 · 장보기 탭 아래 '조리도구' 줄 (레시피 추천 상품과 같은 카드) */
+  function toolShowcase() {
+    const T = SHOW && SHOW.tools;
+    if (!T || !T.items || !T.items.length) return '';
+    return '<section class="pshow pshow--tools" aria-label="' + esc(T.title || '조리도구') + '">' +
+      '<div class="pshow__head"><h2>' + esc(T.title || '조리도구') + '</h2><span>' + T.items.length + '개</span></div>' +
+      (T.subtitle ? '<p class="pshow__sub">' + esc(T.subtitle) + '</p>' : '') +
+      '<p class="pshow__ad">' + esc(SHOW.disclosure || CFG.disclosure || '') + '</p>' +
+      '<div class="pquad-grid">' + T.items.map(shopCard).join('') + '</div>' +
+      (T.note ? '<p class="pshow__note">' + esc(T.note) + '</p>' : '') +
+    '</section>';
+  }
+
   function shopShowcase() {
     if (!SHOW || !SHOW.items || !SHOW.items.length) return '';
     const cards = SHOW.items.map(shopCard).join('');
@@ -766,36 +779,146 @@
       '<span class="pquad__n">' + esc(it.name) + '</span>' + price + '</a>';
   }
 
-  /* 레시피 한 건에 어울리는 상품 4개 (재료·이름 매칭 → 부족하면 기본 인기 상품) */
-  function shopForRecipe(r) {
-    if (!SHOW || !SHOW.items) return [];
-    const ingTxt = Array.isArray(r.ingredients)
+  /* ── v2.1.1 · 레시피마다 다른 '추천 상품' 4칸 ────────────────────
+     전상숙 님 지시: 식재료만 나열하지 말고 **조리도구 2~3개 + 식재료 1~2개**.
+     요리마다 조리법(볶기·끓이기·굽기·찌기·튀기기…)과 카테고리를 읽어
+     그 요리에 실제로 필요한 팬·냄비·도구를 고르고, 재료는 1~2개만 붙인다.
+     같은 상품이 모든 레시피에 반복되지 않도록, 점수가 같은 후보는 레시피 id 로
+     순서를 흔들어(해시) 요리마다 조합이 달라지게 한다. */
+  const TOOLS = (SHOW && SHOW.tools && SHOW.tools.items) || [];
+  const CAT_TOOLS = {
+    '메인요리': ['t02', 't11', 't03'],
+    '국': ['t04', 't09', 't14'],
+    '밥': ['t03', 't02', 't10'],
+    '반찬': ['t03', 't13', 't18'],
+    '찌개': ['t01', 't09', 't12'],
+    '디저트': ['t15', 't16', 't21'],
+    '비법소스': ['t15', 't17', 't16'],
+    '파티': ['t05', 't08', 't11'],
+    '베이커리': ['t08', 't19', 't20'],
+    '면·분식': ['t04', 't09', 't14'],
+    '고기': ['t02', 't23', 't11'],
+    '샐러드': ['t15', 't13', 't11'],
+    '음료': ['t15', 't16', 't17']
+  };
+  const METHOD_TOOLS = {
+    '볶기': ['t02', 't11'], '끓이기': ['t04', 't09'], '굽기': ['t03', 't23'],
+    '찌기': ['t06', 't05'], '튀기기': ['t24', 't03'], '무치기': ['t15', 't16'],
+    '삶기': ['t04', 't14'], '조리기': ['t02', 't01'], '데치기': ['t04', 't14']
+  };
+  function hashStr(str) {
+    let h = 2166136261;
+    str = String(str || '');
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = (h * 16777619) >>> 0; }
+    return h;
+  }
+  function recipeHay(r) {
+    const ing = Array.isArray(r.ingredients)
       ? r.ingredients.join(' ')
-      : ((r.ingredients && (r.ingredients.main || []).concat(r.ingredients.sauce || [])) || []).map(function (x) { return (x.n || '') + ' ' + (x.q || ''); }).join(' ');
-    const stepTxt = (r.steps || []).map(function (s) { return typeof s === 'string' ? s : ((s.title || '') + ' ' + (s.desc || '')); }).join(' ');
-    const txt = [r.name, r.tagline, r.category, r.aka, ingTxt, stepTxt, r.intro || ''].join(' ');
-    const scored = SHOW.items.map(function (it) {
+      : ((r.ingredients && (r.ingredients.main || []).concat(r.ingredients.sauce || [])) || [])
+        .map(function (x) { return (x.n || '') + ' ' + (x.q || ''); }).join(' ');
+    const st = (r.steps || []).map(function (x) {
+      return typeof x === 'string' ? x : ((x.title || '') + ' ' + (x.desc || ''));
+    }).join(' ');
+    const all = [r.name, r.tagline, r.aka, r.category, (r.cats || []).join(' '), r.kind, r.method,
+      r.country, ing, st, r.tip, r.intro || '', (r.tags || []).join(' ')].join(' ').toLowerCase();
+    /* 재료는 '재료 이름'에서만 고른다 — 카테고리 낱말(디저트·간식)로 엉뚱한 상품이 걸리지 않게 */
+    const ingOnly = [r.name, r.tagline, r.aka, ing].join(' ').toLowerCase();
+    return { all: all, ing: ingOnly };
+  }
+  function pickTools(r, txt, want) {
+    if (!TOOLS.length) return [];
+    const cat = (r.cats && r.cats[0]) || r.category || r.kind || '';
+    const base = CAT_TOOLS[cat] || ['t03', 't09', 't16'];
+    const meth = METHOD_TOOLS[r.method] || [];
+    const nameHay = String((r.name || '') + ' ' + (r.aka || '')).toLowerCase();
+    const NAME_SKIP = { '기름': 1, '오일': 1, '식용유': 1, '양념': 1, '소스': 1, '재료': 1,
+      '고기': 1, '면': 1, '밥': 1, '김': 1, '계란': 1, '채소': 1, '야채': 1, '과일': 1,
+      '빵': 1, '국': 1, '탕': 1, '구이': 1, '볶음': 1, '무침': 1 };
+    const seed = hashStr(r.id || r.name);
+    const scored = TOOLS.map(function (it, idx) {
       let sc = 0;
-      (it.tags || []).forEach(function (t) { if (t && txt.indexOf(t) > -1) sc += t.length > 1 ? 2 : 1; });
-      return { it: it, sc: sc };
-    }).filter(function (x) { return x.sc > 0; });
+      (it.tags || []).forEach(function (t) {
+        if (!t) return;
+        const k = t.toLowerCase();
+        if (txt.indexOf(k) > -1) sc += k.length > 1 ? 2 : 1;
+        if (k.length > 1 && !NAME_SKIP[t] && nameHay.indexOf(k) > -1) sc += 3;   /* 요리 이름에 있는 도구를 먼저 */
+      });
+      const bi = base.indexOf(it.id);
+      if (bi > -1) sc += 5 - bi;           /* 카테고리 기본 도구 */
+      if (meth.indexOf(it.id) > -1) sc += 3; /* 조리법(볶기·끓이기…) 도구 */
+      /* 같은 점수면 레시피마다 순서가 달라지게 */
+      const jitter = ((seed >>> (idx % 24)) & 7) / 20;
+      return { it: it, sc: sc + jitter, raw: sc };
+    });
     scored.sort(function (a, b) { return b.sc - a.sc; });
-    const out = scored.slice(0, 4).map(function (x) { return x.it; });
-    const fallback = ['p01', 'p03', 'p04', 'p02'];
-    let i = 0;
-    while (out.length < 4 && i < fallback.length) {
-      const f = SHOW.items.filter(function (it) { return it.id === fallback[i]; })[0];
-      if (f && out.indexOf(f) === -1) out.push(f);
-      i++;
+    const out = [];
+    /* 1) 먼저 카테고리·조리법에 맞는 도구를 채운다 */
+    scored.forEach(function (x) {
+      if (out.length >= want) return;
+      if (x.raw >= 5 && out.indexOf(x.it) === -1) out.push(x.it);
+    });
+    /* 2) 모자라면 카테고리 기본 도구로 채운다 */
+    base.forEach(function (id) {
+      if (out.length >= want) return;
+      const it = TOOLS.filter(function (t) { return t.id === id; })[0];
+      if (it && out.indexOf(it) === -1) out.push(it);
+    });
+    /* 3) 그래도 모자라면 점수 순으로 */
+    scored.forEach(function (x) {
+      if (out.length >= want) return;
+      if (out.indexOf(x.it) === -1) out.push(x.it);
+    });
+    return out.slice(0, want);
+  }
+  function pickIngredients(r, txt, want) {
+    if (!SHOW || !SHOW.items || !want) return [];
+    const seed = hashStr(r.name || r.id);
+    const scored = SHOW.items.filter(function (it) { return it.kind !== '살림'; }).map(function (it, idx) {
+      let sc = 0;
+      (it.tags || []).forEach(function (t) {
+        if (t && t.length > 1 && txt.indexOf(t) > -1) sc += 2;
+      });
+      return { it: it, sc: sc + (((seed >>> (idx % 20)) & 7) / 20) };
+    }).filter(function (x) { return x.sc >= 2; });
+    scored.sort(function (a, b) { return b.sc - a.sc; });
+    const out = scored.slice(0, want).map(function (x) { return x.it; });
+    if (out.length < want) {
+      /* 그래도 없으면 그 카테고리에 어울리는 인기 상품으로 */
+      const cat0 = (r.cats && r.cats[0]) || r.category || r.kind || '';
+      const FALL = {
+        '디저트': ['p14', 'p22', 'p05'], '베이커리': ['p14', 'p22', 'p05'],
+        '국': ['p07', 'p01', 'p04'], '찌개': ['p07', 'p01', 'p02'],
+        '비법소스': ['p01', 'p03', 'p02'], '파티': ['p12', 'p03', 'p01']
+      }[cat0] || ['p01', 'p03', 'p04', 'p02'];
+      FALL.forEach(function (id) {
+        if (out.length >= want) return;
+        const it = SHOW.items.filter(function (t) { return t.id === id; })[0];
+        if (it && out.indexOf(it) === -1) out.push(it);
+      });
     }
     return out;
+  }
+  function shopForRecipe(r) {
+    if (!SHOW || !SHOW.items) return [];
+    const hay = recipeHay(r);
+    /* 도구 3 + 재료 1 이 기본, 재료가 뚜렷한 요리(재료 2개가 세게 걸릴 때)는 도구 2 + 재료 2 */
+    const strong = SHOW.items.filter(function (it) {
+      if (it.kind === '살림') return false;
+      return (it.tags || []).some(function (t) { return t && t.length > 1 && hay.ing.indexOf(t) > -1; });
+    });
+    const twoIng = strong.length >= 2 && (hashStr(r.id || r.name) % 3 === 0);
+    const tools = pickTools(r, hay.all, twoIng ? 2 : 3);
+    let ings = pickIngredients(r, hay.ing, 4 - tools.length);
+    if (!ings.length) ings = pickIngredients(r, hay.all, 4 - tools.length);
+    return tools.concat(ings).slice(0, 4);
   }
 
   function recipeShopSec(r) {
     const items = shopForRecipe(r);
     if (!items.length) return '';
     return '<div class="dsec dsec--shoprec" id="secShop">' +
-      '<div class="dsec__h dsec__h--shop"><h2><span class="lowtag">최저가</span>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>누르면 네이버로</span></div>' +
+      '<div class="dsec__h dsec__h--shop"><h2><span class="lowtag">최저가</span>🛒 이 요리에 꼭 필요한 추천 상품</h2><span>조리도구 · 식재료</span></div>' +
       '<p class="pshow__ad">' + esc((SHOW && SHOW.disclosure) || CFG.disclosure || '') + '</p>' +
       '<div class="pquad-grid">' + items.map(shopCard).join('') + '</div>' +
       (SHOW && SHOW.priceNote ? '<p class="pshow__note">' + esc(SHOW.priceNote) + '</p>' : '') +
@@ -809,6 +932,7 @@
     if (!items.length) {
       return '<div class="page"><div class="shop-head"><h1>장보기</h1><p>레시피에서 담은 재료가 여기에 모입니다.</p></div>' +
         shopShowcase() +
+        toolShowcase() +
         shopLinkBanner() +
         trioBanner('shop-empty') +
         emptyHTML('장보기 목록이 비어 있어요', '레시피 상세의 ‘재료 장보기 목록에 담기’를 눌러 보세요') + '</div>';
@@ -831,6 +955,7 @@
     return '<div class="page">' +
       '<div class="shop-head"><h1>장보기</h1><p>' + items.length + '개 담음 · ' + doneN + '개 완료</p></div>' +
       shopShowcase() +
+      toolShowcase() +
       shopLinkBanner() +
       trioBanner('shop-filled') +
       groupHTML +
@@ -1260,6 +1385,18 @@
           '<ol class="crlist">' + list + '</ol></details>' +
         '<p class="small">사진 이름을 누르면 원본 페이지(Wikimedia Commons)로 이동합니다.</p>' +
       '</section>' +
+
+      (C.tools && C.tools.length ? (
+      '<section class="aboutsec">' +
+        '<h2>조리도구 상품 사진 (' + C.tools.length + '장)</h2>' +
+        '<p class="small">장보기·추천 상품의 조리도구 사진은 Wikimedia Commons의 자유 이용 사진(CC BY · CC BY-SA · CC0)입니다. 지은이와 라이선스를 아래에 적었고, 사진을 정사각형으로 자른 2차적저작물은 원래 라이선스를 그대로 따릅니다.</p>' +
+        '<details class="crbox"><summary>도구 사진별 지은이 · 라이선스 (' + C.tools.length + '장)</summary>' +
+          '<ol class="crlist">' + C.tools.map(function (t) {
+            return '<li><span class="crn">' + esc(t.name) + '</span><span class="crw">' +
+              (t.page ? '<a href="' + esc(t.page) + '" target="_blank" rel="noopener noreferrer">' + esc(t.artist || 'Wikimedia Commons') + '</a>' : esc(t.artist || 'Wikimedia Commons')) +
+              ' · ' + esc(t.license || '') + '</span></li>';
+          }).join('') + '</ol></details>' +
+      '</section>') : '') +
 
       '<section class="aboutsec">' +
         '<h2>그림 · 글꼴</h2>' +
