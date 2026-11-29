@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   삼둥이의3합 · app.css
+   삼둥3합 · app.css
    모바일 우선(390px) · PWA / Capacitor 공용 정적 스타일
    ══════════════════════════════════════════════════════════════ */
 
@@ -1775,3 +1775,143 @@ html.large .cn__steps li { font-size: .9rem; }
   box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .9), 0 0 0 3px rgba(255, 255, 255, .45);
 }
 .shortpanel__posterplay i { font-style: normal; font-size: .8rem; }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.1.0 · 상세 상단 = 광고 없는 조리 미리보기
+   유튜브 임베드(자동재생)를 걷어낸 자리 — 사진 + 천천히 다가가는 줌 +
+   핵심 조리 단계 자막. 누르면 9:16 미리보기 시트가 열린다.
+   ══════════════════════════════════════════════════════════════ */
+.hmedia--pv .hmedia__poster {
+  animation: pvZoom 18s ease-in-out infinite alternate;
+  transform-origin: 50% 55%;
+}
+@keyframes pvZoom {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.14) translate(-1.2%, -1.6%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hmedia--pv .hmedia__poster { animation: none; }
+}
+.hmedia__vg {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(24, 16, 10, .42) 0%, rgba(24, 16, 10, .05) 26%,
+    rgba(24, 16, 10, 0) 46%, rgba(24, 16, 10, .58) 100%);
+}
+.hmedia__tag {
+  position: absolute; left: 6px; top: 6px; z-index: 3; pointer-events: none;
+  padding: 3px 8px; border-radius: 999px; background: rgba(233, 66, 26, .94); color: #FFF;
+  font-size: .55rem; font-weight: 900; letter-spacing: -.01em;
+  box-shadow: 0 2px 7px rgba(60, 20, 0, .4);
+}
+.hmedia__cap { position: absolute; left: 7px; right: 30px; bottom: 24px; z-index: 3; height: 15px; pointer-events: none; }
+.hmedia__step {
+  position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 4px; max-width: 100%;
+  opacity: 0; transform: translateY(5px); transition: opacity .36s ease, transform .36s ease;
+}
+.hmedia__step.is-on { opacity: 1; transform: none; }
+.hmedia__step em {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: 15px; height: 15px; border-radius: 50%; background: #FFF; color: var(--brand-deep);
+  font-style: normal; font-size: .49rem; font-weight: 900;
+}
+.hmedia__step b {
+  min-width: 0; font-size: .62rem; font-weight: 900; letter-spacing: -.03em; color: #FFF;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .75);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.hmedia__step u {
+  flex: none; text-decoration: none; font-size: .52rem; font-weight: 800;
+  color: #FFD9C6; text-shadow: 0 1px 3px rgba(0, 0, 0, .6);
+}
+.hmedia__go {
+  position: absolute; right: 6px; bottom: 22px; z-index: 3; pointer-events: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: rgba(255, 255, 255, .94); box-shadow: 0 2px 8px rgba(0, 0, 0, .4);
+}
+.hmedia__go svg { width: 10px; height: 10px; fill: var(--brand-deep); stroke: none; margin-left: 1px; }
+.hmedia__hit {
+  position: absolute; inset: 0; z-index: 2; border: 0; margin: 0; padding: 0;
+  background: transparent; cursor: pointer;
+}
+.hmedia__hit:focus-visible { outline: 3px solid rgba(255, 255, 255, .85); outline-offset: -3px; }
+
+/* ── 9:16 광고 없는 조리 미리보기 시트 ─────────────────────────── */
+.previewpanel { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+.previewpanel__t {
+  margin-top: 3px; text-align: center; font-size: 1.06rem; font-weight: 900;
+  letter-spacing: -.04em; color: var(--ink);
+}
+.previewpanel__s { margin-top: 2px; text-align: center; font-size: .72rem; font-weight: 700; color: var(--ink-3); }
+.story {
+  position: relative; width: min(100%, calc(56vh * 9 / 16)); aspect-ratio: 9 / 16;
+  margin: 10px auto 0; border-radius: 18px; overflow: hidden; background: #14100C;
+  box-shadow: 0 14px 30px -18px rgba(20, 16, 12, .9);
+}
+.story__img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  object-position: var(--pv-o, 50% 50%); transform: scale(1.04);
+  transition: object-position .5s ease;
+  animation: pvZoom 20s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) { .story__img { animation: none; } }
+.story__shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10, 7, 4, .52) 0%, rgba(10, 7, 4, 0) 24%,
+    rgba(10, 7, 4, .12) 46%, rgba(10, 7, 4, .88) 100%);
+}
+.story__bars { position: absolute; left: 10px; right: 10px; top: 9px; display: flex; gap: 4px; }
+.story__bars i { flex: 1 1 0; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, .34); }
+.story__bars i.is-on { background: #FFD9C6; }
+.story__bars i.is-done { background: rgba(255, 255, 255, .92); }
+.story__num {
+  position: absolute; left: 12px; bottom: 104px; display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 50%; background: rgba(233, 66, 26, .96); color: #FFF;
+  font-size: .95rem; font-weight: 900; box-shadow: 0 4px 12px rgba(0, 0, 0, .45);
+}
+.story__b { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.story__b b {
+  font-size: 1.2rem; font-weight: 900; letter-spacing: -.045em; line-height: 1.22; color: #FFF;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .75); overflow-wrap: anywhere;
+}
+.story__b i {
+  font-style: normal; font-size: .76rem; font-weight: 600; line-height: 1.42; color: rgba(255, 255, 255, .93);
+  max-height: 4.3em; overflow: hidden; text-shadow: 0 1px 4px rgba(0, 0, 0, .75); overflow-wrap: anywhere;
+}
+.story__b u {
+  text-decoration: none; margin-top: 2px; align-self: flex-start; padding: 3px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, .2); border: 1px solid rgba(255, 255, 255, .42);
+  color: #FFF; font-size: .68rem; font-weight: 800;
+}
+.story__b u[hidden] { display: none; }
+.story__nav {
+  position: absolute; top: 42%; width: 28px; height: 28px; border: 0; border-radius: 50%;
+  background: rgba(20, 16, 12, .42); color: #FFF; font-size: 1.05rem; line-height: 1;
+  display: grid; place-items: center; font-family: inherit;
+}
+.story__nav--prev { left: 6px; }
+.story__nav--next { right: 6px; }
+.previewpanel__acts { display: flex; gap: 8px; margin-top: 12px; }
+.previewpanel__acts .tbtn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+html.large .previewpanel__t { font-size: 1.16rem; }
+html.large .story__b b { font-size: 1.32rem; }
+
+/* ── 정렬 시트 ─────────────────────────────────────────────────── */
+.sortsheet { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+.sortsheet__t {
+  margin: 4px 0 12px; text-align: center; font-size: 1.06rem; font-weight: 900;
+  letter-spacing: -.04em; color: var(--ink);
+}
+.sortlist { display: flex; flex-direction: column; gap: 7px; }
+.sortopt {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 12px 14px;
+  border-radius: 14px; border: 1.5px solid var(--line); background: var(--surface);
+  text-align: left; font: inherit;
+}
+.sortopt__b { display: flex; flex-direction: column; gap: 1px; flex: 1 1 auto; min-width: 0; }
+.sortopt__b b { font-size: .95rem; font-weight: 900; letter-spacing: -.03em; color: var(--ink); }
+.sortopt__b i { font-style: normal; font-size: .7rem; font-weight: 600; color: var(--ink-3); }
+.sortopt__ck { flex: none; width: 20px; text-align: center; font-size: .9rem; font-weight: 900; color: transparent; }
+.sortopt.is-on { border-color: #E4551F; background: #FFF3EA; }
+.sortopt.is-on .sortopt__b b { color: var(--brand-deep); }
+.sortopt.is-on .sortopt__ck { color: #E4551F; }
