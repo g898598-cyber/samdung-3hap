@@ -66,7 +66,18 @@ def main():
         import re as _re
 
         def _plain(t):
-            return _re.sub(r"<[^>]+>", "", t or "").strip()
+            t = _re.sub(r"<[^>]+>", " ", t or "")
+            t = _re.sub(r"\s+", " ", t).strip()
+            # 'I'd appreciate…' 같은 라이선스 고지문이 섞인 지은이 칸은 이름만 남긴다
+            t = _re.split(r"\s+(?:I'd|Please|This file|You are free|Attribution|Photo by|If you|The copyright)", t)[0].strip()
+            t = _re.sub(r"^(?:Photo by|photo by)\s+", "", t)
+            t = _re.sub(r"\s+(?:Photo|photo)$", "", t)
+            if len(t) > 40:
+                cut = t[:40].rsplit(" ", 1)[0]
+                if "(" in cut and ")" not in cut:
+                    cut = cut[:cut.rfind("(")].strip()
+                t = (cut or t[:40]) + " 외"
+            return t
 
         for tid, v in sorted(td.items()):
             tool_credits.append({"id": tid, "name": v.get("name", ""), "artist": _plain(v.get("artist")),

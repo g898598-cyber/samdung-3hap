@@ -232,6 +232,25 @@ def make_splash(art):
     print("splash:", n, "파일")
 
 
+APP_LABEL = "삼둥3합"
+
+
+def patch_label(name=APP_LABEL):
+    """앱 서랍에 보이는 이름(strings.xml app_name) — `cap add/sync` 는 여기를 바꾸지 않는다."""
+    p = os.path.join(RES, "values", "strings.xml")
+    if not os.path.exists(p):
+        print("!! strings.xml 없음:", p)
+        return
+    s = open(p, encoding="utf-8").read()
+    s2 = re.sub(r'<string name="app_name">[^<]*</string>',
+                '<string name="app_name">%s</string>' % name, s)
+    s2 = re.sub(r'<string name="title_activity_main">[^<]*</string>',
+                '<string name="title_activity_main">%s</string>' % name, s2)
+    if s2 != s:
+        open(p, "w", encoding="utf-8").write(s2)
+    print("app label:", name)
+
+
 def main():
     version_name = sys.argv[1] if len(sys.argv) > 1 else "1.4.0"
     version_code = sys.argv[2] if len(sys.argv) > 2 else "1"
@@ -241,6 +260,7 @@ def main():
     patch_sdk()
     patch_signing()
     patch_version(version_name, version_code)
+    patch_label()
     if os.path.exists(SRC_ICON):
         sq, art = load_art()
         make_icons(sq, art)
