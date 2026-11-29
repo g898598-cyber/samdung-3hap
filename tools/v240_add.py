@@ -365,9 +365,10 @@ MOVES = {
     "kong-guksu": ["면"], "jjolmyeon": ["면"], "rabokki": ["면"], "yaki-udon": ["면"],
     "ganjjajang": ["면"], "mul-naengmyeon": ["면"], "yeolmu-guksu": ["면"], "kimchi-udon": ["면"],
     "bibim-naengmyeon": ["면"], "tteok-ramyeon": ["면"], "janchi-guksu": ["면"],
-    "bread-pizza": ["밥"], "gilgeori-toast": ["밥"], "kimchi-jeon": ["밥"], "haemul-pajeon": ["밥"],
+    "bread-pizza": ["밥", "베이커리"], "gilgeori-toast": ["밥", "베이커리"],
+    "kimchi-jeon": ["밥", "파티"], "haemul-pajeon": ["밥", "파티"],
     "dakgangjeong": ["메인요리"],           # 닭강정은 고기라 메인요리에 남긴다
-    "burrata-salad": ["반찬"],
+    "burrata-salad": ["반찬", "파티"],
     "cream-wreath-dip": ["디저트", "파티"],
 }
 
