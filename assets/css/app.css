@@ -2051,3 +2051,63 @@ body.is-detail .bgm-fab { display: flex; }
 /* 즉시 누르는 느낌 — 손을 누르고 있는 동안 살짝 줄어든다 */
 .hbtn--music:active, .bgm-fab:active { transform: scale(.96); }
 
+/* ══ v2.4.0 · 상단 [▶ 음악감상] — 빨간 유튜브 심볼 + 글자 ══════════
+   유튜브 앱 아이콘처럼 빨간 둥근 사각형 안에 흰 삼각형을 넣고, 옆에 '음악감상'.
+   360px에서도 로고·음악감상·큰 글씨 세 덩이가 한 줄에 겹침 없이 들어간다. */
+.hbtn--music { padding: 0 11px 0 8px; gap: 6px; color: var(--ink-2); }
+.hbtn__yt {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 18px; border-radius: 6px;
+  background: #FF0000;
+  box-shadow: 0 2px 5px -1px rgba(255, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.hbtn__yt svg { width: 14px; height: 14px; display: block; }
+.hbtn--music .hbtn__txt { font-size: .74rem; font-weight: 700; letter-spacing: -0.03em; }
+/* 재생 중 — 버튼이 빨갛게 덮이지 않고 심볼만 살짝 두근거린다 */
+.hbtn--music[aria-pressed="true"] {
+  background: #FFF0EC; border-color: #F7B7A6; color: var(--brand-deep);
+  box-shadow: 0 4px 12px -5px rgba(241, 89, 42, .45);
+}
+.hbtn--music[aria-pressed="true"] .hbtn__yt { animation: bgmBeat 2.4s ease-in-out infinite; }
+.hbtn--music[aria-pressed="true"] .hbtn__yt svg { animation: none; }
+@media (max-width: 374px) {
+  .hbtn--music { padding: 0 9px 0 7px; gap: 5px; }
+  .hbtn__yt { width: 24px; height: 17px; border-radius: 5px; }
+  .hbtn__yt svg { width: 13px; height: 13px; }
+  .hbtn--music .hbtn__txt { font-size: .7rem; }
+  html.large .hbtn--music .hbtn__txt { font-size: .66rem; }
+}
+
+/* ── 곡이 바뀔 때 — 화면 가운데·제목을 가리지 않는 작은 알약 토스트(탭바 바로 위) ── */
+.toast.toast--bgm {
+  top: auto; bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 12px);
+  max-width: 90%; padding: 7px 14px; border-radius: 999px;
+  font-size: .7rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em;
+  white-space: normal; overflow: visible; text-overflow: clip;
+  background: rgba(22, 21, 15, .84);
+  box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .55);
+  transform: translate(-50%, 10px);
+}
+.toast.toast--bgm.is-on { transform: translate(-50%, 0); }
+
+/* ── 꿀팁 2열 썸네일 카드 ─────────────────────────────────── */
+.card--tip .card__img { padding: 0; border: 0; background: #E7E2D8; text-align: left; }
+.card__num {
+  position: absolute; left: 9px; top: 9px; z-index: 2;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 22px; padding: 0 6px;
+  border-radius: 7px; background: rgba(22, 21, 15, .7);
+  color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: 0;
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+}
+.card--tip .card__meta { color: var(--ink-2); font-weight: 600; }
+
+/* ── '면' 카테고리 색 ─────────────────────────────────────── */
+.cat[data-cat="면"] { --c: #2C77D0; --t: #E9F1FC; --b: rgba(44, 119, 208, .26); }
+/* 하위 카테고리 7개 — 좁은 화면에서도 글자가 겹치지 않게 */
+.cats--sub .cat--sub { flex: 1 1 0; min-width: 0; }
+.cats--sub .cat__label { letter-spacing: -0.055em; }
+@media (max-width: 374px) {
+  .cats--sub { gap: 4px; }
+  .cats--sub .cat__label { font-size: .6rem; }
+}

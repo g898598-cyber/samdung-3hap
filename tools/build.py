@@ -56,6 +56,18 @@ def main():
             "license": p.get("license") or "",
             "page": p.get("page") or "",
         })
+    # v2.4.0 · 주방 꿀팁 썸네일 사진 출처도 함께 고지한다 (CC BY·CC BY-SA 는 지은이 표시 필요)
+    for i, t in enumerate(tips.get("tips", [])):
+        p = t.get("photo") or {}
+        if not p:
+            continue
+        photos.append({
+            "name": "주방 꿀팁 · " + (t.get("title") or ""),
+            "source": p.get("source") or "",
+            "artist": p.get("artist") or "",
+            "license": p.get("license") or "",
+            "page": p.get("page") or "",
+        })
     by_license = {}
     for p in photos:
         k = p["license"] or "자체 제작"

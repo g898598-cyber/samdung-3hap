@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:03:09+0900",
+ "generated": "2026-11-29T19:56:28+0900",
  "recipes": {
   "jeyuk": {
    "chuchu": {
@@ -2349,6 +2349,11 @@
     "url": "https://www.youtube.com/@1mincook/search?query=%EC%96%91%EB%85%90%EC%B9%98%ED%82%A8",
     "title": "1분요리 뚝딱이형에서 양념치킨 찾기",
     "author": "1분요리 뚝딱이형"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '지코바 99% 싱크로율 숯불양념치킨' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EC%A7%80%EC%BD%94%EB%B0%94%2099%25%20%EC%8B%B1%ED%81%AC%EB%A1%9C%EC%9C%A8%20%EC%88%AF%EB%B6%88%EC%96%91%EB%85%90%EC%B9%98%ED%82%A8"
    }
   },
   "ganjang-chicken": {
@@ -2369,6 +2374,11 @@
     "url": "https://www.youtube.com/@1mincook/search?query=%EA%B0%84%EC%9E%A5%EC%B9%98%ED%82%A8",
     "title": "1분요리 뚝딱이형에서 간장치킨 찾기",
     "author": "1분요리 뚝딱이형"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '교촌 허니콤보 부럽지 않은 단짠 간장치킨' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B5%90%EC%B4%8C%20%ED%97%88%EB%8B%88%EC%BD%A4%EB%B3%B4%20%EB%B6%80%EB%9F%BD%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EB%8B%A8%EC%A7%A0%20%EA%B0%84%EC%9E%A5%EC%B9%98%ED%82%A8"
    }
   },
   "crispy-chicken": {
@@ -2389,6 +2399,11 @@
     "url": "https://www.youtube.com/@1mincook/search?query=%ED%9B%84%EB%9D%BC%EC%9D%B4%EB%93%9C%EC%B9%98%ED%82%A8",
     "title": "1분요리 뚝딱이형에서 후라이드치킨 찾기",
     "author": "1분요리 뚝딱이형"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '겉바속촉 옛날 시장 후라이드치킨' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B2%89%EB%B0%94%EC%86%8D%EC%B4%89%20%EC%98%9B%EB%82%A0%20%EC%8B%9C%EC%9E%A5%20%ED%9B%84%EB%9D%BC%EC%9D%B4%EB%93%9C%EC%B9%98%ED%82%A8"
    }
   },
   "maneul-tongdak": {
@@ -2409,6 +2424,11 @@
     "url": "https://www.youtube.com/@1mincook/search?query=%EB%A7%88%EB%8A%98%ED%86%B5%EB%8B%AD",
     "title": "1분요리 뚝딱이형에서 마늘통닭 찾기",
     "author": "1분요리 뚝딱이형"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '겉바속촉 에어프라이어 마늘통닭' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B2%89%EB%B0%94%EC%86%8D%EC%B4%89%20%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%20%EB%A7%88%EB%8A%98%ED%86%B5%EB%8B%AD"
    }
   },
   "chicken-mayo": {
@@ -3245,6 +3265,380 @@
     "type": "search",
     "title": "옥주부(정종철)에서 '후무스 화환 토스트' 영상 찾기",
     "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%ED%9B%84%EB%AC%B4%EC%8A%A4%20%ED%99%94%ED%99%98%20%ED%86%A0%EC%8A%A4%ED%8A%B8"
+   }
+  },
+  "doenjang-samgyeopsal": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '구수한 된장 삼겹살구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EA%B5%AC%EC%88%98%ED%95%9C%20%EB%90%9C%EC%9E%A5%20%EC%82%BC%EA%B2%B9%EC%82%B4%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '구수한 된장 삼겹살구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EA%B5%AC%EC%88%98%ED%95%9C%20%EB%90%9C%EC%9E%A5%20%EC%82%BC%EA%B2%B9%EC%82%B4%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '구수한 된장 삼겹살구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EA%B5%AC%EC%88%98%ED%95%9C%20%EB%90%9C%EC%9E%A5%20%EC%82%BC%EA%B2%B9%EC%82%B4%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '구수한 된장 삼겹살구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B5%AC%EC%88%98%ED%95%9C%20%EB%90%9C%EC%9E%A5%20%EC%82%BC%EA%B2%B9%EC%82%B4%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "buchae-sal-steak": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '버터향 부채살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%B2%84%ED%84%B0%ED%96%A5%20%EB%B6%80%EC%B1%84%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '버터향 부채살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%B2%84%ED%84%B0%ED%96%A5%20%EB%B6%80%EC%B1%84%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '버터향 부채살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%B2%84%ED%84%B0%ED%96%A5%20%EB%B6%80%EC%B1%84%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '버터향 부채살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%B2%84%ED%84%B0%ED%96%A5%20%EB%B6%80%EC%B1%84%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   }
+  },
+  "honey-butter-salmon": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '달콤 꿀버터 연어구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%8B%AC%EC%BD%A4%20%EA%BF%80%EB%B2%84%ED%84%B0%20%EC%97%B0%EC%96%B4%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '달콤 꿀버터 연어구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%8B%AC%EC%BD%A4%20%EA%BF%80%EB%B2%84%ED%84%B0%20%EC%97%B0%EC%96%B4%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '달콤 꿀버터 연어구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%8B%AC%EC%BD%A4%20%EA%BF%80%EB%B2%84%ED%84%B0%20%EC%97%B0%EC%96%B4%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '달콤 꿀버터 연어구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%8B%AC%EC%BD%A4%20%EA%BF%80%EB%B2%84%ED%84%B0%20%EC%97%B0%EC%96%B4%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "garlic-butter-shrimp": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '버터 갈릭 새우구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%B2%84%ED%84%B0%20%EA%B0%88%EB%A6%AD%20%EC%83%88%EC%9A%B0%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '버터 갈릭 새우구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%B2%84%ED%84%B0%20%EA%B0%88%EB%A6%AD%20%EC%83%88%EC%9A%B0%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '버터 갈릭 새우구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%B2%84%ED%84%B0%20%EA%B0%88%EB%A6%AD%20%EC%83%88%EC%9A%B0%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '버터 갈릭 새우구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%B2%84%ED%84%B0%20%EA%B0%88%EB%A6%AD%20%EC%83%88%EC%9A%B0%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "cream-chicken-steak": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '크림 닭다리살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%ED%81%AC%EB%A6%BC%20%EB%8B%AD%EB%8B%A4%EB%A6%AC%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '크림 닭다리살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%ED%81%AC%EB%A6%BC%20%EB%8B%AD%EB%8B%A4%EB%A6%AC%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '크림 닭다리살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%ED%81%AC%EB%A6%BC%20%EB%8B%AD%EB%8B%A4%EB%A6%AC%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '크림 닭다리살 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%ED%81%AC%EB%A6%BC%20%EB%8B%AD%EB%8B%A4%EB%A6%AC%EC%82%B4%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   }
+  },
+  "pork-ribs-bbq": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '달콤 매콤 폭립' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%8B%AC%EC%BD%A4%20%EB%A7%A4%EC%BD%A4%20%ED%8F%AD%EB%A6%BD"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '달콤 매콤 폭립' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%8B%AC%EC%BD%A4%20%EB%A7%A4%EC%BD%A4%20%ED%8F%AD%EB%A6%BD%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '달콤 매콤 폭립' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%8B%AC%EC%BD%A4%20%EB%A7%A4%EC%BD%A4%20%ED%8F%AD%EB%A6%BD"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '달콤 매콤 폭립' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%8B%AC%EC%BD%A4%20%EB%A7%A4%EC%BD%A4%20%ED%8F%AD%EB%A6%BD"
+   }
+  },
+  "chadol-sukju-bokkeum": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '기름 없이 차돌 숙주볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EA%B8%B0%EB%A6%84%20%EC%97%86%EC%9D%B4%20%EC%B0%A8%EB%8F%8C%20%EC%88%99%EC%A3%BC%EB%B3%B6%EC%9D%8C"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '기름 없이 차돌 숙주볶음' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EA%B8%B0%EB%A6%84%20%EC%97%86%EC%9D%B4%20%EC%B0%A8%EB%8F%8C%20%EC%88%99%EC%A3%BC%EB%B3%B6%EC%9D%8C%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '기름 없이 차돌 숙주볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EA%B8%B0%EB%A6%84%20%EC%97%86%EC%9D%B4%20%EC%B0%A8%EB%8F%8C%20%EC%88%99%EC%A3%BC%EB%B3%B6%EC%9D%8C"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '기름 없이 차돌 숙주볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B8%B0%EB%A6%84%20%EC%97%86%EC%9D%B4%20%EC%B0%A8%EB%8F%8C%20%EC%88%99%EC%A3%BC%EB%B3%B6%EC%9D%8C"
+   }
+  },
+  "smoked-duck-buchu": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '훈제오리 부추볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%ED%9B%88%EC%A0%9C%EC%98%A4%EB%A6%AC%20%EB%B6%80%EC%B6%94%EB%B3%B6%EC%9D%8C"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '훈제오리 부추볶음' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%ED%9B%88%EC%A0%9C%EC%98%A4%EB%A6%AC%20%EB%B6%80%EC%B6%94%EB%B3%B6%EC%9D%8C%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '훈제오리 부추볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%ED%9B%88%EC%A0%9C%EC%98%A4%EB%A6%AC%20%EB%B6%80%EC%B6%94%EB%B3%B6%EC%9D%8C"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '훈제오리 부추볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%ED%9B%88%EC%A0%9C%EC%98%A4%EB%A6%AC%20%EB%B6%80%EC%B6%94%EB%B3%B6%EC%9D%8C"
+   }
+  },
+  "dakbal-bokkeum": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '밤에 생각나는 닭발볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%B0%A4%EC%97%90%20%EC%83%9D%EA%B0%81%EB%82%98%EB%8A%94%20%EB%8B%AD%EB%B0%9C%EB%B3%B6%EC%9D%8C"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '밤에 생각나는 닭발볶음' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%B0%A4%EC%97%90%20%EC%83%9D%EA%B0%81%EB%82%98%EB%8A%94%20%EB%8B%AD%EB%B0%9C%EB%B3%B6%EC%9D%8C%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '밤에 생각나는 닭발볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%B0%A4%EC%97%90%20%EC%83%9D%EA%B0%81%EB%82%98%EB%8A%94%20%EB%8B%AD%EB%B0%9C%EB%B3%B6%EC%9D%8C"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '밤에 생각나는 닭발볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%B0%A4%EC%97%90%20%EC%83%9D%EA%B0%81%EB%82%98%EB%8A%94%20%EB%8B%AD%EB%B0%9C%EB%B3%B6%EC%9D%8C"
+   }
+  },
+  "dakddongjip-bokkeum": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '쫄깃쫄깃 닭똥집볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EC%AB%84%EA%B9%83%EC%AB%84%EA%B9%83%20%EB%8B%AD%EB%98%A5%EC%A7%91%EB%B3%B6%EC%9D%8C"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '쫄깃쫄깃 닭똥집볶음' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EC%AB%84%EA%B9%83%EC%AB%84%EA%B9%83%20%EB%8B%AD%EB%98%A5%EC%A7%91%EB%B3%B6%EC%9D%8C%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '쫄깃쫄깃 닭똥집볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EC%AB%84%EA%B9%83%EC%AB%84%EA%B9%83%20%EB%8B%AD%EB%98%A5%EC%A7%91%EB%B3%B6%EC%9D%8C"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '쫄깃쫄깃 닭똥집볶음' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EC%AB%84%EA%B9%83%EC%AB%84%EA%B9%83%20%EB%8B%AD%EB%98%A5%EC%A7%91%EB%B3%B6%EC%9D%8C"
+   }
+  },
+  "tuna-steak": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '겉만 익힌 참치 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EA%B2%89%EB%A7%8C%20%EC%9D%B5%ED%9E%8C%20%EC%B0%B8%EC%B9%98%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '겉만 익힌 참치 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EA%B2%89%EB%A7%8C%20%EC%9D%B5%ED%9E%8C%20%EC%B0%B8%EC%B9%98%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '겉만 익힌 참치 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EA%B2%89%EB%A7%8C%20%EC%9D%B5%ED%9E%8C%20%EC%B0%B8%EC%B9%98%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '겉만 익힌 참치 스테이크' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EA%B2%89%EB%A7%8C%20%EC%9D%B5%ED%9E%8C%20%EC%B0%B8%EC%B9%98%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+   }
+  },
+  "samchi-gui": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '된장 발라 구수한 삼치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%90%9C%EC%9E%A5%20%EB%B0%9C%EB%9D%BC%20%EA%B5%AC%EC%88%98%ED%95%9C%20%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '된장 발라 구수한 삼치구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%90%9C%EC%9E%A5%20%EB%B0%9C%EB%9D%BC%20%EA%B5%AC%EC%88%98%ED%95%9C%20%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '된장 발라 구수한 삼치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%90%9C%EC%9E%A5%20%EB%B0%9C%EB%9D%BC%20%EA%B5%AC%EC%88%98%ED%95%9C%20%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '된장 발라 구수한 삼치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%90%9C%EC%9E%A5%20%EB%B0%9C%EB%9D%BC%20%EA%B5%AC%EC%88%98%ED%95%9C%20%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "galchi-gui": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '한 번만 뒤집는 갈치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%ED%95%9C%20%EB%B2%88%EB%A7%8C%20%EB%92%A4%EC%A7%91%EB%8A%94%20%EA%B0%88%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '한 번만 뒤집는 갈치구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%ED%95%9C%20%EB%B2%88%EB%A7%8C%20%EB%92%A4%EC%A7%91%EB%8A%94%20%EA%B0%88%EC%B9%98%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '한 번만 뒤집는 갈치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%ED%95%9C%20%EB%B2%88%EB%A7%8C%20%EB%92%A4%EC%A7%91%EB%8A%94%20%EA%B0%88%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '한 번만 뒤집는 갈치구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%ED%95%9C%20%EB%B2%88%EB%A7%8C%20%EB%92%A4%EC%A7%91%EB%8A%94%20%EA%B0%88%EC%B9%98%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "jogi-gui": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '노릇노릇 조기구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%85%B8%EB%A6%87%EB%85%B8%EB%A6%87%20%EC%A1%B0%EA%B8%B0%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '노릇노릇 조기구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%85%B8%EB%A6%87%EB%85%B8%EB%A6%87%20%EC%A1%B0%EA%B8%B0%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '노릇노릇 조기구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%85%B8%EB%A6%87%EB%85%B8%EB%A6%87%20%EC%A1%B0%EA%B8%B0%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '노릇노릇 조기구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%85%B8%EB%A6%87%EB%85%B8%EB%A6%87%20%EC%A1%B0%EA%B8%B0%EA%B5%AC%EC%9D%B4"
+   }
+  },
+  "dongpoyuk": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '입에서 녹는 동파육' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EC%9E%85%EC%97%90%EC%84%9C%20%EB%85%B9%EB%8A%94%20%EB%8F%99%ED%8C%8C%EC%9C%A1"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '입에서 녹는 동파육' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EC%9E%85%EC%97%90%EC%84%9C%20%EB%85%B9%EB%8A%94%20%EB%8F%99%ED%8C%8C%EC%9C%A1%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '입에서 녹는 동파육' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EC%9E%85%EC%97%90%EC%84%9C%20%EB%85%B9%EB%8A%94%20%EB%8F%99%ED%8C%8C%EC%9C%A1"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '입에서 녹는 동파육' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EC%9E%85%EC%97%90%EC%84%9C%20%EB%85%B9%EB%8A%94%20%EB%8F%99%ED%8C%8C%EC%9C%A1"
+   }
+  },
+  "kansho-shrimp": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '두 번 튀긴 깐쇼새우' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%91%90%20%EB%B2%88%20%ED%8A%80%EA%B8%B4%20%EA%B9%90%EC%87%BC%EC%83%88%EC%9A%B0"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '두 번 튀긴 깐쇼새우' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%91%90%20%EB%B2%88%20%ED%8A%80%EA%B8%B4%20%EA%B9%90%EC%87%BC%EC%83%88%EC%9A%B0%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '두 번 튀긴 깐쇼새우' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%91%90%20%EB%B2%88%20%ED%8A%80%EA%B8%B4%20%EA%B9%90%EC%87%BC%EC%83%88%EC%9A%B0"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '두 번 튀긴 깐쇼새우' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%91%90%20%EB%B2%88%20%ED%8A%80%EA%B8%B4%20%EA%B9%90%EC%87%BC%EC%83%88%EC%9A%B0"
+   }
+  },
+  "gopchang-gui": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '불맛 가득 소곱창구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EB%B6%88%EB%A7%9B%20%EA%B0%80%EB%93%9D%20%EC%86%8C%EA%B3%B1%EC%B0%BD%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '불맛 가득 소곱창구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EB%B6%88%EB%A7%9B%20%EA%B0%80%EB%93%9D%20%EC%86%8C%EA%B3%B1%EC%B0%BD%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분 요리 뚝딱이형에서 '불맛 가득 소곱창구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EB%B6%88%EB%A7%9B%20%EA%B0%80%EB%93%9D%20%EC%86%8C%EA%B3%B1%EC%B0%BD%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '불맛 가득 소곱창구이' 영상 찾기",
+    "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=%EB%B6%88%EB%A7%9B%20%EA%B0%80%EB%93%9D%20%EC%86%8C%EA%B3%B1%EC%B0%BD%EA%B5%AC%EC%9D%B4"
    }
   }
  }

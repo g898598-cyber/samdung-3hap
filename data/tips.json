@@ -1,41 +1,66 @@
 {
- "meta": {"version": "1.9.0", "updated": "2026-11-29", "title": "주방 꿀팁"},
+ "meta": {
+  "version": "2.4.0",
+  "updated": "2026-11-29",
+  "title": "주방 꿀팁"
+ },
  "tips": [
   {
    "emoji": "🧄",
    "tag": "손질",
    "title": "마늘 1분 만에 까기",
-   "sub": "칼등으로 눌러도, 병 흔들기도 필요 없어요",
+   "sub": "전자레인지 10초면 끝",
    "steps": [
     "마늘을 한 쪽씩 떼어 밑동(뿌리)을 칼로 2mm만 잘라 냅니다.",
     "전자레인지에 10초만 돌립니다. (500W 기준, 너무 돌리면 익어 버립니다)",
     "껍질을 엄지와 검지로 비틀면 한 번에 벗겨집니다.",
     "많이 깔 때는 마늘을 밀폐용기에 넣고 20초 세게 흔들어도 껍질이 벗겨집니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-01.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Matthew Pilachowski matthewpilachowski",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garlic_Bulbs_(Unsplash).jpg"
+   }
   },
   {
    "emoji": "🍳",
    "tag": "불·기름",
    "title": "기름 안 튀게 굽기",
-   "sub": "물기·소금·키친타월 세 가지만",
+   "sub": "물기만 닦아도 반은 성공",
    "steps": [
     "재료의 물기를 키친타월로 완전히 닦습니다. 기름이 튀는 건 대부분 물 때문입니다.",
     "팬이 충분히 달궈진 뒤(물 한 방울이 데굴데굴 구르는 정도) 재료를 넣습니다.",
     "소금을 살짝 뿌린 뒤 굽으면 튀는 기름이 줄어듭니다.",
     "생선·삼겹살처럼 기름이 많은 재료는 뚜껑을 살짝 덮고 중불에서 익히세요."
-   ]
+   ],
+   "image": "assets/images/tips/tip-02.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_egg_cooking_in_a_pan.jpg"
+   }
   },
   {
    "emoji": "🥬",
    "tag": "보관",
    "title": "대파·채소 오래 보관법",
-   "sub": "키친타월로 감아 세워 두면 2주",
+   "sub": "키친타월로 감아 세워 두기",
    "steps": [
     "대파는 씻지 말고 흙만 털어 키친타월로 감싸 세워 보관합니다.",
     "잎채소는 물기를 말린 뒤 키친타월을 깔고 밀폐용기에 눕혀 넣습니다.",
     "대파·쪽파가 남으면 송송 썰어 냉동하면 국·볶음에 바로 씁니다.",
     "오이·애호박은 물기를 닦고 랩으로 개별 포장하면 무르지 않습니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-03.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Mack Male from Edmonton, AB, Canada",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_onions_(331495843).jpg"
+   }
   },
   {
    "emoji": "🥘",
@@ -47,7 +72,14 @@
     "베이킹소다 2큰술을 넣고 10분 끓입니다.",
     "불을 끄고 20분 두면 탄 것이 저절로 일어납니다.",
     "수세미로 가볍게 닦고, 눌어붙은 코팅 팬은 금속 수세미를 쓰지 마세요."
-   ]
+   ],
+   "image": "assets/images/tips/tip-04.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Fisle Nor",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St%C3%B8pejern-kasserolle.jpg"
+   }
   },
   {
    "emoji": "🥩",
@@ -59,7 +91,14 @@
     "우유나 맛술에 10분 담갔다 닦아 내면 잡내가 크게 줄어듭니다.",
     "삶을 때는 생강·대파·통후추를 넣고 끓입니다.",
     "돼지고기는 앞다리살·목살이, 잡내가 적으려면 삼겹살이 좋습니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-05.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "avlxyz",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sliced_pork_belly_-_Bo_Ssam_Boiled_Pork_Belly_-_Sydney_Madang_Restaurant_AUD27_small.jpg"
+   }
   },
   {
    "emoji": "🥚",
@@ -71,19 +110,33 @@
     "6분 30초면 반숙, 10분이면 완숙입니다.",
     "건져서 바로 찬물에 5분 담급니다.",
     "계란을 굴려 금을 낸 뒤 껍질과 속 사이로 물이 들어가게 벗기면 매끈합니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-06.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "HumanChimera",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Perfectly_cooked_hard-boiled_egg_cross-section_showing_latebra_structure.jpg"
+   }
   },
   {
    "emoji": "🍚",
    "tag": "밥",
    "title": "밥 맛있게 짓기",
-   "sub": "30분 불리기 + 1:1.1",
+   "sub": "30분 불리고 10분 뜸",
    "steps": [
     "쌀은 3번 씻고 30분 불립니다.",
     "물은 쌀 1에 1.1 비율로 잡습니다. (불린 쌀 기준, 잡곡은 1.3)",
     "취사가 끝나면 10분 뜸을 들입니다.",
     "주걱으로 밥을 사방으로 풀어 주면 고슬고슬합니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-07.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Douglas Perkins",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg"
+   }
   },
   {
    "emoji": "🌶",
@@ -95,7 +148,14 @@
     "국물 요리에는 김치 대신 김치 국물 반 컵을 넣어 감칠맛을 냅니다.",
     "찌개에는 물엿 1큰술을 넣으면 둥근 맛이 납니다.",
     "너무 시면 김치를 물에 5분 헹궈 쓰세요."
-   ]
+   ],
+   "image": "assets/images/tips/tip-08.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "jqn (a flickr user)",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchi-01.jpg"
+   }
   },
   {
    "emoji": "🧊",
@@ -107,7 +167,14 @@
     "찬물에 20~30분 담가 해동합니다. (미지근한 물은 금지)",
     "급할 때는 비닐에 넣고 도마 위에서 10분마다 뒤집어 줍니다.",
     "해동한 고기는 다시 얼리지 말고 그날 다 쓰세요."
-   ]
+   ],
+   "image": "assets/images/tips/tip-09.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Tiefkuehlfan",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiefk%C3%BChlschublade.JPEG"
+   }
   },
   {
    "emoji": "🧅",
@@ -119,7 +186,14 @@
     "뿌리 쪽을 마지막에 자르면 매운 성분이 덜 나옵니다.",
     "칼에 물을 묻히고 썰면 눈물이 줄어듭니다.",
     "물에 담가 두면 매운맛이 빠지니 샐러드·무침에 좋습니다."
-   ]
+   ],
+   "image": "assets/images/tips/tip-10.jpg",
+   "photo": {
+    "source": "Wikimedia Commons",
+    "artist": "Colin",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Onion_on_White.JPG"
+   }
   }
  ]
 }

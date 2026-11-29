@@ -25,6 +25,8 @@ QUERY = {
     "songpyeon": "송편 만들기", "strawberry-cake": "딸기 생크림 케이크", "magic-soy": "만능간장",
     "jeyuk-sauce": "제육 양념장", "tteokbokki-sauce": "떡볶이 양념장", "sesame-salt-sauce": "참기름장",
     "garlic-sauce": "갈릭버터소스", "mayak-egg": "마약계란장",
+    "cream-chicken-steak": "크림 닭다리살 스테이크", "tuna-steak": "참치 스테이크",
+    "chadol-sukju-bokkeum": "차돌박이 숙주볶음",
 }
 
 
