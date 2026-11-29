@@ -128,6 +128,8 @@
 
   /* ── 공개 레시피 아카이브(지연 로드) ─────────────────────── */
   const PUB = { loaded: false, loading: false, recipes: [], meta: null, error: false };
+  /* v2.4.1 · 공개 레시피 사진표 (data/pub_photos.json). 없으면 분류 대표 사진으로 대신한다. */
+  const PUBPH = { loaded: false, map: {}, approx: {} };
   const PUB_PAGE = 24;
   function loadPublic() {
     if (PUB.loaded || PUB.loading) return;
@@ -141,8 +143,23 @@
         PUB.loaded = true;
         PUB.loading = false;
         route(true);
+        loadPubPhotos();
       })
       .catch(function () { PUB.error = true; PUB.loading = false; });
+  }
+  /* v2.4.1 · 공개 레시피 완성 사진표 — tools/pub_photos.py 가 만든다 */
+  function loadPubPhotos() {
+    if (PUBPH.loaded) return;
+    PUBPH.loaded = true;
+    fetch('data/pub_photos.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.map) return;
+        PUBPH.map = d.map;
+        (d.approx || []).forEach(function (id) { PUBPH.approx[id] = 1; });
+        if (location.hash.indexOf('#p/') === 0) route(true);
+      })
+      .catch(function () { });
   }
   function pubById(id) {
     for (let i = 0; i < PUB.recipes.length; i++) if (PUB.recipes[i].id === id) return PUB.recipes[i];
@@ -1294,16 +1311,55 @@
   }
 
   /* ── 화면: 공개 레시피 상세 (v1.2 · 원스크린 + 한국어 번역) ── */
-  /* v2.3.0 · 사진이 없는 공개 레시피도 조리 단계가 1.8초마다 영상처럼 넘어간다 */
-  function pubStory(r) {
-    const st = (r.steps || []).filter(Boolean).slice(0, 4);
-    if (st.length < 2) return '';
-    return '<div class="pstory" data-hero data-kind="story" aria-label="조리 단계 자동 낭독">' +
-      '<div class="pstory__bars" aria-hidden="true">' + st.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
-      '<span class="pstory__k">' + I.pot + '조리 순서 ' + st.length + '단계</span>' +
-      '<div class="pstory__box">' + st.map(function (s, i) {
-        return '<div class="pstory__st' + (i === 0 ? ' is-on' : '') + '"><em>' + (i + 1) + '</em><p>' + esc(s) + '</p></div>';
-      }).join('') + '</div>' +
+  /* v2.4.1 · 상단을 좌우 반반으로 — 왼쪽 완성 사진 / 오른쪽 재료(작게, 한눈에) */
+  const PUB_FALLBACK = { '반찬': 'sigeumchi-namul', '고기': 'jeyuk', '밥·덮밥·간식': 'bibimbap', '국·찌개': 'doenjang-jjigae' };
+
+  function pubPhoto(r) {
+    const slug = (PUBPH.map && PUBPH.map[r.id]) || PUB_FALLBACK[r.category] || 'bibimbap';
+    return { src: 'assets/images/' + slug + '.jpg', exact: !!(PUBPH.map && PUBPH.map[r.id]) && !PUBPH.approx[r.id] };
+  }
+
+  /* 요리에 어울리는 세쌍둥이 그림 — 작게 한 컷만 (사진 갈래에 맞춰) */
+  const CHIBI = {
+    't05_a.png': ['crispy-chicken', 'yangnyeom-chicken', 'ganjang-chicken', 'maneul-tongdak', 'dakgangjeong',
+      'kkanpunggi', 'cheese-buldak', 'dakgalbi', 'dakbokkeumtang', 'jjimdak', 'saewoo-bokkeumbap'],
+    's08.png': ['bibimbap', 'curry-rice', 'omurice', 'kimchi-bokkeumbap', 'jeyuk-deopbap', 'tuna-kimchi-rice',
+      'ganjang-egg-rice', 'tuna-mayo-deopbap', 'spam-mayo', 'chicken-mayo', 'gyudon', 'janchi-guksu', 'kalguksu',
+      'bibim-guksu', 'bibim-naengmyeon', 'mul-naengmyeon', 'tteokbokki', 'rabokki', 'yaki-udon'],
+    's13.png': ['doenjang-jjigae', 'sundubu-jjigae', 'kimchi-jjigae', 'budae-jjigae', 'miyeokguk', 'galbitang',
+      'samgyetang', 'yukgaejang', 'gamjatang', 'dongtae-jjigae', 'cheonggukjang', 'biji-jjigae', 'tteokguk',
+      'sundaeguk', 'galbi-jjim'],
+    's07.png': ['strawberry-cake', 'lemon-tart', 'marshmallow-cookie', 'cup-tiramisu', 'hotteok', 'yakgwa',
+      'bungeoppang', 'croffle', 'scone', 'egg-tart', 'dubai-cookie', 'souffle-pancake', 'yogurt-cheesecake',
+      'songpyeon', 'red-lace-cups', 'strawberry-santa']
+  };
+  function pubChibi(r) {
+    const slug = (pubPhoto(r).src || '').replace(/^assets\/images\//, '').replace(/\.jpg$/, '');
+    const keys = Object.keys(CHIBI);
+    for (let i = 0; i < keys.length; i++) if (CHIBI[keys[i]].indexOf(slug) > -1) return keys[i];
+    return 's15.png';
+  }
+
+  function pubHead(r, servings, f) {
+    const ing = (r.ingredients || []).map(function (x) { return scaleText(x, f); });
+    const ph = pubPhoto(r);
+    return '<div class="phead">' +
+      '<figure class="phead__pic">' +
+        '<img class="phead__img" src="' + ph.src + '" alt="' + esc(r.name) + ' 완성 사진" decoding="async" ' +
+          'onerror="this.parentNode.classList.add(&quot;is-noimg&quot;);this.remove()" />' +
+        '<span class="phead__noimg">' + I.pot + '<em>사진 준비 중</em></span>' +
+        '<span class="phead__tag' + (ph.exact ? '' : ' is-ref') + '">' + (ph.exact ? '완성 사진' : '참고 사진') + '</span>' +
+        '<span class="phead__chibi"><img src="assets/images/stickers/' + pubChibi(r) + '" alt="삼둥이 캐릭터" loading="lazy" /></span>' +
+      '</figure>' +
+      '<div class="phead__ing">' +
+        '<p class="phead__h"><img src="assets/images/stickers/s18.png" alt="" loading="lazy" />재료<em>' + servings + '인분</em></p>' +
+        '<ul class="phead__list">' +
+          (ing.length
+            ? ing.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('')
+            : '<li class="is-empty">원문에 재료가 비어 있어요</li>') +
+        '</ul>' +
+        '<span class="phead__more" aria-hidden="true">아래로 더<svg viewBox="0 0 24 24"><path d="M6 9.5 12 15.5 18 9.5"/></svg></span>' +
+      '</div>' +
     '</div>';
   }
 
@@ -1329,11 +1385,11 @@
 
     return '<div class="detail detail--one detail--pub">' +
       compactTop(r, servings, false, (r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피' + (nut.length ? ' · ' + nut.join(' · ') : '')) +
-      pubStory(r) +
+      pubHead(r, servings, f) +
       (r.nameEn ? '<p class="dorig">원문 · ' + esc(r.nameEn) + '</p>' : '') +
 
-      '<div class="dsec">' +
-        '<div class="dsec__h"><h2>재료</h2><span>' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기') + ' · ' + servings + '인분 기준</span></div>' +
+      '<div class="dsec dsec--ping">' +
+        '<div class="dsec__h"><h2>재료 전체</h2><span>' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기') + ' · ' + servings + '인분 기준 ' + (r.ingredients || []).length + '가지</span></div>' +
         '<div class="ing2">' + (ing || '<span class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</span>') + '</div>' +
         ((r.steps || []).length > 9 ? '' : '<p class="dguide">인분을 바꾸면 재료의 수량이 함께 바뀝니다.</p>') +
       '</div>' +
@@ -1346,7 +1402,7 @@
       '<details class="dmore"><summary>원문 출처 · 더 보기</summary><div class="dpanel">' +
         '<div class="srcline"><p>출처 · ' + esc(r.source) + '</p>' +
         '<a href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">원문 보기' + I.arrow + '</a>' +
-        '<p class="note-line">공개 데이터를 한국어로 옮긴 레시피입니다. 사진·3합 팁은 제공되지 않습니다.</p></div>' +
+        '<p class="note-line">공개 데이터를 한국어로 옮긴 레시피입니다. 원문에는 사진·3합 팁이 없어, 위 사진은 삼둥3합이 같은 이름·같은 갈래의 요리 사진 중에서 고른 것입니다(실제 완성 모습과 다를 수 있어요).</p></div>' +
       '</div></details>' +
 
       recipeShopSec(r) +
@@ -1536,6 +1592,7 @@
       bindDetailScroll();
       const s = $('#searchBox'); if (s) s.classList.remove('is-filled');
       requestAnimationFrame(startHeroPreview);
+      requestAnimationFrame(markPubHead);
     } else if (tab === 'home') {
       bindSearch();
     } else if (tab === 'my') {
@@ -1549,7 +1606,21 @@
   }
 
   /* 카드 제목이 카드 밖·하트 버튼과 겹치면 1px씩 줄여 들어가게 (기기 글씨 확대 대응) */
-  function fitHooks() {
+  /* v2.4.1 · 재료 칸이 스크롤되는 화면에서만 '아래로 더' 안내를 보여 준다 */
+  function markPubHead() {
+    const box = document.querySelector('.phead__ing');
+    if (!box) return;
+    const list = box.querySelector('.phead__list');
+    if (!list) return;
+    const sync = function () {
+      box.classList.toggle('is-more', list.scrollHeight - list.clientHeight - list.scrollTop > 8);
+    };
+    sync();
+    if (!list.dataset.moreBound) {
+      list.dataset.moreBound = '1';
+      list.addEventListener('scroll', sync, { passive: true });
+    }
+  }  function fitHooks() {
     const items = [];
     $$('.card').forEach(function (c) {
       const hook = c.querySelector('.card__hook');
@@ -1773,8 +1844,7 @@
 
   /* v2.3.0 · 상세 상단 조리 과정 히어로
      · video : 무음 MP4 를 바로 재생하고, 영상 시간에 맞춰 단계 자막·진행바를 바꾼다
-     · dyn   : 사진을 1.8초마다 다른 크롭·배율로 움직여 단계가 넘어가는 것처럼 보이게 한다
-     · story : 사진이 없는 공개 레시피 — 단계 글이 1.8초마다 밑에서 올라온다 */
+     · dyn   : 사진을 1.8초마다 다른 크롭·배율로 움직여 단계가 넘어가는 것처럼 보이게 한다 */
   const HERO_STEP_MS = 1800;
   const HERO_MOVE = [
     { s: 1.06, x: 0, y: 0, o: '50% 50%' },
@@ -1795,8 +1865,8 @@
     const box = document.querySelector('[data-hero]');
     if (!box) return;
     const kind = box.getAttribute('data-kind') || 'dyn';
-    const steps = box.querySelectorAll('.hmedia__step, .pstory__st');
-    const bars = box.querySelectorAll('.hmedia__bars i b, .pstory__bars i b');
+    const steps = box.querySelectorAll('.hmedia__step');
+    const bars = box.querySelectorAll('.hmedia__bars i b');
     if (steps.length < 2) return;
     const img = box.querySelector('.hmedia__poster');
     heroIdx = 0;
