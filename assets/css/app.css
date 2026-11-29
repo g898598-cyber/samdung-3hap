@@ -2257,3 +2257,86 @@ html.large .creator__t { font-size: 1.02rem; }
 .shortpanel__poster[hidden] { display: none !important; }
 .shortpanel__poster { background: #14100C; max-height: 52vh; }
 .shortpanel__poster img { object-position: center; }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.5.1 · 첫 화면에 음식 한 줄 — 세 사람의 한 끼 압축
+   (390×844 · 390×700 · 360×680 에서 스크롤 없이 썸네일 2열 한 줄)
+   ══════════════════════════════════════════════════════════════ */
+
+/* 0) 검색바 — 높이만 6px 줄인다 */
+.search { height: 44px; margin-top: 2px; }
+
+/* 1) 히어로 배너 — 폭·캐릭터는 그대로, 세로 높이만 줄인다 */
+.trio--home { padding: 6px 8px 6px 13px; gap: 6px; }
+.trio--home .trio__eyebrow { font-size: .62rem; }
+.trio--home strong { font-size: 1rem; }
+.trio--home .trio__sub { margin-top: 2px; font-size: .66rem; line-height: 1.3; }
+.trio--home .trio__pic img { height: 50px; }
+
+/* 2) 세 사람의 한 끼 — 설명 한 줄 · 버튼 3개는 가로 폭 그대로, 높이만 납작하게 */
+.creators { margin: 7px 0 0; padding: 8px 10px 9px; border-radius: 16px; }
+.creators__head { flex-direction: column; align-items: flex-start; gap: 0; }
+.creators__t { font-size: 1rem; line-height: 1.15; }
+.creators__s {
+  display: block; font-size: .68rem; font-weight: 700; color: #97735F;
+  letter-spacing: -.035em; line-height: 1.25; white-space: nowrap;
+}
+.creators__n { display: none; }
+.creators__row { gap: 6px; margin-top: 5px; }
+.creator {
+  flex-direction: row; justify-content: flex-start; align-items: center;
+  gap: 5px; padding: 2px 5px 2px 3px; border-radius: 11px;
+}
+.creator__ava { width: 36px; height: 36px; box-shadow: 0 0 0 2px #fff, 0 2px 5px -2px rgba(0, 0, 0, .3); }
+.creator__play { right: -1px; bottom: -1px; width: 12px; height: 12px; }
+.creator__play svg { width: 6.5px; height: 6.5px; }
+.creator__t { margin-top: 0; font-size: .76rem; letter-spacing: -.045em; }
+.creator__h { display: none; }
+html.large .creator__t { font-size: .82rem; }
+html.large .creators__t { font-size: 1.08rem; }
+html.large .creators__s { font-size: .7rem; }
+
+/* 3) 카테고리 6×2 — 타일 높이만 조금 줄인다 */
+.cats--grid { gap: 4px; margin-top: 8px; }
+.cats--grid .cat { padding: 5px 0 4px; gap: 2px; border-radius: 11px; }
+.cats--grid .cat__ico { width: 19px; height: 19px; }
+.cats--grid .cat__label { font-size: .58rem; }
+
+/* 4) 전체 레시피 줄 — 제목과 칩이 한 줄에 서도록 높이를 낮춘다 */
+.filterbar { margin: 8px 0 7px; gap: 5px; }
+.filterbar__title { font-size: .94rem; }
+.filterbar__title span { font-size: .76rem; }
+.filterbar .filters { gap: 5px; }
+.filterbar .chip { height: 28px; padding: 0 8px; font-size: .7rem; border-radius: 9px; }
+.filterbar .chip svg { width: 12px; height: 12px; }
+
+/* 5) 3합 목록 머리 — 썸네일이 첫 화면에 닿도록 여백만 다듬는다 */
+.section-head--slim { margin: 5px 0 8px; }
+.section-head--slim h2 { font-size: .9rem; }
+.section-head--slim .count { font-size: .74rem; }
+
+/* 6) 더 낮은 화면(카톡·삼성 인앱 브라우저 700px 안팎)은 한 번 더 조인다 */
+@media (max-height: 730px) {
+  .search { height: 42px; }
+  .trio--home { padding: 4px 6px 4px 12px; margin-top: 8px; }
+  .trio--home .trio__pic img { height: 44px; }
+  .trio--home strong { font-size: .98rem; }
+  .trio--home .trio__sub { font-size: .62rem; }
+  .creators { margin-top: 6px; padding: 7px 9px 8px; }
+  .creators__row { margin-top: 4px; }
+  .cats--grid { margin-top: 7px; }
+  .filterbar { margin: 7px 0 6px; }
+  .section-head--slim { margin: 4px 0 7px; }
+}
+
+/* 7) 좁은 화면(360px) — 이름이 로고 옆에서 잘리지 않게 */
+@media (max-width: 374px) {
+  .creators__s { font-size: .64rem; }
+  .creator__ava { width: 34px; height: 34px; }
+  .creator { gap: 4px; padding: 3px 4px 3px 3px; }
+  .creator__t { font-size: .7rem; }
+  html.large .creator__t { font-size: .74rem; }
+  html.large .creators__s { font-size: .66rem; }
+  .creator__play { width: 12px; height: 12px; }
+  .creator__play svg { width: 7px; height: 7px; }
+}

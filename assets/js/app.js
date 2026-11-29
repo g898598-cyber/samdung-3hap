@@ -538,7 +538,7 @@
     const cards = CREATORS.map(function (c) {
       const p = PEOPLE[c.k] || {};
       const ini = c.name.charAt(0);
-      return '<a class="creator" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer" style="--c:' + (p.color || '#F1592A') + '" aria-label="' + esc(c.name) + ' 유튜브 채널 열기">' +
+      return '<a class="creator" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer" style="--c:' + (p.color || '#F1592A') + '" aria-label="' + esc(c.name) + ' ' + esc(c.sub) + ' 유튜브 채널 열기">' +
         '<span class="creator__ava">' +
           '<img src="' + c.img + '" alt="' + esc(c.name) + ' 유튜브 채널 로고" loading="lazy" ' +
             'onerror="this.parentNode.classList.add(\'is-fallback\')" />' +
@@ -546,14 +546,14 @@
           '<em class="creator__play" aria-hidden="true">' + I.play + '</em>' +
         '</span>' +
         '<span class="creator__t">' + esc(c.name) + '</span>' +
-        '<span class="creator__h">' + esc(c.sub) + '</span>' +
       '</a>';
     }).join('');
+    /* v2.5.1 · 두 줄 설명(집밥 비법 + 비공식 앱 안내)을 한 줄로 합친다.
+       전문 안내는 푸터·상세에 그대로 남아 있다. */
     return '<section class="creators" aria-label="세 사람의 한 끼">' +
       '<div class="creators__head">' +
         '<p class="creators__t">세 사람의 <em>한 끼</em></p>' +
-        '<p class="creators__s">추추 · 어남선생 · 뚝딱이형의 집밥 비법</p>' +
-        '<p class="creators__n">' + NOTICE.short + '</p>' +
+        '<p class="creators__s">추추·어남선생·뚝딱이형 집밥 비법 · 공개 영상 정리한 비공식 앱</p>' +
       '</div>' +
       '<div class="creators__row">' + cards + '</div>' +
     '</section>';
@@ -665,7 +665,7 @@
           : (state.cat === '파티' ? '파티 음식' + (state.party ? ' · ' + state.party : '')
             : (state.cat === '디저트' ? '바이럴 디저트 · 간식' : state.cat + ' 레시피')));
       body =
-        '<div class="section-head"><h2>' + esc(headTitle) + '</h2><span class="count">' + list.length + '개</span></div>' +
+        '<div class="section-head section-head--slim"><h2>' + esc(headTitle) + '</h2><span class="count">' + list.length + '개</span></div>' +
         (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>'
           : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요') +
             '<div class="emptyacts"><button type="button" data-act="reset-filters">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>') +
