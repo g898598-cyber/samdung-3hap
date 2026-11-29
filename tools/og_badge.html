@@ -2,26 +2,30 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8" />
-<!-- 공유 카드(og-share.png) 좌상단에 얹을 '삼둥3합' 브랜드 배지.
+<!-- 공유 카드(og-share.png) '치킨 쪽' 좌하단에 얹을 '삼둥3합' 브랜드 배지.
      tools/og_badge.py 가 이 파일을 투명 배경으로 찍어 기존 카드 위에 합성한다.
-     카드 본그림(치킨·글씨·삼둥이)은 건드리지 않는다. -->
+     카드 본그림(치킨·글씨·삼둥이)은 건드리지 않는다.
+     흰 바탕 + 주황 테두리(카드의 주황 치킨 위에서도 또렷하게) + 앱 아이콘 + 삼둥3합. -->
 <style>
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-ExtraBold.woff2"); font-weight: 800; }
   @font-face { font-family: P; src: url("../assets/fonts/Pretendard-Bold.woff2"); font-weight: 700; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { background: transparent; }
   body { font-family: P, sans-serif; -webkit-font-smoothing: antialiased; }
-  .wrap { display: inline-block; padding: 8px; }
+  .wrap { display: inline-block; padding: 16px; }
   .b {
-    display: inline-flex; align-items: center; gap: 9px;
-    height: 50px; padding: 0 16px 0 8px; border-radius: 999px;
-    background: linear-gradient(180deg, #FFFFFF 0%, #FFF8EE 100%);
-    box-shadow: 0 5px 14px rgba(120, 52, 10, .22), 0 0 0 2.5px rgba(246, 214, 172, .95),
-      inset 0 1px 0 rgba(255, 255, 255, .9);
+    display: inline-flex; align-items: center; gap: 18px;
+    height: 144px; padding: 0 36px 0 16px; border-radius: 999px;
+    border: 6px solid transparent;
+    background-image: linear-gradient(180deg, #FFFFFF 0%, #FFF7EE 100%),
+                      linear-gradient(135deg, #FF9A3C 0%, #F0500A 100%);
+    background-origin: border-box; background-clip: padding-box, border-box;
+    box-shadow: 0 10px 26px rgba(90, 35, 5, .34), inset 0 2px 0 rgba(255, 255, 255, .9);
   }
-  .b img { width: 36px; height: 36px; border-radius: 11px; display: block;
-    box-shadow: 0 2px 6px rgba(120, 52, 10, .25); }
-  .b span { font-weight: 800; font-size: 27px; letter-spacing: -0.035em; color: #2B1508; white-space: nowrap; }
+  .b img { width: 94px; height: 94px; border-radius: 25px; display: block; flex: none;
+    box-shadow: 0 3px 8px rgba(120, 52, 10, .22); }
+  .b span { font-weight: 800; font-size: 70px; letter-spacing: -0.035em;
+    color: #2B1508; white-space: nowrap; }
   .b span em { font-style: normal; color: #E23A0B; }
 </style>
 </head>
