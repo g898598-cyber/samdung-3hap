@@ -1406,17 +1406,23 @@
       '</section>' +
 
       '<section class="aboutsec">' +
-        '<h2>음악 (BGM)</h2>' +
+        '<h2>음악 (BGM) — 뮤직티 발매곡</h2>' +
         '<p><b>BGM: 뮤직티 (Music Tea) · 제작 전상숙</b></p>' +
-        '<p>앱 배경음악은 뮤직티의 크리스마스 카페 연주 앨범 《Christmas Lights and Coffee》 다섯 곡입니다. 하단 미니 플레이어에서 재생·일시정지와 다음 곡 넘기기를 할 수 있습니다.</p>' +
+        '<p>앱 배경음악은 뮤직티가 디스트로키드·애플뮤직·유튜브 등에 <b>정식 발매한 곡</b>입니다. 상단 헤더 오른쪽 <b>[🎵 음악]</b> 버튼을 한 번 누르면 재생·일시정지, 길게 누르면 다음 곡으로 넘어갑니다. 요리 상세 화면에서는 오른쪽 아래 작은 음표 버튼으로 똑같이 쓸 수 있습니다.</p>' +
         '<ul class="plain">' +
-          '<li>눈 내리는 모퉁이 카페 · Snowfall on the Corner Cafe</li>' +
-          '<li>조용한 거리의 불빛 · Christmas Lights on Quiet Streets</li>' +
-          '<li>벽난로와 시나몬 · Fireplace and Cinnamon</li>' +
-          '<li>창가의 소나무 · Pine Trees in the Window</li>' +
-          '<li>느린 크리스마스 아침 · A Slow Christmas Morning</li>' +
+          '<li>Coffee Steam on the Window · 싱글 (2026.01.23)</li>' +
+          '<li>Sunday Table · 앨범 《Beyond the Hours》 (2025.07.04)</li>' +
+          '<li>Morning in this corner · 싱글 (2025.07.04)</li>' +
+          '<li>Clear Mind · 앨범 《Beyond the Hours》 (2025.07.04)</li>' +
+          '<li>Sunlit You · 싱글 (2025.07.05)</li>' +
+          '<li>Light on the Wall · 앨범 《Beyond the Hours》 (2025.07.04)</li>' +
+          '<li>Snowfall on the Corner Cafe · 《Christmas Lights and Coffee》</li>' +
+          '<li>Christmas Lights on Quiet Streets · 《Christmas Lights and Coffee》</li>' +
+          '<li>Fireplace and Cinnamon · 《Christmas Lights and Coffee》</li>' +
+          '<li>Pine Trees in the Window · 《Christmas Lights and Coffee》</li>' +
+          '<li>A Slow Christmas Morning · 《Christmas Lights and Coffee》</li>' +
         '</ul>' +
-        '<p class="small">음원은 용량과 데이터를 아끼려고 96kbps MP3로 줄였습니다. <a href="https://www.youtube.com/@Musictop2010" data-ext target="_blank" rel="noopener noreferrer">뮤직티 음악 유튜브 채널(Music top2010)</a>에서도 들으실 수 있습니다.</p>' +
+        '<p class="small">앞의 여섯 곡은 발매 음원의 공식 미리듣기(30초 클립)를 두 번씩 들려 드리고, 뒤의 다섯 곡은 겨울 카페 앨범 《Christmas Lights and Coffee》 전곡입니다. 음원은 용량과 데이터를 아끼려고 96kbps MP3로 줄였습니다. <a href="https://www.youtube.com/@%EB%AE%A4%EC%A7%81%ED%8B%B0" data-ext target="_blank" rel="noopener noreferrer">뮤직티 공식 아티스트 채널(@뮤직티)</a>에서도 들으실 수 있습니다.</p>' +
       '</section>' +
 
       '<section class="aboutsec">' +
@@ -2418,31 +2424,42 @@
      모바일 브라우저 정책상 소리는 사용자의 첫 탭에서 시작하고,
      한 번 끄면(store.bgm='off') 다음부터는 스스로 켜지 않는다. */
   const BGM_TRACKS = [
-    { f: 'assets/audio/bgm-01-snowfall.mp3', ko: '눈 내리는 모퉁이 카페' },
-    { f: 'assets/audio/bgm-02-christmas-lights.mp3', ko: '조용한 거리의 불빛' },
-    { f: 'assets/audio/bgm-03-fireplace.mp3', ko: '벽난로와 시나몬' },
-    { f: 'assets/audio/bgm-04-pine-trees.mp3', ko: '창가의 소나무' },
-    { f: 'assets/audio/bgm-05-slow-morning.mp3', ko: '느린 크리스마스 아침' }
+    { f: 'assets/audio/bgm-01-coffee-steam.mp3', ko: 'Coffee Steam on the Window', alb: '싱글 · 2026.01.23' },
+    { f: 'assets/audio/bgm-02-sunday-table.mp3', ko: 'Sunday Table', alb: '앨범 《Beyond the Hours》' },
+    { f: 'assets/audio/bgm-03-morning-corner.mp3', ko: 'Morning in this corner', alb: '싱글 · 2025.07.04' },
+    { f: 'assets/audio/bgm-04-clear-mind.mp3', ko: 'Clear Mind', alb: '앨범 《Beyond the Hours》' },
+    { f: 'assets/audio/bgm-05-sunlit-you.mp3', ko: 'Sunlit You', alb: '싱글 · 2025.07.05' },
+    { f: 'assets/audio/bgm-06-light-on-the-wall.mp3', ko: 'Light on the Wall', alb: '앨범 《Beyond the Hours》' },
+    { f: 'assets/audio/bgm-07-snowfall.mp3', ko: 'Snowfall on the Corner Cafe', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-08-christmas-lights.mp3', ko: 'Christmas Lights on Quiet Streets', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-09-fireplace.mp3', ko: 'Fireplace and Cinnamon', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-10-pine-trees.mp3', ko: 'Pine Trees in the Window', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-11-slow-morning.mp3', ko: 'A Slow Christmas Morning', alb: '《Christmas Lights and Coffee》' }
   ];
   const BGM_GLYPH = {
     play: '<svg viewBox="0 0 24 24"><path d="M9.4 6.2v11.6L19 12z" fill="currentColor" stroke="none"/></svg>',
     pause: '<svg viewBox="0 0 24 24"><rect x="8" y="6" width="3.4" height="12" rx="1.3" fill="currentColor" stroke="none"/><rect x="12.6" y="6" width="3.4" height="12" rx="1.3" fill="currentColor" stroke="none"/></svg>'
   };
-  const bgmBar = $('#bgmBar');
-  const bgmEl = bgmBar ? new Audio() : null;
+  const bgmToggleEl = $('#bgmToggle');   // 상단 헤더 [🎵 음악]
+  const bgmFabEl = $('#bgmFab');         // 요리 상세 오른쪽 아래 원형 버튼
+  const bgmEl = (bgmToggleEl || bgmFabEl) ? new Audio() : null;
   const bgmState = { idx: 0, on: false, started: false };
+  const BGM_PREVIEWS = 6;   // 앞 6곽은 발매 음원의 30초 미리듣기 — 두 번 들려주고 다음 곡으로
+  let bgmPass = 0;
+  let bgmHoldFired = false;              // 길게 눌러 곡을 넘겼으면 뒤따라오는 click 은 무시
 
   function bgmPaint() {
-    if (!bgmBar) return;
+    if (!bgmEl) return;
     const t = BGM_TRACKS[bgmState.idx];
-    bgmBar.dataset.state = bgmState.on ? 'on' : 'off';
-    $('#bgmTitle').textContent = bgmState.started ? t.ko : '뮤직티 BGM';
-    $('#bgmSub').textContent = bgmState.started
-      ? '뮤직티 · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length
-      : '크리스마스 카페 연주 5곡';
-    $('#bgmPlay').innerHTML = bgmState.on ? BGM_GLYPH.pause : BGM_GLYPH.play;
-    $('#bgmToggle').setAttribute('aria-pressed', String(bgmState.on));
-    $('#bgmToggle').setAttribute('aria-label', bgmState.on ? '뮤직티 BGM 일시정지' : '뮤직티 BGM 재생');
+    const label = bgmState.on
+      ? '배경음악 일시정지 — 길게 누르면 다음 곡'
+      : '배경음악 재생 — 길게 누르면 다음 곡';
+    [bgmToggleEl, bgmFabEl].forEach(function (b) {
+      if (!b) return;
+      b.setAttribute('aria-pressed', String(bgmState.on));
+      b.setAttribute('aria-label', label);
+      b.title = '뮤직티 · ' + t.ko + ' (' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length + ')';
+    });
   }
 
   function bgmSession() {
@@ -2458,15 +2475,19 @@
 
   function bgmLoad(i) {
     bgmState.idx = (i + BGM_TRACKS.length) % BGM_TRACKS.length;
+    bgmPass = 0;
     bgmEl.src = BGM_TRACKS[bgmState.idx].f;
     bgmEl.load();
     bgmSession();
     bgmPaint();
   }
-
   function bgmPlay() {
     if (!bgmEl) return;
-    if (!bgmState.started) { bgmState.started = true; bgmLoad(bgmState.idx); }
+    if (!bgmState.started) {
+      bgmState.started = true;
+      bgmLoad(bgmState.idx);
+      toast('🎵 ' + BGM_TRACKS[bgmState.idx].ko + ' · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length + ' — 길게 누르면 다음 곡');
+    }
     bgmEl.volume = 0.55;
     const p = bgmEl.play();
     if (p && p.catch) p.catch(function () { bgmState.on = false; bgmPaint(); });
@@ -2483,19 +2504,42 @@
     bgmPlay();
   }
 
-  function bgmNext() {
+  function bgmNext(silent) {
     if (!bgmEl) return;
     bgmState.started = true;
     bgmLoad(bgmState.idx + 1);
     bgmPlay();
+    if (!silent) toast('다음 곡 · ' + BGM_TRACKS[bgmState.idx].ko + ' (' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length + ')');
   }
 
-  /* 첫 탭(플레이어 밖)에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
+  /* 첫 탭(음악 버튼 밖)에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
   function bgmFirstTap(e) {
-    if (e.target && e.target.closest && e.target.closest('#bgmBar')) return;
+    if (e.target && e.target.closest && e.target.closest('#bgmToggle, #bgmFab')) return;
     document.removeEventListener('pointerdown', bgmFirstTap, true);
     if (store.bgm === 'off') return;
     bgmPlay();
+  }
+
+  /* 한 번 누르면 재생/일시정지, 0.55초 이상 누르고 있으면 다음 곡 (헤더 버튼·상세 원형 버튼 공통) */
+  function bgmBind(el) {
+    if (!el) return;
+    let hold = null;
+    el.addEventListener('pointerdown', function () {
+      bgmHoldFired = false;
+      clearTimeout(hold);
+      hold = setTimeout(function () {
+        bgmHoldFired = true;
+        bgmNext();
+      }, 550);
+    });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) {
+      el.addEventListener(ev, function () { clearTimeout(hold); });
+    });
+    el.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    el.addEventListener('click', function () {
+      if (bgmHoldFired) { bgmHoldFired = false; return; }
+      bgmToggle();
+    });
   }
 
   if (bgmEl) {
@@ -2506,14 +2550,30 @@
     document.body.appendChild(bgmEl);
     bgmEl.addEventListener('playing', function () { bgmState.on = true; bgmPaint(); });
     bgmEl.addEventListener('pause', function () { bgmState.on = false; bgmPaint(); });
-    bgmEl.addEventListener('ended', function () { bgmNext(); });
+    bgmEl.addEventListener('ended', function () {
+      // 짧은 미리듣기 클립은 한 번 더 반복한 뒤 다음 곡으로
+      if (bgmState.idx < BGM_PREVIEWS && bgmPass < 1) {
+        bgmPass++;
+        try { bgmEl.currentTime = 0; } catch (e) { }
+        bgmEl.play();
+        return;
+      }
+      bgmNext(true);
+    });
     bgmEl.addEventListener('error', function () {
       if (bgmState.on) toast('음악을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.');
       bgmState.on = false; bgmPaint();
     });
-    $('#bgmToggle').addEventListener('click', function () { bgmToggle(); });
-    $('#bgmNext').addEventListener('click', function () { bgmNext(); });
+    bgmBind(bgmToggleEl);
+    bgmBind(bgmFabEl);
     bgmPaint();
+    /* 첫 곡을 미리 받아 두어 첫 탭에 바로 소리가 나게 (데이터를 아끼려 1.5초 뒤·한 번만) */
+    setTimeout(function () {
+      if (bgmState.started || store.bgm === 'off') return;
+      bgmEl.preload = 'auto';
+      bgmEl.src = BGM_TRACKS[0].f;
+      bgmEl.load();
+    }, 1500);
     if (store.bgm !== 'off') document.addEventListener('pointerdown', bgmFirstTap, true);
     if ('mediaSession' in navigator && navigator.mediaSession && navigator.mediaSession.setActionHandler) {
       try {

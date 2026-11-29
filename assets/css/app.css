@@ -65,37 +65,70 @@ svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width:
 .appbar {
   position: sticky; top: 0; z-index: 30;
   display: flex; align-items: center; justify-content: space-between;
-  gap: 12px;
-  padding: calc(env(safe-area-inset-top) + 12px) 18px 12px;
+  gap: 8px;
+  padding: calc(env(safe-area-inset-top) + 12px) 14px 12px;
   background: rgba(247, 245, 241, .92);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
 }
-.brand { display: flex; align-items: center; gap: 9px; min-height: 44px; }
+.brand { display: flex; align-items: center; gap: 8px; min-height: 44px; min-width: 0; flex: 0 1 auto; }
 .brand__mark {
   width: 40px; height: 40px; border-radius: 13px; overflow: hidden;
   box-shadow: 0 4px 10px rgba(241, 89, 42, .22);
   flex: none;
 }
 .brand__mark img { width: 100%; height: 100%; object-fit: cover; }
-.brand__word { font-size: 1.28rem; font-weight: 800; letter-spacing: -0.045em; }
+.brand__word { font-size: 1.24rem; font-weight: 800; letter-spacing: -0.045em; white-space: nowrap; }
 .brand__word em { font-style: normal; color: var(--brand); }
 
-.scale-btn {
-  display: flex; align-items: center; gap: 6px;
-  height: 40px; padding: 0 13px 0 11px;
+/* 헤더 오른쪽 — [🎵 음악] + [가 큰 글씨] 같은 크기의 알약 버튼 두 개 */
+.appbar__acts { display: flex; align-items: center; gap: 6px; flex: none; }
+.hbtn {
+  display: inline-flex; align-items: center; gap: 5px;
+  flex: 0 0 auto;
+  height: 40px; padding: 0 11px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
   color: var(--ink-2);
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
   transition: background .16s, border-color .16s, color .16s;
 }
-.scale-btn__ga { font-size: .95rem; font-weight: 700; line-height: 1; }
-.scale-btn__txt { font-size: .72rem; font-weight: 600; letter-spacing: -0.01em; }
-.scale-btn[aria-pressed="true"] { background: var(--brand-soft); border-color: #F7C7B5; color: var(--brand-deep); }
+.hbtn__ico { flex: none; display: inline-flex; width: 17px; height: 17px; }
+.hbtn__ico svg { width: 17px; height: 17px; stroke-width: 1.8; }
+.hbtn__ga { font-size: .95rem; font-weight: 700; line-height: 1; }
+.hbtn__txt { font-size: .72rem; font-weight: 600; letter-spacing: -0.01em; }
+.hbtn--music { color: var(--brand-deep); }
+.hbtn--music[aria-pressed="true"] {
+  background: var(--brand); border-color: var(--brand); color: #fff;
+  box-shadow: 0 4px 12px -4px rgba(241, 89, 42, .55);
+}
+.hbtn--music[aria-pressed="true"] .hbtn__ico { animation: bgmBeat 2.4s ease-in-out infinite; }
+.hbtn--scale[aria-pressed="true"] { background: var(--brand-soft); border-color: #F7C7B5; color: var(--brand-deep); }
+
+/* 좁은 화면(360px)에서도 로고·음악·큰 글씨가 한 줄에 들어가게 */
+@media (max-width: 374px) {
+  .appbar { padding-left: 12px; padding-right: 12px; gap: 6px; }
+  .brand { gap: 6px; }
+  .brand__mark { width: 36px; height: 36px; border-radius: 12px; }
+  .brand__word { font-size: 1.1rem; }
+  .appbar__acts { gap: 5px; }
+  .hbtn { padding: 0 9px; gap: 4px; }
+  .hbtn__ico, .hbtn__ico svg { width: 16px; height: 16px; }
+  .hbtn__txt { font-size: .68rem; }
+}
+/* 큰 글씨 모드에서도 헤더는 한 줄 유지 */
+html.large .brand__word { font-size: 1.12rem; }
+html.large .hbtn__ga { font-size: .9rem; }
+html.large .hbtn__txt { font-size: .68rem; }
+@media (max-width: 374px) {
+  html.large .brand__word { font-size: 1rem; }
+  html.large .hbtn__txt { font-size: .64rem; }
+}
 
 /* ── 페이지 기본 ──────────────────────────────────────────── */
-.view { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 82px); }
+.view { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 28px); }
 .page { padding: 0 18px; }
 
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 22px 0 12px; }
@@ -354,7 +387,7 @@ html.large .creator__t { font-size: .92rem; }
 .memo-hint { margin-top: 6px; font-size: .72rem; color: var(--ink-3); text-align: right; }
 
 /* ══ 상세 화면 ═════════════════════════════════════════════════ */
-.detail { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 82px); }
+.detail { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 28px); }
 .view--detail .detail { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 .detail__top {
   position: sticky; top: 0; z-index: 30;
@@ -1920,68 +1953,29 @@ html.large .story__b b { font-size: 1.32rem; }
 .crlist .crw { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
 .crlist .crw a { overflow-wrap: anywhere; }
 
-/* ══ 뮤직티 BGM 미니 플레이어 (v2.2.0) ══════════════════════════ */
-.bgm {
-  position: fixed; left: 12px; right: 12px;
-  bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 10px);
+/* ══ 뮤직티 BGM (v2.2.1) · 상단 헤더 [🎵 음악] + 상세 화면 작은 원형 버튼 ══
+   하단을 가리던 큰 플로팅 바를 없애고, 헤더의 [가 큰 글씨] 옆 같은 크기 알약으로 옮겼다.
+   목록 화면은 헤더 버튼(.hbtn--music), 요리 상세(원스크린)는 오른쪽 아래 작은 원형 버튼을 쓴다. */
+@keyframes bgmBeat { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.12); } }
+.bgm-fab {
+  position: fixed; right: 12px;
+  bottom: calc(env(safe-area-inset-bottom) + 12px);
   z-index: 38;
-  display: flex; align-items: center; gap: 2px;
-  padding: 6px 8px 6px 6px;
+  display: none; align-items: center; justify-content: center;
+  width: 42px; height: 42px; border-radius: 50%;
   border: 1px solid var(--line);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, .97);
-  box-shadow: 0 10px 26px rgba(22, 21, 15, .13);
+  background: rgba(255, 255, 255, .94);
+  color: var(--brand-deep);
+  box-shadow: 0 6px 18px rgba(22, 21, 15, .14);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
-  transition: box-shadow .18s;
+  -webkit-tap-highlight-color: transparent;
 }
-.bgm__main {
-  display: flex; align-items: center; gap: 9px;
-  flex: 1 1 auto; min-width: 0;
-  padding: 0 2px; text-align: left;
-}
-.bgm__note {
-  flex: none; width: 34px; height: 34px; border-radius: 12px;
-  display: flex; align-items: center; justify-content: center;
-  background: var(--brand-soft); color: var(--brand-deep);
-}
-.bgm__note svg { width: 17px; height: 17px; stroke-width: 1.8; }
-.bgm[data-state="on"] .bgm__note { animation: bgmBeat 2.6s ease-in-out infinite; }
-@keyframes bgmBeat { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.08); } }
-.bgm__txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.22; }
-.bgm__txt b {
-  font-size: .82rem; font-weight: 800; letter-spacing: -.03em; color: var(--ink);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.bgm__txt i { margin-top: 1px; font-style: normal; font-size: .68rem; font-weight: 600; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.bgm__btn {
-  flex: none; width: 34px; height: 34px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  background: var(--brand); color: #fff;
-  box-shadow: 0 4px 10px rgba(241, 89, 42, .28);
-}
-.bgm__btn svg { width: 17px; height: 17px; }
-.bgm__next {
-  flex: none; width: 32px; height: 32px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center; color: var(--ink-2);
-}
-.bgm__next svg { width: 17px; height: 17px; }
-.bgm__yt {
-  flex: none; align-self: stretch; display: flex; align-items: center;
-  padding: 0 6px 0 9px; margin-left: 1px;
-  border-left: 1px solid var(--line-2);
-  font-size: .68rem; font-weight: 800; letter-spacing: -.02em; color: var(--brand-deep);
-}
-/* 요리 상세(원스크린)에서는 화면을 가리지 않게 오른쪽 아래 작은 버튼 하나로 */
-body.is-detail .bgm {
-  left: auto; right: 12px;
-  bottom: calc(env(safe-area-inset-bottom) + 12px);
-  padding: 4px; border-radius: 999px; gap: 0;
-}
-body.is-detail .bgm__note,
-body.is-detail .bgm__txt,
-body.is-detail .bgm__next,
-body.is-detail .bgm__yt { display: none; }
-body.is-detail .bgm__main { flex: none; padding: 0; }
-body.is-detail .bgm__btn { width: 38px; height: 38px; }
-body.is-detail .bgm__btn svg { width: 18px; height: 18px; }
+body.is-detail .bgm-fab { display: flex; }
+.bgm-fab svg { width: 19px; height: 19px; stroke-width: 1.8; }
+.bgm-fab[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; box-shadow: 0 6px 18px -4px rgba(241, 89, 42, .5); }
+.bgm-fab[aria-pressed="true"] svg { animation: bgmBeat 2.4s ease-in-out infinite; }
+
+/* 즉시 누르는 느낌 — 손을 누르고 있는 동안 살짝 줄어든다 */
+.hbtn--music:active, .bgm-fab:active { transform: scale(.96); }
+
