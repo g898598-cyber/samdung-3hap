@@ -57,8 +57,23 @@ def main():
     for p in photos:
         k = p["license"] or "자체 제작"
         by_license[k] = by_license.get(k, 0) + 1
+    # 조리도구 상품 사진 출처 (CC BY · CC BY-SA 는 지은이 표시가 필요하다)
+    tool_credits = []
+    tp = os.path.join(ROOT, "data/tool_credits.json")
+    if os.path.exists(tp):
+        with open(tp, encoding="utf-8") as f:
+            td = json.load(f)
+        import re as _re
+
+        def _plain(t):
+            return _re.sub(r"<[^>]+>", "", t or "").strip()
+
+        for tid, v in sorted(td.items()):
+            tool_credits.append({"id": tid, "name": v.get("name", ""), "artist": _plain(v.get("artist")),
+                                 "license": v.get("license", ""), "page": v.get("page", "")})
     credits = {
         "version": recipes["meta"].get("version", ""),
+        "tools": tool_credits,
         "total": len(photos),
         "byLicense": by_license,
         "photos": photos,
