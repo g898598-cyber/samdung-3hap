@@ -6,7 +6,7 @@
   "2) 발급받은 링크를 items 안 해당 상품의 url 에 붙여넣고 status 를 'connected' 로 바꿉니다.",
   "3) 새 상품을 추가하려면 items 에 같은 형식으로 한 줄 추가하고, data/recipes.json 의",
   "   recipes[].tools / recipes[].shopping 배열에 그 id 를 적습니다.",
-  "4) 요리건강tv 연동: tv.url 에 채널 주소를 넣으면 레시피마다 '요리건강tv에서 보기' 버튼이 나타납니다.",
+  "4) 삼둥3합 유튜브 연동: tv.url 에 채널 주소를 넣으면 레시피마다 '삼둥3합에서 보기' 버튼이 나타납니다.",
   "5) status 가 pending 이면 url 은 일반 네이버쇼핑 검색으로 열립니다(수수료 없음). 대가성 문구는 항상 표시됩니다."
  ],
  "program": {
@@ -17,9 +17,9 @@
   "issuedLinks": "https://brandconnect.naver.com/1022104429006912/affiliate/products-link"
  },
  "tv": {
-  "name": "요리건강tv",
-  "url": "https://www.youtube.com/@요리건강tv",
-  "note": "유튜브 @요리건강tv 채널(확인됨). 레시피 상세의 구매 영역 위에 '요리건강tv에서 보기' 카드가 표시됩니다."
+  "name": "삼둥3합",
+  "url": "https://www.youtube.com/@삼둥3합",
+  "note": "유튜브 @삼둥3합 채널(2026-11-29 채널명 변경 확인, HTTP 200). 레시피 상세의 구매 영역 위에 '삼둥3합에서 보기' 카드가 표시됩니다."
  },
  "disclosure": "이 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매 시 일정액의 수수료를 받을 수 있습니다. 가격과 재고는 판매처 기준입니다.",
  "items": {
