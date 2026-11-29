@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   삼둥이의3합 · app.js  (v1.2)
+   삼둥3합 · app.js  (v1.2)
    추추 · 어남선생 · 뚝딱이형 — 세 사람의 한 끼
    (옥주부는 공식 3합에서 빼고 '참고 영상'으로만 쓴다)
    + 공개 레시피 아카이브(식약처·TheMealDB) + 없는 요리 영상 바로찾기
@@ -40,7 +40,14 @@
     { id: '양식', label: '양식' },
     { id: '기타', label: '기타' }
   ];
-  const SORTS = ['추천 순', '시간 짧은 순', '가나다 순'];
+  /* v2.1.0 · 정렬 네 가지 — 칩을 누르면 아래 시트에서 고른다 */
+  const SORTS = ['추천 순', '최신 순', '시간 짧은 순', '가나다 순'];
+  const SORT_HINT = {
+    '추천 순': '많이 찾는 요리부터',
+    '최신 순': '새로 넣은 요리부터',
+    '시간 짧은 순': '빨리 끝나는 요리부터',
+    '가나다 순': '이름 순서대로'
+  };
 
   /* ── 고지 문구 (한 곳에서 관리) ─────────────────────────── */
   const NOTICE = {
@@ -246,6 +253,13 @@
       }).sort(function (a, b) { return b.s - a.s || a.r.rank - b.r.rank; }).map(function (x) { return x.r; });
     } else if (state.sort === '시간 짧은 순') {
       out = out.slice().sort(function (a, b) { return a.time - b.time || a.rank - b.rank; });
+    } else if (state.sort === '최신 순') {
+      /* v2.1.0 · 최신순 — 새로 넣은 레시피가 맨 위.
+         레시피를 넣을 때마다 rank 를 크게 매겨 왔으므로 rank 가 큰 쪽이 나중에 들어온 요리다.
+         (인스타 릴스 6종·바이럴 신메뉴처럼 최근에 추가한 것이 가장 위에 온다) */
+      out = out.slice().sort(function (a, b) {
+        return (b.rank || 0) - (a.rank || 0) || String(a.name).localeCompare(String(b.name), 'ko');
+      });
     } else if (state.sort === '가나다 순') {
       out = out.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
     } else {
@@ -846,7 +860,7 @@
       '<div class="section-head"><h2>내 메모</h2></div>' +
       '<textarea class="memo" id="memo" placeholder="이번 주 장보기, 아이들이 좋아한 요리, 조절한 양념 비율을 적어 두세요.">' + esc(store.memo) + '</textarea>' +
       '<p class="memo-hint" id="memoHint">자동 저장</p>' +
-      '<div class="foot"><p>삼둥이의3합 v' + esc(DATA.meta.version || '1.1.0') + ' · 레시피 ' + RECIPES.length + '선' + (PUB.loaded ? ' + 공개 ' + PUB.recipes.length.toLocaleString() + '선' : '') + '</p>' +
+      '<div class="foot"><p>삼둥3합 v' + esc(DATA.meta.version || '1.1.0') + ' · 레시피 ' + RECIPES.length + '선' + (PUB.loaded ? ' + 공개 ' + PUB.recipes.length.toLocaleString() + '선' : '') + '</p>' +
         '<p class="footlinks"><a href="#about">소개 · 사진 출처</a><i>·</i><a href="privacy.html" rel="noopener">개인정보처리방침</a></p></div>' +
     '</div>';
   }
@@ -903,7 +917,7 @@
   function photoLine(r, short) {
     const p = r.photo;
     if (!p) return '';
-    if (p.source === '자체 제작') return '<p class="photo-cr">사진 · 삼둥이의3합 제작</p>';
+    if (p.source === '자체 제작') return '<p class="photo-cr">사진 · 삼둥3합 제작</p>';
     const who = p.artist ? esc(p.artist) : 'Wikimedia Commons';
     const lic = p.license ? ' · ' + esc(p.license) : '';
     return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + (short ? '' : ' (Wikimedia Commons)') + '</p>';
@@ -912,7 +926,7 @@
   function photoCreditText(r) {
     const p = r.photo || {};
     if (!p.source) return '';
-    if (p.source === '자체 제작') return '삼둥이의3합 제작(직접 촬영·제작)';
+    if (p.source === '자체 제작') return '삼둥3합 제작(직접 촬영·제작)';
     return (p.artist || 'Wikimedia Commons') + (p.license ? ' · ' + p.license : '') + ' · ' + p.source;
   }
 
@@ -1026,6 +1040,9 @@
         '<span class="shortcard__b"><b>짧은 영상으로 보기</b><i>유튜브에서 이 요리 영상을 찾아 드려요</i></span>' +
         '<span class="shortcard__go" aria-hidden="true">' + I.arrow + '</span></a>';
 
+    /* v2.1.0 · 광고 없는 미리보기에 쓸 핵심 조리 3단계 */
+    const pv = (r.steps || []).filter(function (st) { return st && st.title; }).slice(0, 3);
+
     /* 바이럴 레시피는 세 사람 비법 대신 '만드는 포인트'로 보여 준다 */
     const tipsBlock = (r.tipsFrom === '바이럴') ? ('<div class="dsec dsec--tips" id="secTips">' +
         '<div class="dsec__h"><h2>만드는 포인트</h2><span>한 번에 성공하는 ' + ((r.tipPoints || []).length) + '가지</span></div>' +
@@ -1047,12 +1064,20 @@
          인스타 릴스는 탭하면 앱 안 9:16 플레이어로 바로 재생. 실패하면 실사 사진이 그대로 남는다. */
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
-          '<div class="hmedia" data-hero' + (sh ? ' data-kind="' + (shIg ? 'ig' : 'yt') + '"' : '') +
-            (sh && !shIg ? ' data-vid="' + esc(sh.videoId) + '"' : '') +
-            (shIg ? ' data-code="' + esc(sh.code) + '"' : '') + '>' +
+          /* v2.1.0 · 상세 상단 유튜브 임베드(자동재생)를 걷어냈다 — 유튜브 프리롤 광고
+             ("광고주 페이지 방문 / 건너뛰기")가 상세 화면 위에 뜨던 원인.
+             그 자리에 광고가 절대 뜨지 않는 자체 미리보기를 둔다:
+             실사 완성 사진 + 천천히 다가가는 줌 + 핵심 조리 3단계 자막(시간 표시).
+             누르면 9:16 조리 미리보기 시트가 열린다. */
+          '<div class="hmedia hmedia--pv" data-hero>' +
             (r.image ? '<img class="hmedia__poster" src="' + esc(r.image) + '" alt="' + esc(r.name) + ' 완성 사진" />' : '<span class="hmedia__noimg">' + I.pot + '</span>') +
-            (sh ? '<button class="hmedia__play" type="button" data-act="short" aria-label="짧은 영상 재생">' + I.play + '<b>' + (shIg ? '릴스' : fmtDur(sh.sec || 0)) + '</b></button>' : '') +
-            (sh ? '<span class="hmedia__badge">' + (shIg ? '인스타 릴스' : '짧은 영상') + '</span>' : '') +
+            '<span class="hmedia__vg" aria-hidden="true"></span>' +
+            '<span class="hmedia__tag">광고 없음</span>' +
+            (pv.length ? '<span class="hmedia__cap">' + pv.map(function (st, i) {
+              return '<i class="hmedia__step' + (i === 0 ? ' is-on' : '') + '"><em>' + (i + 1) + '</em><b>' + esc(st.title) + '</b>' + (st.timer ? '<u>' + fmtDur(st.timer) + '</u>' : '') + '</i>';
+            }).join('') + '</span>' : '') +
+            '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
+            '<button class="hmedia__hit" type="button" data-act="preview" aria-label="광고 없는 조리 미리보기 열기"></button>' +
           '</div>' +
           photoLine(r, true) +
         '</div>' +
@@ -1110,12 +1135,12 @@
         '<div class="srcline"><p>' + NOTICE.tip + '</p></div>' +
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
         '<div class="srcline"><p>사진 · ' + esc(photoCreditText(r)) + '</p>' +
-        '<p>출처 · 삼둥이의3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
+        '<p>출처 · 삼둥3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
         '<div class="legallinks"><a href="#about">사진 출처 · 저작권 전체 보기 ' + I.arrow + '</a>' +
         '<a href="privacy.html" rel="noopener">개인정보처리방침</a></div>' +
       '</div></details>' +
 
-      '<div class="foot"><p>삼둥이의3합 · 세 사람의 한 끼</p></div>' +
+      '<div class="foot"><p>삼둥3합 · 세 사람의 한 끼</p></div>' +
     '</div>';
   }
 
@@ -1162,7 +1187,7 @@
       '</div></details>' +
 
       recipeShopSec(r) +
-      ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥이의3합 · 공개 레시피(한국어 번역)</p></div>') +
+      ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥3합 · 공개 레시피(한국어 번역)</p></div>') +
     '</div>';
   }
 
@@ -1178,7 +1203,7 @@
 
     const list = photos.map(function (p) {
       const w = p.source === '자체 제작'
-        ? '삼둥이의3합 제작'
+        ? '삼둥3합 제작'
         : '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + esc(p.artist || 'Wikimedia Commons') + '</a> · ' + esc(p.license || '');
       return '<li><span class="crn">' + esc(p.name) + '</span><span class="crw">' + w + '</span></li>';
     }).join('');
@@ -1191,7 +1216,7 @@
       '<div class="about-head">' +
         '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
         '<h1>소개 · 저작권</h1>' +
-        '<p>삼둥이의3합이 어떤 앱인지, 어떤 자료를 어떻게 썼는지 정리해 뒀습니다.</p>' +
+        '<p>삼둥3합이 어떤 앱인지, 어떤 자료를 어떻게 썼는지 정리해 뒀습니다.</p>' +
       '</div>' +
 
       '<section class="legalbox">' +
@@ -1259,7 +1284,7 @@
         '<p class="small">레시피의 시간·불 세기는 기기·조리도구에 따라 다를 수 있습니다. 고기·해산물은 속까지 익혀 주세요. 사진과 실제 요리 모양은 다를 수 있습니다.</p>' +
       '</section>' +
 
-      '<p class="about-ver">삼둥이의3합 v' + esc(DATA.meta.version || '') + ' · ' + esc(DATA.meta.updated || '') + '</p>' +
+      '<p class="about-ver">삼둥3합 v' + esc(DATA.meta.version || '') + ' · ' + esc(DATA.meta.updated || '') + '</p>' +
       '<div class="foot"><p class="footlinks"><a href="#home">둘러보기로 돌아가기</a><i>·</i><a href="privacy.html" rel="noopener">개인정보처리방침</a></p></div>' +
     '</div>';
   }
@@ -1279,7 +1304,7 @@
         touchRecent(r.id);
         html = viewDetail(r);
         isDetail = true;
-        document.title = r.name + ' · 삼둥이의3합';
+        document.title = r.name + ' · 삼둥3합';
       } else { location.hash = '#home'; return; }
     } else if (h.indexOf('p/') === 0) {
       const r = pubById(h.slice(2));
@@ -1287,21 +1312,23 @@
         state.detailId = r.id;
         html = viewPubDetail(r);
         isDetail = true;
-        document.title = r.name + ' · 삼둥이의3합';
+        document.title = r.name + ' · 삼둥3합';
       } else if (!PUB.loaded) {
         // 공개 데이터를 아직 안 불러온 상태(새로고침 후 딥링크)
         html = '<div class="page">' + loadingRow() + '</div>';
         loadPublic();
       } else { location.hash = '#home'; return; }
-    } else if (h === 'types') { html = viewTypes(); tab = 'types'; document.title = '요리 종류 · 삼둥이의3합'; }
-    else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥이의3합'; }
-    else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥이의3합'; }
-    else if (h === 'about') { html = viewAbout(); tab = ''; document.title = '소개 · 저작권 · 삼둥이의3합'; }
-    else { html = viewHome(); document.title = '삼둥이의3합 · 세 사람의 한 끼'; }
+    } else if (h === 'types') { html = viewTypes(); tab = 'types'; document.title = '요리 종류 · 삼둥3합'; }
+    else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥3합'; }
+    else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥3합'; }
+    else if (h === 'about') { html = viewAbout(); tab = ''; document.title = '소개 · 저작권 · 삼둥3합'; }
+    else { html = viewHome(); document.title = '삼둥3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
     // 화면이 바뀌면 열려 있던 3합 비법 시트는 닫는다(홈으로 돌아갔는데 시트가 남지 않게)
     if (tipSheet && !tipSheet.hidden) closeTipSheet();
+    if (previewSheet && !previewSheet.hidden) closePreview();
+    if (sortSheet && !sortSheet.hidden) closeSortSheet();
     view.className = 'view' + (isDetail ? ' view--detail' : '');
     appbar.style.display = isDetail ? 'none' : '';
     $$('.tab').forEach(function (t) { t.classList.toggle('is-on', t.dataset.tab === tab && !isDetail); });
@@ -1312,7 +1339,7 @@
     if (isDetail) {
       bindDetailScroll();
       const s = $('#searchBox'); if (s) s.classList.remove('is-filled');
-      requestAnimationFrame(mountHeroVideo);
+      requestAnimationFrame(startHeroPreview);
     } else if (tab === 'home') {
       bindSearch();
     } else if (tab === 'my') {
@@ -1442,7 +1469,7 @@
     toast('타이머가 끝났어요 · ' + timer.label);
     try {
       if ('Notification' in window && Notification.permission === 'granted') {
-        new Notification('삼둥이의3합 · 타이머 완료', { body: timer.label, icon: 'assets/images/icon-192.png' });
+        new Notification('삼둥3합 · 타이머 완료', { body: timer.label, icon: 'assets/images/icon-192.png' });
       }
     } catch (e) { }
   }
@@ -1548,32 +1575,142 @@
     shortSheet.hidden = false;
   }
 
-  /* v2.0.0 · 상세 상단 미디어에 짧은 영상을 바로 띄운다(유튜브 숏폼 = 무음 자동재생)
-     인스타 릴스는 임베드를 그대로 넣으면 무거워서, 실사 사진 위 재생 버튼을 남기고
-     누를 때 앱 안 9:16 플레이어로 재생한다. */
-  function mountHeroVideo() {
+  /* v2.1.0 · 상세 상단 미리보기의 핵심 조리 자막을 2.6초마다 한 줄씩 바꾼다.
+     (영상 임베드가 아니라 사진과 글씨만 움직이므로 광고가 뜰 수 없다) */
+  let heroT = null, heroIdx = 0;
+  function startHeroPreview() {
+    clearInterval(heroT);
+    heroT = null;
     const box = document.querySelector('[data-hero]');
     if (!box) return;
-    if (box.getAttribute('data-kind') !== 'yt') return;
-    const vid = box.getAttribute('data-vid');
-    if (!vid || box.querySelector('iframe')) return;
-    const f = document.createElement('iframe');
-    f.className = 'hmedia__frame';
-    f.setAttribute('title', '짧은 조리 영상');
-    f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
-    f.setAttribute('allowfullscreen', '');
-    f.setAttribute('frameborder', '0');
-    f.setAttribute('loading', 'lazy');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + vid +
-      '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + vid + '&controls=0&modestbranding=1&rel=0&iv_load_policy=3&hl=ko';
-    box.appendChild(f);
-    box.classList.add('is-video');
+    const items = box.querySelectorAll('.hmedia__step');
+    if (items.length < 2) return;
+    heroIdx = 0;
+    heroT = setInterval(function () {
+      const now = document.querySelector('[data-hero] .hmedia__step.is-on');
+      if (!now) { clearInterval(heroT); heroT = null; return; }
+      now.classList.remove('is-on');
+      heroIdx = (heroIdx + 1) % items.length;
+      items[heroIdx].classList.add('is-on');
+    }, 2600);
   }
+
   function closeShort() {
     if (!shortSheet) return;
     shortSheet.hidden = true;
     try { shortFrame.src = 'about:blank'; } catch (e) { }
   }
+
+  /* ── v2.1.0 · 광고 없는 조리 미리보기 시트(9:16) ──────────────
+     상세 상단 사진을 누르면 열린다. 유튜브 임베드가 아니라 사진 + 조리 단계 카드라
+     프리롤 광고가 뜨지 않는다. 영상은 '유튜브/인스타에서 보기' 버튼으로 나간다. */
+  const previewSheet = $('#previewSheet');
+  const PV_STEP_MS = 3000;
+  let pvTimer = null, pvStep = 0, pvSteps = [], pvRecipe = null;
+
+  function renderPreviewStep() {
+    const st = pvSteps[pvStep];
+    if (!st) return;
+    const num = $('#storyNum'), t = $('#storyT'), d = $('#storyD'), tm = $('#storyTm');
+    if (num) num.textContent = String(pvStep + 1);
+    if (t) t.textContent = st.title || '';
+    if (d) d.textContent = st.desc || '';
+    if (tm) {
+      if (st.timer) { tm.hidden = false; tm.textContent = '⏱ ' + fmtDur(st.timer); }
+      else { tm.hidden = true; tm.textContent = ''; }
+    }
+    if (pvRecipe && pvRecipe.image) {
+      const img = $('#storyImg');
+      if (img && img.getAttribute('src') !== pvRecipe.image) img.src = pvRecipe.image;
+      const card = $('#storyCard');
+      if (card) card.style.setProperty('--pv-o', ['50% 50%', '50% 34%', '50% 66%', '50% 44%'][pvStep % 4]);
+    }
+    const bars = $('#storyBars');
+    if (bars) {
+      const kids = bars.children;
+      for (let i = 0; i < kids.length; i++) {
+        kids[i].className = i < pvStep ? 'is-done' : (i === pvStep ? 'is-on' : '');
+      }
+    }
+  }
+  function startPreviewTimer() {
+    clearInterval(pvTimer);
+    pvTimer = null;
+    if (pvSteps.length < 2) return;
+    pvTimer = setInterval(function () {
+      if (!previewSheet || previewSheet.hidden) { clearInterval(pvTimer); pvTimer = null; return; }
+      pvStep = (pvStep + 1) % pvSteps.length;
+      renderPreviewStep();
+    }, PV_STEP_MS);
+  }
+  function stepPreview(d) {
+    if (!pvSteps.length) return;
+    pvStep = (pvStep + d + pvSteps.length) % pvSteps.length;
+    renderPreviewStep();
+    startPreviewTimer();
+  }
+  function openPreview(r) {
+    if (!previewSheet || !r) return;
+    pvRecipe = r;
+    const steps = (r.steps || []).filter(function (st) { return st && st.title; });
+    pvSteps = steps.slice(0, 8);
+    const sh = r.short || null;
+    $('#previewTitle').textContent = r.name;
+    $('#previewSub').textContent = (pvSteps.length || steps.length || 1) + '단계'
+      + (sh && sh.sec ? ' · 짧은 영상 ' + fmtDur(sh.sec) : ' · 약 ' + (r.time || 0)) + (sh && sh.sec ? '' : '분');
+    const bars = $('#storyBars');
+    if (pvSteps.length) {
+      bars.innerHTML = pvSteps.map(function () { return '<i></i>'; }).join('');
+      pvStep = 0;
+      renderPreviewStep();
+      startPreviewTimer();
+    } else {
+      bars.innerHTML = '<i class="is-on"></i>';
+      const img = $('#storyImg');
+      if (img) img.src = r.image || '';
+      $('#storyNum').textContent = '🍚';
+      $('#storyT').textContent = r.name;
+      $('#storyD').textContent = r.tagline || r.intro || '';
+      const tm = $('#storyTm');
+      if (tm) { tm.hidden = false; tm.textContent = '⏱ ' + (r.time || 0) + '분'; }
+    }
+    const open = $('#previewOpen');
+    if (sh && sh.type === 'ig') {
+      open.href = sh.url || ('https://www.instagram.com/reel/' + sh.code + '/');
+      open.textContent = '인스타그램에서 보기';
+    } else if (sh && sh.videoId) {
+      open.href = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
+      open.textContent = '유튜브에서 보기';
+    } else {
+      open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피');
+      open.textContent = '유튜브에서 검색해 보기';
+    }
+    previewSheet.hidden = false;
+  }
+  function closePreview() {
+    if (!previewSheet) return;
+    clearInterval(pvTimer);
+    pvTimer = null;
+    previewSheet.hidden = true;
+    pvSteps = [];
+    pvRecipe = null;
+  }
+
+  /* ── v2.1.0 · 정렬 시트 (추천순·최신순·시간 짧은 순·가나다 순) ── */
+  const sortSheet = $('#sortSheet');
+  function openSortSheet() {
+    if (!sortSheet) return;
+    const box = $('#sortList');
+    if (box) {
+      box.innerHTML = SORTS.map(function (s) {
+        return '<button class="sortopt' + (state.sort === s ? ' is-on' : '') + '" type="button" data-act="set-sort" data-sort="' + esc(s) + '" aria-pressed="' + (state.sort === s) + '">' +
+          '<span class="sortopt__b"><b>' + esc(s) + '</b><i>' + esc(SORT_HINT[s] || '') + '</i></span>' +
+          '<span class="sortopt__ck" aria-hidden="true">✓</span></button>';
+      }).join('');
+    }
+    sortSheet.hidden = false;
+  }
+  function closeSortSheet() { if (sortSheet) sortSheet.hidden = true; }
 
   const tipCardSheet = $('#tipCardSheet');
   function openTipCard(i) {
@@ -1792,7 +1929,7 @@
   }
   const NAV_ACTS = { cat: 1, party: 1, world: 1, time: 1, chicken: 1, 'clear-q': 1,
     'reset-filters': 1, fast: 1, sort: 1, tip: 1 };
-  const MODAL_ACTS = { short: 1, 'tip-sheet': 1, tipcard: 1, timer: 1 };
+  const MODAL_ACTS = { short: 1, preview: 1, 'sort': 1, 'tip-sheet': 1, tipcard: 1, timer: 1 };
 
   function handleClickAct(e) {
     const el = e.target.closest('[data-act]');
@@ -1857,11 +1994,15 @@
       route(true);
       return;
     }
-    if (act === 'sort') {
-      const i = SORTS.indexOf(state.sort);
-      state.sort = SORTS[(i + 1) % SORTS.length];
+    if (act === 'sort') { openSortSheet(); return; }
+    if (act === 'set-sort') {
+      const v = el.dataset.sort;
+      if (!v || SORTS.indexOf(v) === -1) return;
+      state.sort = v;
+      state.page = 1;
+      closeSortSheet();
       route(true);
-      toast(state.sort + '으로 정렬했어요');
+      toast(v + '으로 정렬했어요');
       return;
     }
     if (act === 'clear-q') {
@@ -1942,6 +2083,12 @@
       e.preventDefault();
       const r = byId(state.detailId);
       if (r) openShort(r);
+      return;
+    }
+    if (act === 'preview') {
+      e.preventDefault();
+      const r = byId(state.detailId) || (PUB.loaded ? pubById(state.detailId) : null);
+      if (r) openPreview(r);
       return;
     }
     if (act === 'tipcard') { openTipCard(Number(el.dataset.i)); return; }
@@ -2026,9 +2173,29 @@
     tipCardSheet.addEventListener('click', function (e) { if (e.target === tipCardSheet) closeTipCard(); });
     $('#tipCardClose').addEventListener('click', closeTipCard);
   }
+  /* v2.1.0 · 광고 없는 조리 미리보기 시트 */
+  if (previewSheet) {
+    previewSheet.addEventListener('click', function (e) { if (e.target === previewSheet) closePreview(); });
+    $('#previewClose').addEventListener('click', closePreview);
+    $('#previewOpen').addEventListener('click', function () { setTimeout(closePreview, 120); });
+    $('#storyPrev').addEventListener('click', function () { stepPreview(-1); });
+    $('#storyNext').addEventListener('click', function () { stepPreview(1); });
+    const storyCard = $('#storyCard');
+    if (storyCard) storyCard.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('.story__nav')) return;
+      stepPreview(1);
+    });
+  }
+  /* v2.1.0 · 정렬 시트 */
+  if (sortSheet) {
+    sortSheet.addEventListener('click', function (e) { if (e.target === sortSheet) closeSortSheet(); });
+    $('#sortClose').addEventListener('click', closeSortSheet);
+  }
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     if (shortSheet && !shortSheet.hidden) closeShort();
+    if (previewSheet && !previewSheet.hidden) closePreview();
+    if (sortSheet && !sortSheet.hidden) closeSortSheet();
     if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
   });
 
@@ -2104,6 +2271,8 @@
     function closeSheets() {
       try {
         if (shortSheet && !shortSheet.hidden) closeShort();
+        if (previewSheet && !previewSheet.hidden) closePreview();
+        if (sortSheet && !sortSheet.hidden) closeSortSheet();
         if (tipSheet && !tipSheet.hidden) closeTipSheet();
         if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
         if (sheet && !sheet.hidden) stopTimer();

@@ -41,7 +41,7 @@
 | 돼지김치찜 | I. H Cho | CC0 | https://commons.wikimedia.org/wiki/File:Gimchi-jjim.jpg |
 | 돈가스 | ayustety from Tokyo, Japan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg |
 | 탕수육 | 최광모 | CC0 | https://commons.wikimedia.org/wiki/File:Tangsuyuk.jpg |
-| 소시지야채볶음 | 삼둥이의3합 | 앱 자체 제작 | - |
+| 소시지야채볶음 | 삼둥3합 | 앱 자체 제작 | - |
 | LA갈비구이 | lazy fri13th | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg |
 | 쭈꾸미볶음 | 대경라이프 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jjukkumi-bokkeum.jpg |
 | 오징어볶음 | Tammy Green from Chicago, USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg |
@@ -57,7 +57,7 @@
 | 소고기무국 | 국립국어원 | CC BY-SA 2.0 kr | https://commons.wikimedia.org/wiki/File:Soegogimuguk_(beef_radish_soup).jpg |
 | 북엇국 | Yoshiaki Sano | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_soup-Bukeoguk-01.jpg |
 | 시래기된장국 | by linlilian at Flickr | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_soup-Siraegiguk-01.jpg |
-| 아욱된장국 | 삼둥이의3합 | 앱 자체 제작 | - |
+| 아욱된장국 | 삼둥3합 | 앱 자체 제작 | - |
 | 동태찌개 | cryb9191 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dongtae_jjigae_(pollock_stew).jpg |
 | 청국장찌개 | Dalgial | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cheonggukjang_Jjigae.JPG |
 | 참치김치찌개 | Chloe Lim | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tuna_kimchi-jjigae.jpg |
