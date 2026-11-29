@@ -614,7 +614,7 @@
         (!nameHit() && list.length ? watchStrip(state.q.trim()) : '') +
         (PUB.loaded && !shownPub.length && !list.length ? '<div class="emptyacts"><button type="button" data-act="clear-q">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>' : '');
     } else if (state.cat === '꿀팁') {
-      body = '<div class="section-head"><h2>주방 꿀팁 ' + TIPS.length + '가지</h2><span class="count">손끝이 편해지는 요령</span></div>' + tipsGrid();
+      body = tipsGrid();
     } else {
       // 기본: 세 사람의 3합 → 그 아래 공개 레시피를 이어서 (카테고리를 고르면 그 낱말로 묶어서)
       const page = state.page || 1;
@@ -651,7 +651,7 @@
         (!tk.length && !state.world && state.cat === '파티' ? '<div class="pchips">' + partyChips + '</div>' : '') +
 
         '<div class="filterbar">' +
-          '<h2 class="filterbar__title">' + (state.world ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>' : (tk.length ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>' : ((state.cat && state.cat !== '전체') ? esc(state.cat) + (state.party ? ' · ' + esc(state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length : list.length) + '</span>' : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>'))) + '</h2>' +
+          '<h2 class="filterbar__title">' + (state.world ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>' : (tk.length ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>' : ((state.cat && state.cat !== '전체') ? esc(state.cat) + (state.party ? ' · ' + esc(state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length + ' · 옆으로 넘기기' : list.length) + '</span>' : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>'))) + '</h2>' +
           '<div class="filters">' +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip chip--chicken" type="button" data-act="chicken">🍗 치킨</button>' : '') +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip' + (state.fast ? ' is-on' : '') + '" type="button" data-act="fast" aria-pressed="' + state.fast + '">' + I.clock + '20분 이내</button>' : '') +
@@ -1015,7 +1015,7 @@
           '<i class="shortcard__dur">' + (shIg ? '릴스' : fmtDur(sh.sec || 0)) + '</i>' +
         '</span>' +
         '<span class="shortcard__b">' +
-          '<b>' + (shIg ? (((sh.sec || 0) <= 30 ? '30초 ' : '') + '짧은 릴스로 보기') : esc(sh.sec ? fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기') : '영상으로 보기')) + '</b>' +
+          '<b>' + (shIg ? esc((sh.sec ? sh.sec + '초 ' : '') + '짧은 릴스로 보기') : esc(sh.sec ? fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기') : '영상으로 보기')) + '</b>' +
           '<i>' + esc(sh.title || '') + '</i>' +
           '<em>' + esc(sh.author || (shIg ? '인스타그램' : '유튜브')) + '</em>' +
         '</span>' +
@@ -2082,27 +2082,35 @@
         if (sheet && !sheet.hidden) stopTimer();
       } catch (e) { }
     }
+    const HOME = { cat: '전체', party: null, q: '', world: null, fast: false, page: 1, spage: 1, hash: '#home' };
     try {
       history.replaceState({ s3: 'base', st: snap() }, '', location.href);
       history.pushState({ s3: 'st', st: snap() }, '', location.href);
     } catch (e) { }
+    let pend = 0;
     window.addEventListener('popstate', function (ev) {
-      closeSheets();
       const st = ev.state && ev.state.st;
       if (st) {
+        clearTimeout(pend);
+        closeSheets();
         applySnap(st);
         route();
         if (st.y) setTimeout(function () { window.scrollTo(0, st.y); }, 30);
-      } else {
-        /* 맨 밑바닥 기록까지 왔을 때 = 앱이 꺼지지 않게 막고 홈으로 */
-        applySnap({ cat: '전체', party: null, q: '', world: null, fast: false, page: 1, spage: 1, hash: '#home' });
+        return;
+      }
+      /* 상태가 없는 popstate는 두 갈래다.
+         ① 해시가 곰 바뀌는 ‘앞으로 가기’ 리다이렉트 — 조금 기다려 해시가 바뀌면 무시
+         ② 진짜 맨 밑바닥 기록 — 앱이 꺼지지 않게 막고 홈으로 */
+      const h0 = location.hash;
+      clearTimeout(pend);
+      pend = setTimeout(function () {
+        if (location.hash !== h0) return;
+        closeSheets();
+        applySnap(HOME);
         setHash('#home');
         route();
-      }
-      /* 뒤로가기를 한 번 더 받을 수 있도록 문지기 기록을 다시 세운다 */
-      if (!history.state || !history.state.st) {
         try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
-      }
+      }, 60);
     });
   })();
 
