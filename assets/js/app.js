@@ -1894,6 +1894,24 @@
         heroYtBox.classList.remove('is-playing');
         heroYtBox.removeAttribute('data-playing');
       }
+    } else if (d.event === 'infoDelivery' && d.info) {
+      /* v2.6.2 · API 를 안 불러오는 임베드에서는 재생 상태가 infoDelivery 로만 온다
+         (playerState 1=재생, 2=일시정지, 3=버퍼링). currentTime 이 흐르면 재생 중이다. */
+      const ps = d.info.playerState;
+      if (ps === 1 || ps === 3) {
+        heroYtOn = true;
+        heroYtBox.classList.add('is-playing');
+        heroYtBox.setAttribute('data-playing', '1');
+        if (typeof d.info.muted === 'boolean') heroYtBox.setAttribute('data-muted', String(d.info.muted));
+      } else if (ps === 2) {
+        heroYtOn = false;
+        heroYtBox.classList.remove('is-playing');
+        heroYtBox.removeAttribute('data-playing');
+      } else if (ps === 5 || ps === 0) {
+        heroYtOn = false;
+        heroYtBox.classList.remove('is-playing');
+        heroYtBox.removeAttribute('data-playing');
+      }
     } else if (d.event === 'onError') {
       heroYtOn = false;
       heroYtBox.classList.remove('is-playing');
