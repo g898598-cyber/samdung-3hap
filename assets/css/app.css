@@ -1559,6 +1559,7 @@ html.large .creator__t { font-size: .78rem; }
 .cat[data-cat="찌개"] { --c: #C2410C; --t: #FFF0E4; --b: rgba(194, 65, 12, .26); }
 .cat[data-cat="비법소스"] { --c: #8A6A2F; --t: #FBF3E0; --b: rgba(138, 106, 47, .26); }
 .cat[data-cat="파티"] { --c: #7A4FCF; --t: #F1EAFC; --b: rgba(122, 79, 207, .26); }
+.cat[data-cat="김치"] { --c: #C62828; --t: #FDECEC; --b: rgba(198, 40, 40, .26); }
 .cat[data-cat="베이커리"] { --c: #B4761E; --t: #FBF0DC; --b: rgba(180, 118, 30, .26); }
 .cat[data-cat="꿀팁"] { --c: #2C77D0; --t: #E9F1FC; --b: rgba(44, 119, 208, .26); }
 .cat.is-on .cat__label { color: #fff; }
@@ -1567,7 +1568,7 @@ html.large .creator__t { font-size: .78rem; }
   .cat--sub .cat__ico { width: 17px; height: 17px; }
 }
 
-/* 3) 파티 하위 선택 */
+/* 3) 파티 → v2.6.3 디저트 소분류 선택 */
 .pchips { display: flex; gap: 6px; margin: 8px 0 0; padding: 0 0 2px; overflow-x: auto; scrollbar-width: none; }
 .pchips::-webkit-scrollbar { display: none; }
 .pchip {
@@ -1577,8 +1578,8 @@ html.large .creator__t { font-size: .78rem; }
   border: 1.5px solid #F3DCC8; box-shadow: 0 3px 8px -6px rgba(120, 80, 40, .6);
 }
 .pchip i { font-style: normal; font-size: .62rem; font-weight: 700; color: #A08066; }
-.pchip.is-on { background: #7A4FCF; border-color: #7A4FCF; color: #fff; }
-.pchip.is-on i { color: #EDE4FF; }
+.pchip.is-on { background: #D63384; border-color: #D63384; color: #fff; }
+.pchip.is-on i { color: #FCE7F1; }
 
 /* 4) 주방 꿀팁 카드 */
 .tipgrid { display: grid; gap: 8px; }
@@ -2209,6 +2210,7 @@ body.is-detail .bgm-fab { display: flex; }
 .cats--grid .cat[data-cat="베이커리"] { --c: #A16207; --t: #FBF1DC; --b: rgba(161, 98, 7, .26); }
 .cats--grid .cat[data-cat="비법소스"] { --c: #0E7490; --t: #E6F6FA; --b: rgba(14, 116, 144, .24); }
 .cats--grid .cat[data-cat="파티"] { --c: #C2410C; --t: #FFF0E6; --b: rgba(194, 65, 12, .26); }
+.cats--grid .cat[data-cat="김치"] { --c: #DC2626; --t: #FDECEC; --b: rgba(220, 38, 38, .24); }
 .cats--grid .cat[data-cat="꿀팁"] { --c: #2C9A58; --t: #E9F7EE; --b: rgba(44, 154, 88, .26); }
 html.large .cats--grid .cat__label { font-size: .66rem; }
 html.large .cats--grid .cat__ico { width: 22px; height: 22px; }
