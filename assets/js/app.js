@@ -19,7 +19,8 @@
 
   /* v2.6.2 카테고리 순서 — 윗줄 6개 · 아랫줄 6개 (6열 × 2줄)
      전상숙 님 지시(실제 화면 60069)대로 1 메인요리 · 2 밥 · 3 국 · 4 찌개 · 5 반찬 · 6 면 /
-     7 비법소스 · 8 파티 · 9 디저트 · 10 베이커리 · 11 세계요리 · 12 꿀팁. */
+     7 비법소스 · 8 김치 · 9 디저트 · 10 베이커리 · 11 세계요리 · 12 꿀팁.
+     v2.6.3 · 8번 '파티' 자리를 '김치'로 바꾸고, 파티 음식은 전부 디저트로 옮겼다. */
   const CATS_MAIN = [
     { id: '메인요리', label: '메인요리' },
     { id: '밥', label: '밥' },
@@ -30,14 +31,19 @@
   ];
   const CATS_SUB = [
     { id: '비법소스', label: '비법소스' },
-    { id: '파티', label: '파티' },
+    { id: '김치', label: '김치' },
     { id: '디저트', label: '디저트' },
     { id: '베이커리', label: '베이커리' },
     { id: '세계요리', label: '세계요리' },
     { id: '꿀팁', label: '꿀팁' }
   ];
   const CATS = CATS_MAIN.concat(CATS_SUB);
-  const PARTIES = ['설', '추석', '생일', '크리스마스'];
+  /* v2.6.3 · 디저트 안의 소분류 — 명절·성탄 음식 (레시피의 party 값으로 거른다) */
+  const DESSERT_SUBS = [
+    { id: '설', label: '설 음식' },
+    { id: '추석', label: '추석 음식' },
+    { id: '크리스마스', label: '크리스마스 음식' }
+  ];
   // 세계 요리는 '작게' — 큰 탭으로 세우지 않고 보조 칩으로만
   const WORLD = [
     { id: '중식', label: '중식' },
@@ -91,6 +97,7 @@
     plate: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg>',
     globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.2 3.3 5 3.3 8S14.2 17.8 12 20c-2.2-2.2-3.3-5-3.3-8S9.8 6.2 12 4Z"/></svg>',
     empty: '<svg viewBox="0 0 24 24"><path d="M4 9h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 9a8 8 0 0 1 16 0"/><path d="M9 4v2M15 4v2"/></svg>',
+    kimchi: '<svg viewBox="0 0 24 24"><path d="M5.5 9.5h13l-1.1 9.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8z"/><path d="M5.5 9.5c0-2 2.9-3.6 6.5-3.6s6.5 1.6 6.5 3.6"/><path d="M9 12.6c1.4-1.1 2.6-1.1 4 0 1.4 1.1 2.6 1.1 3.6.2M9.4 16.4c1.4-1.1 2.6-1.1 4 0"/></svg>',
     cake: '<svg viewBox="0 0 24 24"><path d="M4.5 13.5h15v5.5a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1z"/><path d="M4.5 13.5c1.8 1.6 3.2 1.6 5 0 1.8 1.6 3.2 1.6 5 0 1.8 1.6 3.2 1.6 5 0"/><path d="M12 9.5v4M12 4.5v2.2"/></svg>',
     sauce: '<svg viewBox="0 0 24 24"><path d="M9 4.5h6v3l1.6 3.2a5 5 0 0 1 .4 2V19a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19v-6.3a5 5 0 0 1 .4-2L9 7.5z"/><path d="M8.2 13.2h7.6"/></svg>',
     party: '<svg viewBox="0 0 24 24"><path d="M4 20l5.5-14 8.5 8.5z"/><path d="M14.5 4.5c1-1.2 2.4-1.6 3.6-1 1.2.6 1.7 2 1.3 3.4"/><path d="M18.2 10.5l2.3-.2M16.5 7.8l1.7-1.6"/></svg>',
@@ -100,7 +107,7 @@
   };
   const CAT_ICON = {
     '전체': I.plate, '세계요리': I.globe, '메인요리': I.meat, '국': I.pot, '밥': I.rice, '반찬': I.bowl,
-    '디저트': I.cake, '찌개': I.pot, '면': I.noodle, '비법소스': I.sauce, '파티': I.party,
+    '디저트': I.cake, '찌개': I.pot, '면': I.noodle, '비법소스': I.sauce, '김치': I.kimchi,
     '베이커리': I.bakery, '꿀팁': I.tip,
     '고기': I.meat, '국·찌개': I.pot, '면·분식': I.noodle, '밥·덮밥·간식': I.rice
   };
@@ -255,7 +262,7 @@
     const tk = tokens();
     let out = RECIPES.filter(function (r) {
       if (state.cat !== '전체' && (r.cats || []).indexOf(state.cat) === -1) return false;
-      if (state.cat === '파티' && state.party && (r.party || []).indexOf(state.party) === -1) return false;
+      if (state.cat === '디저트' && state.party && (r.party || []).indexOf(state.party) === -1) return false;
       if (state.fast && r.time > 20) return false;
       if (tk.length) {
         const hay = haystack(r);
@@ -286,7 +293,16 @@
     } else if (state.sort === '가나다 순') {
       out = out.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
     } else {
-      out = out.slice().sort(function (a, b) { return a.rank - b.rank; });
+      out = out.slice().sort(function (a, b) {
+        /* v2.6.3 · 디저트 '전체' 에서는 진짜 디저트(디저트가 첫 분류)를 먼저,
+           명절·파티 음식(잡채·갈비찜처럼 다른 분류에서 온 요리)은 뒤에 둔다. */
+        if (state.cat === '디저트') {
+          const sa = (a.cats || [])[0] === '디저트' ? 0 : 1;
+          const sb = (b.cats || [])[0] === '디저트' ? 0 : 1;
+          if (sa !== sb) return sa - sb;
+        }
+        return a.rank - b.rank;
+      });
     }
     return out;
   }
@@ -323,7 +339,7 @@
     '디저트': /(케이크|쿠키|빵|타르트|푸딩|디저트|파이|도넛|아이스크림|화채|떡|약과)/,
     '베이커리': /(빵|쿠키|스콘|타르트|파이|도넛|마들렌|케이크)/,
     '비법소스': /(소스|양념|장|간장|드레싱)/,
-    '파티': /(전|갈비|잡채|떡국|송편|케이크|찜)/
+    '김치': /(김치|겉절이|깍두기|동치미|물김치|갓김치|파김치)/
   };
   function pubHayText(r) {
     return [r.name, (r.ingredients || []).join(' '), r.kind || '', r.method || '', (r.tags || []).join(' ')].join(' ').toLowerCase();
@@ -614,10 +630,13 @@
         '<span class="cat__ico">' + (CAT_ICON[c.id] || I.plate) + '</span><span class="cat__label">' + esc(c.label) + '</span></button>';
     };
     const catsAll = CATS.map(function (c) { return catBtn(c, false); }).join('');
-    const partyChips = PARTIES.map(function (p) {
-      const n = RECIPES.filter(function (r) { return (r.party || []).indexOf(p) > -1; }).length;
-      return '<button class="pchip' + (state.party === p ? ' is-on' : '') + '" type="button" data-act="party" data-party="' + esc(p) + '">' + esc(p) + '<i>' + n + '</i></button>';
-    }).join('');
+    /* v2.6.3 · 디저트 안의 소분류 칩 — 전체 · 설 음식 · 추석 음식 · 크리스마스 음식 */
+    const dessertAll = RECIPES.filter(function (r) { return (r.cats || []).indexOf('디저트') > -1; }).length;
+    const dessertChips = '<button class="pchip' + (!state.party ? ' is-on' : '') + '" type="button" data-act="party" data-party="">전체<i>' + dessertAll + '</i></button>' +
+      DESSERT_SUBS.map(function (p) {
+        const n = RECIPES.filter(function (r) { return (r.cats || []).indexOf('디저트') > -1 && (r.party || []).indexOf(p.id) > -1; }).length;
+        return '<button class="pchip' + (state.party === p.id ? ' is-on' : '') + '" type="button" data-act="party" data-party="' + esc(p.id) + '">' + esc(p.label) + '<i>' + n + '</i></button>';
+      }).join('');
 
     const people = PERSON_ORDER.map(function (k) {
       const p = PEOPLE[k] || {};
@@ -661,10 +680,11 @@
       const isCat = state.cat && state.cat !== '전체';
       const isWorldCat = state.cat === '세계요리';
       const pl = isWorldCat ? publicWorld(page) : (isCat ? publicByCat(state.cat, page) : publicList('한식', page));
+      const subLabel = state.party ? ((DESSERT_SUBS.filter(function (x) { return x.id === state.party; })[0] || {}).label || state.party) : '';
       const headTitle = !isCat ? '추추 · 어남선생 · 뚝딱이형의 3합'
         : (isWorldCat ? '해외 바이럴 · 한국인이 좋아하는 세계요리'
-          : (state.cat === '파티' ? '파티 음식' + (state.party ? ' · ' + state.party : '')
-            : (state.cat === '디저트' ? '바이럴 디저트 · 간식' : state.cat + ' 레시피')));
+          : (state.cat === '김치' ? '한국의 김치 · 바이럴 김치' + (list.length ? ' ' + list.length + '가지' : '')
+            : (state.cat === '디저트' ? '디저트 · 간식 · 명절 음식' + (subLabel ? ' · ' + subLabel : '') : state.cat + ' 레시피')));
       body =
         '<div class="section-head section-head--slim"><h2>' + esc(headTitle) + '</h2><span class="count">' + list.length + '개</span></div>' +
         (list.length ? '<div class="grid">' + list.map(cardHTML).join('') + '</div>'
@@ -689,10 +709,10 @@
         (tk.length || state.world ? '' : trioBanner('home')) +
         (tk.length || state.world ? '' : creatorStrip()) +
         (!tk.length && !state.world ? '<div class="cats cats--grid">' + catsAll + '</div>' : '') +
-        (!tk.length && !state.world && state.cat === '파티' ? '<div class="pchips">' + partyChips + '</div>' : '') +
+        (!tk.length && !state.world && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
 
         '<div class="filterbar">' +
-          '<h2 class="filterbar__title">' + (state.world ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>' : (tk.length ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>' : ((state.cat && state.cat !== '전체') ? esc(state.cat) + (state.party ? ' · ' + esc(state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length + '가지 요령' : list.length) + '</span>' : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>'))) + '</h2>' +
+          '<h2 class="filterbar__title">' + (state.world ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>' : (tk.length ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>' : ((state.cat && state.cat !== '전체') ? esc(state.cat) + (state.party ? ' · ' + esc((DESSERT_SUBS.filter(function (x) { return x.id === state.party; })[0] || {}).label || state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length + '가지 요령' : list.length) + '</span>' : '전체 레시피 <span>' + allCount().toLocaleString() + '</span>'))) + '</h2>' +
           '<div class="filters">' +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip chip--chicken" type="button" data-act="chicken">🍗 치킨</button>' : '') +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip' + (state.fast ? ' is-on' : '') + '" type="button" data-act="fast" aria-pressed="' + state.fast + '">' + I.clock + '20분 이내</button>' : '') +
@@ -716,7 +736,7 @@
   /* ── 화면: 요리 종류 ────────────────────────────────────── */
   function viewTypes() {
     const picks = { '세계요리': 'malatang', '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim',
-      '디저트': 'dubai-cookie', '찌개': 'kimchi-jjigae', '면': 'janchi-guksu', '비법소스': 'magic-soy', '파티': 'galbi-jjim',
+      '디저트': 'dubai-cookie', '찌개': 'kimchi-jjigae', '면': 'janchi-guksu', '비법소스': 'magic-soy', '김치': 'po-gi-kimchi',
       '베이커리': 'garlic-baguette', '꿀팁': 'jeyuk' };
     const cards = CATS.filter(function (c) { return c.id !== '전체' && c.id !== '꿀팁'; }).map(function (c) {
       const r = byId(picks[c.id]) || RECIPES[0];
@@ -821,7 +841,7 @@
     '찌개': ['t01', 't09', 't12'],
     '디저트': ['t15', 't16', 't21'],
     '비법소스': ['t15', 't17', 't16'],
-    '파티': ['t05', 't08', 't11'],
+    '김치': ['t15', 't18', 't13'],
     '베이커리': ['t08', 't19', 't20'],
     '면·분식': ['t04', 't09', 't14'],
     '고기': ['t02', 't23', 't11'],
@@ -916,7 +936,7 @@
       const FALL = {
         '디저트': ['p14', 'p22', 'p05'], '베이커리': ['p14', 'p22', 'p05'],
         '국': ['p07', 'p01', 'p04'], '찌개': ['p07', 'p01', 'p02'],
-        '비법소스': ['p01', 'p03', 'p02'], '파티': ['p12', 'p03', 'p01']
+        '비법소스': ['p01', 'p03', 'p02'], '김치': ['p03', 'p04', 'p02']
       }[cat0] || ['p01', 'p03', 'p04', 'p02'];
       FALL.forEach(function (id) {
         if (out.length >= want) return;
@@ -2319,7 +2339,7 @@
 
   /* ── 화면 이동 기록 ──────────────────────────────────────────
      v2.0.0 · 안드로이드 뒤로가기 = 앱 종료가 아니라 들어온 순서대로 한 칸씩
-     (홈 → 파티 → 크리스마스 → 상세 → 뒤로: 상세 → 크리스마스 → 파티 → 홈) */
+     (홈 → 디저트 → 크리스마스 음식 → 상세 → 뒤로: 상세 → 크리스마스 음식 → 디저트 → 홈) */
   function snap() {
     return {
       cat: state.cat, party: state.party, q: state.q, world: state.world,
@@ -2375,7 +2395,7 @@
     if (act === 'cat') {
       e.preventDefault();
       const next = el.dataset.cat;
-      if (state.cat === next && next !== '파티') { /* 같은 버튼을 다시 눌러도 그대로 */ }
+      if (state.cat === next && next !== '김치') { /* 같은 버튼을 다시 눌러도 그대로 */ }
       state.cat = next;
       state.party = null;
       state.page = 1;
@@ -2539,8 +2559,8 @@
     if (act === 'tipcard') { openTipCard(Number(el.dataset.i)); return; }
     if (act === 'party') {
       e.preventDefault();
-      const p = el.dataset.party;
-      state.party = (state.party === p) ? null : p;
+      const p = el.dataset.party || null;
+      state.party = (p && state.party !== p) ? p : null;
       state.page = 1;
       route(true);
       return;

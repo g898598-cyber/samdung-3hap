@@ -27,7 +27,7 @@ PEOPLE = {'추추': 'chuchu', '어남': 'eonam', '뚝딱': 'ttakdaki', '옥주�
 TOOLS = {'wok', 'pan', 'pot', 'claypot', 'spoon'}
 SHOP = {'gochujang', 'gochugaru', 'soy', 'sesame-oil', 'doenjang', 'ssamjang', 'saeujeot',
         'flour', 'butter', 'sugar', 'cream', 'cheese', 'chocolate', 'vinegar', 'mayo', 'honey'}
-CATS = {'세계요리', '메인요리', '국', '밥', '반찬', '면', '찌개', '디저트', '베이커리', '비법소스', '파티'}
+CATS = {'세계요리', '메인요리', '국', '밥', '반찬', '면', '찌개', '디저트', '베이커리', '비법소스', '파티', '김치'}
 
 
 class Bad(Exception):

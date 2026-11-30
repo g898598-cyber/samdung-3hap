@@ -3,6 +3,8 @@ www/
 android/
 .DS_Store
 .cache*_/
+.cache_v263/
+.tmp_v263/
 .cache_yt/
 .cache_fs/
 __pycache__/

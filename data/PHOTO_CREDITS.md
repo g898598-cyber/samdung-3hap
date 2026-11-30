@@ -3,9 +3,8 @@
 음식 사진은 Wikimedia Commons의 자유 이용(CC0·CC BY·CC BY-SA·KOGL) 사진을 내려받아
 앱 카드에 맞게 정사각으로 잘라 씁니다. 아래 표의 출처를 표시합니다.
 
-> 앱 안에서는 **홈 → 소개 · 사진 출처(`#about`)** 화면이 이 목록 전체(169장)를 보여 줍니다.
+> 앱 안에서는 **홈 → 소개 · 사진 출처(`#about`)** 화면이 이 목록 전체(378장)를 보여 줍니다.
 > 사진을 자르고 줄인 2차적저작물은 원래 라이선스(CC BY · CC BY-SA 등)를 그대로 따릅니다.
-> 직접 제작한 2장(소시지야채볶음·아욱된장국)은 `자체 제작`으로 표시됩니다.
 
 ## 레시피
 
@@ -43,7 +42,7 @@
 | 고기 잠긴 진한 돼지김치찜 | I. H Cho | CC0 | https://commons.wikimedia.org/wiki/File:Gimchi-jjim.jpg |
 | 겉바속촉 수제 돈가스 | ayustety from Tokyo, Japan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg |
 | 식어도 바삭 찹쌀옷 탕수육 | 최광모 | CC0 | https://commons.wikimedia.org/wiki/File:Tangsuyuk.jpg |
-| 15분 컷 아이 반찬 소시지야채볶음 |  |  |  |
+| 15분 컷 아이 반찬 소시지야채볶음 | - | - | - |
 | 하루 재운 단짠 LA갈비구이 | lazy fri13th | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg |
 | 탱글 매콤 쭈꾸미볶음 | 대경라이프 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jjukkumi-bokkeum.jpg |
 | 칼집 넣어 매콤 오징어볶음 | Tammy Green from Chicago, USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg |
@@ -59,7 +58,7 @@
 | 무 단맛 맑은 소고기무국 | 국립국어원 | CC BY-SA 2.0 kr | https://commons.wikimedia.org/wiki/File:Soegogimuguk_(beef_radish_soup).jpg |
 | 해장 끝판왕 북엇국 | Yoshiaki Sano | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_soup-Bukeoguk-01.jpg |
 | 구수한 시래기된장국 | by linlilian at Flickr | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_soup-Siraegiguk-01.jpg |
-| 미끈 부드러운 아욱된장국 |  |  |  |
+| 미끈 부드러운 아욱된장국 | - | - | - |
 | 겨울 얼큰 시원 동태찌개 | cryb9191 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dongtae_jjigae_(pollock_stew).jpg |
 | 구수함 폭발 밥도둑 청국장찌개 | Dalgial | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cheonggukjang_Jjigae.JPG |
 | 캔 하나로 10분 참치김치찌개 | Chloe Lim | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tuna_kimchi-jjigae.jpg |
@@ -76,7 +75,7 @@
 | 아삭아삭 감자채볶음 | Joey Doll | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Diner_home_fries_(43179117911).jpg |
 | 밥도둑 소고기장조림 | Chloe Lim | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Gyeran-jang-jorim.jpg |
 | 고추장 마요 마법 진미채볶음 | by Joseph Steinberg (Baltimoron in Korea) at Flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeochae_bokkeum-01.jpg |
-| 맑은 색 아삭 연근조림 | EAT&amp;ART TARO | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%97%B0%EA%B7%BC%EC%A1%B0%EB%A6%BC01.jpg |
+| 맑은 색 아삭 연근조림 | EAT&ART TARO | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%97%B0%EA%B7%BC%EC%A1%B0%EB%A6%BC01.jpg |
 | 향긋 쫄깃 우엉조림 | by ~Nisa at Flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ueong_jorim-01.jpg |
 | 새콤 아삭 미역줄기볶음 | Hyeon-Jeong Suk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Miyeokjulgibokkeum.jpg |
 | 꼬치에 꿰어 예쁜 메추리알장조림 | Dr 방원장 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Mechuri-al-jang-jorim.jpg |
@@ -170,6 +169,225 @@
 | 입에서 녹는 동파육 | Zheng Zhou | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Huangzhou_Dongpo_Pork_(with_chestnuts).jpg |
 | 두 번 튀긴 깐쇼새우 | Karen and Brad Emerson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sweet_and_sour_shrimp_(4420331244).jpg |
 | 불맛 가득 소곱창구이 | donza | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gopchang_closeup.jpg |
+| 중독성 최강 마라탕 | Lukas010109 | CC0 | https://commons.wikimedia.org/wiki/File:Malatang2025.jpg |
+| SNS 난리 훠궈 | Hollyhe888 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hai_Di_Lao_Hot_Pot_Food.jpg |
+| 태국 국민 팟타이 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Pad_Thai_Noodles_-_Little_Thai,_Brighton_2024-03-21.jpg |
+| 새콤 얼큰 똠얌꿍 | Vee Satayamas | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tom_yam_kung_1.jpg |
+| 싱가포르 1등 카오만가이 | Misaochan | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hainanese_chicken_rice.jpg |
+| 베트남 국민 쌀국수 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Beef_noodle_soup_(Ph%E1%BB%9F_b%C3%B2)_-_Pho_Hanoi_Authentic_2024-12-01.jpg |
+| 바삭 베트남 반미 | jeffreyw | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Banh_mi_sandwich.jpg |
+| 인도네시아 나시고렝 | Supardisahabu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Kampung.jpg |
+| 인도 커리 왕 버터치킨 | Vis M | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg |
+| 멕시코 국민 타코 | T.Tseng | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tacos_al_pastor.jpg |
+| 한 손 한 끼 부리토 | samuelfernandezrivera | CC0 | https://commons.wikimedia.org/wiki/File:Burrito.JPG |
+| 조개 듬뿍 봉골레 파스타 | Jason Hutchens | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Spaghetti_Vongole_by_Jason_Hutchens.jpg |
+| 로마 정통 카르보나라 | Javier Somoza | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg |
+| 스페인 국민 파에야 | Jan Harenburg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg |
+| 하와이 한 그릇 포케 | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Poke_bowl_-_Cambridge,_MA.jpg |
+| 맥주 안주 버팔로윙 | Flickr user: Andrew Nash Vienna https://www.flickr.com/people/andynash/ | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Buffalo_-_Wings_at_Airport_Anchor_Bar.jpg |
+| 국물이 시원 어묵탕 | Chloe Lim from Seoul, South Korea | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korea_fish_cake_soup-Eomuk-Tang_%EC%96%B4%EB%AC%B5%ED%83%95-_(6768498759).jpg |
+| 5분 컷 계란국 | OLSO OLSO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Chinese_gyeran-tang.jpg |
+| 구수한 시금치된장국 | 쑤기언니 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Sigeumchi-doenjang-guk.jpg |
+| 얼큰 시원 매운탕 | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:KOCIS_maeuntang,_spicy_fish_soup_(5035114001).jpg |
+| 밥도둑 돼지고기 짜글이 | 대경라이프 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mugeun-ji-jjim_1.jpg |
+| 10분 컷 스팸 짜글이 | Xiaolongimnida | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Budae_jjigae_being_prepared.jpg |
+| 칼칼 담백 두부 짜글이 | 허니스타크 | CC BY 2.0 kr | https://commons.wikimedia.org/wiki/File:%EB%91%90%EB%B6%80%EC%A7%9C%EA%B8%80%EC%9D%B4.jpg |
+| 크리스마스 로스트치킨 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Roast_Chicken_-_Kitchen_Cafe_2023-06-10.jpg |
+| 잔치 한 상 불고기전골 | hyun chun kim | CC0 | https://commons.wikimedia.org/wiki/File:Bulgogi-jeongol_1.jpg |
+| 새해 첫 그릇 떡만둣국 | Melsj | CC0 | https://commons.wikimedia.org/wiki/File:Tteok-mandu-guk.jpg |
+| 고추장 듬뿍 얼큰 고추장찌개 | by stuart_spivack (flickr) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_stew-Budae_jjigae-01.jpg |
+| 뚝배기에서 부글부글 불고기찌개 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Ttukbaegi_bulgogi_-_Bulgogi(beef)_hot_pot_-_Kogi_Korean_cuisine_2024-09-03.jpg |
+| 통조림 하나로 끝 꽁치김치찌개 | Alpha | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-02.jpg |
+| 무를 깔아 시원한 오징어찌개 | pelican from Tokyo, Japan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Seafood_Hot_Pot_(2694967113).jpg |
+| 알 톡톡 부드러운 명란찌개 | hee17670 | CC0 | https://commons.wikimedia.org/wiki/File:Myeongnanjeot_(salted_pollock_roe).jpg |
+| 황태를 찢어 넣은 진한 황태찌개 | Pachinee Buathong | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_soup-Bugeoguk-01.jpg |
+| 아삭 콩나물 살아있는 김치콩나물찌개 | by miyagawa | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-01.jpg |
+| 살이 통통 코다리찌개 | cryb9191 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dongtae_jjigae_(pollock_stew).jpg |
+| 무 깔고 보들보들 갈치찌개 | yearofeats | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Galchi_jorim.jpg |
+| 국물 적게 졸인 순두부짜글이 | by avlxyz | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sundubu_jjigae-01.jpg |
+| 캔 하나로 밥도둑 참치짜글이 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Kimchi_jjigae_-_Kogi,_Brighton_2023-11-15.jpg |
+| 제육보다 진한 고추장짜글이 | Korea Agro-Fisheries & Food Trade Corporation (한국농수산식품유통 | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Jeyuk-bokkeum,_Korean_food_02.jpg |
+| 매콤한 국물 어묵찌개 | 최광모 (Choe Kwangmo) | CC0 | https://commons.wikimedia.org/wiki/File:Eomuk-kkochi.jpg |
+| 새우젓으로 간한 맑은 두부찌개 | by titanium22 | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_stew-Sundubu_jjigae-06.jpg |
+| 여름엔 열무김치찌개 | 한국농수산식품유통공사 | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Korean_stew_dish_-_Kimchi-jjigae_Kimchi_Stew_2019_(01).jpg |
+| 김치와 순두부를 한 냄비에 | by titanium22 | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_stew-Sundubu_jjigae-05.jpg |
+| 고등어 통조림으로 고등어김치찌개 | E4024 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Fish_dishes_of_Turkey_(Mackerel).jpg |
+| 만두 넣어 든든 김치만두찌개 | Trainholic | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jaha-Manduguk.jpg |
+| 떡 넣어 쫀득 김치떡찌개 | by johl | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-01.jpg |
+| 버섯 향 가득 얼큰 버섯찌개 | by avlxyz | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korea.cuisine-Sundubu_jjigae-02.jpg |
+| 여름에 시원한 미역오이냉국 | Hyeon-Jeong Suk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Oi-miyeok-naengguk.jpg |
+| 해장에 딱 재첩국 | by shizu k (shezzz) at Flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_clam_soup-Jaecheopguk-01.jpg |
+| 숙취엔 콩나물김칫국 | Korea Tourism Organization - DNA Studio | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:%EC%BD%A9%EB%82%98%EB%AC%BC%EA%B5%AD_-_Kongnamul_Guk_-_Bean_sprout_soup.jpg |
+| 애호박 듬뿍 애호박된장국 | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:KOCIS_doenjangguk,_Soybean_Paste_Soup_(4556778160).jpg |
+| 봄엔 근대된장국 | Jim Lukach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:White_bean_and_swiss_chard_soup_(16101828797).jpg |
+| 소고기 넣은 맑은 배춧국 | NeoBatfreak | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg |
+| 우거지 넣어 구수한 우거지국 | Scudsvlad | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ugeoji-doenjang-guk.jpg |
+| 향긋한 봄 냉이된장국 | 경빈마마 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Naengi-doenjang-guk.jpg |
+| 들깨 넣어 고소한 감자국 | by Junho Jung at Flickr from South Korea | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Korea-Sokcho-Gamja_ongsimi-Potato_dumpling_soup-02.jpg |
+| 밤새 우린 진한 소곰탕 | lazy fri13th | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Naejang-gomtang_1.jpg |
+| 닭 한 마리로 닭곰탕 | Richy! | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_chicken_soup-Samgyetang-01.jpg |
+| 구수한 추어탕 | hyolee2 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cheongdo_Chueotang.JPG |
+| 알 톡톡 시원한 알탕 | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:KOCIS_maeuntang,_spicy_fish_soup_(5035733642).jpg |
+| 봉오리 열린 홍합탕 | enow | CC0 | https://commons.wikimedia.org/wiki/File:Honghap-tang.jpg |
+| 바지락 넣어 맑은 바지락국 | Dr 방원장 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Bajirak-kongnamul-guk.jpg |
+| 고소한 콩나물밥 | ecodallaluna | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Jeonju-bibim-bap_and_kongnamul-guk.png |
+| 무 넣어 달큰한 무밥 | rozh3 | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Bap_(cooked_rice).jpg |
+| 돌솥에 누룽지까지 영양돌솥밥 | by Richy! at flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Dolsotbap-01.jpg |
+| 명절 별미 약밥 | Dr 방원장 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Yakbap.jpg |
+| 팥 넣어 붉은 팥밥 | Lombroso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sekihan_(2017-10-15).jpg |
+| 곤드레 나물 곤드레밥 | 방신애 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gondrebap_(gondre_rice)_(Cirsium_setidens)_Korean_thistle.jpg |
+| 춘장 볶아 진한 짜장밥 | 경빈마마 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Jajang-bap.jpg |
+| 새콤달콤 회덮밥 | Alpha | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_food-Hoedeopbap-01.jpg |
+| 달콤 짭짤 장어덮밥 | Rick888chen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%E6%97%A5%E5%BC%8F%E8%92%B2%E7%87%92%E9%B0%BB%E9%AD%9A%E9%A3%AF_(DSC04153).jpg |
+| 연어 듬뿍 연어덮밥 | ノボホショコロトソ | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Salmon_don_of_Nakau_02.jpg |
+| 한 손에 쏙 오니기리 | Ocdp | CC0 | https://commons.wikimedia.org/wiki/File:Onigiri_002.jpg |
+| 버섯 향 가득 버섯솥밥 | Sungmin Yun | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pyogo-beoseot-bap.jpg |
+| 전복 내장까지 전복솥밥 | 猫猫的日记本 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rice_in_Abalone_Sauce_2014-05.jpg |
+| 매콤 쫄깃 낙지덮밥 | by LWY | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean.cuisine-Nakji_bokkeum-01.jpg |
+| 따뜻한 오차즈케 | matsukawa1971 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sake_chazuke_by_matsukawa1971.jpg |
+| 쉽게 만드는 타코라이스 | Evelyn-rose | CC0 | https://commons.wikimedia.org/wiki/File:Taco-Rice-1.jpg |
+| 명란버터 간장밥 | Nissy-KITAQ | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fukuya_mentaiko_Fukkoku.JPG |
+| 아삭하게 씹히는 오이장아찌 | Scudsvlad | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Oi-jangajji.jpg |
+| 부글부글 폭신 계란찜 | stuart_spivack (a flickr user) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.Banchan-Gyeran.jjim-01.jpg |
+| 쫀득 달콤 콩자반 | Simon Law | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Banchan-07.jpg |
+| 매콤 새콤 무말랭이무침 | Cajsa Lilliehook from Portland | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Dried_Cranberries,_Apple_%26_Radish_Greens_Salad_(9104827992).jpg |
+| 다시마 육수로 정통 우동 | Pannet | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Udon_dishes_02.jpg |
+| 메밀 향 가득 자루소바 | spinachdip from Minamikiso, Nagano | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg |
+| 영화 속 그 맛 짜파구리 | aT 한국농수산식품유통공사 | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:AT_%EC%95%84%EA%B7%B8%EB%9D%BC%ED%91%B8%EB%93%9C_0809_%EC%B1%84%EB%81%9D%EC%82%B4%EC%A7%9C%ED%8C%8C%EA%B5%AC%EB%A6%AC.jpg |
+| 철판 향 가득 야키소바 | Francesc Fort | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yakisoba_amb_verdures_-_Tora_Taverna_Japonesa.jpg |
+| 비벼 먹는 마제소바 | Lombroso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sugakiya%27s_Taiwan_Mazesoba_(2015-09-24)_02.JPG |
+| 고소 얼큰 탄탄면 | Alpha from Melbourne, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Dandannoodles.jpg |
+| 진한 크림 파스타 | Vee Satayamas | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cream_sauce_pasta.jpg |
+| 토마토 듬뿍 토마토 파스타 | Gerda Arendt | CC0 | https://commons.wikimedia.org/wiki/File:Spaghetti_pomodoro,_Venice.jpg |
+| 마늘 향 알리오 올리오 | 10Rosso | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio_1.jpg |
+| 매콤한 아라비아따 파스타 | JIP | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Spaghetti_arrabbiata_at_Red_Onion_in_July_2025.jpg |
+| 새콤 새콤 막국수 | pcamp (a flickr user) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean.food-Makguksu-01.jpg |
+| 걸쭉한 카레 우동 | june29 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Curry_nanban_udon_by_june29.jpg |
+| 태국식 볶음 쌀국수 팟씨유 | Eric Chan | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Spicy_pad_see_ew_-_yummy.jpg |
+| 베트남 분짜 | Larry | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg |
+| 제대로 끓이는 기본 라면 | The Pancake of Heaven! | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cup_Ramyeon_inside.jpg |
+| 새콤달콤 비빔면 | yosshi | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bibim_myeon_by_yosshi.jpg |
+| 짜장라면 제대로 끓이기 | bryan... from Taipei, Taiwan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Jajang-ramyeon_(30775444903).jpg |
+| 매콤 새콤 비빔당면 | ayustety (a flickr user) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.food-Chapchae-01.jpg |
+| 불맛 가득 해물 짬뽕 | Vee Satayamas | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Jjamppong_4.jpg |
+| 땅콩 고소한 쿵파오치킨 | Alexander Marks (aomarks) | Public domain | https://commons.wikimedia.org/wiki/File:Kung_Pao_chicken_(western_version)_-1.jpg |
+| 집에서 만드는 양꼬치 | Mizu basyo at Japanese Wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kawap.jpg |
+| 통삼겹 두 번 볶은 후이궈러우 | Guilhem Vellut from Paris, France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Twice_cooked_pork,_Iris,_183_Rue_Saint-Martin,_Paris_001.jpg |
+| 육즙 가득 샤오롱바오 | Okadiputera | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Truffle_Soup_Dumplings_at_Din_Tai_Fung.jpg |
+| 중국식 계란볶음밥 차오판 | T.Tseng | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kimchi_Fried_Rice,_Farm_Egg.jpg |
+| 오사카식 오코노미야키 | pelican from Tokyo, Japan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Okonomiyaki_with_tomato_and_cheeze_(4716607523).jpg |
+| 달큰한 스키야키 | Semiprecious stone | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sukiyaki_(furikake).jpg |
+| 간장 베이스 쇼유 라멘 | Guilhem Vellut from Paris, France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Shoyu_Ramen,_Sakura_Ramen,_Montparnasse,_Paris_2_March_2016.jpg |
+| 바삭한 텐동 | ja:user:Hykw-a4 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tendon.jpg |
+| 촉촉한 카츠동 | ノボホショコロトソ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Katsudon_of_Katsuten.jpg |
+| 남은 밥으로 아란치니 | No machine-readable author provided. Gmelfi assumed (based o | Public domain | https://commons.wikimedia.org/wiki/File:Arancini_002.jpg |
+| 토마토소스 미트볼 | jeffreyw | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg |
+| 3단 클럽 샌드위치 | Jerem43 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:BK_Chicken_Club.JPG |
+| 리코타 없이 시저 샐러드 | Benreis | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Caesar_Salat_Sch%C3%B6nebeck.jpg |
+| 마늘 향 감바스 알 아히요 | Banej | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gambas_Al_Ajillo_(Spanish_Garlic_Shrimp).jpg |
+| 영국식 피시 앤 칩스 | LearningLark from United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Modern_fish_and_chips_(8368723726).jpg |
+| 감자 뇨끼 크림소스 | Siobhan Leachman | CC0 | https://commons.wikimedia.org/wiki/File:Potato_gnocchi,_aubergine_arrabiata.jpg |
+| 집에서 마르게리타 피자 | Mario56 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG |
+| 태국식 망고 찹쌀 | Dennis Wong from Hong Kong, Hong Kong | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg |
+| 여름 최고 인기 팥빙수 | by magicinprogress at Flickr | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_shaved_ice-Patbingsu-10B.jpg |
+| 새콤달콤 과일화채 | The Academy of Korean Studies | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Jindallae-hwachae.jpg |
+| 표면 바삭 크림브륄레 | Janine from Mililani, Hawaii, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Creme_brulee_(2).jpg |
+| 흔들흔들 판나코타 | hiro | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg |
+| 5분 컵 초코무스 | Lu from Seattle, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg |
+| 망고 사고 코코넛 디저트 | relgar | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mango_pomelo_sago.jpg |
+| 탱글 카라멜 에그푸딩 | PallaviKhale | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Caramel_custard_PK020.jpg |
+| 쫀득 고소 인절미 | by World to Table at Flickr | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Korean_rice_cake_with_soybean_powder-Injeolmi-01.jpg |
+| 곶감말이 | Hyeon-Jeong Suk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Gotgam_(dried_persimmon).jpg |
+| 새알심 넣은 팥죽 | taylorandayumi | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_red_bean_porridge-Patjuk-01.jpg |
+| 부드러운 단호박죽 | by Nicole Cho (nchoz) at Flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_pumpkin_porridge-Hobakjuk-01.jpg |
+| 집에서 만드는 식혜 | by gliuoo | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_rice_punch-Sikhye-01A.jpg |
+| 수정과 | abex | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.tea-Sujeonggwa-01.jpg |
+| 결이 살아있는 우유식빵 | Joy | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Braided_Hokkaido_milk_bread.jpg |
+| 겉바속촉 바게트 | nl:gebruiker:Amarant | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-baguettes2.jpg |
+| 겹겹이 살아있는 크루아상 | בר | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Croissant_In_Austria.jpg |
+| 줄 서는 소금빵 | Jung Subin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%86%8C%EA%B8%88%EB%B9%B5.jpg |
+| 구멍 송송 치아바타 | DrThneed | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Roast_vegetable_ciabatta_Nosh_Cafe_Waimate.jpg |
+| 쫄깃한 베이글 | Shisma | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Bagel_with_sesame.jpg |
+| 추억의 모카번 | 최손 | CC BY 2.0 kr | https://commons.wikimedia.org/wiki/File:Cream_bread_2.jpg |
+| 겉바속촉 소보로빵 | Ptko | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Soboro-ppang.jpg |
+| 팥 듬뿍 단팥빵 | Ralff Nestor Nacor | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Red_Bean_Bread_(Taiwan).jpg |
+| 달콤 크림빵 | 7'o'7 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cream_pan.jpg |
+| 버터 풍미 브리오슈 | Wikimedia Commons | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Brioche.jpg |
+| 바나나 듬뿍 바나나머핀 | Katy | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Strawberry_and_Banana_Muffins,_April_2007.jpg |
+| 진한 초코 브라우니 | Wikimedia Commons | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Chocolate_brownies_without_table.jpg |
+| 겉바속쫀 초코칩쿠키 | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Choc-Chip-Cookie.jpg |
+| 버터 향 파운드케이크 | Kimberly Vardeman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Almond_pound_cake,_angled_profile.jpg |
+| 폭신 카스텔라 | katorisi | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Castella,made_in_nagasaki-city,japan.JPG |
+| 조개 모양 마들렌 | myself (Bernard Leprêtre) | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg |
+| 고소한 휘낭시에 | Kikaineko | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Two_rectangular_financiers.jpg |
+| 부풀린 슈크림 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Chocolate_Choux_Bun_-_Haskins_Roundstone_Restaurant_2024-07-18.jpg |
+| 쫀득한 수제 도넛 | Unknown authorUnknown author | CC0 | https://commons.wikimedia.org/wiki/File:Glazed_doughnut_(1387303).jpg |
+| 쫄깃한 프레첼 | Fumikas Sagisavas | CC0 | https://commons.wikimedia.org/wiki/File:Pretzel_bows%F0%9F%A5%A8.jpg |
+| 올리브 향 포카치아 | Benoît Prieur | CC0 | https://commons.wikimedia.org/wiki/File:Focaccia_sucr%C3%A9e_%C3%A0_Focaccia_(Part-Dieu)_%C3%A0_Lyon.jpg |
+| 고기엔 이거 쌈장 | EBS | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Ssamjang.png |
+| 회에 찍는 초고추장 | Mar del Este | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-_flat_fish_hoe(sashimi)_Yeosu_2015-08-13.jpg |
+| 치킨집 양념소스 | adiosmary | CC0 | https://commons.wikimedia.org/wiki/File:Sunsal-yangnyeom-chicken.jpg |
+| 간장치킨 소스 | Neil Conway from Oakland, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fried_Chicken_in_Soy_Garlic_Sauce_(5052852530).jpg |
+| 만능 불고기 양념장 | by ayustety | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bulgogi-01.jpg |
+| 갈비 양념장 | T.Tseng | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Braised_beef_ribs_in_galbi_sauce_(25044976362).jpg |
+| 비빔밥 고추장양념 | abex (a flickr user) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.food-Bibimbap-02.jpg |
+| 비빔국수 양념장 | Vikramdewangan22889 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sliced_Fish_Hot_Garlic_Sauce_Hakka_Noodles_Spicy_Spongy_Fish_Cakes.JPG |
+| 냉면 양념장 | Jinho Jung at Flickr from South Korea | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_hot_and_spicy_cold_buckwheat_noodles_with_raw_fish-Hoe_naengmyeon-01.jpg |
+| 마라소스 | Bitterschoko | CC0 | https://commons.wikimedia.org/wiki/File:Mala_skewers,_Chiang_Rai,_2018-08-03_(3).jpg |
+| 칠리새우 소스 | Stephanie Richard | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Coconut_shrimp_with_a_sweet_chili_sauce.jpg |
+| 깐풍 소스 | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kkanpunggi-01.jpg |
+| 짜장 소스 | Naotake Murayama from Los Altos, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Abalone_%26_Asparagus,_Stir-Fried_with_Black_Bean_Sauce_(207804042).jpg |
+| 오리엔탈 드레싱 | A Healthier Michigan from Detroit, United States | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Asian_Mason_Jar_Salad_w_Miso_Ginger_Dressing_(34046936773).jpg |
+| 시저 드레싱 | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Caesar_Salad_-_Purezza_2023-11-22.jpg |
+| 발사믹 드레싱 | GrammarFascist | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Vinaigrette_dressing_with_a_chopped_salad.jpg |
+| 유자 드레싱 | Volfgang (talk) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Yuzu_Tea.JPG |
+| 고소 참깨 드레싱 | Joey Doll | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sesame_dressing_(42275156165).jpg |
+| 허니머스터드 소스 | Fumikas Sagisavas | CC0 | https://commons.wikimedia.org/wiki/File:Korean_fried_chicken_with_honey_mustard_sauce.jpg |
+| 타르타르 소스 | Ser Amantio di Nicolao | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cup_of_Tunnicliff%27s_tartar_sauce.jpg |
+| 돈가스 소스 | arthit from Bangkok, Thailand | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tonkatsu_sauce_by_arthit.jpg |
+| 데리야끼 소스 | Myfri9694 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Teriyaki_Fish_with_Vegetables.jpg |
+| 스테이크 소스 | Dominic Lockyer | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Steak_with_Chimichurri_Sauce_(13316528445).jpg |
+| 바질 페스토 | Ɱ | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:BasilPesto.JPG |
+| 만능 토마토소스 | Chad Miller from Orlando, Florida, US of A | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pasta_sauce_ingredients.jpg |
+| 구수한 들깨소스 | J | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Deulgireum.jpg |
+| 홈파티 샤퀴테리 보드 | Myotus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Charcuterie_board-detail-02.jpg |
+| 크리스마스 뱅쇼 | Angela Huster | CC0 | https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein-Zubereitung.JPG |
+| 크리스마스 로스트비프 | Akahito Yamabe | CC0 | https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg |
+| 명절 모둠전 | 최광모 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hobak_Jeon,_etc.jpg |
+| 홈파티 브루스케타 | Missvain | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Bruschetta_at_The_Bar_at_MacArthur_Place_-_Sarah_Stierch.jpg |
+| 치즈 퐁듀 | Brücke-Osteuropa | CC0 | https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG |
+| 데빌드 에그 | Mark Pellegrini | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Deviled_eggs_5.jpg |
+| 한 포기 통째로 포기김치 | Jeremy Keith | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg |
+| 절이지 않고 바로 배추겉절이 | 뚱표아빠의 세상사는 이야기 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Geotjeori.jpg |
+| 봄에만 오는 봄동겉절이 | Mar del Este | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_style_salad_geotjeoli_and_dongchimi_kimchi.jpg |
+| 알배추 통째로 알배기겉절이 | gwangju kimchi | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Baechu-gimchi.jpg |
+| 알타리 통통 총각김치 | Richy! | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Chonggak_kimchi-01.jpg |
+| 여름엔 이거 열무김치 | gwangju kimchi | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Yeolmu-gimchi.jpg |
+| 국물까지 시원 열무물김치 | 15jamesj | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Yeolmu_Kimchi.jpg |
+| 부드러운 잎 얼갈이김치 | Charles Haynes | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Baechu-gimchi_1.jpg |
+| 쪽파 듬뿍 파김치 | gwangju kimchi | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pa-gimchi.jpg |
+| 대파 하나로 대파김치 | 백합이 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Scallion_kimchi.jpg |
+| 돌산 갓 향 가득 갓김치 | kimsco | CC0 | https://commons.wikimedia.org/wiki/File:Gat-gimchi.jpg |
+| 무와 배추 섞어 섞박지 | gildedgingerbread. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kkakdugi_1.jpg |
+| 맑고 시원한 나박김치 | by Nicole Cho (nchoz) at Flickr | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Nabak_kimchi-01.jpg |
+| 겨울 내내 두고 먹는 동치미 | by karendotcom127 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean-Dongchimi-01.jpg |
+| 맵지 않은 백김치 | lazy fri13th | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Baek-gimchi.jpg |
+| 무 하나로 무김치 | by milkchug (a flickr user) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean.food-kkakdugi-01.jpg |
+| 국물까지 시원 배추물김치 | Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kimchi_%EA%B9%80%EC%B9%98_wooden_bowl_Fresh_International_Buffet_Solaire_Resort_North3.jpg |
+| 한 해를 두고 먹는 김장김치 | Shisma | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kimchi_in_jar.jpg |
+| 오이 속 채워 오이소박이 | おむこさん志望 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Korean.cuisine-Kimchi-Oisobaki-02.jpg |
+| 아삭한 오이김치 | niceness | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_cuisine-Oi_kimchi-01.jpg |
+| 향긋한 부추김치 | by ayustety | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.cuisine-Buchu_kimchi-01.jpg |
+| 부추 겉절이 | 배누리바느질하는농부 | CC BY-SA 2.0 kr | https://commons.wikimedia.org/wiki/File:Buchu-geotjeori.jpg |
+| 보쌈집 그 맛 보쌈김치 | Korea Tourism Organization - Kim Jiho | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:%EB%B3%B4%EC%8C%88%EA%B9%80%EC%B9%98_-_Bossam_kimchi.jpg |
+| 양배추로 간단 양배추김치 | AhmadElq | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_Kimchi.jpg |
+| 쌉싸름한 고들빼기김치 | gwangju kimchi | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Godeulppaegi-gimchi.jpg |
+| 밥 위에 한 장 깻잎김치 | 굿바이 조미료 | CC BY 2.0 kr | https://commons.wikimedia.org/wiki/File:Kkaennip-kimchi.jpg |
+| 가지로도 담그는 가지김치 | Marcelo Träsel | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Gaji-gimchi.jpg |
+| 줄 서서 사 먹는 실비김치 | BLeverich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_Cabbage_Kimchi.jpg |
+| 어남선생 비율 겉절이 | Kccau | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kimchi20210428.jpg |
+| 추추의 반나절 포기김치 | Jens Ohlig from Bonn, Germany | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Kimchi_-_Flickr_-_johl.jpg |
+| 뚝딱이형 5분 김치 | 최광모 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Baechu_kimchi.jpg |
 
 ## 주방 꿀팁 썸네일
 
@@ -185,3 +403,25 @@
 | 신 김치 맛 살리기 | jqn (a flickr user) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean.food-Kimchi-01.jpg |
 | 냉동 고기 빨리 해동 | Tiefkuehlfan | CC0 | https://commons.wikimedia.org/wiki/File:Tiefk%C3%BChlschublade.JPEG |
 | 양파 썰 때 눈물 안 나게 | Colin | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Onion_on_White.JPG |
+| 기름진 그릇 3분 설거지 | Jennifer Burk jenandjoon | CC0 | https://commons.wikimedia.org/wiki/File:Sturbridge_dishes_(Unsplash).jpg |
+| 레인지 후드 5분 기름때 | NeONBRAND neonbrand | CC0 | https://commons.wikimedia.org/wiki/File:Blue_white_kitchen_interior_(Unsplash).jpg |
+| 버섯·애호박 오래 보관 | Joanna Kosinska joannakosinska | CC0 | https://commons.wikimedia.org/wiki/File:Bowl_of_Mushrooms_(Unsplash).jpg |
+| 싱크대·수전 물때 없애기 | Jim DiGritz jimdigritz | CC0 | https://commons.wikimedia.org/wiki/File:Sink_supplies_(Unsplash).jpg |
+| 고기 굽기 전 20분 실온 | Jez Timms jeztimms | CC0 | https://commons.wikimedia.org/wiki/File:Steak_and_Herbs_(Unsplash).jpg |
+| 전자레인지로 밥 촉촉하게 | Douglas Perkins | CC0 | https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg |
+| 식칼 3분에 세우기 | NordWood Themes nordwood | CC0 | https://commons.wikimedia.org/wiki/File:Preparing_food_(Unsplash).jpg |
+| 눌어붙은 프라이팬 10분에 되살리기 | Fluous | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Peppers.png |
+| 머그컵으로 칼 날 세우기 | user:WLU | Public domain | https://commons.wikimedia.org/wiki/File:Eight_inch_Zwilling_J.A._Henckels_chef_knife.JPG |
+| 고기 핏물 10분에 빼기 | Ceeseven | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Assorted_Raw_Beef,_Pork_%26_Chicken_Slices_for_Yakiniku.jpg |
+| 채소 일주일 싱싱하게 보관 | Alabama Extension | CC0 | https://commons.wikimedia.org/wiki/File:Vegetables_in_Refrigerator_Bin_-_50838442242.jpg |
+| 냉동밥 1인분 3분 완성 | Douglas Perkins | CC0 | https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg |
+| 설거지 전 기름 한 번 닦기 | Johan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sponge-viscose.jpg |
+| 싱크대 배수구 냄새 없애기 | Fructibus | CC0 | https://commons.wikimedia.org/wiki/File:Sink_drain_cover_2017_-_Af.jpg |
+| 도마 냄새·세균 없애기 | Fructibus | CC0 | https://commons.wikimedia.org/wiki/File:Wooden_cutting_board_2017.jpg |
+| 스테인리스 냄비 물때 지우기 | Creator:John McMullin | CC0 | https://commons.wikimedia.org/wiki/File:Saucepan_MET_57650.jpg |
+| 밥솥 냄새 잡기 | Dinkun Chen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Panasonic_RICE_COOKER_SR-L15H8.jpg |
+| 달걀 신선도 3초 확인 | Edward Betts | Public domain | https://commons.wikimedia.org/wiki/File:Stack_of_egg_cartons.jpg |
+| 고구마 20분에 포슬포슬 | 국립국어원 | CC BY-SA 2.0 kr | https://commons.wikimedia.org/wiki/File:Gungoguma_(roasted_sweet_potatoes)_2.jpg |
+| 김치 냄비 냄새 없애기 | 국립민속박물관 | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Banchan_and_kimchi_bowl_01.jpg |
+| 수세미 삶아 소독하기 | Moebius1 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Haushaltsschwaemme.jpg |
+| 남은 와인 요리에 쓰기 | André Karwath | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg |
