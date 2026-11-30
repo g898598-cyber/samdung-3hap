@@ -2359,3 +2359,69 @@ html.large .creators__s { font-size: .7rem; }
   .filterbar { margin: 5px 0 4px; }
   .section-head--slim { margin: 2px 0 4px; }
 }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.6.2 · 상세 상단 = 그 요리의 실제 영상 (유튜브 임베드, 음소거 자동재생)
+   · 영상이 실제로 재생되면 포스터 사진이 걷히고 영상이 보인다
+   · 재생이 막힌 환경(브라우저 정책·임베드 차단)에서는 완성 사진과
+     '눌러서 영상 보기' 안내가 그대로 남아 화면이 깨져 보이지 않는다
+   ══════════════════════════════════════════════════════════════ */
+.hmedia--yt { background: #14100C; }
+.hmedia--yt .hmedia__frame {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  height: 100%; width: auto; aspect-ratio: 16 / 9; min-width: 100%; min-height: 100%;
+  z-index: 1; border: 0; pointer-events: none; background: #14100C;
+}
+.hmedia--yt .hmedia__vg { z-index: 3; }
+.hmedia--yt .hmedia__poster {
+  position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 52%;
+  transition: opacity .5s ease; pointer-events: none;
+}
+.hmedia--yt.is-playing .hmedia__poster { opacity: 0; }
+.hmedia--yt .hmedia__hit { z-index: 4; }
+
+/* 영상 출처 · 길이 (왼쪽 아래) */
+.hmedia__src {
+  position: absolute; left: 6px; bottom: 5px; z-index: 5; max-width: 62%;
+  display: inline-flex; align-items: center; gap: 4px; pointer-events: none;
+  font-size: .55rem; font-weight: 800; letter-spacing: -.02em; color: #FFF;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .85);
+}
+.hmedia__src em {
+  font-style: normal; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.hmedia__src i {
+  flex: none; font-style: normal; padding: 1px 5px; border-radius: 999px;
+  background: rgba(20, 16, 12, .72); text-shadow: none; font-size: .52rem;
+}
+
+/* 눌러서 보기 안내 — 재생이 확인되면 사라진다 */
+.hmedia__hint {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 5;
+  display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px;
+  border-radius: 999px; background: rgba(20, 16, 12, .66); color: #FFF;
+  font-size: .68rem; font-weight: 900; letter-spacing: -.02em; white-space: nowrap;
+  box-shadow: 0 4px 14px -6px rgba(0, 0, 0, .9), 0 0 0 2px rgba(255, 255, 255, .22);
+  pointer-events: none; transition: opacity .35s ease;
+}
+.hmedia__hint svg { width: 11px; height: 11px; fill: #FFF; stroke: none; }
+.hmedia--yt.is-playing .hmedia__hint { opacity: 0; }
+
+/* 소리 켜기 (오른쪽 아래) — 재생 중일 때만 보인다 */
+.hmedia__snd {
+  position: absolute; right: 6px; bottom: 5px; z-index: 6;
+  display: none; align-items: center; gap: 3px; height: 22px; padding: 0 8px 0 6px;
+  border: 0; border-radius: 999px; background: rgba(233, 66, 26, .94); color: #FFF;
+  font: inherit; font-size: .58rem; font-weight: 900; letter-spacing: -.02em;
+  box-shadow: 0 3px 10px -4px rgba(0, 0, 0, .9), 0 0 0 2px rgba(255, 255, 255, .3);
+}
+.hmedia--yt.is-playing .hmedia__snd { display: inline-flex; }
+.hmedia__snd svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.hmedia__snd[aria-pressed="true"] { background: rgba(20, 16, 12, .8); }
+.hmedia__snd b { font-weight: 900; }
+
+/* v2.6.2 · 음식 사진은 한 단계 더 밝고 화사하게 (검은 그릇·어두운 배경 보정분에 맞춰) */
+.card__img img { filter: brightness(1.08) saturate(1.1) contrast(1.02); }
+.card:active .card__img img { filter: brightness(1.12) saturate(1.14) contrast(1.02); }
+.hmedia__poster { filter: brightness(1.05) saturate(1.05) contrast(1.02); }

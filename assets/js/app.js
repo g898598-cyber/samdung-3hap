@@ -17,22 +17,23 @@
   const REF_ORDER = ['okjubu'];                            // 참고 영상(공식 아님)
   let CFG = window.__AFFILIATE__ || { items: {}, disclosure: '', tv: {}, program: {} };
 
-  /* v2.5.0 카테고리 — 윗줄 6개 · 아랫줄 6개 (6열 × 2줄)
-     '전체' 자리에 '세계요리'가 들어가고, 전체 목록은 홈 기본 화면이 맡는다. */
+  /* v2.6.2 카테고리 순서 — 윗줄 6개 · 아랫줄 6개 (6열 × 2줄)
+     전상숙 님 지시(실제 화면 60069)대로 1 메인요리 · 2 밥 · 3 국 · 4 찌개 · 5 반찬 · 6 면 /
+     7 비법소스 · 8 파티 · 9 디저트 · 10 베이커리 · 11 세계요리 · 12 꿀팁. */
   const CATS_MAIN = [
-    { id: '세계요리', label: '세계요리' },
     { id: '메인요리', label: '메인요리' },
-    { id: '국', label: '국' },
     { id: '밥', label: '밥' },
+    { id: '국', label: '국' },
+    { id: '찌개', label: '찌개' },
     { id: '반찬', label: '반찬' },
     { id: '면', label: '면' }
   ];
   const CATS_SUB = [
-    { id: '찌개', label: '찌개' },
-    { id: '디저트', label: '디저트' },
-    { id: '베이커리', label: '베이커리' },
     { id: '비법소스', label: '비법소스' },
     { id: '파티', label: '파티' },
+    { id: '디저트', label: '디저트' },
+    { id: '베이커리', label: '베이커리' },
+    { id: '세계요리', label: '세계요리' },
     { id: '꿀팁', label: '꿀팁' }
   ];
   const CATS = CATS_MAIN.concat(CATS_SUB);
@@ -1169,46 +1170,36 @@
 
     const videoCount = PERSON_ORDER.concat(REF_ORDER).filter(function (k) { return (r.videos || {})[k]; }).length;
 
-    /* v1.9.0 · 짧은 영상(숏폼) — 모든 레시피에 짧은 영상 1개. v2.0.0: 인스타 릴스도 지원 */
-    const sh = r.short || null;
-    const shIg = !!(sh && sh.type === 'ig');
-    const shThumb = sh ? ((shIg || !sh.videoId) ? (r.image || '') : ('https://i.ytimg.com/vi/' + sh.videoId + '/hqdefault.jpg')) : '';
-    const shortCard = sh ?
-      '<button class="shortcard' + (shIg ? ' shortcard--ig' : '') + '" type="button" data-act="short" aria-label="' + esc(sh.title || r.name) + ' 짧은 영상 재생">' +
-        '<span class="shortcard__th" style="background-image:url(' + esc(shThumb) + ')">' +
-          '<i class="shortcard__play" aria-hidden="true">' + I.play + '</i>' +
-          '<i class="shortcard__dur">' + (shIg ? '릴스' : (sh.sec ? fmtDur(sh.sec) : '검색')) + '</i>' +
-        '</span>' +
-        '<span class="shortcard__b">' +
-          '<b>' + (shIg ? esc((sh.sec ? sh.sec + '초 ' : '') + '짧은 릴스로 보기') : (sh.sec ? esc(fmtDur(sh.sec) + ((sh.sec || 0) <= 180 ? ' 짧은 영상으로 보기' : ' 영상으로 보기')) : '유튜브에서 영상 찾기')) + '</b>' +
-          '<i>' + esc(sh.title || '') + '</i>' +
-          '<em>' + esc(sh.author || (shIg ? '인스타그램' : '유튜브')) + '</em>' +
-        '</span>' +
-        '<span class="shortcard__go" aria-hidden="true">' + I.arrow + '</span>' +
-      '</button>' :
-      '<a class="shortcard" href="' + esc('https://www.youtube.com/results?search_query=' + encodeURIComponent(r.name + ' 레시피')) + '" target="_blank" rel="noopener noreferrer">' +
-        '<span class="shortcard__th shortcard__th--none"><i class="shortcard__play" aria-hidden="true">' + I.play + '</i></span>' +
-        '<span class="shortcard__b"><b>짧은 영상으로 보기</b><i>유튜브에서 이 요리 영상을 찾아 드려요</i></span>' +
-        '<span class="shortcard__go" aria-hidden="true">' + I.arrow + '</span></a>';
+    /* v2.6.2 · 아래에 있던 '0:56 짧은 영상으로 보기' 배너는 없앴다.
+       그 영상이 이제 위쪽 메인 영상 자리에서 바로 재생되므로, 배너를 지워
+       재료·조리 설명이 한 화면 위로 더 올라온다. */
 
     /* v2.1.0 · 미리보기에 쓸 핵심 조리 단계 (최대 4개) */
     const pvd = (r.steps || []).filter(function (st) { return st && st.title; }).slice(0, 4);
 
-    /* ── v2.3.0 · 상단 조리 과정 히어로 ──────────────────────────
-       영상이 있으면 MP4 자동재생, 없으면 사진을 단계마다 다르게 움직인다. */
+    /* ── v2.6.2 · 상단 메인 영상 = 그 요리의 실제 영상 ─────────────
+       전에는 상위 요리에 붙은 스톡 클립(제육볶음인데 기름 튀는 장면)이 나와
+       '무관한 영상' 문제가 있었다. 이제는 그 요리로 정리해 둔 실제 유튜브 영상을
+       상단 자리에서 음소거 자동재생하고(우하단 '소리'로 소리 켜기), 영상이 없는
+       요리는 완성 사진을 단계 자막과 함께 움직인다. */
     function heroMedia(rr, _pv) {
-      const cv = COOK[rr.id];
-      if (cv && cv.steps && cv.steps.length) {
-        return '<div class="hmedia hmedia--vid" data-hero data-kind="video" data-dur="' + cv.dur + '">' +
-          '<video class="hmedia__vid" src="' + esc(cv.file) + '"' + (rr.image ? ' poster="' + esc(rr.image) + '"' : '') +
-            ' autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>' +
+      const sh = rr.short;
+      if (sh && sh.type !== 'ig' && sh.videoId) {
+        const origin = location.protocol.indexOf('http') === 0 ? location.origin : '';
+        const qs = 'autoplay=1&mute=1&loop=1&playlist=' + sh.videoId +
+          '&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&controls=0&disablekb=1&fs=0&enablejsapi=1' +
+          (origin ? '&origin=' + encodeURIComponent(origin) : '');
+        return '<div class="hmedia hmedia--yt" data-hero data-kind="yt" data-vid="' + esc(sh.videoId) + '">' +
+          '<iframe class="hmedia__frame" src="https://www.youtube.com/embed/' + esc(sh.videoId) + '?' + qs + '"' +
+            ' title="' + esc(sh.title || rr.name) + '" tabindex="-1" aria-hidden="true"' +
+            ' allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
           '<span class="hmedia__vg" aria-hidden="true"></span>' +
-          '<span class="hmedia__bars" aria-hidden="true">' + cv.steps.map(function () { return '<i><b></b></i>'; }).join('') + '</span>' +
-          '<span class="hmedia__cap">' + cv.steps.map(function (st, i) {
-            return '<i class="hmedia__step' + (i === 0 ? ' is-on' : '') + '" data-at="' + st.at + '"><em>' + (i + 1) + '</em><b>' + esc(st.t) + '</b></i>';
-          }).join('') + '</span>' +
-          '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
-          '<button class="hmedia__hit" type="button" data-act="preview" aria-label="조리 과정 영상 크게 보기"></button>' +
+          (rr.image ? '<img class="hmedia__poster" src="' + esc(rr.image) + '" alt="' + esc(rr.name) + ' 영상" />' : '') +
+          '<span class="hmedia__src"><em>' + esc(sh.author || '유튜브') + '</em>' + (sh.sec ? '<i>' + fmtDur(sh.sec) + '</i>' : '') + '</span>' +
+          '<span class="hmedia__hint" aria-hidden="true">' + I.play + '눌러서 영상 보기</span>' +
+          '<button class="hmedia__snd" type="button" data-act="hero-sound" aria-pressed="false" aria-label="영상 소리 켜기">' +
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.6L12 6v12l-4.4-3.5H4z"/><path d="M15.4 9.2a4 4 0 0 1 0 5.6"/></svg><b>소리</b></button>' +
+          '<button class="hmedia__hit" type="button" data-act="short" aria-label="' + esc(rr.name) + ' 영상 크게 보기"></button>' +
         '</div>';
       }
       const sts = pvd;
@@ -1242,18 +1233,18 @@
         '<p class="note-line">' + NOTICE.tip + '</p>' +
       '</div>');
 
+    /* v2.3.0 · 상단 미디어 = 그 요리의 실제 영상.
+         · 실제 유튜브 영상이 있으면: 상단에서 바로 음소거 자동재생 (우하단 '소리')
+         · 없으면: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다 */
+    const hasHeroVid = !!(r.short && r.short.type !== 'ig' && r.short.videoId);
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
 
-      /* v2.3.0 · 상단 미디어 = 조리 과정이 먼저.
-         · 상위 요리: 실제 조리 과정 4컷을 이어 붙인 무음 MP4 가 들어오자마자 자동재생
-         · 나머지 요리: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다
-         누르면 예전 그대로 9:16 조리 미리보기 시트가 열린다. */
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
           heroMedia(r, pv) +
           /* 영상이 올라간 칸은 사진 출처 줄을 빼서 자막과 겹치지 않게 한다(출처는 아래 '소개·사진 출처'에 그대로 남는다) */
-          (COOK[r.id] ? '' : photoLine(r, true)) +
+          (COOK[r.id] || hasHeroVid ? '' : photoLine(r, true)) +
         '</div>' +
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
           '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
@@ -1270,8 +1261,7 @@
         '</div>' +
       '</div>' +
 
-      shortCard +
-
+      /* v2.6.2 · '짧은 영상으로 보기' 배너 삭제 — 재료가 바로 이어짐 */
       '<div class="dsec dsec--ing">' +
         (r.tagline ? '<p class="dtag">' + esc(r.tagline) + '</p>' : '') +
         '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지 (양념 포함)</span></div>' +
@@ -1883,11 +1873,39 @@
     { s: 1.26, x: 0, y: -6, o: '50% 34%' }
   ];
   let heroT = null, heroIdx = 0, heroVideo = null, heroMoveT = null;
+  let heroYtBox = null, heroYtSay = null, heroYtOn = false;
+
+  /* 유튜브 플레이어가 보내는 메시지로 '영상이 실제로 돌고 있는지'를 확인한다.
+     (재생 중이면 포스터를 걷어 영상이 보이게, 막혀 있으면 포스터를 그대로 둔다) */
+  window.addEventListener('message', function (e) {
+    if (!heroYtBox || !document.body.contains(heroYtBox)) return;
+    if (typeof e.data !== 'string' || e.data.indexOf('"event"') === -1) return;
+    let d = null;
+    try { d = JSON.parse(e.data); } catch (err) { return; }
+    if (!d) return;
+    if (d.event === 'onStateChange') {
+      const info = typeof d.info === 'number' ? d.info : (d.info && d.info.playerState);
+      if (info === 1 || info === 3) {
+        heroYtOn = true;
+        heroYtBox.classList.add('is-playing');
+        heroYtBox.setAttribute('data-playing', '1');
+      } else if (info === 0 || info === 2 || info === 5) {
+        heroYtOn = false;
+        heroYtBox.classList.remove('is-playing');
+        heroYtBox.removeAttribute('data-playing');
+      }
+    } else if (d.event === 'onError') {
+      heroYtOn = false;
+      heroYtBox.classList.remove('is-playing');
+      heroYtBox.classList.add('is-blocked');
+    }
+  });
 
   function stopHero() {
     clearInterval(heroT); heroT = null;
     clearInterval(heroMoveT); heroMoveT = null;
     if (heroVideo) { try { heroVideo.pause(); } catch (e) { } heroVideo = null; }
+    heroYtBox = null; heroYtSay = null; heroYtOn = false;
   }
 
   function startHeroPreview() {
@@ -1895,6 +1913,26 @@
     const box = document.querySelector('[data-hero]');
     if (!box) return;
     const kind = box.getAttribute('data-kind') || 'dyn';
+
+    /* v2.6.2 · 실제 유튜브 영상 히어로 — 플레이어와 연결해 '재생 중'을 확인한다.
+       재생이 확인되면 포스터를 걷고, 막혀 있으면 포스터 + '눌러서 영상 보기'를 그대로 둔다. */
+    if (kind === 'yt') {
+      const f = box.querySelector('.hmedia__frame');
+      if (!f) return;
+      const vid = box.getAttribute('data-vid') || '';
+      const say = function (obj) {
+        try { f.contentWindow.postMessage(JSON.stringify(obj), '*'); } catch (e) { }
+      };
+      heroYtBox = box;
+      heroYtSay = say;
+      /* 플레이어가 준비되면 대화를 연다(이걸 보내야 onStateChange 가 온다) */
+      f.addEventListener('load', function () {
+        say({ event: 'listening', id: 'hero-' + vid, channel: 'widget' });
+      });
+      say({ event: 'listening', id: 'hero-' + vid, channel: 'widget' });
+      return;
+    }
+
     const steps = box.querySelectorAll('.hmedia__step');
     const bars = box.querySelectorAll('.hmedia__bars i b');
     if (steps.length < 2) return;
@@ -2448,6 +2486,26 @@
       return;
     }
     if (act === 'tip-sheet') { openTipSheet(); return; }
+    if (act === 'hero-sound') {
+      /* v2.6.2 · 상단 영상은 음소거로 시작한다(모바일 정책) — 우하단 버튼으로 소리만 켜고 끈다 */
+      e.preventDefault();
+      e.stopPropagation();
+      const box = el.closest('.hmedia--yt');
+      const f = box && box.querySelector('.hmedia__frame');
+      if (!f || !heroYtOn || !heroYtSay) {
+        const rr = byId(state.detailId);
+        if (rr) openShort(rr);
+        return;
+      }
+      const on = el.getAttribute('aria-pressed') !== 'true';
+      el.setAttribute('aria-pressed', String(on));
+      el.setAttribute('aria-label', on ? '영상 소리 끄기' : '영상 소리 켜기');
+      const lb = el.querySelector('b');
+      if (lb) lb.textContent = on ? '소리 켬' : '소리';
+      heroYtSay({ event: 'command', func: on ? 'unMute' : 'mute', args: [] });
+      if (on) heroYtSay({ event: 'command', func: 'setVolume', args: [100] });
+      return;
+    }
     if (act === 'short') {
       e.preventDefault();
       const r = byId(state.detailId);
@@ -2663,6 +2721,9 @@
   const bgmFabEl = $('#bgmFab');         // 요리 상세 오른쪽 아래 원형 버튼
   const bgmEl = (bgmToggleEl || bgmFabEl) ? new Audio() : null;
   const bgmState = { idx: 0, on: false, started: false };
+  /* v2.6.2 · 앱에 들어오면 BGM 이 바로 깔리고, 볼륨은 예전(0.55)의 절반 아래인 0.25 로 은은하게 */
+  const BGM_VOLUME = 0.25;
+  let bgmUnlockArmed = false;
   const BGM_PREVIEWS = 6;   // 앞 6곽은 발매 음원의 30초 미리듣기 — 두 번 들려주고 다음 곡으로
   let bgmPass = 0;
   let bgmHoldFired = false;              // 길게 눌러 곡을 넘겼으면 뒤따라오는 click 은 무시
@@ -2700,16 +2761,19 @@
     bgmSession();
     bgmPaint();
   }
-  function bgmPlay() {
+  function bgmPlay(silent) {
     if (!bgmEl) return;
     if (!bgmState.started) {
       bgmState.started = true;
       bgmLoad(bgmState.idx);
-      toast('♪ ' + BGM_TRACKS[bgmState.idx].ko + ' · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length, 'bgm');
+      if (!silent) toast('♪ ' + BGM_TRACKS[bgmState.idx].ko + ' · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length, 'bgm');
     }
-    bgmEl.volume = 0.55;
+    bgmEl.volume = BGM_VOLUME;
     const p = bgmEl.play();
-    if (p && p.catch) p.catch(function () { bgmState.on = false; bgmPaint(); });
+    if (p && p.catch) p.catch(function () {
+      /* 브라우저가 소리 자동재생을 막았다 → 첫 터치·스크롤에서 다시 시작하도록 대기한다 */
+      bgmState.on = false; bgmPaint(); bgmArmUnlock();
+    });
     store.bgm = 'on'; saveStore();
   }
 
@@ -2731,12 +2795,33 @@
     if (!silent) toast('♪ ' + BGM_TRACKS[bgmState.idx].ko + ' · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length, 'bgm');
   }
 
-  /* 첫 탭(음악 버튼 밖)에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
+  /* 첫 터치·스크롤·키 입력에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
   function bgmFirstTap(e) {
     if (e.target && e.target.closest && e.target.closest('#bgmToggle, #bgmFab')) return;
     document.removeEventListener('pointerdown', bgmFirstTap, true);
     if (store.bgm === 'off') return;
-    bgmPlay();
+    bgmPlay(true);
+  }
+
+  /* v2.6.2 · 자동재생이 막힌 브라우저용 폴백 — 터치·스크롤·키 입력 중 무엇이든 오면 바로 시작하고 대기를 푼다 */
+  function bgmArmUnlock() {
+    if (bgmUnlockArmed || !bgmEl) return;
+    bgmUnlockArmed = true;
+    const EVS = ['pointerdown', 'touchstart', 'keydown', 'wheel', 'scroll'];
+    const on = function (ev) {
+      if (ev && ev.target && ev.target.closest && ev.target.closest('#bgmToggle, #bgmFab')) return;
+      EVS.forEach(function (n) {
+        document.removeEventListener(n, on, true);
+        window.removeEventListener(n, on, true);
+      });
+      bgmUnlockArmed = false;
+      if (store.bgm === 'off' || bgmState.on) return;
+      bgmPlay(true);
+    };
+    EVS.forEach(function (n) {
+      document.addEventListener(n, on, { capture: true, passive: true });
+      window.addEventListener(n, on, { capture: true, passive: true });
+    });
   }
 
   /* 한 번 누르면 재생/일시정지, 0.55초 이상 누르고 있으면 다음 곡 (헤더 버튼·상세 원형 버튼 공통) */
@@ -2793,7 +2878,13 @@
       bgmEl.src = BGM_TRACKS[0].f;
       bgmEl.load();
     }, 1500);
-    if (store.bgm !== 'off') document.addEventListener('pointerdown', bgmFirstTap, true);
+    /* v2.6.2 · 앱에 들어오는 순간 BGM 자동 재생 시동
+       · 안드로이드 앱(WebView)은 MainActivity 가 자동재생을 풀어 두어 바로 켜진다
+       · 브라우저는 소리 자동재생을 막으므로, 막히면 첫 터치·스크롤에서 바로 켜진다 */
+    if (store.bgm !== 'off') {
+      setTimeout(function () { bgmPlay(true); }, 350);
+      bgmArmUnlock();
+    }
     if ('mediaSession' in navigator && navigator.mediaSession && navigator.mediaSession.setActionHandler) {
       try {
         navigator.mediaSession.setActionHandler('play', bgmPlay);
