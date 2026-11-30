@@ -2425,3 +2425,11 @@ html.large .creators__s { font-size: .7rem; }
 .card__img img { filter: brightness(1.08) saturate(1.1) contrast(1.02); }
 .card:active .card__img img { filter: brightness(1.12) saturate(1.14) contrast(1.02); }
 .hmedia__poster { filter: brightness(1.05) saturate(1.05) contrast(1.02); }
+
+/* 넓은 화면(태블릿·PC)에서는 영상이 위아래로 꽉 차게 — 좌우 검은 여백이 생기지 않도록 */
+@media (min-width: 620px) {
+  .hmedia--yt .hmedia__frame {
+    width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 105%;
+    min-width: 0;
+  }
+}
