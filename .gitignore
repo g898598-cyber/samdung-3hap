@@ -30,3 +30,6 @@ dist/
 tools/v262/backup_before/
 .backup_*/
 .cache_shorts/
+
+# TheMealDB(테스트 키) 유래 원본 — 앱스토어 배포 조건 때문에 쓰지 않는다
+data/public_recipes.en.json
