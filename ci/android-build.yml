@@ -92,6 +92,11 @@ jobs:
           echo "versionName=$VERSION_NAME versionCode=$VERSION_CODE"
           "$PY" ci/android_prepare.py "$VERSION_NAME" "$VERSION_CODE"
 
+      - name: minSdk 확인 (Play 자동 보호는 24 이상만 허용)
+        run: |
+          grep -q 'minSdkVersion = 24' android/variables.gradle || {
+            echo "::error::minSdkVersion 이 24 가 아닙니다 (android/variables.gradle)"; exit 1; }
+
       - name: 서명된 AAB 빌드
         working-directory: android
         run: |

@@ -22,20 +22,32 @@ DPI = {"mdpi": 1.0, "hdpi": 1.5, "xhdpi": 2.0, "xxhdpi": 3.0, "xxxhdpi": 4.0}
 # 구글 플레이: 2026-08-31 이후 새 앱은 targetSdk 36 이상이어야 등록된다.
 # Capacitor 6 기본값(34 / AGP 8.2.1 / Gradle 8.2.1)을 36 에 맞는 조합으로 올린다.
 SDK_LEVEL = "36"
+# 구글 플레이 자동 보호(Play Protect)는 minSdk 24 미만 번들을 거부한다(Capacitor 6 기본값은 22).
+MIN_SDK_LEVEL = "24"
 AGP_VERSION = "8.9.2"
 GRADLE_VERSION = "8.11.1"
 
 
 def patch_sdk():
-    """targetSdk/compileSdk 36 + 그에 맞는 AGP·Gradle 로 올린다."""
+    """minSdk 24 + targetSdk/compileSdk 36 + 그에 맞는 AGP·Gradle 로 올린다."""
     var = os.path.join(ROOT, "android", "variables.gradle")
     if os.path.exists(var):
         s = open(var, encoding="utf-8").read()
         s2 = re.sub(r"compileSdkVersion\s*=\s*\d+", "compileSdkVersion = %s" % SDK_LEVEL, s)
         s2 = re.sub(r"targetSdkVersion\s*=\s*\d+", "targetSdkVersion = %s" % SDK_LEVEL, s2)
+        s2 = re.sub(r"minSdkVersion\s*=\s*\d+", "minSdkVersion = %s" % MIN_SDK_LEVEL, s2)
         if s2 != s:
             open(var, "w", encoding="utf-8").write(s2)
-        print("sdk: compileSdk/targetSdk =", SDK_LEVEL)
+        print("sdk: compileSdk/targetSdk =", SDK_LEVEL, "minSdk =", MIN_SDK_LEVEL)
+
+    # 템플릿에 minSdk 가 숫자로 박혀 있는 경우까지 함께 올린다.
+    app_gradle = os.path.join(ROOT, "android", "app", "build.gradle")
+    if os.path.exists(app_gradle):
+        s = open(app_gradle, encoding="utf-8").read()
+        s2 = re.sub(r"minSdkVersion\s+\d+", "minSdkVersion %s" % MIN_SDK_LEVEL, s)
+        if s2 != s:
+            open(app_gradle, "w", encoding="utf-8").write(s2)
+            print("sdk: app/build.gradle minSdk =", MIN_SDK_LEVEL)
 
     root_gradle = os.path.join(ROOT, "android", "build.gradle")
     if os.path.exists(root_gradle):

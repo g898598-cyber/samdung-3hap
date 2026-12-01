@@ -455,8 +455,9 @@ python3 tools/make_www.py
 ## 8. 배포
 
 - **PWA**: `index.html, manifest.json, sw.js, assets/, config/, data/` 를 HTTPS 정적 호스팅에 올립니다.
-- **안드로이드**: `npm install` → `python3 tools/make_www.py` → `npx cap add android` → `npm run cap:sync` → Android Studio에서 서명.
+- **안드로이드**: `npm install` → `python3 tools/make_www.py` → `npx cap add android` → `npm run cap:sync` → `python3 ci/android_prepare.py 2.7.2 26` → `android/gradlew bundleRelease` → `bash ci/sign_aab.sh`.
 - 앱 ID `com.bideungang.samdung3hap`, 테마 `#F1592A`.
+- **SDK**: `compileSdk`/`targetSdk` **36**, **`minSdk` 24** — Capacitor 6 기본값은 minSdk 22 라서 그대로 두면 구글 플레이가 *"Play 자동 보호를 사용하려면 최소 SDK 버전이 24 이상이어야 합니다"* 로 업로드를 거부합니다. `ci/android_prepare.py`(`MIN_SDK_LEVEL`)가 `android/variables.gradle` 의 minSdkVersion 을 24 로 올리고, `ci/android-build.yml` 이 빌드 전에 24 인지 확인합니다.
 
 ---
 
