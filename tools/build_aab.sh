@@ -21,7 +21,10 @@ OUT_DIR=/workspace/documents/play-store-release
 export NODE_OPTIONS="--require $CT/patch-os-userinfo.js"   # 샌드박스에 /etc/passwd 항목이 없어 필요
 
 cd "$REPO"
-python3 tools/sync_repo.py >/dev/null || true
+# 배포 저장소가 원본인 경우(이미 여기서 고친 경우) SKIP_SYNC=1 로 동기화를 건너뛴다
+if [ "${SKIP_SYNC:-0}" != "1" ]; then
+  python3 tools/sync_repo.py >/dev/null || true
+fi
 
 [ -d node_modules ] || npm install --no-audit --no-fund
 npm run build:www
