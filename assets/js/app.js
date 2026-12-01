@@ -706,9 +706,11 @@
           '<button class="search__clear" type="button" data-act="clear-q" aria-label="검색어 지우기">' + I.close + '</button>' +
         '</div>' +
 
-        (tk.length || state.world ? '' : trioBanner('home')) +
-        (tk.length || state.world ? '' : creatorStrip()) +
+        /* v2.7.0 · 홈 심플화 — 버튼 한 줄 → 채널 칩 → 채널별 가로 카드 → 카테고리 */
+        (tk.length || state.world ? '' : (window.S3X ? window.S3X.actionRow() : trioBanner('home'))) +
+        (tk.length || state.world ? '' : (window.S3X ? window.S3X.homeBlocks(state.cat === '전체' && !state.party) : creatorStrip())) +
         (!tk.length && !state.world ? '<div class="cats cats--grid">' + catsAll + '</div>' : '') +
+        (tk.length || state.world ? '' : creatorStrip()) +
         (!tk.length && !state.world && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
 
         '<div class="filterbar">' +
@@ -1301,7 +1303,7 @@
 
       (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
 
-      bigBtnShop() +
+      (window.S3X ? window.S3X.downloadBtn(r) : bigBtnShop()) +
       recipeShopSec(r) +
 
       bigBtnVideo() +
@@ -1425,6 +1427,7 @@
         '<p class="note-line">공개 데이터를 한국어로 옮긴 레시피입니다. 원문에는 사진·3합 팁이 없어, 위 사진은 삼둥3합이 같은 이름·같은 갈래의 요리 사진 중에서 고른 것입니다(실제 완성 모습과 다를 수 있어요).</p></div>' +
       '</div></details>' +
 
+      (window.S3X ? window.S3X.downloadBtn(r) : '') +
       recipeShopSec(r) +
       ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥3합 · 공개 레시피(한국어 번역)</p></div>') +
     '</div>';
@@ -1593,6 +1596,8 @@
     else if (h === 'shop') { html = viewShop(); tab = 'shop'; document.title = '장보기 · 삼둥3합'; }
     else if (h === 'my') { html = viewMy(); tab = 'my'; document.title = '내 레시피 · 삼둥3합'; }
     else if (h === 'about') { html = viewAbout(); tab = ''; document.title = '소개 · 저작권 · 삼둥3합'; }
+    /* v2.7.0 · 공유하기 · 방송채널 · 소통하기 · AI 척척요리사 · 받은 식단 · 초대 */
+    else if (window.S3X && window.S3X.handles(h)) { html = window.S3X.view(h); tab = ''; document.title = window.S3X.title(h); }
     else { html = viewHome(); document.title = '삼둥3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
@@ -1623,6 +1628,7 @@
     fitHooks();
     // 공개 데이터는 첫 화면을 그린 뒤 천천히 불러온다
     if (!PUB.loaded && !PUB.loading) setTimeout(loadPublic, 120);
+    if (window.S3X && window.S3X.onRoute) window.S3X.onRoute();
   }
 
   /* 카드 제목이 카드 밖·하트 버튼과 겹치면 1px씩 줄여 들어가게 (기기 글씨 확대 대응) */
@@ -2974,6 +2980,13 @@
       clearTimeout(pend);
       pend = setTimeout(function () {
         if (location.hash !== h0) return;
+        /* v2.7.0 · 공유·채널·소통·AI·받은식단·초대 주소는 홈으로 되돌리지 않는다
+           (앱을 켜 둔 채 초대 링크를 눌러도 그 화면이 그대로 열린다) */
+        if (window.S3X && window.S3X.handles(String(location.hash).replace(/^#/, ''))) {
+          route();
+          try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
+          return;
+        }
         closeSheets();
         applySnap(HOME);
         setHash('#home');
@@ -2982,6 +2995,15 @@
       }, 60);
     });
   })();
+
+  /* ── v2.7.0 · extras.js(새 기능 5가지)에 내부 함수를 넘긴다 ───── */
+  window.S3HAP = {
+    esc: esc, byId: byId, RECIPES: RECIPES, DATA: DATA, PUB: PUB, state: state,
+    store: store, saveStore: saveStore, route: route, setHash: setHash, pushNav: pushNav,
+    toast: toast, cardHTML: cardHTML, popTitle: popTitle, qtyText: qtyText,
+    addToShop: addToShop, fmtDur: fmtDur, I: I, CFG: CFG, SHOP_URL: SHOP_URL,
+    listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto
+  };
 
   window.addEventListener('hashchange', route);
   route();

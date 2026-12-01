@@ -2,8 +2,8 @@
  "meta": {
   "title": "삼둥3합",
   "subtitle": "추추 · 어남선생 · 뚝딱이형, 세 사람의 한 끼를 한 그릇에",
-  "version": "2.6.3",
-  "updated": "2026-11-30"
+  "version": "2.7.0",
+  "updated": "2026-12-01"
  },
  "people": {
   "chuchu": {
@@ -12751,10 +12751,10 @@
    ],
    "country": "한식",
    "photo": {
-    "source": "Wikimedia Commons",
-    "artist": "Jinho Jung",
-    "license": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Korean_Fried_Chicken_-_Chikin.jpg"
+    "source": "AI 생성 이미지",
+    "artist": "삼둥3합",
+    "license": "직접 생성(로고·상표 없음)",
+    "page": ""
    },
    "cats": [
     "메인요리"
