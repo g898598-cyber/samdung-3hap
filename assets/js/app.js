@@ -112,6 +112,53 @@
     '고기': I.meat, '국·찌개': I.pot, '면·분식': I.noodle, '밥·덮밥·간식': I.rice
   };
 
+  /* ══ v2.7.1 · 겹쳐 열리는 화면(모달·시트)의 뒤로가기 통일 ══════════
+     전상숙 님 지시(#16199) — "모든 화면은 보고 나서 뒤로가기를 누르면 한 칸만 닫혀야 하고,
+     앱 밖으로 나가 버리면 안 된다. 레시피 저장 화면에서도 나가 버렸다."
+     · 모달을 열 때마다 history 한 칸을 쌓는다(pushState).
+     · 뒤로가기(popstate)는 그 한 칸을 되돌리며 '맨 위 모달 하나만' 닫는다.
+     · X·배경·ESC 로 닫을 때도 history.back() 으로 그 한 칸을 함께 지워 기록이 꼬이지 않는다. */
+  const OV = [];
+  let ovByCode = false;
+  let ovQuiet = false;   /* route() 때문에 어쩔 수 없이 닫을 때는 history 를 건드리지 않는다 */
+  function ovOpen(name, closeFn) {
+    for (let i = 0; i < OV.length; i++) if (OV[i].name === name) return;
+    OV.push({ name: name, close: closeFn });
+    try { history.pushState({ s3: 'ov', n: OV.length }, '', location.href); } catch (e) { }
+  }
+  function ovClose(name) {
+    let i = -1;
+    for (let k = OV.length - 1; k >= 0; k--) { if (OV[k].name === name) { i = k; break; } }
+    if (i < 0) return;
+    const wasTop = (i === OV.length - 1);
+    OV.splice(i, 1);
+    if (wasTop && !ovQuiet && history.state && history.state.s3 === 'ov') {
+      ovByCode = true;
+      try { history.back(); } catch (e) { ovByCode = false; }
+    }
+  }
+  function ovIsOpen(name) {
+    for (let i = 0; i < OV.length; i++) if (OV[i].name === name) return true;
+    return false;
+  }
+  function ovCloseAll() {
+    while (OV.length) {
+      const top = OV.pop();
+      try { top.close(); } catch (e) { }
+    }
+  }
+  function ovNames() { const a = []; OV.forEach(function (o) { a.push(o.name); }); return a; }
+  /* 모달 안에서 다른 화면으로 넘어갈 때(예: 챗봇 카드 → 레시피)
+     지금 모달 기록을 '화면' 기록으로 바꿔 두면 뒤로가기 한 칸이 어긋나지 않는다. */
+  function ovDrop(name) {
+    for (let k = OV.length - 1; k >= 0; k--) if (OV[k].name === name) { OV.splice(k, 1); break; }
+  }
+  function ovMarkScreen() {
+    if (history.state && history.state.s3 === 'ov') {
+      try { history.replaceState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
+    }
+  }
+
   /* ── 저장소 ─────────────────────────────────────────────── */
   const KEY = 's3hap.v1';
   const store = { fav: [], recent: [], shop: [], memo: '', scale: 'normal', bgm: '' };
@@ -401,22 +448,23 @@
     return { hook: hook, dish: dish };
   }
 
+  /* v2.7.1 · 3열 컴팩트 카드 — 사진 + 요리명 + 시간·난이도 (사진 위 큰 글씨 오버레이 없음)
+     전상숙 님이 가리킨 '편스토랑 3열' 카드와 같은 형태. 찜 하트는 우상단에 작게. */
   function cardHTML(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const pt = popTitle(r);
+    /* 제목: 짧은 요리명은 그대로, 긴 후킹 이름은 요리명(dish)만 — 3열 카드에서 두 줄 안에 들어오게 */
+    const title = (String(r.name).length <= 13 ? r.name : (pt.dish || r.name));
     return (
       '<div class="card">' +
         '<a class="card__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
           '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
-          '<span class="card__pop">' +
-            '<em class="card__hook' + (pt.hook.length > 12 ? ' card__hook--xs' : pt.hook.length > 9 ? ' card__hook--s' : pt.hook.length > 7 ? ' card__hook--m' : '') + '">' + esc(pt.hook) + '</em>' +
-            (pt.dish ? '<b class="card__dish">' + esc(pt.dish) + '</b>' : '') +
-          '</span>' +
         '</a>' +
         '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
-        '<div class="card__body">' +
-          '<a class="card__metal" href="#r/' + r.id + '"><p class="card__meta">' + esc(r.tagline) + ' <i>·</i> ' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</p></a>' +
-        '</div>' +
+        '<a class="card__body" href="#r/' + r.id + '">' +
+          '<b class="card__name">' + esc(title) + '</b>' +
+          '<span class="card__meta">' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</span>' +
+        '</a>' +
       '</div>'
     );
   }
@@ -706,9 +754,9 @@
           '<button class="search__clear" type="button" data-act="clear-q" aria-label="검색어 지우기">' + I.close + '</button>' +
         '</div>' +
 
-        /* v2.7.0 · 홈 심플화 — 버튼 한 줄 → 채널 칩 → 채널별 가로 카드 → 카테고리 */
+        /* v2.7.1 · 홈 구조 — 검색 → 버튼 한 줄 → 12개 카테고리 → 세 사람의 한 끼 → 전체 레시피
+           채널 칩·채널별 영상 줄은 홈에서 빼고 [방송채널] 화면 하나로 모았다 */
         (tk.length || state.world ? '' : (window.S3X ? window.S3X.actionRow() : trioBanner('home'))) +
-        (tk.length || state.world ? '' : (window.S3X ? window.S3X.homeBlocks(state.cat === '전체' && !state.party) : creatorStrip())) +
         (!tk.length && !state.world ? '<div class="cats cats--grid">' + catsAll + '</div>' : '') +
         (tk.length || state.world ? '' : creatorStrip()) +
         (!tk.length && !state.world && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
@@ -1601,10 +1649,16 @@
     else { html = viewHome(); document.title = '삼둥3합 · 세 사람의 한 끼'; }
 
     view.innerHTML = html;
-    // 화면이 바뀌면 열려 있던 3합 비법 시트는 닫는다(홈으로 돌아갔는데 시트가 남지 않게)
+    // 화면이 바뀌면 열려 있던 시트는 닫는다(다른 화면으로 갔는데 시트가 남지 않게)
+    // v2.7.1 · 이때는 뒤로가기 기록을 건드리지 않는다(화면 이동 기록은 따로 쌓인다)
+    ovQuiet = true;
     if (tipSheet && !tipSheet.hidden) closeTipSheet();
     if (previewSheet && !previewSheet.hidden) closePreview();
     if (sortSheet && !sortSheet.hidden) closeSortSheet();
+    if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
+    if (shortSheet && !shortSheet.hidden) closeShort();
+    if (sheet && !sheet.hidden) stopTimer();
+    ovQuiet = false;
     view.className = 'view' + (isDetail ? ' view--detail' : '');
     document.body.classList.toggle('is-detail', isDetail);
     appbar.style.display = isDetail ? 'none' : '';
@@ -1735,6 +1789,7 @@
     $('#timerStep').textContent = timer.label;
     $('#timerToggle').textContent = '일시정지';
     sheet.hidden = false;
+    ovOpen('timer', stopTimer);
     renderTimer();
     clearInterval(timer.tick);
     timer.tick = setInterval(function () {
@@ -1770,6 +1825,7 @@
   }
   function stopTimer() {
     clearInterval(timer.tick); timer.running = false; sheet.hidden = true;
+    ovClose('timer');
   }
 
   /* ── 3합 비법 시트 (상세 상단 ‘3합 비법’ 버튼) ────────────
@@ -1818,8 +1874,13 @@
     if (!r || !tipSheet) return;
     paintTipSheet();
     tipSheet.hidden = false;
+    ovOpen('tip', closeTipSheet);
   }
-  function closeTipSheet() { if (tipSheet) tipSheet.hidden = true; }
+  function closeTipSheet() {
+    if (!tipSheet) return;
+    tipSheet.hidden = true;
+    ovClose('tip');
+  }
 
   /* ── 짧은 영상(숏폼) 모달 · 꿀팁 카드 시트 (v1.9.0) ────────── */
   const shortSheet = $('#shortSheet');
@@ -1886,6 +1947,7 @@
       open.textContent = '유튜브에서 보기';
     }
     shortSheet.hidden = false;
+    ovOpen('short', closeShort);
   }
 
   /* v2.3.0 · 상세 상단 조리 과정 히어로
@@ -2135,6 +2197,7 @@
       open.textContent = '유튜브에서 검색해 보기';
     }
     previewSheet.hidden = false;
+    ovOpen('preview', closePreview);
   }
   function closePreview() {
     if (!previewSheet) return;
@@ -2143,6 +2206,7 @@
     previewSheet.hidden = true;
     pvSteps = [];
     pvRecipe = null;
+    ovClose('preview');
   }
 
   /* ── v2.1.0 · 정렬 시트 (추천순·최신순·시간 짧은 순·가나다 순) ── */
@@ -2158,8 +2222,13 @@
       }).join('');
     }
     sortSheet.hidden = false;
+    ovOpen('sort', closeSortSheet);
   }
-  function closeSortSheet() { if (sortSheet) sortSheet.hidden = true; }
+  function closeSortSheet() {
+    if (!sortSheet) return;
+    sortSheet.hidden = true;
+    ovClose('sort');
+  }
 
   const tipCardSheet = $('#tipCardSheet');
   function openTipCard(i) {
@@ -2170,8 +2239,13 @@
     $('#tipCardSub').textContent = t.sub || '';
     $('#tipCardSteps').innerHTML = (t.steps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
     tipCardSheet.hidden = false;
+    ovOpen('tipcard', closeTipCard);
   }
-  function closeTipCard() { if (tipCardSheet) tipCardSheet.hidden = true; }
+  function closeTipCard() {
+    if (!tipCardSheet) return;
+    tipCardSheet.hidden = true;
+    ovClose('tipcard');
+  }
   function jumpToTips() {
     const t = document.getElementById('secTips');
     if (!t) return;
@@ -2380,7 +2454,7 @@
   }
   const NAV_ACTS = { cat: 1, party: 1, world: 1, time: 1, chicken: 1, 'clear-q': 1,
     'reset-filters': 1, fast: 1, sort: 1, tip: 1 };
-  const MODAL_ACTS = { short: 1, preview: 1, 'sort': 1, 'tip-sheet': 1, tipcard: 1, timer: 1 };
+  const MODAL_ACTS = {};   /* v2.7.1 · 모달은 열릴 때 스스로 history 한 칸을 쌓는다(이중 기록 방지) */
 
   function handleClickAct(e) {
     const el = e.target.closest('[data-act]');
@@ -2947,47 +3021,60 @@
      그래서 항상 ‘문지기’ 히스토리를 하나 쌓아 두고, 뒤로가기가 들어오면 다시 쌓아
      앱이 끝나지 않게 한 뒤 화면을 홈으로 돌린다. */
   (function backGuard() {
-    function closeSheets() {
-      try {
-        if (shortSheet && !shortSheet.hidden) closeShort();
-        if (previewSheet && !previewSheet.hidden) closePreview();
-        if (sortSheet && !sortSheet.hidden) closeSortSheet();
-        if (tipSheet && !tipSheet.hidden) closeTipSheet();
-        if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
-        if (sheet && !sheet.hidden) stopTimer();
-      } catch (e) { }
-    }
     const HOME = { cat: '전체', party: null, q: '', world: null, fast: false, page: 1, spage: 1, hash: '#home' };
     try {
       history.replaceState({ s3: 'base', st: snap() }, '', location.href);
       history.pushState({ s3: 'st', st: snap() }, '', location.href);
     } catch (e) { }
-    let pend = 0;
+    let pend = 0, rootNotice = 0;
     window.addEventListener('popstate', function (ev) {
-      const st = ev.state && ev.state.st;
-      if (st) {
+      const stt = ev.state;
+
+      /* ④ X·배경·ESC 로 모달을 닫으면서 우리가 부른 back — 화면은 이미 닫혔다 */
+      if (ovByCode) { ovByCode = false; return; }
+
+      /* ⑤ 남아 있던 모달 기록으로 '앞으로' 돌아온 경우 — 모달은 이미 닫혔으니 무시 */
+      if (stt && stt.s3 === 'ov') { return; }
+
+      /* ① 겹쳐 열린 모달이 있으면 — 지금 보고 있던 화면은 그대로 두고 맨 위 모달 하나만 닫는다 */
+      if (OV.length) {
         clearTimeout(pend);
-        closeSheets();
-        applySnap(st);
-        route();
-        if (st.y) setTimeout(function () { window.scrollTo(0, st.y); }, 30);
+        const top = OV[OV.length - 1];
+        try { top.close(); } catch (e) { }
+        if (!OV.length && stt && stt.st && stt.st.y) {
+          setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
+        }
         return;
       }
-      /* 상태가 없는 popstate는 두 갈래다.
-         ① 해시가 곰 바뀌는 ‘앞으로 가기’ 리다이렉트 — 조금 기다려 해시가 바뀌면 무시
-         ② 진짜 맨 밑바닥 기록 — 앱이 꺼지지 않게 막고 홈으로 */
+
+      /* ② 들어온 순서대로 한 화면씩 되돌린다 (홈 → 카테고리 → 상세 …) */
+      if (stt && stt.st) {
+        clearTimeout(pend);
+        applySnap(stt.st);
+        route();
+        if (stt.st.y) setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
+        /* v2.7.1 · 홈 맨 밑까지 왔다는 신호 — 한 번 더 누르면 앱이 끝난다고 알려 준다 */
+        if (stt.s3 === 'base') {
+          const now = Date.now();
+          if (now - rootNotice > 4000) { rootNotice = now; toast('한 번 더 누르면 앱을 종료해요'); }
+        }
+        return;
+      }
+
+      /* ③ 기록이 아예 없는 바닥 — 앱이 꺼지지 않게 한 칸 다시 세우고 홈으로 */
       const h0 = location.hash;
       clearTimeout(pend);
       pend = setTimeout(function () {
         if (location.hash !== h0) return;
-        /* v2.7.0 · 공유·채널·소통·AI·받은식단·초대 주소는 홈으로 되돌리지 않는다
-           (앱을 켜 둔 채 초대 링크를 눌러도 그 화면이 그대로 열린다) */
+        /* v2.7.0 · 공유·채널·소통·AI·받은 식단·초대 주소는 홈으로 되돌리지 않는다 */
         if (window.S3X && window.S3X.handles(String(location.hash).replace(/^#/, ''))) {
           route();
           try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
           return;
         }
-        closeSheets();
+        ovQuiet = true;
+        ovCloseAll();
+        ovQuiet = false;
         applySnap(HOME);
         setHash('#home');
         route();
@@ -3001,6 +3088,8 @@
     esc: esc, byId: byId, RECIPES: RECIPES, DATA: DATA, PUB: PUB, state: state,
     store: store, saveStore: saveStore, route: route, setHash: setHash, pushNav: pushNav,
     toast: toast, cardHTML: cardHTML, popTitle: popTitle, qtyText: qtyText,
+    ovOpen: ovOpen, ovClose: ovClose, ovIsOpen: ovIsOpen, ovNames: ovNames, ovCloseAll: ovCloseAll,
+    ovDrop: ovDrop, ovMarkScreen: ovMarkScreen,
     addToShop: addToShop, fmtDur: fmtDur, I: I, CFG: CFG, SHOP_URL: SHOP_URL,
     listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto
   };

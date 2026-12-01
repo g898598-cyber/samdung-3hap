@@ -48,6 +48,9 @@
   }
   function save() { if (S.saveStore) S.saveStore(); }
   function toast(m) { if (S.toast) S.toast(m); }
+  /* v2.7.1 · 모달도 뒤로가기 한 칸 — app.js 의 겹침 화면 관리자에게 알린다 */
+  function ovOpen(name, closeFn) { if (S.ovOpen) S.ovOpen(name, closeFn); }
+  function ovClose(name) { if (S.ovClose) S.ovClose(name); }
 
   /* ── 사진 저장소 (기기 안 · localStorage 별도 키) ───────────── */
   var PK = 's3hap.photos.v1';
@@ -148,13 +151,15 @@
     trash: '<svg viewBox="0 0 24 24"><path d="M5.5 7h13M9.5 7V5.5h5V7M7 7l.8 12h8.4L17 7"/></svg>',
     spark: '<svg viewBox="0 0 24 24"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.7L4.5 10.9 10.1 9 12 3.5Z"/></svg>',
     clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.2l2.6 1.6"/></svg>',
-    play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>'
+    play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',
+    search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4 4"/></svg>',
+    arrow: '<svg viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></svg>'
   };
 
   function actionRow() {
     var acts = [
       { h: '#share', c: 'share', n: '공유하기', s: '친구·가족', ico: IC.share },
-      { h: '#channels', c: 'ch', n: '방송채널', s: '22곳+', ico: IC.tv },
+      { h: '#channels', c: 'ch', n: '방송채널', s: (CH.length || 22) + '곳', ico: IC.tv },
       { h: '#talk', c: 'talk', n: '소통하기', s: '수다방', ico: IC.talk },
       { h: '#ai', c: 'ai', n: 'AI 척척요리사', s: '코스 추천', ico: IC.ai }
     ];
@@ -235,7 +240,90 @@
       '</a>' + right + '</li>';
   }
 
+  /* ═════════════════════════════════════════════════════════
+     ② 방송채널 — 유튜브·틱톡처럼 보는 영상 화면 (v2.7.1)
+        · v2.7.0에서 홈에 있던 채널 칩·채널별 영상 줄을 이 화면으로 옮겼다
+        · 카드 = 16:9 영상 썸네일 + 재생 버튼 + 요리명 + 채널·난이도
+        · 카드를 누르면 앱 안 레시피(원본영상·조리법)로 바로 들어간다
+     ═════════════════════════════════════════════════════════ */
+  function vcard(r, chName) {
+    return '<a class="x-vcard" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피와 원본영상 열기">' +
+      '<span class="x-vcard__th">' +
+        '<img src="' + esc(r.image) + '" alt="" loading="lazy" decoding="async" />' +
+        '<span class="x-vcard__play" aria-hidden="true">' + IC.play + '</span>' +
+        '<span class="x-vcard__len">' + (r.time || '') + '분</span>' +
+      '</span>' +
+      '<b class="x-vcard__t">' + esc(r.name) + '</b>' +
+      '<span class="x-vcard__m">' + esc(chName) + (r.difficulty ? ' · ' + esc(r.difficulty) : '') + '</span>' +
+    '</a>';
+  }
+
+  /* 채널 화면에서는 그 채널의 진짜 유튜브 영상이 있는 요리를 먼저 보여 준다 */
+  function chVideoFirst(c, list) {
+    var key = ({ chuchu: 'chuchu', eonam: 'eonam', ttakdaki: 'ttakdaki', okjubu: 'okjubu', pyeon: 'eonam' })[c.id];
+    if (!key) return list;
+    var a = [], b = [];
+    list.forEach(function (r) {
+      var v = (r.videos || {})[key];
+      (v && v.type === 'video' ? a : b).push(r);
+    });
+    return a.concat(b);
+  }
+
+  function vrail(c, max) {
+    var list = chVideoFirst(c, chRecipes(c));
+    if (!list.length) return '';
+    var n = max || 12;
+    return '<section class="x-vsec">' +
+      '<a class="x-vhead" href="#ch/' + c.id + '">' + chAva(c, 'xs') +
+        '<span class="x-vhead__t"><b>' + esc(shortName(c.name)) + '</b><i>영상 ' + list.length + '개</i></span>' +
+        '<span class="x-vhead__all">전체' + IC.back + '</span></a>' +
+      '<div class="x-vrail">' + list.slice(0, n).map(function (r) { return vcard(r, shortName(c.name)); }).join('') +
+        (list.length > n ? '<a class="x-vcard x-vcard--more" href="#ch/' + c.id + '"><span class="x-vcard__more">' + IC.play + '<b>' + list.length + '개</b><i>모두 보기</i></span></a>' : '') +
+      '</div>' +
+    '</section>';
+  }
+
+  function chTopBar(title, count) {
+    return '<div class="x-top"><button class="x-round" type="button" data-act="back" aria-label="뒤로">' + IC.back + '</button>' +
+      '<h1>' + title + '</h1>' + (count ? '<span class="x-top__n">' + count + '</span>' : '') + '</div>';
+  }
+
   function viewChannels() {
+    data();
+    var q = X.chQ.trim().toLowerCase();
+    var list = CH.filter(function (c) { return !q || c.name.toLowerCase().indexOf(q) > -1 || (c.sub || '').toLowerCase().indexOf(q) > -1; });
+    var pins = pinned().map(chOf).filter(Boolean);
+    var rest = list.filter(function (c) { return !isPinned(c.id) && chCount(c); });
+    var chips = '<a class="x-chip is-on" href="#channels"><span class="x-chip__ava x-chip__ava--all">' + IC.grid + '</span><em>전체</em></a>' +
+      pins.map(function (c) { return '<a class="x-chip" href="#ch/' + c.id + '">' + chipAvatar(c) + '<em>' + esc(shortName(c.name)) + '</em></a>'; }).join('') +
+      '<a class="x-chip x-chip--more" href="#chlist"><span class="x-chip__ava x-chip__ava--more">' + IC.plus + '</span><em>채널 관리</em></a>';
+
+    return '<div class="page x-page">' +
+      chTopBar('방송채널', CH.length + '곳') +
+      '<div class="search x-search" id="xChSearch">' + IC.search +
+        '<input id="xChQ" type="search" inputmode="search" autocomplete="off" placeholder="채널 ' + CH.length + '곳 이름으로 찾기" value="' + esc(X.chQ) + '" aria-label="채널 이름 검색" />' +
+        '<button class="search__clear" type="button" data-act="x-ch-clear" aria-label="검색어 지우기">' + IC.close + '</button></div>' +
+      '<div class="x-chips">' + chips + '</div>' +
+
+      (q
+        ? '<section class="x-vsec"><div class="x-vhead x-vhead--plain"><span class="x-vhead__t"><b>‘' + esc(X.chQ) + '’ 검색 결과 ' + list.length + '곳</b></span></div>' +
+          '<ul class="x-chlist">' + (list.length ? list.map(function (c) {
+            return chAvaRow(c, chCount(c)
+              ? '<a class="x-pin x-pin--go" href="#ch/' + c.id + '">영상 보기' + IC.play + '</a>'
+              : '<a class="x-pin x-pin--go" href="' + esc(c.url || '#') + '" target="_blank" rel="noopener noreferrer">유튜브' + IC.play + '</a>');
+          }).join('') : '<li class="x-note">해당하는 채널이 없어요.</li>') + '</ul></section>'
+        : (pins.map(function (c) { return vrail(c, 12); }).join('') +
+          (rest.length ? '<div class="x-vsub">다른 채널 영상 <i>' + rest.length + '곳</i></div>' + rest.map(function (c) { return vrail(c, 8); }).join('') : ''))) +
+
+      '<a class="x-vmore" href="#chlist"><span class="x-vmore__i">' + IC.grid + '</span>' +
+        '<span class="x-vmore__t"><b>채널 관리</b><i>홈에 세울 채널 고르기 · 지금 ' + pins.length + '곳 / 8곳</i></span>' + IC.arrow + '</a>' +
+      '<p class="x-note x-note--foot">채널 이름·로고·영상은 각 채널과 제작자의 것입니다. 삼둥3합은 어느 채널과도 제휴 관계가 없는 비공식 앱이며, 영상은 복제·재업로드하지 않고 카드를 누르면 앱 안 조리법과 원본영상으로 이어집니다.</p>' +
+      '</div>';
+  }
+
+  /* 채널 관리 — 홈에 고정할 채널 고르기 (v2.7.0의 방송·채널 목록 그대로) */
+  function viewChannelList() {
     data();
     var q = X.chQ.trim().toLowerCase();
     var list = CH.filter(function (c) { return !q || c.name.toLowerCase().indexOf(q) > -1 || (c.sub || '').toLowerCase().indexOf(q) > -1; });
@@ -243,19 +331,18 @@
     var rest = list.filter(function (c) { return !isPinned(c.id) && chCount(c); });
     var linkOnly = list.filter(function (c) { return !chCount(c); });
 
-    var pinChips = '<a class="x-chip is-on" href="#home"><span class="x-chip__ava x-chip__ava--all">' + IC.grid + '</span><em>전체</em></a>' +
+    var pinChips = '<a class="x-chip" href="#channels"><span class="x-chip__ava x-chip__ava--all">' + IC.grid + '</span><em>영상 보기</em></a>' +
       pins.map(function (c) { return '<a class="x-chip" href="#ch/' + c.id + '">' + chipAvatar(c) + '<em>' + esc(shortName(c.name)) + '</em></a>'; }).join('');
 
     return '<div class="page x-page">' +
-      '<div class="x-top"><button class="x-round" type="button" data-act="back" aria-label="뒤로">' + IC.back + '</button>' +
-        '<h1>방송·채널</h1><span class="x-top__n">' + CH.length + '곳</span></div>' +
-      '<div class="search x-search" id="xChSearch">' + IC.grid.replace('<svg', '<svg') +
-        '<input id="xChQ" type="search" inputmode="search" autocomplete="off" placeholder="방송·채널 ' + CH.length + '곳 이름으로 찾기" value="' + esc(X.chQ) + '" aria-label="채널 이름 검색" />' +
+      chTopBar('채널 관리', CH.length + '곳') +
+      '<div class="search x-search" id="xChSearch">' + IC.search +
+        '<input id="xChQ" type="search" inputmode="search" autocomplete="off" placeholder="채널 ' + CH.length + '곳 이름으로 찾기" value="' + esc(X.chQ) + '" aria-label="채널 이름 검색" />' +
         '<button class="search__clear" type="button" data-act="x-ch-clear" aria-label="검색어 지우기">' + IC.close + '</button></div>' +
 
       (q ? '' :
       '<section class="x-sec x-sec--home">' +
-        '<div class="x-sec__h"><span class="x-sec__ico">' + IC.home + '</span><b>홈 화면</b><i>방송·채널을 홈에 세워 두면 한 번에 들어가요</i></div>' +
+        '<div class="x-sec__h"><span class="x-sec__ico">' + IC.home + '</span><b>홈 화면</b><i>방송채널을 홈에 세워 두면 한 번에 들어가요</i></div>' +
         '<div class="x-chips x-chips--flat">' + pinChips + '</div>' +
       '</section>') +
 
@@ -293,29 +380,32 @@
       '</div>';
   }
 
+  /* 채널 한 곳 — 유튜브 채널 화면처럼: 채널 머리 + 16:9 영상 그리드 */
   function viewChannel(id) {
     data();
     var c = chOf(id);
     if (!c) return viewChannels();
     var list = chRecipes(c);
     var on = isPinned(c.id);
+    var others = CH.filter(function (x) { return x.id !== c.id && chCount(x); }).slice(0, 6);
     return '<div class="page x-page">' +
-      '<div class="x-top"><button class="x-round" type="button" data-act="back" aria-label="뒤로">' + IC.back + '</button>' +
-        '<h1>' + esc(shortName(c.name)) + '</h1></div>' +
-      '<section class="x-chhead">' +
+      chTopBar(esc(shortName(c.name))) +
+      '<section class="x-chbanner" style="--c:' + (c.color || '#F1592A') + '">' +
         chAva(c, 'lg') +
-        '<div class="x-chhead__t"><b>' + esc(c.name) + '</b><i>' + esc(c.sub || '') + '</i>' +
-          '<span>레시피 <b>' + list.length + '</b>개</span></div>' +
-        '<div class="x-chhead__b">' +
+        '<div class="x-chbanner__t"><b>' + esc(c.name) + '</b><i>' + esc(c.sub || '유튜브 채널') + '</i>' +
+          '<span>영상 <b>' + list.length + '</b>개</span></div>' +
+        '<div class="x-chbanner__b">' +
           '<button class="x-pin' + (on ? ' is-on' : '') + '" type="button" data-act="x-pin" data-id="' + c.id + '">' + IC.pin + (on ? '고정 해제' : '홈에 고정') + '</button>' +
-          (c.url ? '<a class="x-pin x-pin--go" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">채널 열기' + IC.play + '</a>' : '') +
+          (c.url ? '<a class="x-pin x-pin--go" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">유튜브 채널' + IC.play + '</a>' : '') +
         '</div>' +
       '</section>' +
       (list.length
-        ? '<div class="grid x-grid">' + list.map(function (r) { return S.cardHTML(r); }).join('') + '</div>' +
-          '<p class="x-note">이 채널 영상으로 정리한 요리 ' + list.length + '가지입니다. 카드를 누르면 재료·조리 순서가 열려요.</p>'
+        ? '<div class="x-vgrid">' + list.map(function (r) { return vcard(r, shortName(c.name)); }).join('') + '</div>' +
+          '<p class="x-note">카드를 누르면 앱 안 조리법과 그 채널의 원본영상으로 이어집니다. 영상은 각 제작자의 것이고 앱은 복제·재업로드하지 않습니다.</p>'
         : '<div class="x-empty"><img src="' + TRIO + '" alt="" /><p>앱에 정리한 이 채널 영상은 아직 없어요.</p>' +
           (c.url ? '<a class="x-btn" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">유튜브에서 보기</a>' : '') + '</div>') +
+      (others.length ? '<div class="x-vsub">다른 채널도 보기</div><div class="x-chips x-chips--flat">' +
+        others.map(function (x) { return '<a class="x-chip" href="#ch/' + x.id + '">' + chipAvatar(x) + '<em>' + esc(shortName(x.name)) + '</em></a>'; }).join('') + '</div>' : '') +
       '</div>';
   }
 
@@ -830,14 +920,16 @@
     var el = chatSheet();
     el.hidden = false;
     X.chatOpen = true;
+    ovOpen('chat', closeChat);
     renderChat();
     if (prefill) { askAI(prefill); }
     setTimeout(function () { var i = document.getElementById('xChatInput2'); if (i && !prefill) i.focus(); }, 120);
   }
-  function closeChat() {
+  function closeChat(silent) {
     var el = document.getElementById('xChatSheet');
     if (el) el.hidden = true;
     X.chatOpen = false;
+    if (!silent) ovClose('chat');
   }
   function renderChat() {
     var log = document.getElementById('xChatLog2');
@@ -1195,6 +1287,7 @@
       document.body.appendChild(sheet);
     }
     sheet.hidden = false;
+    ovOpen('dl', closeDownload);
     var prev = document.getElementById('xDlPrev');
     prev.innerHTML = '<p class="x-note">한 장 레시피를 만드는 중…</p>';
     document.getElementById('xDlTitle').textContent = (r.shortName || r.name) + ' 한 장';
@@ -1209,6 +1302,12 @@
     }).catch(function (e) {
       prev.innerHTML = '<p class="x-note">이미지를 만들지 못했어요. 잠시 뒤 다시 눌러 주세요.</p>';
     });
+  }
+  /* v2.7.1 · 레시피 저장(한 장 인포그래픽) 화면 닫기 — 뒤로가기 기록도 함께 정리 */
+  function closeDownload() {
+    var s2 = document.getElementById('xDlSheet');
+    if (s2) s2.hidden = true;
+    ovClose('dl');
   }
   function dlName(r) { return '삼둥3합_' + String(r.dish || r.name).replace(/[^\w가-힣]+/g, '') + '_레시피.png'; }
   function saveCanvas() {
@@ -1251,11 +1350,12 @@
   /* ═════════════════════════════════════════════════════════
      라우팅 · 이벤트
      ═════════════════════════════════════════════════════════ */
-  var ROUTES = /^(share|channels|ch\/|talk|ai|menu\/|house\/)/;
+  var ROUTES = /^(share|channels|chlist|ch\/|talk|ai|menu\/|house\/)/;
   function handles(h) { return ROUTES.test(h); }
   function titleOf(h) {
     if (h === 'share') return '공유하기 · 삼둥3합';
-    if (h === 'channels') return '방송·채널 · 삼둥3합';
+    if (h === 'channels') return '방송채널 · 삼둥3합';
+    if (h === 'chlist') return '채널 관리 · 삼둥3합';
     if (h === 'talk') return '소통하기 · 삼둥3합';
     if (h === 'ai') return 'AI 척척요리사 · 삼둥3합';
     if (h.indexOf('ch/') === 0) {
@@ -1269,6 +1369,7 @@
   function view(h) {
     if (h === 'share') return viewShare();
     if (h === 'channels') return viewChannels();
+    if (h === 'chlist') return viewChannelList();
     if (h === 'talk') return viewTalk();
     if (h === 'ai') return viewAI();
     if (h.indexOf('ch/') === 0) return viewChannel(h.slice(3));
@@ -1314,7 +1415,7 @@
   function onRoute() {
     mountFab();
     var h = (location.hash || '#home').slice(1);
-    if (h === 'channels') bindChSearch();
+    if (h === 'channels' || h === 'chlist') bindChSearch();
     if (h === 'share') bindChatInput();
     if (h === 'talk') bindTalk();
     if (X.chatOpen) closeChat();
@@ -1493,12 +1594,16 @@
     if (act === 'x-close-chat') {
       /* 채팅 카드로 레시피를 열 때 — 앱의 주소 규칙(setHash + 기록)으로 옮긴다 */
       e.preventDefault();
-      closeChat();
       var href = el.getAttribute('href') || '';
       if (href.indexOf('#') === 0 && S.setHash && S.route) {
+        /* v2.7.1 · 채팅 기록을 '레시피 화면' 기록으로 바꿔 뒤로가기 한 칸이 어긋나지 않게 */
         S.setHash(href);
         S.route();
-        if (S.pushNav) S.pushNav();
+        if (S.ovMarkScreen) S.ovMarkScreen();
+        if (S.ovDrop) S.ovDrop('chat');
+        closeChat(true);
+      } else {
+        closeChat();
       }
       return;
     }
@@ -1516,7 +1621,7 @@
       else toast('레시피를 찾지 못했어요');
       return;
     }
-    if (act === 'x-dl-close') { var s2 = document.getElementById('xDlSheet'); if (s2) s2.hidden = true; return; }
+    if (act === 'x-dl-close') { closeDownload(); return; }
     if (act === 'x-dl-save') { saveCanvas(); return; }
     if (act === 'x-dl-share') { shareCanvas(); return; }
     if (act === 'x-house-join') {
@@ -1583,6 +1688,7 @@
 
   /* ── 글쓰기 시트 ────────────────────────────────────────── */
   function sheetBox(id, html) {
+    ovOpen('box:' + id, function () { closeBox(id); });
     var s = document.getElementById(id);
     if (s) { s.hidden = false; var b = s.querySelector('.x-sheetbody'); if (b) b.innerHTML = html; return s; }
     s = document.createElement('div');
@@ -1594,7 +1700,11 @@
     document.body.appendChild(s);
     return s;
   }
-  function closeBox(id) { var s = document.getElementById(id); if (s) s.hidden = true; }
+  function closeBox(id) {
+    var s = document.getElementById(id);
+    if (s) s.hidden = true;
+    ovClose('box:' + id);
+  }
 
   var PENDING_IMG = '';
   function openCompose() {

@@ -1,6 +1,6 @@
 {
   "name": "samdung-3hap",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "private": true,
   "description": "삼둥3합 · 추추·어남선생·뚝딱이형 세 사람의 집밥 레시피 앱 (PWA / Capacitor)",
   "scripts": {
