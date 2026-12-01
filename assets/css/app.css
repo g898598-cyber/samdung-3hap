@@ -2798,3 +2798,135 @@ html.large .x-post__t, html.large .x-msg__b p { font-size: .9rem; }
 /* v2.7.0 · 가족 톡 메시지의 카톡 버튼 */
 .x-msg__share { margin-left: 6px; padding: 1px 6px; border-radius: 6px; background: #F4E3D6;
   font-size: .56rem; font-weight: 800; color: #A85A2C; letter-spacing: -.02em; vertical-align: 1px; }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.7.1 (2026-12-01) · 전상숙 님 지시 3가지
+   ① 홈: 채널 칩·채널별 줄 빼고 4버튼 → 12개 카테고리 → 세 사람의 한 끼
+   ② 레시피 카드 = 3열 컴팩트 (사진 + 요리명 + 시간·난이도 · 사진 위 큰 글씨 없음)
+   ③ 방송채널 화면 = 유튜브·틱톡처럼 보는 16:9 영상 카드
+   ══════════════════════════════════════════════════════════════ */
+
+/* ② 3열 컴팩트 레시피 그리드 ─────────────────────────────────── */
+.grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px 8px; }
+.card { display: flex; flex-direction: column; }
+.card__img {
+  display: block; width: 100%; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
+  background: #EDE8DE; box-shadow: 0 4px 12px -8px rgba(22, 21, 15, .5);
+}
+.card__fav {
+  right: 4px; top: 4px; width: 26px; height: 26px;
+  background: rgba(255, 255, 255, .92); color: #6B6862; box-shadow: 0 2px 6px rgba(0, 0, 0, .14);
+}
+.card__fav svg { width: 14px; height: 14px; }
+.card__body { display: block; padding: 6px 1px 0; color: var(--ink); text-decoration: none; }
+.card__name {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-size: .8rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.22;
+  word-break: keep-all; overflow-wrap: break-word; color: var(--ink);
+}
+.card__meta {
+  display: block; margin-top: 2px; font-size: .66rem; font-weight: 600; letter-spacing: -.02em;
+  color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.card__meta i { font-style: normal; color: #CFC9BC; margin: 0 1px; }
+html.large .grid { gap: 15px 8px; }
+html.large .card__name { font-size: .9rem; }
+html.large .card__meta { font-size: .72rem; }
+@media (max-width: 359px) {
+  .grid { gap: 12px 6px; }
+  .card__name { font-size: .74rem; }
+  .card__meta { font-size: .62rem; }
+}
+@media (min-width: 560px) {
+  .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ③ 방송채널 — 유튜브·틱톡 스타일 영상 카드 ───────────────────── */
+.x-vsec { margin: 16px 0 2px; }
+.x-vhead { display: flex; align-items: center; gap: 8px; padding: 0 2px 8px; text-decoration: none; color: var(--ink); }
+.x-vhead__t { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+.x-vhead__t b { font-size: .92rem; font-weight: 800; letter-spacing: -.04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.x-vhead__t i { font-style: normal; font-size: .64rem; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.x-vhead__all { display: inline-flex; align-items: center; gap: 1px; margin-left: auto; font-size: .66rem; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.x-vhead__all svg { width: 12px; height: 12px; }
+.x-vhead--plain { padding-bottom: 4px; }
+
+.x-vrail {
+  display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+  margin: 0 -18px; padding: 2px 18px 6px; -webkit-overflow-scrolling: touch;
+}
+.x-vrail::-webkit-scrollbar { display: none; }
+
+.x-vcard { flex: none; width: 172px; text-decoration: none; color: var(--ink); }
+.x-vcard__th {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 11px;
+  overflow: hidden; background: #E7E2D8; box-shadow: 0 4px 12px -8px rgba(22, 21, 15, .5);
+}
+.x-vcard__th img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.x-vcard__play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(18, 10, 4, .55); box-shadow: 0 2px 8px rgba(0, 0, 0, .3);
+}
+.x-vcard__play svg { width: 15px; height: 15px; fill: #fff; stroke: none; margin-left: 2px; }
+.x-vcard__len {
+  position: absolute; right: 5px; bottom: 5px; padding: 1px 5px 2px; border-radius: 5px;
+  background: rgba(12, 8, 4, .82); color: #fff; font-size: .58rem; font-weight: 700; letter-spacing: -.02em;
+}
+.x-vcard__t {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  margin-top: 6px; font-size: .78rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.25;
+  word-break: keep-all; overflow-wrap: break-word;
+}
+.x-vcard__m {
+  display: block; margin-top: 2px; font-size: .62rem; font-weight: 600; color: var(--ink-3);
+  letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.x-vcard--more { width: 96px; }
+.x-vcard__more {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  width: 100%; aspect-ratio: 16 / 9; border-radius: 11px; background: var(--surface-2, #F3F0E9);
+  border: 1.5px dashed #D9D3C6; color: var(--ink-3);
+}
+.x-vcard__more svg { width: 15px; height: 15px; }
+.x-vcard__more b { font-size: .7rem; font-weight: 800; color: var(--ink-2); }
+.x-vcard__more i { font-style: normal; font-size: .58rem; font-weight: 700; }
+
+.x-vgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; margin-top: 6px; }
+.x-vgrid .x-vcard { width: auto; }
+.x-vsub { margin: 22px 2px 4px; font-size: .84rem; font-weight: 800; letter-spacing: -.04em; color: var(--ink); }
+.x-vsub i { font-style: normal; margin-left: 5px; font-size: .66rem; font-weight: 700; color: var(--ink-3); }
+
+.x-vmore {
+  display: flex; align-items: center; gap: 10px; margin: 22px 0 6px; padding: 12px 14px;
+  border-radius: 14px; background: var(--surface); border: 1px solid var(--line-2, #EAE4D8);
+  text-decoration: none; color: var(--ink);
+}
+.x-vmore__i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--surface-2, #F3F0E9); color: var(--ink-2); }
+.x-vmore__i svg { width: 17px; height: 17px; }
+.x-vmore__t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.x-vmore__t b { font-size: .86rem; font-weight: 800; letter-spacing: -.04em; }
+.x-vmore__t i { font-style: normal; font-size: .64rem; font-weight: 600; color: var(--ink-3); }
+.x-vmore > svg { margin-left: auto; width: 16px; height: 16px; color: var(--ink-3); }
+
+.x-chbanner {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px;
+  margin: 4px 0 14px; padding: 14px; border-radius: 16px;
+  background: #FFFFFF; border: 1px solid var(--line-2, #EAE4D8);
+  border-left: 4px solid var(--c, #F1592A);
+}
+.x-chbanner__t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.x-chbanner__t b { font-size: 1rem; font-weight: 800; letter-spacing: -.045em; word-break: keep-all; }
+.x-chbanner__t i { font-style: normal; font-size: .68rem; font-weight: 600; color: var(--ink-3); }
+.x-chbanner__t span { margin-top: 3px; font-size: .68rem; font-weight: 700; color: var(--ink-2); }
+.x-chbanner__t span b { font-size: .74rem; color: var(--c, var(--brand)); }
+.x-chbanner__b { grid-column: 1 / -1; display: flex; gap: 7px; flex-wrap: wrap; margin-top: 2px; }
+.x-chbanner__b .x-pin { flex: 1 1 auto; justify-content: center; }
+
+html.large .x-vcard { width: 190px; }
+html.large .x-vcard__t { font-size: .86rem; }
+html.large .x-vcard__m { font-size: .68rem; }
+@media (max-width: 359px) {
+  .x-vcard { width: 152px; }
+  .x-vcard__t { font-size: .74rem; }
+}
