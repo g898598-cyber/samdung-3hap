@@ -28,3 +28,5 @@ dist/
 
 # v2.6.2 검수용 임시물
 tools/v262/backup_before/
+.backup_*/
+.cache_shorts/

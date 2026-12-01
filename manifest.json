@@ -41,12 +41,20 @@
   ],
   "shortcuts": [
     {
-      "name": "장보기",
-      "url": "./index.html#shop"
+      "name": "AI 척척요리사",
+      "url": "./index.html#ai"
     },
     {
-      "name": "내 레시피",
-      "url": "./index.html#my"
+      "name": "방송채널",
+      "url": "./index.html#channels"
+    },
+    {
+      "name": "공유하기",
+      "url": "./index.html#share"
+    },
+    {
+      "name": "장보기",
+      "url": "./index.html#shop"
     }
   ]
 }

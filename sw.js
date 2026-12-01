@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.6.3';
+const VERSION = 's3hap-v2.7.0';
 const SHELL = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const SHELL = [
   './assets/js/data.js',
   './assets/js/step-inline.js',
   './assets/js/app.js',
+  './assets/js/channels.js',
+  './assets/js/extras.js',
   './assets/fonts/Pretendard-Regular.woff2',
   './assets/fonts/Pretendard-Medium.woff2',
   './assets/fonts/Pretendard-SemiBold.woff2',
@@ -30,7 +32,11 @@ const SHELL = [
   './assets/images/icon-192.png',
   './assets/images/icon-512.png',
   './assets/images/icon-maskable-512.png',
-  './assets/images/apple-touch-icon.png'
+  './assets/images/apple-touch-icon.png',
+  './assets/images/favicon-32.png',
+  './assets/images/emoji/e01.webp',
+  './assets/images/emoji/e11.webp',
+  './assets/images/emoji/e15.webp'
 ];
 
 const PHOTOS = [
