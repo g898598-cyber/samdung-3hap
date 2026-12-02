@@ -5,8 +5,8 @@
 
 `npx cap add android` 로 만들어진 android/ 프로젝트에서
   · android/app/build.gradle 의 versionCode / versionName
-  · mipmap-*/ic_launcher(.round/-foreground) 아이콘
-  · drawable*/splash 스플래시
+  · mipmap-*/ic_launcher(.round/-foreground) 아이콘  ← 공식 로고(ci/logo-official.jpg, tools/make_icons.py)
+  · drawable*/splash 스플래시                        ← 기존 주황 그릇 그림 그대로(ci/splash-bowl.png)
 를 이 앱의 것으로 바꾼다. Capacitor 기본 아이콘(파란 로고)이 스토어에 올라가지 않도록 한다.
 """
 import os, sys, glob, re, shutil
@@ -15,10 +15,13 @@ from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "android", "app", "src", "main", "res")
-SRC_ICON = os.path.join(ROOT, "assets", "images", "icon-512.png")
+SPLASH_ART = os.path.join(ROOT, "ci", "splash-art.png")    # 스플래시용 그림(v2.7.3 과 같은 공식 로고)
 ORANGE = (241, 89, 42)
 ORANGE_TOP, ORANGE_BOT = (243, 97, 45), (232, 78, 32)
 DPI = {"mdpi": 1.0, "hdpi": 1.5, "xhdpi": 2.0, "xxhdpi": 3.0, "xxxhdpi": 4.0}
+
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import make_icons as ICONS   # 공식 로고 아이콘 생성기
 # 구글 플레이: 2026-08-31 이후 새 앱은 targetSdk 36 이상이어야 등록된다.
 # Capacitor 6 기본값(34 / AGP 8.2.1 / Gradle 8.2.1)을 36 에 맞는 조합으로 올린다.
 SDK_LEVEL = "36"
@@ -124,9 +127,9 @@ def patch_version(version_name, version_code):
     print("version: versionCode=%s (%d) versionName=%s (%d)" % (version_code, n1, version_name, n2))
 
 
-def load_art():
-    """아이콘 원본 → (정사각 아이콘 RGB, 흰 그림(그릇)만 남긴 투명 PNG)."""
-    src = Image.open(SRC_ICON).convert("RGB")
+def load_art(path=SPLASH_ART):
+    """스플래시 원본 → (정사각 원본 RGB, 흰 그림(그릇)만 남긴 투명 PNG)."""
+    src = Image.open(path).convert("RGB")
     w, h = src.size
     px = src.load()
     white = Image.new("L", (w, h), 0)
@@ -167,49 +170,10 @@ def square_icon(sq, size, round_mask=False):
     return im
 
 
-def foreground(art, size):
-    """적응형 아이콘 전경 — 투명 바탕 가운데 흰 그릇(안전영역 66/108 안쪽)."""
-    canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    inner = int(size * 0.60)
-    scale = inner / max(art.width, art.height)
-    aw, ah = max(1, int(art.width * scale)), max(1, int(art.height * scale))
-    a = art.resize((aw, ah), Image.LANCZOS)
-    white = Image.new("RGBA", (aw, ah), (255, 255, 255, 255))
-    canvas.paste(white, ((size - aw) // 2, (size - ah) // 2), a)
-    return canvas
-
-
-def save_like(path_base, im, prefer_ext):
-    """같은 이름의 .webp/.png 가 이미 있으면 그 형식 그대로 덮어쓴다(둘 다 아니면 prefer_ext)."""
-    d = os.path.dirname(path_base)
-    stem = os.path.basename(path_base)
-    for ext in (".webp", ".png"):
-        p = os.path.join(d, stem + ext)
-        if os.path.exists(p):
-            im.save(p, "WEBP" if ext == ".webp" else "PNG")
-            return p
-    p = os.path.join(d, stem + prefer_ext)
-    im.save(p, "WEBP" if prefer_ext == ".webp" else "PNG")
-    return p
-
-
-def make_icons(sq, art):
-    made = 0
-    for dpi, k in DPI.items():
-        d = os.path.join(RES, "mipmap-" + dpi)
-        if not os.path.isdir(d):
-            continue
-        save_like(os.path.join(d, "ic_launcher"), square_icon(sq, int(round(48 * k))), ".png")
-        save_like(os.path.join(d, "ic_launcher_round"), square_icon(sq, int(round(48 * k)), True), ".png")
-        save_like(os.path.join(d, "ic_launcher_foreground"), foreground(art, int(round(108 * k))), ".png")
-        made += 3
-    # 적응형 아이콘 배경색
-    vals = os.path.join(RES, "values", "ic_launcher_background.xml")
-    if os.path.isdir(os.path.dirname(vals)):
-        open(vals, "w", encoding="utf-8").write(
-            '<?xml version="1.0" encoding="utf-8"?>\n'
-            '<resources>\n    <color name="ic_launcher_background">#F1592A</color>\n</resources>\n')
-    print("icons:", made, "파일")
+def make_icons(*_ignored):
+    """앱 아이콘 — 공식 로고(초록 테두리 흰 냄비)로 mipmap 전체를 다시 그린다."""
+    tile, full, bg = ICONS.build_masters()
+    ICONS.android_icons(tile, full, bg, RES)
 
 
 def make_splash(art):
@@ -273,12 +237,14 @@ def main():
     patch_signing()
     patch_version(version_name, version_code)
     patch_label()
-    if os.path.exists(SRC_ICON):
-        sq, art = load_art()
-        make_icons(sq, art)
-        make_splash(art)
+    if os.path.exists(ICONS.MASTER):
+        make_icons()
     else:
-        print("!! 아이콘 원본 없음:", SRC_ICON)
+        print("!! 공식 로고 원본 없음:", ICONS.MASTER)
+    if os.path.exists(SPLASH_ART):
+        make_splash(load_art()[1])
+    else:
+        print("!! 스플래시 원본 없음:", SPLASH_ART)
     return 0
 
 
