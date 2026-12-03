@@ -3110,6 +3110,28 @@
     });
   })();
 
+  /* 2026-12-03 · 안드로이드 시스템 뒤로가기 (MainActivity 의 OnBackPressedCallback 이 부른다)
+     · 화면 기록은 위 backGuard(pushState/popstate)가 이미 한 칸씩 되돌린다.
+     · 여기서는 '모달이면 닫기'와 '지금 나가도 되는가'만 판단한다.
+       홈 맨 아래(base)에서만 'exit' → 네이티브가 "한 번 더 누르면 종료" 안내. */
+  window.S3Back = function () {
+    try {
+      if (OV.length) {
+        if (history.state && history.state.s3 === 'ov') history.back();
+        else { try { OV[OV.length - 1].close(); } catch (e2) { } }
+        return 'handled';
+      }
+      /* 홈 맨 윗면(필터·검색·카테고리 없음)에서만 종료 — 네이티브가 "한 번 더" 안내 후 끝낸다 */
+      const h = String(location.hash || '#home').replace(/^#/, '');
+      const root = (h === '' || h === 'home') && state.cat === '전체' && !state.party &&
+        !state.q && !state.world && !state.fast && (state.page || 1) === 1 &&
+        (state.sort || '추천 순') === '추천 순';
+      if (root) return 'exit';
+      history.back();
+      return 'handled';
+    } catch (e) { return 'exit'; }
+  };
+
   /* ── v2.7.0 · extras.js(새 기능 5가지)에 내부 함수를 넘긴다 ───── */
   window.S3HAP = {
     esc: esc, byId: byId, RECIPES: RECIPES, DATA: DATA, PUB: PUB, state: state,
