@@ -210,6 +210,73 @@ def make_splash(art):
 
 APP_LABEL = "삼둥3합"
 
+MAIN_ACTIVITY = r"""package com.bideungang.samdung3hap;
+
+import android.os.Bundle;
+import android.webkit.WebView;
+import android.widget.Toast;
+
+import androidx.activity.OnBackPressedCallback;
+
+import com.getcapacitor.BridgeActivity;
+
+public class MainActivity extends BridgeActivity {
+
+    private long lastBack = 0;
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // v2.6.2 · 앱을 열자마자 뮤직티 배경음악(BGM)이 은은하게 깔리도록
+        // 안드로이드 WebView 의 "사용자 제스처 없이는 재생 금지"를 푼다.
+        try {
+            if (getBridge() != null && getBridge().getWebView() != null) {
+                getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);
+            }
+        } catch (Throwable ignored) {
+        }
+
+        /* 2026-12-03 · targetSdk 36(예측형 뒤로가기)에서도 뒤로가기를 받도록 디스패처에 등록.
+           웹의 S3Back 이 모달 → 이전 화면 순서로 한 칸씩 되돌리고, 홈에서만 종료 안내. */
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                handleBack();
+            }
+        });
+    }
+
+    private void handleBack() {
+        final WebView webView = (getBridge() != null) ? getBridge().getWebView() : null;
+        if (webView == null) {
+            finish();
+            return;
+        }
+        webView.evaluateJavascript(
+                "(function(){try{return (window.S3Back && window.S3Back()) || 'exit';}catch(e){return 'exit';}})()",
+                value -> {
+                    if (value != null && value.contains("handled")) return;
+                    long now = System.currentTimeMillis();
+                    if (now - lastBack < 2000) {
+                        finish();
+                    } else {
+                        lastBack = now;
+                        Toast.makeText(MainActivity.this, "한 번 더 누르면 앱을 종료합니다", Toast.LENGTH_SHORT).show();
+                    }
+                });
+    }
+}
+"""
+
+
+def patch_back_button():
+    """cap add android 가 만든 MainActivity 를 뒤로가기 콜백판으로 바꾼다(CI 빌드에도 같은 수정)."""
+    p = os.path.join(ROOT, "android", "app", "src", "main", "java",
+                     "com", "bideungang", "samdung3hap", "MainActivity.java")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8").write(MAIN_ACTIVITY)
+    print("back button: OnBackPressedCallback → window.S3Back()")
+
 
 def patch_label(name=APP_LABEL):
     """앱 서랍에 보이는 이름(strings.xml app_name) — `cap add/sync` 는 여기를 바꾸지 않는다."""
@@ -237,6 +304,7 @@ def main():
     patch_signing()
     patch_version(version_name, version_code)
     patch_label()
+    patch_back_button()
     if os.path.exists(ICONS.MASTER):
         make_icons()
     else:
