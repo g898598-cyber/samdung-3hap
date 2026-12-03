@@ -1914,6 +1914,7 @@
   const shortFrame = $('#shortFrame');
   function openShort(r) {
     if (!shortSheet || !r) return;
+    bgmPauseForVideo();
     const sh = r.short;
     const title = (sh && sh.title) || r.name;
     const isIg = !!(sh && sh.type === 'ig');
@@ -2137,6 +2138,7 @@
     if (!shortSheet) return;
     shortSheet.hidden = true;
     try { shortFrame.src = 'about:blank'; } catch (e) { }
+    bgmResumeFromVideo();
   }
 
   /* ── v2.1.0 · 광고 없는 조리 미리보기 시트(9:16) ──────────────
@@ -2648,7 +2650,8 @@
       const lb = el.querySelector('b');
       if (lb) lb.textContent = on ? '소리 켬' : '소리';
       heroYtSay({ event: 'command', func: on ? 'unMute' : 'mute', args: [] });
-      if (on) heroYtSay({ event: 'command', func: 'setVolume', args: [100] });
+      if (on) { heroYtSay({ event: 'command', func: 'setVolume', args: [100] }); bgmPauseForVideo(); }
+      else { bgmResumeFromVideo(); }
       return;
     }
     if (act === 'short') {
@@ -2843,35 +2846,33 @@
   /* ── 뮤직티 BGM ─────────────────────────────────────────────
      오디오 객체는 앱 전체에서 하나만 만든다. route() 는 #view 안쪽만 바꾸므로
      요리 상세·타이머 화면을 오가도 곡이 끊기지 않는다.
+     · 2026-12-03 · 디스트로키드에 정식 발매한 크리스마스 연주곡 13곡 중
+       밝고 경쾌하면서도 차분한 5곡으로 추렸다(요리에 방해되지 않는 톤).
+       5곡이 끝나면 처음 곡으로 돌아가 계속 이어서 들린다.
      모바일 브라우저 정책상 소리는 사용자의 첫 탭에서 시작하고,
      한 번 끄면(store.bgm='off') 다음부터는 스스로 켜지 않는다. */
   const BGM_TRACKS = [
-    { f: 'assets/audio/bgm-01-coffee-steam.mp3', ko: 'Coffee Steam on the Window', alb: '싱글 · 2026.01.23' },
-    { f: 'assets/audio/bgm-02-sunday-table.mp3', ko: 'Sunday Table', alb: '앨범 《Beyond the Hours》' },
-    { f: 'assets/audio/bgm-03-morning-corner.mp3', ko: 'Morning in this corner', alb: '싱글 · 2025.07.04' },
-    { f: 'assets/audio/bgm-04-clear-mind.mp3', ko: 'Clear Mind', alb: '앨범 《Beyond the Hours》' },
-    { f: 'assets/audio/bgm-05-sunlit-you.mp3', ko: 'Sunlit You', alb: '싱글 · 2025.07.05' },
-    { f: 'assets/audio/bgm-06-light-on-the-wall.mp3', ko: 'Light on the Wall', alb: '앨범 《Beyond the Hours》' },
-    { f: 'assets/audio/bgm-07-snowfall.mp3', ko: 'Snowfall on the Corner Cafe', alb: '《Christmas Lights and Coffee》' },
-    { f: 'assets/audio/bgm-08-christmas-lights.mp3', ko: 'Christmas Lights on Quiet Streets', alb: '《Christmas Lights and Coffee》' },
-    { f: 'assets/audio/bgm-09-fireplace.mp3', ko: 'Fireplace and Cinnamon', alb: '《Christmas Lights and Coffee》' },
-    { f: 'assets/audio/bgm-10-pine-trees.mp3', ko: 'Pine Trees in the Window', alb: '《Christmas Lights and Coffee》' },
-    { f: 'assets/audio/bgm-11-slow-morning.mp3', ko: 'A Slow Christmas Morning', alb: '《Christmas Lights and Coffee》' }
+    { f: 'assets/audio/bgm-01-frosty-window-jazz.mp3', ko: 'Frosty Window Jazz', sh: 'Frosty Jazz', alb: '《Midnight Snow and Warm Cocoa》' },
+    { f: 'assets/audio/bgm-02-snowfall-cafe.mp3', ko: 'Snowfall on the Corner Cafe', sh: 'Snowfall Cafe', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-03-christmas-lights.mp3', ko: 'Christmas Lights on Quiet Streets', sh: 'Christmas Lights', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-04-slow-christmas-morning.mp3', ko: 'A Slow Christmas Morning', sh: 'Slow Morning', alb: '《Christmas Lights and Coffee》' },
+    { f: 'assets/audio/bgm-05-warm-socks-morning.mp3', ko: 'Warm Socks Morning', sh: 'Warm Socks', alb: '《Midnight Snow and Warm Cocoa》' }
   ];
   const BGM_GLYPH = {
     play: '<svg viewBox="0 0 24 24"><path d="M9.4 6.2v11.6L19 12z" fill="currentColor" stroke="none"/></svg>',
     pause: '<svg viewBox="0 0 24 24"><rect x="8" y="6" width="3.4" height="12" rx="1.3" fill="currentColor" stroke="none"/><rect x="12.6" y="6" width="3.4" height="12" rx="1.3" fill="currentColor" stroke="none"/></svg>'
   };
   const bgmToggleEl = $('#bgmToggle');   // 상단 헤더 [🎵 음악]
+  const bgmNextEl = $('#bgmNext');       // 상단 헤더 [⏭ 다음 곡]
+  const bgmLabelEl = $('#bgmLabel');     // 상단 헤더 곡명
   const bgmFabEl = $('#bgmFab');         // 요리 상세 오른쪽 아래 원형 버튼
   const bgmEl = (bgmToggleEl || bgmFabEl) ? new Audio() : null;
   const bgmState = { idx: 0, on: false, started: false };
   /* v2.6.2 · 앱에 들어오면 BGM 이 바로 깔리고, 볼륨은 예전(0.55)의 절반 아래인 0.25 로 은은하게 */
   const BGM_VOLUME = 0.25;
   let bgmUnlockArmed = false;
-  const BGM_PREVIEWS = 6;   // 앞 6곽은 발매 음원의 30초 미리듣기 — 두 번 들려주고 다음 곡으로
-  let bgmPass = 0;
   let bgmHoldFired = false;              // 길게 눌러 곡을 넘겼으면 뒤따라오는 click 은 무시
+  let bgmResumeAfterVideo = false;       // 영상 소리 때문에 잠시 멈춘 경우, 닫으면 다시 켠다
 
   function bgmPaint() {
     if (!bgmEl) return;
@@ -2885,6 +2886,10 @@
       b.setAttribute('aria-label', label);
       b.title = '뮤직티 · ' + t.ko + ' (' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length + ')';
     });
+    /* 헤더 버튼의 글자 = 지금 나오는 곡 이름 (꺼져 있으면 '음악감상') */
+    if (bgmLabelEl) bgmLabelEl.textContent = bgmState.on ? t.sh : '음악감상';
+    if (bgmToggleEl) bgmToggleEl.classList.toggle('is-on', bgmState.on);
+    if (bgmNextEl) bgmNextEl.hidden = !bgmState.on;
   }
 
   function bgmSession() {
@@ -2893,14 +2898,13 @@
       navigator.mediaSession.metadata = new MediaMetadata({
         title: BGM_TRACKS[bgmState.idx].ko,
         artist: '뮤직티 (Music Tea)',
-        album: 'Christmas Lights and Coffee'
+        album: BGM_TRACKS[bgmState.idx].alb
       });
     } catch (e) { }
   }
 
   function bgmLoad(i) {
     bgmState.idx = (i + BGM_TRACKS.length) % BGM_TRACKS.length;
-    bgmPass = 0;
     bgmEl.src = BGM_TRACKS[bgmState.idx].f;
     bgmEl.load();
     bgmSession();
@@ -2938,6 +2942,18 @@
     bgmLoad(bgmState.idx + 1);
     bgmPlay();
     if (!silent) toast('♪ ' + BGM_TRACKS[bgmState.idx].ko + ' · ' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length, 'bgm');
+  }
+
+  /* 영상에 소리가 나면 배경음악과 겹치지 않게 잠시 멈춘다 — 영상을 닫으면 다시 이어진다 */
+  function bgmPauseForVideo() {
+    if (!bgmEl || !bgmState.on) return;
+    bgmResumeAfterVideo = true;
+    bgmEl.pause();
+  }
+  function bgmResumeFromVideo() {
+    if (!bgmResumeAfterVideo) return;
+    bgmResumeAfterVideo = false;
+    if (store.bgm !== 'off') bgmPlay(true);
   }
 
   /* 첫 터치·스크롤·키 입력에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
@@ -3000,13 +3016,7 @@
     bgmEl.addEventListener('playing', function () { bgmState.on = true; bgmPaint(); });
     bgmEl.addEventListener('pause', function () { bgmState.on = false; bgmPaint(); });
     bgmEl.addEventListener('ended', function () {
-      // 짧은 미리듣기 클립은 한 번 더 반복한 뒤 다음 곡으로
-      if (bgmState.idx < BGM_PREVIEWS && bgmPass < 1) {
-        bgmPass++;
-        try { bgmEl.currentTime = 0; } catch (e) { }
-        bgmEl.play();
-        return;
-      }
+      /* 5곡이 끝나면 처음 곡으로 돌아가 계속 이어 듣는다 */
       bgmNext(true);
     });
     bgmEl.addEventListener('error', function () {
@@ -3015,6 +3025,11 @@
     });
     bgmBind(bgmToggleEl);
     bgmBind(bgmFabEl);
+    if (bgmNextEl) bgmNextEl.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      bgmNext();
+    });
     bgmPaint();
     /* 첫 곡을 미리 받아 두어 첫 탭에 바로 소리가 나게 (데이터를 아끼려 1.5초 뒤·한 번만) */
     setTimeout(function () {
