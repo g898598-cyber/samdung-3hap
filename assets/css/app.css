@@ -2106,7 +2106,7 @@ html.large .story__b b { font-size: 1.32rem; }
   -webkit-tap-highlight-color: transparent;
 }
 /* 요리 상세에서는 오른쪽 아래 AI 버튼 위로 올려 겹치지 않게 한다 */
-body.is-detail .bgm-fab { display: flex; bottom: calc(env(safe-area-inset-bottom) + 78px); }
+body.is-detail .bgm-fab { display: flex; right: 76px; bottom: calc(env(safe-area-inset-bottom) + 16px); }
 .bgm-fab svg { width: 19px; height: 19px; stroke-width: 1.8; }
 .bgm-fab[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; box-shadow: 0 6px 18px -4px rgba(241, 89, 42, .5); }
 .bgm-fab[aria-pressed="true"] svg { animation: bgmBeat 2.4s ease-in-out infinite; }
