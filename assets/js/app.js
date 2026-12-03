@@ -2868,6 +2868,12 @@
   const bgmFabEl = $('#bgmFab');         // 요리 상세 오른쪽 아래 원형 버튼
   const bgmEl = (bgmToggleEl || bgmFabEl) ? new Audio() : null;
   const bgmState = { idx: 0, on: false, started: false };
+  /* v2.7.6 · '꺼짐' 으로 저장해 둔 설정이 다시 켜지지 않도록, 부팅(loadStore)보다 먼저
+     저장된 값을 여기서 직접 읽어 둔다. (BGM 초기화가 loadStore 보다 위에서 돌기 때문) */
+  try {
+    const savedPref = JSON.parse(localStorage.getItem('s3hap.v1') || '{}');
+    if (savedPref && savedPref.bgm === 'off') store.bgm = 'off';
+  } catch (e) { }
   /* v2.6.2 · 앱에 들어오면 BGM 이 바로 깔리고, 볼륨은 예전(0.55)의 절반 아래인 0.25 로 은은하게 */
   const BGM_VOLUME = 0.25;
   let bgmUnlockArmed = false;
