@@ -1191,8 +1191,9 @@
           g.fillStyle = it[2] ? '#8A6A50' : '#3A3229';
           var nm = wrapText(g, it[0], colW - 132, 1)[0] || '';
           g.fillText(nm, x, yy);
-          g.font = '700 29px ' + ff(false, 'S3Bold');
-          g.fillStyle = '#1F1B16';
+          g.font = '700 30px ' + ff(false, 'S3Bold');
+          /* v2.7.7 · 전상숙 님 — 재료의 양만 빨간색으로 */
+          g.fillStyle = it[1] ? '#D1330F' : '#1F1B16';
           g.textAlign = 'right';
           g.fillText(it[1] || '', x + colW - 6, yy);
           g.textAlign = 'left';

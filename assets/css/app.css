@@ -2938,3 +2938,139 @@ html.large .x-vcard__m { font-size: .68rem; }
   .x-vcard { width: 152px; }
   .x-vcard__t { font-size: .74rem; }
 }
+
+/* ══ v2.7.7 · 한 장 레시피 카드 (상세 본문) ═════════════════════════
+   전상숙 님(2026-12-05) — "레시피 다운로드에 한 장으로 보기가 훨씬 좋아.
+   재료에 양만 빨간색으로 표기하는 것만 넣어서 다운로드에 나오는 것으로 전부 교체."
+   · 영상·버튼 바로 아래에 인포그래픽 한 장 / 재료의 양만 빨강
+   · 글씨는 크게, 글자 위아래 간격은 좁게 / 중간중간 삼둥이 캐릭터 */
+.ocr {
+  margin: 9px 12px 0; border-radius: 18px; background: #FFFDF8;
+  border: 1px solid #F0E5D4; overflow: hidden;
+  box-shadow: 0 12px 26px -20px rgba(90, 60, 30, .8);
+}
+.ocr__band {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 36px; padding: 0 14px; color: #fff;
+  background: linear-gradient(100deg, #F1592A 0%, #E2431B 100%);
+}
+.ocr__band b { font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400; font-size: 1.04rem; letter-spacing: -.01em; }
+.ocr__band em { font-style: normal; font-size: .68rem; font-weight: 800; letter-spacing: .01em; color: rgba(255, 255, 255, .95); }
+.ocr__pad { padding: 13px 13px 15px; }
+.ocr__title {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.42rem; line-height: 1.16; letter-spacing: -.02em; color: #2A1A10;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.ocr__tagline { margin-top: 5px; font-size: .88rem; font-weight: 700; color: #B4562E; letter-spacing: -.03em; }
+.ocr__chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.ocr__chips span {
+  display: inline-flex; align-items: center; height: 23px; padding: 0 9px; border-radius: 999px;
+  background: #FDECE3; color: #C9421A; font-size: .74rem; font-weight: 800; letter-spacing: -.02em;
+}
+.ocr__fig { position: relative; margin: 10px 0 16px; }
+.ocr__img {
+  display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+  border-radius: 14px; background: #EFE7DA;
+}
+.ocr__fig.is-empty .ocr__img { display: none; }
+.ocr__badge {
+  position: absolute; left: 8px; top: 8px; padding: 2px 7px; border-radius: 7px;
+  background: rgba(255, 255, 255, .93); color: #6B5847;
+  font-size: .62rem; font-weight: 800; letter-spacing: -.02em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .12);
+}
+.ocr__stk { position: absolute; display: block; pointer-events: none; }
+.ocr__stk--a {
+  right: -4px; bottom: -18px; width: 74px; height: 74px;
+  transform: rotate(-7deg); filter: drop-shadow(0 5px 7px rgba(90, 60, 30, .28));
+}
+.ocr__h { display: flex; align-items: baseline; gap: 6px; margin: 12px 0 6px; }
+.ocr__h h3 {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.14rem; color: #2A1A10; letter-spacing: -.01em;
+}
+.ocr__h span { font-size: .7rem; font-weight: 700; color: #9C978C; letter-spacing: -.02em; }
+.ocr__h--step { position: relative; align-items: flex-end; margin-top: 15px; padding-top: 11px; border-top: 1px solid #F0E5D4; }
+.ocr__stk--b { position: static; width: 42px; height: 42px; margin-left: auto; margin-bottom: -8px; transform: rotate(4deg); }
+.ocr__ing { margin: 0; padding: 0; list-style: none; column-count: 2; column-gap: 20px; }
+.ocr__ig {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 5px;
+  padding: 3px 0; border-bottom: 1px solid #F5EEE2; break-inside: avoid;
+  font-size: .92rem; line-height: 1.4;
+}
+.ocr__nm { min-width: 0; color: #3A3229; font-weight: 600; letter-spacing: -.03em; word-break: keep-all; }
+.ocr__ig.is-sauce .ocr__nm { color: #8A6A50; font-weight: 500; }
+.ocr__q {
+  flex: none; color: #D1330F; font-weight: 800; font-size: .94rem;
+  font-variant-numeric: tabular-nums; white-space: nowrap; letter-spacing: -.01em;
+}
+.ocr__ing--wide { column-count: 1; }
+.ocr__ing--wide .ocr__ig { justify-content: flex-start; gap: 4px; font-size: .9rem; }
+.ocr__ing--wide .ocr__nm { flex: 1 1 auto; }
+.ocr__ing--wide .ocr__ig:last-child { border-bottom: 0; }
+.ocr__add { margin-top: 9px; }
+.ocr__none { font-size: .88rem; font-weight: 600; color: var(--ink-3); }
+.ocr__steps { margin: 0; padding: 0; list-style: none; }
+.ocr__step { display: flex; gap: 8px; padding: 7px 0; border-bottom: 1px dashed #F2E9DA; }
+.ocr__step:last-child { border-bottom: 0; padding-bottom: 2px; }
+.ocr__num {
+  flex: none; width: 20px; height: 20px; margin-top: 2px; border-radius: 50%;
+  background: #F1592A; color: #fff; font-size: .7rem; font-weight: 800;
+  display: grid; place-items: center; font-variant-numeric: tabular-nums;
+}
+.ocr__sb { flex: 1 1 auto; min-width: 0; }
+.ocr__st { display: flex; align-items: center; gap: 6px; }
+.ocr__st b {
+  flex: 1 1 auto; min-width: 0; font-size: 1rem; font-weight: 800;
+  letter-spacing: -.035em; color: #2A1A10; line-height: 1.32; word-break: keep-all;
+}
+.ocr__sd {
+  margin-top: 2px; font-size: .93rem; line-height: 1.45; color: #4A4238;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.ocr__sd .qv { color: #D1330F; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ocr__sd .sauce-in { color: #A8452A; font-weight: 700; }
+.ocr__sd .si { font-style: normal; font-size: .96em; margin-right: .08em; }
+.ocr__sd .si svg { width: 1.05em; height: 1.05em; display: inline-block; vertical-align: -.16em; }
+.ocr__tmr {
+  flex: none; display: inline-flex; align-items: center; gap: 3px; height: 22px; padding: 0 6px;
+  border-radius: 7px; background: #FFF3E3; border: 1px solid #F3D9BE;
+  font-size: .68rem; font-weight: 800; color: #B3701C; font-variant-numeric: tabular-nums;
+}
+.ocr__tmr svg { width: 11px; height: 11px; }
+/* 글씨 크게 보기 */
+html.large .ocr__title { font-size: 1.56rem; }
+html.large .ocr__chips span { font-size: .78rem; }
+html.large .ocr__ig { font-size: 1rem; }
+html.large .ocr__q { font-size: 1rem; }
+html.large .ocr__st b { font-size: 1.06rem; }
+html.large .ocr__sd { font-size: 1rem; line-height: 1.5; }
+@media (max-width: 359px) {
+  .ocr__ing { column-count: 1; }
+  .ocr__title { font-size: 1.3rem; }
+  .ocr__stk--a { width: 62px; height: 62px; }
+}
+
+/* ══ v2.7.7 · 주방 꿀팁도 '한 장 카드' 모양으로 (사진 + 큰 제목 + 촘촘한 순서) ══ */
+.tipsheet { padding-left: 14px; padding-right: 14px; }
+.tipsheet__band {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 34px; margin: -4px 0 10px; padding: 0 13px; border-radius: 12px; color: #fff;
+  background: linear-gradient(100deg, #F1592A 0%, #E2431B 100%);
+}
+.tipsheet__band b { font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400; font-size: 1rem; }
+.tipsheet__band span { font-size: .68rem; font-weight: 800; color: rgba(255, 255, 255, .95); letter-spacing: .01em; }
+.tipsheet__ph { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; margin: 0 0 11px; background: #EFE7DA; }
+.tipsheet__ph[hidden] { display: none; }
+.tipsheet__title {
+  margin-top: 2px; font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.4rem; line-height: 1.18; letter-spacing: -.02em; color: #2A1A10;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.tipsheet__sub { margin-top: 4px; font-size: .84rem; font-weight: 600; color: #8A6A50; }
+.tipsteps { margin: 11px 0 4px; }
+.tipsteps li { padding: 7px 0 7px 28px; font-size: .93rem; line-height: 1.45; color: #3A342C; word-break: keep-all; overflow-wrap: anywhere; }
+.tipsteps li::before { top: 8px; width: 19px; height: 19px; background: #F1592A; color: #fff; font-size: .66rem; }
+html.large .tipsheet__title { font-size: 1.54rem; }
+html.large .tipsteps li { font-size: 1rem; }
