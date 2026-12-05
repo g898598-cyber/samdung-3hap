@@ -31,7 +31,7 @@
 <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" />
 <link rel="icon" href="assets/images/icon-192.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
-<link rel="stylesheet" href="assets/css/app.css?v=276" />
+<link rel="stylesheet" href="assets/css/app.css?v=278" />
 </head>
 <body>
 
@@ -168,11 +168,12 @@
     </div>
   </div>
 
-  <!-- ── 주방 꿀팁 카드 ──────────────────────────────────────── -->
+  <!-- ── 주방 꿀팁 카드 (v2.7.7 · 한 장 카드 모양) ───────────────── -->
   <div class="sheet" id="tipCardSheet" hidden>
     <div class="sheet__panel tipsheet" role="dialog" aria-modal="true" aria-labelledby="tipCardTitle">
       <div class="sheet__grip"></div>
-      <p class="sheet__label" id="tipCardTag">주방 꿀팁</p>
+      <div class="tipsheet__band"><b>삼둥3합</b><span id="tipCardTag">주방 꿀팁</span></div>
+      <img class="tipsheet__ph" id="tipCardImg" alt="" hidden />
       <p class="tipsheet__title" id="tipCardTitle"></p>
       <p class="tipsheet__sub" id="tipCardSub"></p>
       <ol class="tipsteps" id="tipCardSteps"></ol>
@@ -198,8 +199,8 @@
 
 <script src="assets/js/data.js"></script>
 <script src="assets/js/step-inline.js?v=273"></script>
-<script src="assets/js/app.js?v=277"></script>
+<script src="assets/js/app.js?v=278"></script>
 <script src="assets/js/channels.js?v=273"></script>
-<script src="assets/js/extras.js?v=273"></script>
+<script src="assets/js/extras.js?v=278"></script>
 </body>
 </html>

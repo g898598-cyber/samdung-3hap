@@ -103,7 +103,10 @@
     party: '<svg viewBox="0 0 24 24"><path d="M4 20l5.5-14 8.5 8.5z"/><path d="M14.5 4.5c1-1.2 2.4-1.6 3.6-1 1.2.6 1.7 2 1.3 3.4"/><path d="M18.2 10.5l2.3-.2M16.5 7.8l1.7-1.6"/></svg>',
     bakery: '<svg viewBox="0 0 24 24"><path d="M4 12c0-3 2.7-5.5 8-5.5s8 2.5 8 5.5-3.6 4-8 4-8-1-8-4z"/><path d="M8.5 12v4.5M12 12v4.8M15.5 12v4.5"/><path d="M4 16.5c0 2 3.6 3 8 3s8-1 8-3"/></svg>',
     tip: '<svg viewBox="0 0 24 24"><path d="M12 3.5a6 6 0 0 1 3.6 10.9c-.6.5-.9 1.1-.9 1.8v.8h-5.4v-.8c0-.7-.3-1.3-.9-1.8A6 6 0 0 1 12 3.5Z"/><path d="M9.8 20.5h4.4"/></svg>',
-    short: '<svg viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="3"/><path d="M10.5 8.6v6.8l5-3.4z"/></svg>'
+    short: '<svg viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="3"/><path d="M10.5 8.6v6.8l5-3.4z"/></svg>',
+
+    /* v2.7.7 · 상세 상단 '다운로드' 버튼 (한 장 레시피 저장) */
+    down: '<svg viewBox="0 0 24 24"><path d="M12 4.2v10.4"/><path d="m7.6 10.6 4.4 4.4 4.4-4.4"/><path d="M5 19.4h14"/></svg>'
   };
   const CAT_ICON = {
     '전체': I.plate, '세계요리': I.globe, '메인요리': I.meat, '국': I.pot, '밥': I.rice, '반찬': I.bowl,
@@ -1153,6 +1156,52 @@
     return (p.artist || 'Wikimedia Commons') + (p.license ? ' · ' + p.license : '') + ' · ' + p.source;
   }
 
+  /* ── v2.7.7 · 한 장 레시피 카드 ─────────────────────────────
+     전상숙 님(2026-12-05) — "요리 화면이 보기가 힘들어 가독성이 떨어져.
+     차라리 레시피 다운로드에 한 장으로 보기가 훨씬 좋아. 재료에 양만 빨간색으로
+     표기하는 것만 넣어서 다운로드에 나오는 것으로 전부 교체해줘."
+     · 영상·버튼 바로 아래에 인포그래픽 한 장(제목·칩·실사 사진·재료·만드는 순서)
+     · 재료의 양(숫자+단위)만 빨간색 / 글씨는 크게, 줄 간격은 좁게
+     · 중간중간 삼둥이 캐릭터(앱 안 공식 이모티콘) */
+  const OCR_STK_A = 'assets/images/emoji/e05.webp';   /* 냠냠 */
+  const OCR_STK_B = 'assets/images/emoji/e03.webp';   /* 최고 */
+  const OCR_UNIT = 'kg|mL|ml|cc|L|g|컵|큰술|작은술|티스푼|스푼|개|쪽|대|장|모|줌|알|마리|통|봉|캔|팩|조각|인분|T|t';
+
+  /* 공개 레시피처럼 한 줄로 된 재료·순서 글에서 양(숫자+단위)만 빨갛게 */
+  function redQty(t) {
+    const re = new RegExp('([0-9][0-9,]*(?:[.][0-9]+)?(?:[ ]*[~∼-][ ]*[0-9][0-9,]*(?:[.][0-9]+)?)?[ ]*(?:' + OCR_UNIT + '))(?![가-힣])', 'g');
+    return esc(t).replace(re, function (m) { return '<b class="ocr__q">' + m + '</b>'; });
+  }
+
+  function oneCard(o) {
+    const chips = (o.chips || []).filter(Boolean).map(function (c) { return '<span>' + esc(c) + '</span>'; }).join('');
+    const ing = (o.ing || []).map(function (x) {
+      return '<li class="ocr__ig' + (x.sauce ? ' is-sauce' : '') + '">' +
+        '<span class="ocr__nm">' + (x.html != null ? x.html : esc(x.n)) + '</span>' +
+        (x.q ? '<b class="ocr__q">' + esc(x.q) + '</b>' : '') + '</li>';
+    }).join('');
+    const wide = o.ingWide ? ' ocr__ing--wide' : '';
+    return '<section class="ocr" id="secCard" aria-label="한 장 레시피">' +
+      '<div class="ocr__band"><b>삼둥3합</b><em>한 장 레시피</em></div>' +
+      '<div class="ocr__pad">' +
+        '<h2 class="ocr__title">' + esc(o.title) + '</h2>' +
+        (o.tagline ? '<p class="ocr__tagline">' + esc(o.tagline) + '</p>' : '') +
+        (chips ? '<div class="ocr__chips">' + chips + '</div>' : '') +
+        '<figure class="ocr__fig' + (o.photo ? '' : ' is-empty') + '">' +
+          (o.photo ? '<img class="ocr__img" src="' + esc(o.photo) + '" alt="' + esc(o.title) + ' 완성 사진" decoding="async" />' : '') +
+          (o.photoBadge ? '<span class="ocr__badge">' + esc(o.photoBadge) + '</span>' : '') +
+          '<img class="ocr__stk ocr__stk--a" src="' + OCR_STK_A + '" alt="" aria-hidden="true" loading="lazy" />' +
+        '</figure>' +
+        '<div class="ocr__h"><h3>재료</h3><span>' + esc(o.ingNote || '') + '</span></div>' +
+        (ing ? '<ul class="ocr__ing' + wide + '">' + ing + '</ul>' : '<p class="ocr__none">재료 정보가 없어요</p>') +
+        (o.addBtn || '') +
+        '<div class="ocr__h ocr__h--step"><h3>만드는 순서</h3><span>' + esc(o.stepNote || '') + '</span>' +
+          '<img class="ocr__stk ocr__stk--b" src="' + OCR_STK_B + '" alt="" aria-hidden="true" loading="lazy" /></div>' +
+        (o.steps ? '<ol class="ocr__steps">' + o.steps + '</ol>' : '') +
+      '</div>' +
+    '</section>';
+  }
+
   function viewDetail(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const base = r.baseServings || 2;
@@ -1174,13 +1223,18 @@
     // 조리 순서 문장 안에 재료와 인분 양을 직접 넣는다(스티커 박스 없음)
     const stepSeen = {};
     const inl = window.StepInline;
+    /* v2.7.7 · 한 장 카드의 '만드는 순서' — 번호 하나에 제목·설명을 붙여 세로로 촘촘하게.
+       시계를 누르면 타이머(기존 기능 그대로) */
     const steps = (r.steps || []).map(function (s, i) {
       const body = inl ? inl.render(r, s, servings, stepSeen, qtyText) : esc(s.desc);
-      return '<li class="st" data-act="step">' +
-        '<span class="st__n">' + (i + 1) + '</span>' +
-        '<div class="st__b"><p class="st__t">' + esc(s.title) + '</p>' +
-        '<p class="st__d">' + body + '</p></div>' +
-        (s.timer ? '<button class="st__timer" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '" aria-label="' + fmtDur(s.timer) + ' 타이머">' + I.timer + fmtDur(s.timer) + '</button>' : '') +
+      return '<li class="ocr__step" data-act="step">' +
+        '<span class="ocr__num">' + (i + 1) + '</span>' +
+        '<div class="ocr__sb">' +
+          '<p class="ocr__st"><b>' + esc(s.title) + '</b>' +
+            (s.timer ? '<button class="ocr__tmr" type="button" data-act="timer" data-sec="' + s.timer + '" data-step="' + esc(r.name + ' · ' + s.title) + '" aria-label="' + fmtDur(s.timer) + ' 타이머">' + I.timer + fmtDur(s.timer) + '</button>' : '') +
+          '</p>' +
+          '<p class="ocr__sd">' + body + '</p>' +
+        '</div>' +
         '</li>';
     }).join('');
 
@@ -1326,28 +1380,30 @@
                 '<span class="dact__ico">' + I.spark + '</span><b>포인트</b></button>'
             : '<button class="dact dact--tip" type="button" data-act="tip-sheet">' +
                 '<span class="dact__ico">' + I.spark + '</span><b>3합 비법</b></button>') +
-          '<button class="dact dact--shop" type="button" data-act="jump" data-to="secShop">' +
-            '<span class="dact__ico">' + I.cart + '</span><b>추천 상품</b></button>' +
+          /* v2.7.7 · 전상숙 님 — '추천 상품' 버튼 자리에 '다운로드'(한 장 레시피 저장).
+             추천 상품 목록은 버튼이 없어도 아래에 그대로 보인다. */
+          '<button class="dact dact--shop dact--dl" type="button" data-act="x-dl" data-id="' + r.id + '">' +
+            '<span class="dact__ico">' + I.down + '</span><b>다운로드</b></button>' +
           '<a class="dact dact--deal" href="' + SHOP_URL + '" target="_blank" rel="noopener sponsored nofollow" aria-label="쌈둥하우스 인포크링크에서 최저가로 장보기">' +
             '<span class="dact__ico">' + I.tag + '</span><b>최저가</b></a>' +
         '</div>' +
       '</div>' +
 
-      /* v2.6.2 · '짧은 영상으로 보기' 배너 삭제 — 재료가 바로 이어짐 */
-      '<div class="dsec dsec--ing">' +
-        (r.tagline ? '<p class="dtag">' + esc(r.tagline) + '</p>' : '') +
-        '<div class="dsec__h"><h2>재료</h2><span>' + servings + '인분 · ' + allIng.length + '가지 (양념 포함)</span></div>' +
-        '<div class="ing4">' +
-          (r.ingredients.main || []).map(function (x) { return ingChip(x, false, ingIcons[x.n]); }).join('') +
-          (r.ingredients.sauce || []).map(function (x) { return ingChip(x, true, ''); }).join('') +
-        '</div>' +
-        '<button class="ing-add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
-      '</div>' +
-
-      '<div class="dsec dsec--steps">' +
-        '<div class="dsec__h"><h2>조리 순서</h2><span>' + (r.steps || []).length + '단계 · 시계를 누르면 타이머</span></div>' +
-        '<ol class="steps2' + ((r.steps || []).length > 9 ? ' steps2--dense' : '') + '">' + steps + '</ol>' +
-      '</div>' +
+      /* v2.7.7 · 손글씨 재료 + 긴 카드형 조리순서를 없애고 '한 장 레시피' 카드로 교체 */
+      oneCard({
+        title: r.name,
+        tagline: r.tagline,
+        chips: [r.time ? r.time + '분' : '', r.difficulty, r.category, servings + '인분'],
+        photo: r.image,
+        ingNote: servings + '인분 기준 · ' + allIng.length + '가지 (양념 포함)',
+        ing: [].concat(
+          (r.ingredients.main || []).map(function (x) { return { n: x.n, q: qtyText(x, base, servings) }; }),
+          (r.ingredients.sauce || []).map(function (x) { return { n: x.n, q: qtyText(x, base, servings), sauce: true }; })
+        ),
+        addBtn: '<button class="ing-add ocr__add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>',
+        stepNote: (r.steps || []).length + '단계 · 시계를 누르면 타이머',
+        steps: steps
+      }) +
 
       tipsBlock +
 
@@ -1452,24 +1508,24 @@
     }).join('');
 
     const steps = (r.steps || []).map(function (s, i) {
-      return '<li class="st" data-act="step"><span class="st__n">' + (i + 1) + '</span><div class="st__b"><p class="st__d st__d--full">' + esc(s) + '</p></div></li>';
+      return '<li class="ocr__step" data-act="step"><span class="ocr__num">' + (i + 1) + '</span><div class="ocr__sb"><p class="ocr__sd">' + redQty(s) + '</p></div></li>';
     }).join('');
 
     return '<div class="detail detail--one detail--pub">' +
       compactTop(r, servings, false, (r.country === '동남아·기타' ? '기타' : r.country) + ' · 공개 레시피' + (nut.length ? ' · ' + nut.join(' · ') : '')) +
-      pubHead(r, servings, f) +
       (r.nameEn ? '<p class="dorig">원문 · ' + esc(r.nameEn) + '</p>' : '') +
 
-      '<div class="dsec dsec--ping">' +
-        '<div class="dsec__h"><h2>재료 전체</h2><span>' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기') + ' · ' + servings + '인분 기준 ' + (r.ingredients || []).length + '가지</span></div>' +
-        '<div class="ing2">' + (ing || '<span class="note-line">원문에 재료 칸이 비어 있는 레시피입니다.</span>') + '</div>' +
-        ((r.steps || []).length > 9 ? '' : '<p class="dguide">인분을 바꾸면 재료의 수량이 함께 바뀝니다.</p>') +
-      '</div>' +
-
-      '<div class="dsec dsec--steps">' +
-        '<div class="dsec__h"><h2>조리 순서</h2><span>' + (r.steps || []).length + '단계</span></div>' +
-        '<ol class="steps2' + ((r.steps || []).length > 9 ? ' steps2--dense' : '') + '">' + steps + '</ol>' +
-      '</div>' +
+      oneCard({
+        title: r.name,
+        chips: [r.country === '동남아·기타' ? '기타' : r.country, r.kind, r.method, r.kcal ? r.kcal + 'kcal' : '', servings + '인분'],
+        photo: pubPhoto(r).src,
+        photoBadge: pubPhoto(r).exact ? '완성 사진' : '참고 사진',
+        ingNote: servings + '인분 기준 · ' + (r.ingredients || []).length + '가지 · ' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기'),
+        ingWide: true,
+        ing: (r.ingredients || []).map(function (x) { return { html: redQty(scaleText(x, f)) }; }),
+        stepNote: (r.steps || []).length + '단계',
+        steps: steps
+      }) +
 
       '<details class="dmore"><summary>원문 출처 · 더 보기</summary><div class="dpanel">' +
         '<div class="srcline"><p>출처 · ' + esc(r.source) + '</p>' +
@@ -2264,8 +2320,14 @@
     const t = TIPS[i];
     if (!t || !tipCardSheet) return;
     $('#tipCardTag').textContent = t.tag || '주방 꿀팁';
-    $('#tipCardTitle').textContent = (t.emoji ? t.emoji + ' ' : '') + t.title;
-    $('#tipCardSub').textContent = t.sub || '';
+    $('#tipCardTitle').textContent = t.title;
+    $('#tipCardSub').textContent = (t.emoji ? t.emoji + ' ' : '') + (t.sub || '');
+    /* v2.7.7 · 꿀팁도 한 장 카드처럼 — 실사 사진 한 장을 위에 */
+    const tcImg = $('#tipCardImg');
+    if (tcImg) {
+      if (t.image) { tcImg.src = t.image; tcImg.alt = t.title + ' 사진'; tcImg.hidden = false; }
+      else { tcImg.removeAttribute('src'); tcImg.hidden = true; }
+    }
     $('#tipCardSteps').innerHTML = (t.steps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
     tipCardSheet.hidden = false;
     ovOpen('tipcard', closeTipCard);
