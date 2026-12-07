@@ -8504,6 +8504,28 @@
     "title": "옥주부(정종철)에서 '5분 김치' 영상 찾기",
     "url": "https://www.youtube.com/@%EC%98%A5%EC%A3%BC%EB%B6%80-odj/search?query=5%EB%B6%84%20%EA%B9%80%EC%B9%98"
    }
+  },
+  "jamaica-chicken": {
+   "chuchu": {
+    "type": "search",
+    "title": "추추의 한끼식사에서 '자메이카 통다리 구이' 영상 찾기",
+    "url": "https://www.youtube.com/@chuchu_cook/search?query=%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%20%ED%86%B5%EB%8B%A4%EB%A6%AC%20%EA%B5%AC%EC%9D%B4"
+   },
+   "eonam": {
+    "type": "search",
+    "title": "어남선생 류수영에서 '자메이카 통다리 구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%96%B4%EB%82%A8%EC%84%A0%EC%83%9D%20%EB%A5%98%EC%88%98%EC%98%81%20%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%20%ED%86%B5%EB%8B%A4%EB%A6%AC%20%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   },
+   "ttakdaki": {
+    "type": "search",
+    "title": "1분요리 뚝딱이형에서 '자메이카 통다리 구이' 영상 찾기",
+    "url": "https://www.youtube.com/@1mincook/search?query=%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%20%ED%86%B5%EB%8B%A4%EB%A6%AC%20%EA%B5%AC%EC%9D%B4"
+   },
+   "okjubu": {
+    "type": "search",
+    "title": "옥주부(정종철)에서 '자메이카 통다리 구이' 영상 찾기",
+    "url": "https://www.youtube.com/results?search_query=%EC%98%A5%EC%A3%BC%EB%B6%80%20%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%20%ED%86%B5%EB%8B%A4%EB%A6%AC%20%EA%B5%AC%EC%9D%B4%20%EB%A0%88%EC%8B%9C%ED%94%BC"
+   }
   }
  }
 }
