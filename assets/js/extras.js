@@ -1102,7 +1102,7 @@
     mc.font = '400 28px ' + ff(false, 'S3Reg');
     var tl = wrapText(mc, tip, INNER - 60, 4);
     y += 66 + tl.length * 34 + 26;
-    y += 96;                                       // 푸터
+    y += 124;                                      // 푸터 (아래 한 줄이 잘리지 않게 여유)
 
     var H = Math.round(y);
     var cv = document.createElement('canvas');
