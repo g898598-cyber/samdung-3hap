@@ -1156,6 +1156,7 @@
         var nw = g.measureText(a.name + ' ').width;
         g.fillStyle = a.qcolor; g.fillText(a.qty, x + cx + nw, y + line * lineH);
       }
+      if (draw && a.sep) { g.fillStyle = '#C9B394'; g.fillText('·', x + cx + w - 6, y + line * lineH); }
       cx += w + gap;
     });
     return (line + 1) * lineH;
@@ -1167,54 +1168,97 @@
     });
   }
 
+  /* ── v3 · 무이름 안전판 한 장 레시피 PNG (1080 디자인 · 2배 저장) ──────
+     화면(chefcard.js)과 같은 model() 을 써서 문안·색·빨간 강조가 똑같다.
+     구조: 헤더(삼둥3합 · 요리명 + 3대 유명 셰프 스타일…) → 3합 핵심 비법 ①②③ →
+           재료/양념 → 조리 순서 + 비법 태그 → 푸터(사진 출처 · 삼둥3합) */
   function buildCard(r) {
     var m = CARD.model ? CARD.model(r, (S.state && S.state.servings && S.state.servings[r.id]) || r.baseServings || 2, S.qtyText) : null;
-    var W = 1080, PAD = 36, INNER = W - PAD * 2;
+    if (!m) return Promise.resolve(null);
+    var W = 1080, PAD = 44, INNER = W - PAD * 2;
+    var ORANGE = CARD.ORANGE || '#C2410C';
+    var NOS = CARD.NUMS || ['①', '②', '③'];
     var mc = document.createElement('canvas').getContext('2d');
     var H = 0;
 
-    if (!m) {  /* 카드 데이터가 없으면 예전처럼 안내 카드 한 장 */
-      m = { title: r.dish || r.name, lead: '', photo: r.image || '', cards: [], servings: r.baseServings || 2 };
+    function runs(text, keys, base) {
+      return (CARD.segs ? CARD.segs(text, keys) : [{ t: text, hl: false }]).map(function (x) {
+        return { t: x.t, color: x.hl ? RED : base };
+      });
     }
 
-    /* ── 높이 계산용 그리기 함수 (draw=false 로 먼저 잰다) */
+    /* 한 줄 높이 재기/그리기 — flowRuns 는 y 를 첫 줄 baseline 으로 본다 */
+    function textH(g, rr, w, lh) { return flowRuns(g, rr, 0, 0, w, lh, false); }
+
     function drawSheet(g, draw) {
       var y = 0;
-      // 배경
       if (draw) {
         var bg = g.createLinearGradient(0, 0, 0, H);
-        bg.addColorStop(0, '#FDF8EF'); bg.addColorStop(.46, '#FBF6EC'); bg.addColorStop(1, '#FDFAF3');
+        bg.addColorStop(0, '#FEFAF2'); bg.addColorStop(.5, '#FCF7ED'); bg.addColorStop(1, '#FEFBF5');
         g.fillStyle = bg; g.fillRect(0, 0, W, H);
       }
-      // ── 헤더
-      y = 30;
+      g.textAlign = 'left';
+
+      /* ── 헤더 ───────────────────────────────────────── */
+      y = 36;
+      var phR = 84, phX = W - PAD - phR, phY = 36 + phR;
       if (draw) {
-        g.textBaseline = 'middle'; g.textAlign = 'left';
-        g.fillStyle = '#DCC4A6'; g.fillRect(PAD, y, 30, 2);
-        g.fillStyle = '#7A5A34'; g.font = fLabel(19);
+        g.fillStyle = '#DCC3A3'; g.fillRect(PAD, y - 1, 30, 2);
+        g.fillStyle = '#8A6539'; g.font = fLabel(19);
         try { g.letterSpacing = '3px'; } catch (e) { }
-        g.fillText('삼둥3합 · 한 장 레시피', PAD + 42, y + 1);
+        g.textBaseline = 'middle';
+        g.fillText('한 장 레시피', PAD + 44, y);
         try { g.letterSpacing = '0px'; } catch (e) { }
+        g.textBaseline = 'alphabetic';
       }
-      y += 22;
-      g.font = fTitle(62);
-      var title = String(m.title || '');
-      var tag = ' 3가지';
-      var tw = g.measureText(title).width;
-      var tagW = g.measureText(tag).width;
+      y += 24;
+      /* 제목 — 삼둥3합 · 요리명(주황). 길면 요리명 글씨를 줄여 한 줄에 넣는다 */
+      var DISH_MAX = W - PAD * 2 - (phR * 2 + 30);
+      var dishSize = 88;
+      g.font = fTitle(dishSize);
+      while (dishSize > 54 && g.measureText(String(m.title)).width > DISH_MAX - 300) { dishSize -= 4; g.font = fTitle(dishSize); }
+      var brandW, dotW, dishW;
+      g.font = fTitle(72); brandW = g.measureText('삼둥3합').width;
+      g.font = fTitle(40); dotW = g.measureText(' · ').width;
+      g.font = fTitle(dishSize); dishW = g.measureText(String(m.title)).width;
       if (draw) {
-        g.textBaseline = 'top';
-        g.fillStyle = INK; g.fillText(title, PAD, y);
-        g.fillStyle = '#C2410C'; g.fillText(tag, PAD + tw, y);
+        g.textBaseline = 'alphabetic';
+        g.font = fTitle(72); g.fillStyle = '#120E0A';
+        g.fillText('삼둥3합', PAD, y + 68);
+        g.font = fTitle(40); g.fillStyle = '#C7AB8A';
+        g.fillText(' · ', PAD + brandW, y + 62);
+        g.font = fTitle(dishSize); g.fillStyle = ORANGE;
+        g.fillText(String(m.title), PAD + brandW + dotW, y + 72);
       }
-      y += 70;
-      if (m.lead) {
-        g.font = fBody(24);
-        if (draw) { g.fillStyle = '#4A4A4A'; g.fillText(m.lead, PAD, y); }
-        y += 32;
+      y += 86;
+      /* 부제 */
+      g.font = fBody(26);
+      var subY = y + 20;
+      if (draw) {
+        g.fillStyle = '#443424';
+        g.fillText('3대 유명 셰프 스타일을 합친 ', PAD, subY);
+        var w1 = g.measureText('3대 유명 셰프 스타일을 합친 ').width;
+        g.fillStyle = ORANGE; g.fillText('3합 요리', PAD + w1, subY);
       }
-      // 원형 실사 사진
-      var phR = 70, phX = W - PAD - phR, phY = 30 + phR;
+      y += 34;
+      /* 칩 3개 */
+      var chips = ['총 약 ' + m.time + '분', m.servings + '인분', '난이도 ' + m.diff];
+      var cx = PAD;
+      g.font = fTitle(23);
+      chips.forEach(function (t) {
+        var w = g.measureText(t).width + 34;
+        if (draw) {
+          roundRect(g, cx, y, w, 42, 21); g.fillStyle = '#FFF4E4'; g.fill();
+          g.strokeStyle = '#EBD6B8'; g.lineWidth = 2; g.stroke();
+          g.fillStyle = '#7A4A16'; g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText(t, cx + w / 2, y + 22);
+          g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+        }
+        cx += w + 10;
+      });
+      y = Math.max(y + 42 + 18, phY + phR + 14);
+
+      /* 원형 사진 */
       if (draw && m.photo) {
         g.save();
         g.beginPath(); g.arc(phX, phY, phR, 0, Math.PI * 2); g.clip();
@@ -1226,178 +1270,177 @@
         } else { g.fillStyle = '#EFE7DA'; g.fillRect(phX - phR, phY - phR, phR * 2, phR * 2); }
         g.restore();
         g.beginPath(); g.arc(phX, phY, phR, 0, Math.PI * 2);
-        g.strokeStyle = '#fff'; g.lineWidth = 6; g.stroke();
+        g.strokeStyle = '#fff'; g.lineWidth = 7; g.stroke();
       }
-      y = Math.max(y, phY + phR + 18);
 
-      // ── 카드 3장
-      m.cards.forEach(function (c) {
-        var a = ACC[c.accent] || ACC[0];
-        var x0 = PAD, cw = INNER, padX = 20, padT = 16, padB = 16;
-        var top = y;
-        // 내용 높이 재기
-        var cy = top + padT;
-        // 1행
-        var rowH = 52;
-        cy += rowH + 10;
-        // 팁 줄
-        var tipRuns = [];
-        c.tips.forEach(function (t, i) {
-          if (i) tipRuns.push({ t: '  ·  ', color: '#8A7761' });
-          tipRuns = tipRuns.concat(runsOf(t.t, t.k, INK));
-        });
-        var tipX = x0 + padX + 74;
-        var tipW = cw - padX * 2 - 82;
-        g.font = fBody(26);
-        var tipH = flowRuns(g, tipRuns, tipX, 0, tipW, 34, false);
-        tipH = Math.max(30, tipH);
-        cy += tipH + 12;
-        // 본문 — 왼쪽 재료 / 오른쪽 조리 순서
-        var bodyTop = cy;
-        var leftW = 330;
-        var rx = x0 + padX + leftW + 30;
-        var rW = cw - padX * 2 - leftW - 30;
-        var IG_FS = 27, IG_LH = 36, ST_FS = 31, ST_LH = 43;
-        // 재료 높이
-        var igY = bodyTop + 10;
-        var stY = bodyTop + 10;
-        var ingH = 0;
-        g.font = fBody(IG_FS);
-        ['main', 'sauce'].forEach(function (kind) {
-          var list = c.ing[kind];
-          if (!list || !list.length) return;
-          var atoms = list.map(function (it) {
-            var name = it[0], qty = it[1] || '';
-            var w = g.measureText(name + ' ' + qty).width + 12;
-            return { name: name, qty: qty, w: w, color: INK, qcolor: a.deep };
-          });
-          ingH += 34 + flowAtoms(g, atoms, 0, 0, leftW - 6, IG_LH, false) + 8;
-        });
-        // 단계 줄 수 → 높이
-        g.font = fBody(ST_FS);
-        var stepLines = c.steps.map(function (s) {
-          return Math.max(1, Math.round(flowRuns(g, runsOf(s.t, s.k, INK), 0, 0, rW - 46, 1, false)));
-        });
-        var stepsNatural = stepLines.reduce(function (a, n) { return a + n * ST_LH; }, 0);
-        var stepGap = c.steps.length > 1 ? 10 : 0;
-        var stepsBlock = stepsNatural + stepGap * Math.max(0, c.steps.length - 1);
-        // 오른쪽 칸 아래 빈 공간이 남지 않게: 남는 높이를 단계 사이 간격으로 고르게 나눈다
-        var avail = Math.max(ingH, stepsBlock);
-        var extra = avail - stepsBlock;
-        if (extra > 0 && c.steps.length > 1) {
-          var add = Math.min(26, extra / (c.steps.length - 1));
-          stepGap += add;
-          stepsBlock += add * (c.steps.length - 1);
-        }
-        var bodyH = 12 + Math.max(ingH, stepsBlock) + 8;
-        var cardH = padT + rowH + 10 + tipH + 12 + bodyH + padB;
+      /* ── 3합 핵심 비법 박스 ───────────────────────────── */
+      var boxX = PAD, boxW = INNER, padX = 22, padY = 20;
+      var top = y;
+      var pTop = 30 + 44;                       /* 제목 줄 + 간격 */
+      var colGap = 16;
+      var colW = (boxW - padX * 2 - colGap * 2) / 3;
+      var vSize = 34, vLH = 40;
+      var colHs = m.powers.map(function (p) {
+        g.font = fTitle(vSize);
+        var h = textH(g, runs(p.v, p.kv, '#120E0A'), colW - 8, vLH);
+        g.font = fBody(22);
+        var dH = p.d ? textH(g, runs(p.d, p.kd, '#5B4A38'), colW - 8, 28) : 0;
+        return 34 + 10 + h + (dH ? 8 + dH : 0);
+      });
+      var colH = Math.max.apply(null, colHs.concat([0]));
+      var boxH = padY + pTop + 10 + colH + padY;
+      if (draw) {
+        g.save();
+        g.shadowColor = 'rgba(126,96,60,.10)'; g.shadowBlur = 20; g.shadowOffsetY = 6;
+        g.fillStyle = '#FFFFFF'; roundRect(g, boxX, top, boxW, boxH, 26); g.fill();
+        g.restore();
+        g.strokeStyle = '#F0E1CB'; g.lineWidth = 3;
+        roundRect(g, boxX + 1, top + 1, boxW - 2, boxH - 2, 25); g.stroke();
 
+        var ty = top + padY;
+        g.font = fTitle(25);
+        var kw = g.measureText('3합 핵심 비법').width + 30;
+        roundRect(g, boxX + padX, ty, kw, 40, 9); g.fillStyle = ORANGE; g.fill();
+        g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText('3합 핵심 비법', boxX + padX + kw / 2, ty + 21);
+        g.textAlign = 'left';
+        g.fillStyle = '#241C16'; g.font = fTitle(27);
+        g.fillText('이 세 가지만 지키면 실패가 없어요', boxX + padX + kw + 16, ty + 21);
+        g.textBaseline = 'alphabetic';
+      }
+      var pY = top + padY + pTop;
+      var colA = [ORANGE, '#047857', '#1E40AF'];
+      m.powers.forEach(function (p, i) {
+        var x0 = boxX + padX + i * (colW + colGap);
         if (draw) {
-          // 카드 바탕
-          g.save();
-          g.shadowColor = 'rgba(126,96,60,.10)'; g.shadowBlur = 18; g.shadowOffsetY = 6;
-          g.fillStyle = '#FFFFFF'; roundRect(g, x0, top, cw, cardH, 28); g.fill();
-          g.restore();
-          g.strokeStyle = a.tint; g.lineWidth = 2;
-          roundRect(g, x0, top + 1, cw, cardH - 2, 27); g.stroke();
-
-          // 1행: 번호 · 이름 · 채널 · 시간
-          var ncx = x0 + padX + 26, ncy = top + padT + 26;
-          g.beginPath(); g.arc(ncx, ncy, 26, 0, Math.PI * 2); g.fillStyle = a.ac; g.fill();
-          g.fillStyle = '#FFFFFF'; g.font = fTitle(26); g.textAlign = 'center'; g.textBaseline = 'middle';
-          g.fillText(c.no, ncx, ncy + 1);
-          g.textAlign = 'left';
-          var nameX = ncx + 26 + 16;
-          g.fillStyle = INK; g.font = fTitle(40); g.textBaseline = 'alphabetic';
-          g.fillText(c.name, nameX, ncy + 14);
-          var nameW = g.measureText(c.name).width;
-          g.fillStyle = '#5E5E5E'; g.font = fBody(19); g.textBaseline = 'alphabetic';
-          g.fillText(c.sub, nameX + nameW + 12, ncy + 12);
-          // 시간 칩
+          if (i) {
+            g.setLineDash([7, 7]); g.strokeStyle = '#EFE2CE'; g.lineWidth = 2;
+            g.beginPath(); g.moveTo(x0 - colGap / 2, pY + 4); g.lineTo(x0 - colGap / 2, pY + colH - 4); g.stroke();
+            g.setLineDash([]);
+          }
           g.font = fTitle(22);
-          var chipTxt = c.time || '';
-          var chipW = g.measureText(chipTxt).width + 32;
-          var chipX = x0 + cw - padX - chipW, chipY = ncy - 17;
-          roundRect(g, chipX, chipY, chipW, 34, 17); g.fillStyle = a.tint; g.fill();
-          g.fillStyle = a.deep; g.textAlign = 'center'; g.textBaseline = 'middle';
-          g.fillText(chipTxt, chipX + chipW / 2, chipY + 18);
-          g.textAlign = 'left';
-
-          // 팁 배지 + 팁 문장 (빨강 강조)
-          var badgeY = top + padT + rowH + 10;
-          var bw = 62, bh = 28;
-          roundRect(g, x0 + padX, badgeY + 2, bw, bh, 6); g.fillStyle = a.ac; g.fill();
-          g.fillStyle = '#FFFFFF'; g.font = fLabel(17); g.textAlign = 'center'; g.textBaseline = 'middle';
-          g.fillText('팁', x0 + padX + bw / 2, badgeY + 17);
-          g.textAlign = 'left';
-          g.textBaseline = 'alphabetic'; g.font = fBody(26);
-          flowRuns(g, tipRuns, tipX, badgeY + 24, tipW, 34, true);
-
-          // 본문 구분선
-          g.setLineDash([8, 8]); g.strokeStyle = '#EDE5D8'; g.lineWidth = 2;
-          g.beginPath(); g.moveTo(x0 + padX, bodyTop); g.lineTo(x0 + cw - padX, bodyTop); g.stroke();
-          g.setLineDash([]);
-
-          // 재료 + 양념 (라벨 → 재료 → 다음 라벨 순서로 절대 위치로 내려간다)
-          var iy = igY;
-          ['main', 'sauce'].forEach(function (kind) {
-            var list = c.ing[kind];
-            if (!list || !list.length) return;
-            var lw = 62;
-            g.textBaseline = 'alphabetic';
-            roundRect(g, x0 + padX, iy, lw, 27, 5); g.fillStyle = a.ac; g.fill();
-            g.fillStyle = '#FFFFFF'; g.font = fLabel(16); g.textAlign = 'center'; g.textBaseline = 'middle';
-            g.fillText(kind === 'main' ? '재료' : '양념', x0 + padX + lw / 2, iy + 14);
-            g.textAlign = 'left';
-            if (kind === 'sauce' && c.ing.unitNote) {
-              g.fillStyle = '#5E5E5E'; g.font = fBody(17);
-              g.fillText(c.ing.unitNote, x0 + padX + lw + 10, iy + 14);
-            }
-            g.font = fBody(IG_FS); g.textBaseline = 'alphabetic';
-            var atoms = list.map(function (it) {
-              return { name: it[0], qty: it[1] || '', w: g.measureText(it[0] + ' ' + (it[1] || '')).width + 12, color: INK, qcolor: a.deep };
-            });
-            var top = iy + 34;
-            var h = flowAtoms(g, atoms, x0 + padX + 2, top + 24, leftW - 6, IG_LH, true);
-            iy = top + h + 8;
-          });
-
-          // 단계 1~5
-          g.strokeStyle = '#EDE5D8'; g.lineWidth = 2; g.setLineDash([8, 8]);
-          g.beginPath(); g.moveTo(rx - 16, bodyTop + 6); g.lineTo(rx - 16, bodyTop + bodyH - 10); g.stroke();
-          g.setLineDash([]);
-          var sy = stY + 24;
-          c.steps.forEach(function (s, i) {
-            g.beginPath(); g.arc(rx + 14, sy + 3, 15, 0, Math.PI * 2); g.fillStyle = a.tint; g.fill();
-            g.fillStyle = a.deep; g.font = fTitle(19); g.textAlign = 'center'; g.textBaseline = 'middle';
-            g.fillText(String(i + 1), rx + 14, sy + 4);
-            g.textAlign = 'left'; g.textBaseline = 'alphabetic';
-            g.font = fBody(ST_FS);
-            var h = stepLines[i] * ST_LH;
-            flowRuns(g, runsOf(s.t, s.k, INK), rx + 44, sy + 12, rW - 46, ST_LH, true);
-            sy += h + stepGap;
-          });
+          var bw2 = g.measureText('비법 ' + NOS[i]).width + 26;
+          roundRect(g, x0, pY, bw2, 34, 7); g.fillStyle = colA[i]; g.fill();
+          g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText('비법 ' + NOS[i], x0 + bw2 / 2, pY + 18);
+          g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+          g.font = fTitle(vSize);
+          var vH = textH(g, runs(p.v, p.kv, '#120E0A'), colW - 8, vLH);
+          flowRuns(g, runs(p.v, p.kv, '#120E0A'), x0, pY + 34 + 10 + 28, colW - 8, vLH, true);
+          if (p.d) {
+            g.font = fBody(22);
+            flowRuns(g, runs(p.d, p.kd, '#5B4A38'), x0, pY + 34 + 10 + vH + 28, colW - 8, 28, true);
+          }
         }
-        y = top + cardH + 14;
+      });
+      y = top + boxH + 16;
+
+      /* ── 재료 / 양념 ──────────────────────────────────── */
+      var ingRows = [];
+      if (m.ings.main.length) ingRows.push({ lab: '재료', c: '#8A5A2B', list: m.ings.main });
+      if (m.ings.sauce.length) ingRows.push({ lab: '양념', c: '#9A3412', list: m.ings.sauce, unit: m.ings.unitNote });
+      if (ingRows.length) {
+        var iTop = y, iLabW = 96, iTextX = PAD + padX + iLabW + 16, iTextW = INNER - padX * 2 - iLabW - 16;
+        var iy = iTop + 16;
+        var rowHs = ingRows.map(function (row) {
+          g.font = fBody(28);
+          var atoms = row.list.map(function (it) {
+            var w = g.measureText(it[0] + ' ' + it[1]).width + 14;
+            return { name: it[0], qty: it[1], w: w, color: INK, qcolor: RED };
+          });
+          atoms.forEach(function (a, ai) { a.sep = ai < atoms.length - 1; });
+          var th = flowAtoms(g, atoms, 0, 0, iTextW, 38, false);
+          row._atoms = atoms;
+          return Math.max(36, th);
+        });
+        var ingH = 16 + rowHs.reduce(function (a, h, i) { return a + h + (i ? 12 : 0); }, 0) + 16;
+        if (draw) {
+          g.fillStyle = '#FFFDF8'; roundRect(g, PAD, iTop, INNER, ingH, 22); g.fill();
+          g.strokeStyle = '#EFE3D2'; g.lineWidth = 2; g.stroke();
+        }
+        ingRows.forEach(function (row, ri) {
+          var rowH = rowHs[ri];
+          if (draw) {
+            roundRect(g, PAD + padX, iy, iLabW, 34, 8); g.fillStyle = row.c; g.fill();
+            g.font = fTitle(22); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+            g.fillText(row.lab, PAD + padX + iLabW / 2, iy + 18);
+            g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+            if (row.unit) {
+              g.font = fBody(18); g.fillStyle = '#5E5E5E';
+              g.fillText(row.unit, PAD + padX + iLabW + 16, iy + 22);
+            }
+            g.font = fBody(28);
+            flowAtoms(g, row._atoms, iTextX, iy + 26, iTextW, 38, true);
+          }
+          iy += rowH + 12;
+        });
+        y = iTop + ingH + 18;
+      }
+
+      /* ── 조리 순서 ────────────────────────────────────── */
+      g.font = fTitle(24);
+      var hk = g.measureText('조리 순서').width + 30;
+      if (draw) {
+        roundRect(g, PAD, y, hk, 40, 9); g.fillStyle = '#241C16'; g.fill();
+        g.fillStyle = '#FFF6E7'; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText('조리 순서', PAD + hk / 2, y + 21);
+        g.textAlign = 'left';
+        g.fillStyle = '#6A5540'; g.font = fTitle(26);
+        g.fillText('1번부터 ' + m.steps.length + '번까지 그대로 따라 하세요', PAD + hk + 16, y + 21);
+        g.textBaseline = 'alphabetic';
+      }
+      y += 40 + 14;
+
+      var numW = 58, tagW = 150, stepPadY = 14;
+      var stepX = PAD + 14 + numW + 18;
+      var stepW = INNER - 14 - numW - 18 - tagW - 14;
+      m.steps.forEach(function (st, i) {
+        g.font = fBody(34);
+        var th = textH(g, runs(st.t, st.k, INK), stepW, 44);
+        var cardH = Math.max(72, th + stepPadY * 2);
+        if (draw) {
+          g.fillStyle = '#FFFFFF'; roundRect(g, PAD, y, INNER, cardH, 16); g.fill();
+          g.strokeStyle = '#F1E6D4'; g.lineWidth = 2; g.stroke();
+          /* 번호 */
+          g.beginPath(); g.arc(PAD + 14 + numW / 2, y + cardH / 2, numW / 2, 0, Math.PI * 2);
+          g.fillStyle = '#FFF1DE'; g.fill();
+          g.fillStyle = '#B4530E'; g.font = fTitle(27); g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText(String(i + 1), PAD + 14 + numW / 2, y + cardH / 2 + 1);
+          g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+          /* 본문 */
+          g.font = fBody(34);
+          flowRuns(g, runs(st.t, st.k, INK), stepX, y + stepPadY + 34, stepW, 44, true);
+          /* 태그 */
+          if (st.tag && st.tag.length) {
+            var tg = '비법 ' + st.tag.map(function (n) { return NOS[n - 1]; }).join('·');
+            var tx = W - PAD - 14 - tagW;
+            g.setLineDash([]); g.strokeStyle = '#EFE2CE'; g.lineWidth = 2;
+            g.beginPath(); g.moveTo(tx - 12, y + 12); g.lineTo(tx - 12, y + cardH - 12); g.stroke();
+            g.font = fTitle(21); g.fillStyle = '#3E2F22'; g.textAlign = 'right';
+            g.fillText(tg, W - PAD - 16, y + cardH / 2 - 2);
+            g.font = fBody(20); g.fillStyle = '#6C5A47';
+            g.fillText(st.label || '', W - PAD - 16, y + cardH / 2 + 24);
+            g.textAlign = 'left';
+          }
+        }
+        y += cardH + 9;
       });
 
-      // ── 푸터
-      y += 4;
+      /* ── 푸터 ─────────────────────────────────────────── */
+      y += 10;
       if (draw) {
         g.strokeStyle = '#E7DCC9'; g.lineWidth = 1;
         g.beginPath(); g.moveTo(PAD, y); g.lineTo(W - PAD, y); g.stroke();
-        g.fillStyle = '#6B5741'; g.font = fBody(20); g.textBaseline = 'alphabetic';
+        g.fillStyle = '#7A6551'; g.font = fBody(20);
         g.fillText('시간은 재료 준비와 도구에 따라 달라져요 · ' + m.servings + '인분 기준', PAD, y + 30);
-        g.textAlign = 'right'; g.fillStyle = '#7A5A34'; g.font = fTitle(23);
-        g.fillText('Simple & Delicious · 삼둥3합', W - PAD, y + 30);
+        g.textAlign = 'right'; g.fillStyle = '#8A6539'; g.font = fTitle(26);
+        g.fillText('삼둥3합', W - PAD, y + 31);
         g.textAlign = 'left';
-        var cr = (r.photo && r.photo.artist) ? ('사진 · ' + r.photo.artist + (r.photo.license ? ' · ' + r.photo.license : '')) : '';
-        if (cr) {
-          g.fillStyle = '#8E7B63'; g.font = fBody(15);
-          g.fillText(cr, PAD, y + 54);
-        }
+        var cr = (r.photo && r.photo.artist) ? ('사진 · ' + r.photo.artist + (r.photo.license ? ' · ' + r.photo.license : '')) : '사진 · 삼둥3합';
+        g.fillStyle = '#8B7860'; g.font = fBody(15);
+        g.fillText(cr, PAD, y + 56);
       }
-      y += 70;
+      y += 74;
       return y;
     }
 
