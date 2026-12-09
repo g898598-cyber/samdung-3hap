@@ -8,6 +8,7 @@
 @font-face { font-family: 'Pretendard'; font-weight: 600; font-style: normal; font-display: swap; src: url('../fonts/Pretendard-SemiBold.woff2') format('woff2'); }
 @font-face { font-family: 'Pretendard'; font-weight: 700; font-style: normal; font-display: swap; src: url('../fonts/Pretendard-Bold.woff2') format('woff2'); }
 @font-face { font-family: 'Pretendard'; font-weight: 800; font-style: normal; font-display: swap; src: url('../fonts/Pretendard-ExtraBold.woff2') format('woff2'); }
+@font-face { font-family: 'Gowun'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/gowun-dodum-400.woff2') format('woff2'); }
 
 :root {
   --bg: #F7F5F1;
@@ -3074,3 +3075,121 @@ html.large .ocr__sd { font-size: 1rem; line-height: 1.5; }
 .tipsteps li::before { top: 8px; width: 19px; height: 19px; background: #F1592A; color: #fff; font-size: .66rem; }
 html.large .tipsheet__title { font-size: 1.54rem; }
 html.large .tipsteps li { font-size: 1rem; }
+
+/* ══ v2.8.0 · 3인 통합 한 장 레시피 (v5) ═════════════════════════════
+   전상숙 님 2026-12-09 확정 — 01 추추 · 02 뚝딱이 · 03 어남요리 카드를
+   한 장에. 진한 색 3가지, 팁 배지+팁 2개, 라벨 없는 1~5단계,
+   컴팩트 재료·양념, 진한 검정(#0D0D0D) + 핵심 단어 빨강(#DC2626). */
+.tchsheet {
+  margin: 9px 12px 0; border-radius: 18px; overflow: hidden;
+  background: linear-gradient(180deg, #FDF8EF 0%, #FBF6EC 46%, #FDFAF3 100%);
+  border: 1px solid #F0E5D4;
+  box-shadow: 0 12px 26px -20px rgba(90, 60, 30, .8);
+  padding: 13px 11px 12px;
+}
+.tchsheet__top { display: flex; align-items: center; gap: 10px; padding: 0 2px 11px; }
+.tchsheet__txt { flex: 1; min-width: 0; }
+.tchsheet__eyebrow {
+  display: flex; align-items: center; gap: 7px;
+  font-size: .6rem; font-weight: 800; letter-spacing: .16em; color: #7A5A34;
+}
+.tchsheet__eyebrow i { display: block; width: 16px; height: 2px; border-radius: 2px; background: #DCC4A6; }
+.tchsheet h2 {
+  margin-top: 3px; font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.58rem; line-height: 1.06; letter-spacing: -.02em; color: #0D0D0D;
+  word-break: keep-all;
+}
+.tchsheet h2 em { font-style: normal; color: #C2410C; }
+.tchsheet__lead {
+  margin-top: 4px; font-family: 'Gowun', 'Pretendard', sans-serif; font-weight: 700;
+  font-size: .74rem; line-height: 1.3; color: #4A4A4A; letter-spacing: -.01em;
+}
+.tchsheet__photo {
+  flex: none; width: 62px; height: 62px; border-radius: 50%; overflow: hidden;
+  border: 3px solid #fff; box-shadow: 0 6px 14px rgba(120, 88, 52, .18);
+}
+.tchsheet__photo img { width: 100%; height: 100%; object-fit: cover; }
+.tchsheet__cards { display: flex; flex-direction: column; gap: 9px; }
+.tchsheet__foot {
+  margin: 9px 4px 0; font-size: .6rem; font-weight: 700; color: #6B5741; letter-spacing: -.01em;
+}
+
+.tch {
+  background: #fff; border: 2px solid var(--tint); border-radius: 16px;
+  padding: 9px 11px 11px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .02), 0 8px 18px rgba(126, 96, 60, .06);
+}
+.tch__head { display: flex; align-items: center; gap: 8px; }
+.tch__no {
+  flex: none; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--ac); color: #fff; font-family: 'Jua', 'Pretendard', sans-serif;
+  font-size: .94rem; display: grid; place-items: center; padding-top: 1px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .14);
+}
+.tch__who { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.tch__who b {
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: 1.3rem; line-height: 1.05; color: #0D0D0D; letter-spacing: -.01em;
+}
+.tch__who i {
+  font-style: normal; font-family: 'Gowun', 'Pretendard', sans-serif; font-weight: 700;
+  font-size: .64rem; color: #5E5E5E; letter-spacing: -.01em;
+}
+.tch__time {
+  flex: none; padding: 4px 9px 3px; border-radius: 999px;
+  background: var(--tint); color: var(--deep);
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .78rem; white-space: nowrap;
+}
+.tch__tip {
+  display: flex; align-items: flex-start; gap: 6px; margin-top: 7px;
+  font-family: 'Gowun', 'Pretendard', sans-serif; font-weight: 700;
+  font-size: .92rem; line-height: 1.34; color: #0D0D0D; letter-spacing: -.03em;
+  word-break: keep-all;
+}
+.tch__tip em {
+  flex: none; margin-top: 2px; padding: 2px 6px 1px; border-radius: 5px;
+  background: var(--ac); color: #fff; font-style: normal;
+  font-family: 'Pretendard', sans-serif; font-size: .6rem; font-weight: 800; letter-spacing: .04em;
+}
+.tch__tip .hl { color: #DC2626; font-weight: 800; }
+.tch__dot { display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: #BFA98B; vertical-align: middle; margin: 0 2px; }
+.tch__body { margin-top: 8px; padding-top: 8px; border-top: 2px dashed #EDE5D8; }
+.tch__ing { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.tch__lab {
+  flex: none; margin-top: 3px; padding: 2px 7px 1px; border-radius: 5px;
+  background: var(--ac); color: #fff; font-family: 'Pretendard', sans-serif;
+  font-size: .58rem; font-weight: 800; letter-spacing: .03em;
+}
+.tch__unit { font-size: .6rem; font-weight: 700; color: #5E5E5E; }
+.tch__ings { display: flex; flex-wrap: wrap; gap: 1px 11px; margin: 0; padding: 0; list-style: none; }
+.tch__ings li {
+  display: flex; align-items: baseline; gap: 4px; white-space: nowrap;
+  font-family: 'Gowun', 'Pretendard', sans-serif; font-weight: 700;
+  font-size: .9rem; line-height: 1.5; color: #0D0D0D; letter-spacing: -.03em;
+}
+.tch__ings li b { font-weight: 800; }
+.tch__steps { margin: 10px 0 0; padding: 0; list-style: none; }
+.tch__steps li { display: flex; gap: 8px; margin-top: 9px; }
+.tch__steps li:first-child { margin-top: 0; }
+.tch__n {
+  flex: none; width: 17px; height: 17px; margin-top: 2px; border-radius: 50%;
+  background: var(--tint); color: var(--deep);
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .64rem;
+  display: grid; place-items: center;
+}
+.tch__steps p {
+  flex: 1; min-width: 0; font-family: 'Gowun', 'Pretendard', sans-serif; font-weight: 700;
+  font-size: .98rem; line-height: 1.5; color: #0D0D0D; letter-spacing: -.035em; word-break: keep-all;
+}
+.tch__steps p .hl { color: #DC2626; font-weight: 800; }
+
+html.large .tchsheet h2 { font-size: 1.72rem; }
+html.large .tch__tip { font-size: 1rem; }
+html.large .tch__ings li { font-size: .94rem; }
+html.large .tch__steps p { font-size: 1.06rem; }
+html.large .tch__who b { font-size: 1.4rem; }
+@media (max-width: 359px) {
+  .tch__ings li { font-size: .84rem; }
+  .tch__steps p { font-size: .9rem; }
+  .tchsheet__photo { width: 52px; height: 52px; }
+}
