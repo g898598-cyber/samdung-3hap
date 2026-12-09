@@ -2,7 +2,7 @@
    삼둥3합 · chefcard.js — 무이름 안전판 v3 '한 장 레시피'
    전상숙 님 2026-12-09 확정 시안 (`삼둥3합_안전판_시안_v3.png`)
      · 제목 `삼둥3합 · 요리명` · 부제 `3대 유명 셰프 스타일을 합친 3합 요리`
-     · `3합 핵심 비법` 박스 — 비법 ①·②·③
+     · `3합 핵심 비법` 박스 — 비법 ①·②·③ (조리 순서 아래 · 가로 3줄)
      · 컴팩트 재료/양념 · 진한 검정(#0D0D0D) + 빨간 핵심어(#DC2626) 조리 순서
      · 단계 오른쪽 `비법 ①` 태그 · 푸터 `사진 출처 + 삼둥3합`
    특정인·채널 이름은 만들지도 쓰지도 않는다 (저작권·상표권 안전).
@@ -171,14 +171,14 @@
         '</div>' +
         (m.photo ? '<span class="tc3__ph"><img src="' + esc(m.photo) + '" alt="" loading="lazy" decoding="async"></span>' : '') +
       '</div>' +
-      '<div class="tc3__box tc3__powers">' +
-        '<div class="tc3__ptop"><span class="tc3__pk">3합 핵심 비법</span><span class="tc3__pt">이 세 가지만 지키면 실패가 없어요</span></div>' +
-        '<div class="tc3__prow">' + ps + '</div>' +
-      '</div>' +
       (ingRows ? '<div class="tc3__box tc3__ings">' + ingRows + '</div>' : '') +
       '<div class="tc3__how">' +
         '<div class="tc3__htop"><span class="tc3__hk">조리 순서</span><span class="tc3__ht">1번부터 ' + m.steps.length + '번까지 그대로 따라 하세요</span></div>' +
         '<ol class="tc3__steps">' + steps + '</ol>' +
+      '</div>' +
+      '<div class="tc3__box tc3__powers">' +
+        '<div class="tc3__ptop"><span class="tc3__pk">3합 핵심 비법</span><span class="tc3__pt">이 세 가지만 지키면 실패가 없어요</span></div>' +
+        '<div class="tc3__prow">' + ps + '</div>' +
       '</div>' +
       '<div class="tc3__foot"><span>시간은 재료 준비와 도구에 따라 달라져요 · ' + m.servings + '인분 기준</span><b>삼둥3합</b></div>' +
       (cr ? '<p class="tc3__cr">' + esc(cr) + '</p>' : '') +
