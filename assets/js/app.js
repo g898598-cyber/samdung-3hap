@@ -524,7 +524,7 @@
   }
 
   function searchUrl(person, q) {
-    if (person === 'eonam') return 'https://www.youtube.com/results?search_query=' + encodeURIComponent('어남선생 류수영 ' + q + ' 레시피');
+    if (person === 'eonam') return 'https://www.youtube.com/results?search_query=' + encodeURIComponent('어남요리 ' + q + ' 레시피');
     const handle = person === 'chuchu' ? '@chuchu_cook' : person === 'ttakdaki' ? '@1mincook' : '@옥주부-odj';
     return 'https://www.youtube.com/' + handle + '/search?query=' + encodeURIComponent(q);
   }
@@ -599,8 +599,8 @@
   const CREATORS = [
     { k: 'chuchu', name: '추추의 한끼식사', sub: '@chuchu_cook', badge: '추',
       url: 'https://www.youtube.com/@chuchu_cook' },
-    { k: 'eonam', name: '어남선생 류수영', sub: 'KBS 편스토랑', badge: '어',
-      url: 'https://www.youtube.com/results?search_query=' + encodeURIComponent('어남선생 류수영 레시피') },
+    { k: 'eonam', name: '어남요리', sub: 'KBS 편스토랑', badge: '어',
+      url: 'https://www.youtube.com/results?search_query=' + encodeURIComponent('어남요리 레시피') },
     { k: 'ttakdaki', name: '1분요리 뚝딱이형', sub: '@1mincook', badge: '1분',
       url: 'https://www.youtube.com/@1mincook' }
   ];
@@ -1252,7 +1252,7 @@
     /* v2.7.3 · 채널 로고 이미지 없이 글자 배지만 (초상권·상표권·저작권) */
     const CH_LOGO = {
       chuchu: { badge: '추', handle: '@chuchu_cook' },
-      eonam: { badge: '어', handle: '류수영' },
+      eonam: { badge: '어', handle: '어남요리' },
       ttakdaki: { badge: '1분', handle: '@1mincook' },
       okjubu: { badge: '옥', handle: '살림왕 옥주부' }
     };
@@ -1389,21 +1389,13 @@
         '</div>' +
       '</div>' +
 
-      /* v2.7.7 · 손글씨 재료 + 긴 카드형 조리순서를 없애고 '한 장 레시피' 카드로 교체 */
-      oneCard({
-        title: r.name,
-        tagline: r.tagline,
-        chips: [r.time ? r.time + '분' : '', r.difficulty, r.category, servings + '인분'],
-        photo: r.image,
-        ingNote: servings + '인분 기준 · ' + allIng.length + '가지 (양념 포함)',
-        ing: [].concat(
-          (r.ingredients.main || []).map(function (x) { return { n: x.n, q: qtyText(x, base, servings) }; }),
-          (r.ingredients.sauce || []).map(function (x) { return { n: x.n, q: qtyText(x, base, servings), sauce: true }; })
-        ),
-        addBtn: '<button class="ing-add ocr__add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>',
-        stepNote: (r.steps || []).length + '단계 · 시계를 누르면 타이머',
-        steps: steps
-      }) +
+      /* v2.8.0 · 전상숙 님 확정(2026-12-09) — 3인 통합 한 장 레시피(v5).
+         01 추추 · 02 뚝딱이 · 03 어남요리 카드를 한 장에 보여 준다.
+         다운로드(PNG)도 같은 카드로 저장된다(chefcard.js model 공유). */
+      (window.S3CH ? window.S3CH.sheetHTML(r, servings, qtyText) : '') +
+      '<div class="tchsheet__acts">' +
+        '<button class="ing-add ocr__add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
+      '</div>' +
 
       tipsBlock +
 
@@ -1428,7 +1420,7 @@
         (buyRows || tvRow ? '<div class="buy-list" style="margin-top:12px">' + tvRow + buyRows + '</div><p class="disclosure">' + esc(CFG.disclosure || '') + '</p>' : '') +
         ((COOK[r.id]) ? '<div class="srcline"><p>조리 과정 영상 · Pexels 무료 라이선스 클립 4컷을 조리 순서대로 6~7초로 편집 (삼둥3합) · <a href="https://www.pexels.com/license/" target="_blank" rel="noopener noreferrer">Pexels 라이선스</a></p></div>' : '') +
         '<div class="srcline"><p>사진 · ' + esc(photoCreditText(r)) + '</p>' +
-        '<p>출처 · 삼둥3합 (추추의 한끼식사 · 어남선생 류수영 · 1분요리 뚝딱이형)</p></div>' +
+        '<p>출처 · 삼둥3합 (추추의 한끼식사 · 어남요리 · 1분요리 뚝딱이형)</p></div>' +
         '<div class="legallinks"><a href="#about">사진 출처 · 저작권 전체 보기 ' + I.arrow + '</a>' +
         '<a href="privacy.html" rel="noopener">개인정보처리방침</a></div>' +
       '</div></details>' +

@@ -385,7 +385,7 @@
 | 밥 위에 한 장 깻잎김치 | 굿바이 조미료 | CC BY 2.0 kr | https://commons.wikimedia.org/wiki/File:Kkaennip-kimchi.jpg |
 | 가지로도 담그는 가지김치 | Marcelo Träsel | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Gaji-gimchi.jpg |
 | 줄 서서 사 먹는 실비김치 | BLeverich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_Cabbage_Kimchi.jpg |
-| 어남선생 비율 겉절이 | Kccau | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kimchi20210428.jpg |
+| 어남요리 비율 겉절이 | Kccau | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kimchi20210428.jpg |
 | 추추의 반나절 포기김치 | Jens Ohlig from Bonn, Germany | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Kimchi_-_Flickr_-_johl.jpg |
 | 뚝딱이형 5분 김치 | 최광모 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Baechu_kimchi.jpg |
 
