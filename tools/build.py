@@ -22,6 +22,8 @@ def main():
     cook = load("data/cook_videos.json") if os.path.exists(os.path.join(ROOT, "data/cook_videos.json")) else {"credit": "", "items": {}}
     # v2.8.0 · 3인 통합 한 장 레시피(v5) 카드 문안 (tools/build_chef_cards.py 가 만든다)
     chef = load("data/chef_cards.json") if os.path.exists(os.path.join(ROOT, "data/chef_cards.json")) else {"cards": {}}
+    # v3 · 무이름 한 장 레시피(확정 시안 v3) — 3인 카드에서 비법 3개·조리 순서를 묶는다 (tools/build_combo_cards.py)
+    combo = load("data/combo_cards.json") if os.path.exists(os.path.join(ROOT, "data/combo_cards.json")) else {"cards": {}}
 
     ids = [r["id"] for r in recipes["recipes"]]
     missing = [i for i in ids if i not in yt]
@@ -38,13 +40,19 @@ def main():
             if sh:
                 r["short"] = dict(sh, type=sh.get("type", "yt"))
 
+    # v3 · 사람·채널 이름은 앱 데이터에 내보내지 않는다 (화면·PNG 어디에도 쓰지 않는다)
+    for v in chef.get("cards", {}).values():
+        for c in v.get("cards", []):
+            c.pop("name", None)
+            c.pop("sub", None)
     payload = {
         "meta": recipes["meta"],
-        "people": recipes["people"],
+        "people": {},
         "recipes": recipes["recipes"],
         "tips": tips.get("tips", []),
         "cookVideos": cook,
         "chefCards": chef,
+        "comboCards": combo,
     }
     # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
     photos = []

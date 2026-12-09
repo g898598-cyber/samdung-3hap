@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "삼둥3합",
-  "subtitle": "추추 · 뚝딱이 · 어남요리, 세 사람의 한 끼를 한 그릇에",
+  "subtitle": "세 가지 비법을 한 그릇에 · 집밥 레시피 모음",
   "version": "2.7.1",
   "updated": "2026-12-01"
  },
@@ -47475,7 +47475,7 @@
   },
   {
    "id": "eonam-geotjeori",
-   "name": "어남요리 비율 겉절이",
+   "name": "황금비율 겉절이",
    "category": "한식",
    "tagline": "계량 딱 맞춘",
    "time": 15,
@@ -47576,11 +47576,11 @@
     "saeujeot"
    ],
    "country": "한식",
-   "aka": "어남요리겉절이 겉절이 황금비율겉절이",
+   "aka": "황금비율겉절이 겉절이",
    "cats": [
     "김치"
    ],
-   "hook": "어남요리 비율",
+   "hook": "황금비율",
    "dish": "겉절이",
    "tipsFrom": "바이럴",
    "viral": true,
@@ -47608,7 +47608,7 @@
   },
   {
    "id": "chuchu-po-kimchi",
-   "name": "추추의 반나절 포기김치",
+   "name": "반나절 포기김치",
    "category": "한식",
    "tagline": "반나절에 완성",
    "time": 80,
@@ -47719,11 +47719,11 @@
     "saeujeot"
    ],
    "country": "한식",
-   "aka": "추추김치 추추포기김치 반나절김치",
+   "aka": "포기김치 반나절김치",
    "cats": [
     "김치"
    ],
-   "hook": "추추의 반나절",
+   "hook": "반나절이면",
    "dish": "포기김치",
    "tipsFrom": "바이럴",
    "viral": true,
@@ -47751,7 +47751,7 @@
   },
   {
    "id": "ttakdaki-kimchi",
-   "name": "뚝딱이형 5분 김치",
+   "name": "5분 초간단 김치",
    "category": "한식",
    "tagline": "5분이면 끝",
    "time": 10,
@@ -47842,11 +47842,11 @@
     "saeujeot"
    ],
    "country": "한식",
-   "aka": "뚝딱이형김치 5분김치 초간단김치",
+   "aka": "5분김치 초간단김치",
    "cats": [
     "김치"
    ],
-   "hook": "뚝딱이형 5분",
+   "hook": "5분이면",
    "dish": "5분 김치",
    "tipsFrom": "바이럴",
    "viral": true,
