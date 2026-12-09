@@ -29,20 +29,45 @@
     });
   }
 
-  /* 글자 → [{t, hl}]  ·  keys 의 단어를 앞에서부터 차례대로 한 번씩만 빨갛게 */
-  function segs(text, keys) {
-    text = String(text == null ? '' : text);
-    var marks = [];
-    (keys || []).forEach(function (k) {
-      if (!k) return;
+  /* ── 빨간 강조 규칙 (2026-12-09 전상숙 님 지시로 전면 교체) ──────────
+     서술어·동사(볶습니다·끓입니다·넣습니다·굽습니다·섞습니다·냅니다·봅니다 …)는
+     절대 빨갛게 하지 않는다. 오직 수량·시간·온도·불 세기 + 핵심 명사만 빨갛게.
+     · 데이터의 k(옛 키워드)에 서술어가 섞여 있어도 화면·PNG가 같은 규칙을 쓴다.
+     · 그래서 segs(text, keys) 는 keys 를 쓰지 않고 글자에서 직접 핵심어를 뽑는다. */
+  var FIRE = ['중약불', '센 불', '센불', '중불', '약불', '강불', '약한 불', '약한불'];
+  var CORE = ['물기', '핏물', '밑간', '잡내', '잡냄새', '뚜껑', '여열', '키친타월',
+    '계량', '숟가락', '노릇', '끓는 물', '찬물', '비율', '꾹'];
+  var QTY_SRC = '(\\d[\\d.,~/]*\\s?(?:분|초|시간|도|g|kg|ml|mL|L|cm|mm|개|모|장|쪽|대|컵|큰술|작은술|T|t|%|덩이|공기|팩|줌|인분|배))'
+    + '|(\\d+\\/\\d+)'
+    + '|((?:한|두|세|네|반)\\s?(?:큰술|작은술|컵|개|모|장|대|쪽|줌|공기|팩|분|시간))';
+
+  function coreMarks(text) {
+    var out = [], m, re = new RegExp(QTY_SRC, 'g');
+    while ((m = re.exec(text))) {
+      var w = m[0].replace(/\s+$/, '');
+      if (w.length > 1) out.push([m.index, m.index + w.length]);
+    }
+    FIRE.concat(CORE).forEach(function (word) {
       var from = 0, at;
-      while ((at = text.indexOf(k, from)) > -1) {
-        if (marks.some(function (m) { return !(at + k.length <= m[0] || at >= m[1]); })) { from = at + 1; continue; }
-        marks.push([at, at + k.length]);
-        from = at + k.length;
+      while ((at = text.indexOf(word, from)) > -1) {
+        out.push([at, at + word.length]);
+        from = at + word.length;
       }
     });
-    marks.sort(function (a, b) { return a[0] - b[0]; });
+    out.sort(function (a, b) { return a[0] - b[0]; });
+    var merged = [];
+    out.forEach(function (r) {
+      var last = merged[merged.length - 1];
+      if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]);
+      else merged.push([r[0], r[1]]);
+    });
+    return merged;
+  }
+
+  /* 글자 → [{t, hl}]  ·  핵심어(수량·시간·온도·불 세기·핵심 명사)만 빨갛게 */
+  function segs(text) {
+    text = String(text == null ? '' : text);
+    var marks = coreMarks(text);
     var out = [], i = 0;
     marks.forEach(function (m) {
       if (m[0] > i) out.push({ t: text.slice(i, m[0]), hl: false });
@@ -50,6 +75,7 @@
       i = m[1];
     });
     if (i < text.length) out.push({ t: text.slice(i), hl: false });
+    if (!out.length) out.push({ t: text, hl: false });
     return out;
   }
 
@@ -138,11 +164,11 @@
   function sheetHTML(r, servings, qtyText) {
     var m = model(r, servings, qtyText);
     if (!m) return '';
+    /* v2.9.2 · 비법 한 칸 = 가로 1줄(보조 설명은 카드에서 뺀다) — 세로 높이를 확 줄인다 */
     var ps = m.powers.map(function (p, i) {
       return '<div class="tc3__p is-' + (i + 1) + '">' +
         '<span class="tc3__pn">비법 <b>' + NUMS[i] + '</b></span>' +
         '<p class="tc3__v">' + segHTML(p.v, p.kv) + '</p>' +
-        (p.d ? '<p class="tc3__d">' + segHTML(p.d, p.kd) + '</p>' : '') +
       '</div>';
     }).join('');
     var steps = m.steps.map(function (s, i) {

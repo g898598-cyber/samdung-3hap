@@ -3277,23 +3277,23 @@ body.is-pro-home .foot { background: transparent; border-top: 0; }
 }
 .tc3__ph img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); transform-origin: 52% 46%; }
 
-/* 3합 핵심 비법 — 조리 순서 아래 · 가로 3줄(각 줄이 카드 전체 너비) */
-.tc3__box { margin-top: 11px; border-radius: 14px; }
-.tc3__powers { background: #fff; border: 1.5px solid #F0E1CB; padding: 10px 11px 14px; box-shadow: 0 6px 16px rgba(126, 96, 60, .07); }
-.tc3__ptop { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+/* 3합 핵심 비법 — 조리 순서 아래 · 비법 3칸을 가로 1줄씩 컴패트하게 (v2.9.2) */
+.tc3__box { margin-top: 9px; border-radius: 14px; }
+.tc3__powers { background: #fff; border: 1.5px solid #F0E1CB; padding: 8px 10px 9px; box-shadow: 0 6px 16px rgba(126, 96, 60, .07); }
+.tc3__ptop { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .tc3__pk {
-  background: #C2410C; color: #fff; border-radius: 6px; padding: 4px 7px;
-  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .68rem; line-height: 1.1;
+  background: #C2410C; color: #fff; border-radius: 6px; padding: 2px 6px;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .64rem; line-height: 1.1;
 }
-.tc3__pt { font-family: 'Jua', 'Pretendard', sans-serif; font-size: .7rem; color: #6A5540; }
-.tc3__prow { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
-.tc3__p { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-items: start; padding-top: 9px; min-width: 0; }
+.tc3__pt { font-family: 'Jua', 'Pretendard', sans-serif; font-size: .66rem; color: #6A5540; }
+.tc3__prow { display: flex; flex-direction: column; gap: 0; margin-top: 4px; }
+.tc3__p { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 7px; align-items: center; padding-top: 5px; min-width: 0; }
 .tc3__p:first-child { padding-top: 0; }
-.tc3__p + .tc3__p { border-top: 1px dashed #EFE2CE; }
+.tc3__p + .tc3__p { border-top: 1px dashed #EFE2CE; margin-top: 3px; }
 .tc3__pn {
-  grid-column: 1; grid-row: 1; align-self: start; margin-top: 1px;
-  display: inline-block; color: #fff; border-radius: 5px; padding: 2px 6px;
-  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .62rem; line-height: 1.2;
+  grid-column: 1; grid-row: 1; align-self: center;
+  display: inline-block; color: #fff; border-radius: 4px; padding: 1px 5px;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .56rem; line-height: 1.15; white-space: nowrap;
 }
 .tc3__p.is-1 .tc3__pn { background: #C2410C; }
 .tc3__p.is-2 .tc3__pn { background: #047857; }
@@ -3301,11 +3301,10 @@ body.is-pro-home .foot { background: transparent; border-top: 0; }
 .tc3__pn b { font-weight: 400; }
 .tc3__v {
   grid-column: 2; grid-row: 1;
-  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .95rem;
-  color: #120E0A; line-height: 1.26; letter-spacing: -0.01em; word-break: keep-all;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .8rem;
+  color: #120E0A; line-height: 1.22; letter-spacing: -0.01em; word-break: keep-all;
   overflow-wrap: anywhere; min-width: 0;
 }
-.tc3__d { grid-column: 2; grid-row: 2; margin-top: 3px; font-size: .68rem; font-weight: 700; color: #5B4A38; line-height: 1.32; word-break: keep-all; overflow-wrap: anywhere; min-width: 0; }
 .tc3__v b.hl, .tc3__d b.hl, .tc3__t b.hl { color: #DC2626; font-weight: 700; }
 
 /* 재료 · 양념 */
@@ -3355,3 +3354,47 @@ body.is-pro-home .foot { background: transparent; border-top: 0; }
 .tc3__foot span { font-size: .6rem; font-weight: 600; color: #7A6551; line-height: 1.3; }
 .tc3__foot b { flex: none; font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400; font-size: .8rem; color: #8A6539; }
 .tc3__cr { margin-top: 3px; font-size: .54rem; color: #8B7860; line-height: 1.3; }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.9.2 (2026-12-09) · 전상숙 님 실화면 지적 핀셋 수정
+   ① 꿀팁 카드: 노란 제목이 위 테두리에 잘리고 01~32 번호 배지에 가림
+   ② 음악: [🎵 음악감상] 버튼 하나로만 (헤더 곡명·플로팅 버튼 정리)
+   ══════════════════════════════════════════════════════════════ */
+
+/* ① 꿀팁 3열 카드 — 카드를 살짝 세로로 키우고(1:1.02) 제목은 카드 폭에 맞춰 자동 크기.
+      번호 배지와 이름표(손질·보관…)는 제목 위 한 줄로 올려 글자와 절대 겹치지 않는다. */
+.card--tip .card__img { aspect-ratio: 1 / 1.2; container-type: inline-size; }
+.card--tip .card__pop {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  gap: 4px; padding: 6px 6px 8px; text-align: center;
+  background: linear-gradient(180deg,
+    rgba(10, 6, 4, .34) 0%, rgba(10, 6, 4, .12) 22%,
+    rgba(10, 6, 4, .42) 52%, rgba(10, 6, 4, .88) 100%);
+}
+.card--tip .card__top {
+  position: static; width: 100%;
+  display: flex; align-items: center; justify-content: space-between; gap: 4px;
+}
+.card--tip .card__num {
+  position: static; min-width: 21px; height: 18px; padding: 0 5px;
+  border-radius: 6px; font-size: .58rem; line-height: 1;
+}
+.card--tip .card__dish {
+  margin: 0; padding: 1px 6px 2px; transform: none;
+  font-size: .56rem; line-height: 1.15; white-space: nowrap;
+}
+.card--tip .card__hook {
+  font-size: clamp(13px, 14cqw, 17px); line-height: 1.18;
+  display: block; overflow: hidden; text-wrap: balance; padding: 0;
+}
+html.large .card--tip .card__hook { font-size: clamp(14px, 14.8cqw, 18.5px); }
+html.large .card--tip .card__dish { font-size: .6rem; }
+@media (max-width: 359px) {
+  .card--tip .card__hook { font-size: clamp(12.5px, 14cqw, 16px); }
+  .card--tip .card__dish { font-size: .52rem; padding: 1px 5px 2px; }
+}
+
+/* ② 음악 — 하단 플로팅 음악 버튼은 쓰지 않는다(헤더 [🎵 음악감상] 하나로) */
+.bgm-fab, body.is-detail .bgm-fab { display: none !important; }
+.hbtn--music .hbtn__txt { max-width: none; }
