@@ -605,10 +605,10 @@
       return '<div class="card card--tip">' +
         '<button class="card__img" type="button" data-act="tipcard" data-i="' + i + '" aria-label="' + esc(title) + ' 꿀팁 열기">' +
           '<img src="' + esc(t.image || 'assets/images/jeyuk.jpg') + '" alt="" loading="lazy" decoding="async" />' +
-          '<span class="card__num" aria-hidden="true">' + pad2(i + 1) + '</span>' +
           '<span class="card__pop">' +
+            '<span class="card__top"><span class="card__num" aria-hidden="true">' + pad2(i + 1) + '</span>' +
+              '<b class="card__dish">' + esc(t.tag || '꿀팁') + '</b></span>' +
             '<em class="card__hook' + size + '">' + esc(title) + '</em>' +
-            '<b class="card__dish">' + esc(t.tag || '꿀팁') + '</b>' +
           '</span>' +
         '</button>' +
         '<div class="card__body"><p class="card__meta">' + esc(t.sub || '') + '</p></div>' +
@@ -2943,10 +2943,10 @@
       b.setAttribute('aria-label', label);
       b.title = '뮤직티 · ' + t.ko + ' (' + (bgmState.idx + 1) + '/' + BGM_TRACKS.length + ')';
     });
-    /* 헤더 버튼의 글자 = 지금 나오는 곡 이름 (꺼져 있으면 '음악감상') */
-    if (bgmLabelEl) bgmLabelEl.textContent = bgmState.on ? t.sh : '음악감상';
+    /* 헤더 버튼의 글자 = 항상 '음악감상' (곡 제목을 넣으면 헤더가 밀려 [가 큰 글씨]를 가린다) */
+    if (bgmLabelEl) bgmLabelEl.textContent = '음악감상';
     if (bgmToggleEl) bgmToggleEl.classList.toggle('is-on', bgmState.on);
-    if (bgmNextEl) bgmNextEl.hidden = !bgmState.on;
+    if (bgmNextEl) bgmNextEl.hidden = true;
   }
 
   function bgmSession() {
@@ -2977,8 +2977,8 @@
     bgmEl.volume = BGM_VOLUME;
     const p = bgmEl.play();
     if (p && p.catch) p.catch(function () {
-      /* 브라우저가 소리 자동재생을 막았다 → 첫 터치·스크롤에서 다시 시작하도록 대기한다 */
-      bgmState.on = false; bgmPaint(); bgmArmUnlock();
+      /* 브라우저가 소리를 막았다 — 다음에 버튼을 누를 때 다시 시도한다(자동 재생은 하지 않는다) */
+      bgmState.on = false; bgmPaint();
     });
     store.bgm = 'on'; saveStore();
   }
@@ -3013,34 +3013,9 @@
     if (store.bgm !== 'off') bgmPlay(true);
   }
 
-  /* 첫 터치·스크롤·키 입력에서 재생 시작 — 버튼을 직접 누른 경우는 버튼이 처리한다 */
-  function bgmFirstTap(e) {
-    if (e.target && e.target.closest && e.target.closest('#bgmToggle, #bgmFab')) return;
-    document.removeEventListener('pointerdown', bgmFirstTap, true);
-    if (store.bgm === 'off') return;
-    bgmPlay(true);
-  }
-
-  /* v2.6.2 · 자동재생이 막힌 브라우저용 폴백 — 터치·스크롤·키 입력 중 무엇이든 오면 바로 시작하고 대기를 푼다 */
-  function bgmArmUnlock() {
-    if (bgmUnlockArmed || !bgmEl) return;
-    bgmUnlockArmed = true;
-    const EVS = ['pointerdown', 'touchstart', 'keydown', 'wheel', 'scroll'];
-    const on = function (ev) {
-      if (ev && ev.target && ev.target.closest && ev.target.closest('#bgmToggle, #bgmFab')) return;
-      EVS.forEach(function (n) {
-        document.removeEventListener(n, on, true);
-        window.removeEventListener(n, on, true);
-      });
-      bgmUnlockArmed = false;
-      if (store.bgm === 'off' || bgmState.on) return;
-      bgmPlay(true);
-    };
-    EVS.forEach(function (n) {
-      document.addEventListener(n, on, { capture: true, passive: true });
-      window.addEventListener(n, on, { capture: true, passive: true });
-    });
-  }
+  /* 첫 터치·스크롤로 저절로 켜지던 동작은 없앤다 — [🎵 음악감상] 을 눌렀을 때만 재생한다 */
+  function bgmArmUnlock() { /* v2.9.2 · 자동 재생 제거로 쓰지 않는다 */ }
+  function bgmFirstTap() { /* v2.9.2 · 자동 재생 제거로 쓰지 않는다 */ }
 
   /* 한 번 누르면 재생/일시정지, 0.55초 이상 누르고 있으면 다음 곡 (헤더 버튼·상세 원형 버튼 공통) */
   function bgmBind(el) {
@@ -3081,27 +3056,13 @@
       bgmState.on = false; bgmPaint();
     });
     bgmBind(bgmToggleEl);
-    bgmBind(bgmFabEl);
     if (bgmNextEl) bgmNextEl.addEventListener('click', function (e) {
       e.preventDefault();
       e.stopPropagation();
       bgmNext();
     });
     bgmPaint();
-    /* 첫 곡을 미리 받아 두어 첫 탭에 바로 소리가 나게 (데이터를 아끼려 1.5초 뒤·한 번만) */
-    setTimeout(function () {
-      if (bgmState.started || store.bgm === 'off') return;
-      bgmEl.preload = 'auto';
-      bgmEl.src = BGM_TRACKS[0].f;
-      bgmEl.load();
-    }, 1500);
-    /* v2.6.2 · 앱에 들어오는 순간 BGM 자동 재생 시동
-       · 안드로이드 앱(WebView)은 MainActivity 가 자동재생을 풀어 두어 바로 켜진다
-       · 브라우저는 소리 자동재생을 막으므로, 막히면 첫 터치·스크롤에서 바로 켜진다 */
-    if (store.bgm !== 'off') {
-      setTimeout(function () { bgmPlay(true); }, 350);
-      bgmArmUnlock();
-    }
+    /* v2.9.2 · 앱에 들어와도 음악은 켜지 않는다 — [🎵 음악감상] 을 눌렀을 때만 재생 */
     if ('mediaSession' in navigator && navigator.mediaSession && navigator.mediaSession.setActionHandler) {
       try {
         navigator.mediaSession.setActionHandler('play', bgmPlay);
