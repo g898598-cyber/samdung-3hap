@@ -3277,7 +3277,7 @@ body.is-pro-home .foot { background: transparent; border-top: 0; }
 }
 .tc3__ph img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); transform-origin: 52% 46%; }
 
-/* 3합 핵심 비법 */
+/* 3합 핵심 비법 — 조리 순서 아래 · 가로 3줄(각 줄이 카드 전체 너비) */
 .tc3__box { margin-top: 11px; border-radius: 14px; }
 .tc3__powers { background: #fff; border: 1.5px solid #F0E1CB; padding: 10px 11px 14px; box-shadow: 0 6px 16px rgba(126, 96, 60, .07); }
 .tc3__ptop { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
@@ -3286,24 +3286,26 @@ body.is-pro-home .foot { background: transparent; border-top: 0; }
   font-family: 'Jua', 'Pretendard', sans-serif; font-size: .68rem; line-height: 1.1;
 }
 .tc3__pt { font-family: 'Jua', 'Pretendard', sans-serif; font-size: .7rem; color: #6A5540; }
-.tc3__prow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 9px; }
-.tc3__p { padding: 0 7px; min-width: 0; }
-.tc3__p:last-child { padding-right: 0; }
-.tc3__p:first-child { padding-left: 0; }
-.tc3__p + .tc3__p { border-left: 1px dashed #EFE2CE; }
+.tc3__prow { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.tc3__p { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-items: start; padding-top: 9px; min-width: 0; }
+.tc3__p:first-child { padding-top: 0; }
+.tc3__p + .tc3__p { border-top: 1px dashed #EFE2CE; }
 .tc3__pn {
-  display: inline-block; color: #fff; border-radius: 5px; padding: 2px 5px;
-  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .6rem; line-height: 1.2;
+  grid-column: 1; grid-row: 1; align-self: start; margin-top: 1px;
+  display: inline-block; color: #fff; border-radius: 5px; padding: 2px 6px;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .62rem; line-height: 1.2;
 }
 .tc3__p.is-1 .tc3__pn { background: #C2410C; }
 .tc3__p.is-2 .tc3__pn { background: #047857; }
 .tc3__p.is-3 .tc3__pn { background: #1E40AF; }
 .tc3__pn b { font-weight: 400; }
 .tc3__v {
-  margin-top: 5px; font-family: 'Jua', 'Pretendard', sans-serif; font-size: .95rem;
-  color: #120E0A; line-height: 1.22; letter-spacing: -0.01em; word-break: keep-all;
+  grid-column: 2; grid-row: 1;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-size: .95rem;
+  color: #120E0A; line-height: 1.26; letter-spacing: -0.01em; word-break: keep-all;
+  overflow-wrap: anywhere; min-width: 0;
 }
-.tc3__d { margin-top: 3px; font-size: .66rem; font-weight: 700; color: #5B4A38; line-height: 1.28; word-break: keep-all; }
+.tc3__d { grid-column: 2; grid-row: 2; margin-top: 3px; font-size: .68rem; font-weight: 700; color: #5B4A38; line-height: 1.32; word-break: keep-all; overflow-wrap: anywhere; min-width: 0; }
 .tc3__v b.hl, .tc3__d b.hl, .tc3__t b.hl { color: #DC2626; font-weight: 700; }
 
 /* 재료 · 양념 */

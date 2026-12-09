@@ -1170,8 +1170,9 @@
 
   /* ── v3 · 무이름 안전판 한 장 레시피 PNG (1080 디자인 · 2배 저장) ──────
      화면(chefcard.js)과 같은 model() 을 써서 문안·색·빨간 강조가 똑같다.
-     구조: 헤더(삼둥3합 · 요리명 + 3대 유명 셰프 스타일…) → 3합 핵심 비법 ①②③ →
-           재료/양념 → 조리 순서 + 비법 태그 → 푸터(사진 출처 · 삼둥3합) */
+     구조: 헤더(삼둥3합 · 요리명 + 3대 유명 셰프 스타일…) → 재료/양념 →
+           조리 순서 + 비법 태그 → 3합 핵심 비법 ①②③(가로 3줄) →
+           푸터(사진 출처 · 삼둥3합) */
   function buildCard(r) {
     var m = CARD.model ? CARD.model(r, (S.state && S.state.servings && S.state.servings[r.id]) || r.baseServings || 2, S.qtyText) : null;
     if (!m) return Promise.resolve(null);
@@ -1273,69 +1274,9 @@
         g.strokeStyle = '#fff'; g.lineWidth = 7; g.stroke();
       }
 
-      /* ── 3합 핵심 비법 박스 ───────────────────────────── */
-      var boxX = PAD, boxW = INNER, padX = 22, padY = 20;
-      var top = y;
-      var pTop = 30 + 44;                       /* 제목 줄 + 간격 */
-      var colGap = 16;
-      var colW = (boxW - padX * 2 - colGap * 2) / 3;
-      var vSize = 34, vLH = 40;
-      var colHs = m.powers.map(function (p) {
-        g.font = fTitle(vSize);
-        var h = textH(g, runs(p.v, p.kv, '#120E0A'), colW - 8, vLH);
-        g.font = fBody(22);
-        var dH = p.d ? textH(g, runs(p.d, p.kd, '#5B4A38'), colW - 8, 28) : 0;
-        return 34 + 10 + h + (dH ? 8 + dH : 0);
-      });
-      var colH = Math.max.apply(null, colHs.concat([0]));
-      var boxH = padY + pTop + 10 + colH + padY;
-      if (draw) {
-        g.save();
-        g.shadowColor = 'rgba(126,96,60,.10)'; g.shadowBlur = 20; g.shadowOffsetY = 6;
-        g.fillStyle = '#FFFFFF'; roundRect(g, boxX, top, boxW, boxH, 26); g.fill();
-        g.restore();
-        g.strokeStyle = '#F0E1CB'; g.lineWidth = 3;
-        roundRect(g, boxX + 1, top + 1, boxW - 2, boxH - 2, 25); g.stroke();
-
-        var ty = top + padY;
-        g.font = fTitle(25);
-        var kw = g.measureText('3합 핵심 비법').width + 30;
-        roundRect(g, boxX + padX, ty, kw, 40, 9); g.fillStyle = ORANGE; g.fill();
-        g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
-        g.fillText('3합 핵심 비법', boxX + padX + kw / 2, ty + 21);
-        g.textAlign = 'left';
-        g.fillStyle = '#241C16'; g.font = fTitle(27);
-        g.fillText('이 세 가지만 지키면 실패가 없어요', boxX + padX + kw + 16, ty + 21);
-        g.textBaseline = 'alphabetic';
-      }
-      var pY = top + padY + pTop;
-      var colA = [ORANGE, '#047857', '#1E40AF'];
-      m.powers.forEach(function (p, i) {
-        var x0 = boxX + padX + i * (colW + colGap);
-        if (draw) {
-          if (i) {
-            g.setLineDash([7, 7]); g.strokeStyle = '#EFE2CE'; g.lineWidth = 2;
-            g.beginPath(); g.moveTo(x0 - colGap / 2, pY + 4); g.lineTo(x0 - colGap / 2, pY + colH - 4); g.stroke();
-            g.setLineDash([]);
-          }
-          g.font = fTitle(22);
-          var bw2 = g.measureText('비법 ' + NOS[i]).width + 26;
-          roundRect(g, x0, pY, bw2, 34, 7); g.fillStyle = colA[i]; g.fill();
-          g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
-          g.fillText('비법 ' + NOS[i], x0 + bw2 / 2, pY + 18);
-          g.textAlign = 'left'; g.textBaseline = 'alphabetic';
-          g.font = fTitle(vSize);
-          var vH = textH(g, runs(p.v, p.kv, '#120E0A'), colW - 8, vLH);
-          flowRuns(g, runs(p.v, p.kv, '#120E0A'), x0, pY + 34 + 10 + 28, colW - 8, vLH, true);
-          if (p.d) {
-            g.font = fBody(22);
-            flowRuns(g, runs(p.d, p.kd, '#5B4A38'), x0, pY + 34 + 10 + vH + 28, colW - 8, 28, true);
-          }
-        }
-      });
-      y = top + boxH + 16;
 
       /* ── 재료 / 양념 ──────────────────────────────────── */
+      var padX = 22, padY = 20;
       var ingRows = [];
       if (m.ings.main.length) ingRows.push({ lab: '재료', c: '#8A5A2B', list: m.ings.main });
       if (m.ings.sauce.length) ingRows.push({ lab: '양념', c: '#9A3412', list: m.ings.sauce, unit: m.ings.unitNote });
@@ -1425,6 +1366,78 @@
         }
         y += cardH + 9;
       });
+
+      /* ── 3합 핵심 비법 박스 (조리 순서 아래 · 가로 3줄) ─────────────── */
+      var boxX = PAD, boxW = INNER;
+      var top = y;
+      var pTop = 30 + 44;                       /* 제목 줄 + 간격 */
+      var vSize = 34, vLH = 40, dLH = 28, rowGap = 12;
+      g.font = fTitle(22);
+      var badgeW = Math.max.apply(null, ['비법 ' + NOS[0], '비법 ' + NOS[1], '비법 ' + NOS[2]].map(function (t) {
+        return g.measureText(t).width + 28;
+      }));
+      var vX = boxX + padX + badgeW + 18;
+      var vW = boxW - padX * 2 - badgeW - 18;   /* 각 줄이 카드 전체 너비를 쓴다 */
+      var vHs = [], pRowHs = [];
+      m.powers.forEach(function (p) {
+        g.font = fTitle(vSize);
+        var vH = textH(g, runs(p.v, p.kv, '#120E0A'), vW, vLH);
+        var dH = 0;
+        if (p.d) { g.font = fBody(22); dH = textH(g, runs(p.d, p.kd, '#5B4A38'), vW, dLH); }
+        vHs.push(vH);
+        pRowHs.push(Math.max(34, vH + (dH ? 14 + dH : 0)));
+      });
+      var rowsH = pRowHs.reduce(function (a, h, i) { return a + h + (i ? rowGap : 0); }, 0);
+      var boxH = padY + pTop + 8 + rowsH + padY;
+      if (draw) {
+        g.save();
+        g.shadowColor = 'rgba(126,96,60,.10)'; g.shadowBlur = 20; g.shadowOffsetY = 6;
+        g.fillStyle = '#FFFFFF'; roundRect(g, boxX, top, boxW, boxH, 26); g.fill();
+        g.restore();
+        g.strokeStyle = '#F0E1CB'; g.lineWidth = 3;
+        roundRect(g, boxX + 1, top + 1, boxW - 2, boxH - 2, 25); g.stroke();
+
+        var ty = top + padY;
+        g.font = fTitle(25);
+        var kw = g.measureText('3합 핵심 비법').width + 30;
+        roundRect(g, boxX + padX, ty, kw, 40, 9); g.fillStyle = ORANGE; g.fill();
+        g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText('3합 핵심 비법', boxX + padX + kw / 2, ty + 21);
+        g.textAlign = 'left';
+        g.fillStyle = '#241C16'; g.font = fTitle(27);
+        g.fillText('이 세 가지만 지키면 실패가 없어요', boxX + padX + kw + 16, ty + 21);
+        g.textBaseline = 'alphabetic';
+      }
+      var pY = top + padY + pTop;
+      var colA = [ORANGE, '#047857', '#1E40AF'];
+      m.powers.forEach(function (p, i) {
+        if (draw) {
+          if (i) {
+            g.setLineDash([7, 7]); g.strokeStyle = '#EFE2CE'; g.lineWidth = 2;
+            g.beginPath();
+            g.moveTo(boxX + padX, pY - rowGap / 2);
+            g.lineTo(boxX + boxW - padX, pY - rowGap / 2);
+            g.stroke();
+            g.setLineDash([]);
+          }
+          /* 왼쪽 비법 배지 */
+          g.font = fTitle(22);
+          var bw2 = g.measureText('비법 ' + NOS[i]).width + 28;
+          roundRect(g, boxX + padX, pY + 1, bw2, 34, 7); g.fillStyle = colA[i]; g.fill();
+          g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText('비법 ' + NOS[i], boxX + padX + bw2 / 2, pY + 19);
+          g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+          /* 오른쪽 핵심 문장 + 보조 설명 */
+          g.font = fTitle(vSize);
+          flowRuns(g, runs(p.v, p.kv, '#120E0A'), vX, pY + 30, vW, vLH, true);
+          if (p.d) {
+            g.font = fBody(22);
+            flowRuns(g, runs(p.d, p.kd, '#5B4A38'), vX, pY + 30 + vHs[i] + 4, vW, dLH, true);
+          }
+        }
+        pY += pRowHs[i] + rowGap;
+      });
+      y = top + boxH + 16;
 
       /* ── 푸터 ─────────────────────────────────────────── */
       y += 10;
