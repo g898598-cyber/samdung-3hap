@@ -451,7 +451,7 @@
   }
 
   /* v2.7.1 · 3열 컴팩트 카드 — 사진 + 요리명 + 시간·난이도 (사진 위 큰 글씨 오버레이 없음)
-     전상숙 님이 가리킨 '편스토랑 3열' 카드와 같은 형태. 찜 하트는 우상단에 작게. */
+     전상숙 님이 가리킨 3열 카드와 같은 형태. 찜 하트는 우상단에 작게. */
   function cardHTML(r) {
     const on = store.fav.indexOf(r.id) > -1;
     const pt = popTitle(r);
@@ -524,8 +524,9 @@
 
   function searchUrl(person, q) {
     if (person === 'eonam') return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q + ' 레시피');
-    const handle = person === 'chuchu' ? '@chuchu_cook' : person === 'ttakdaki' ? '@1mincook' : '@옥주부-odj';
-    return 'https://www.youtube.com/' + handle + '/search?query=' + encodeURIComponent(q);
+    if (person === 'chuchu') return 'https://www.youtube.com/@chuchu_cook/search?query=' + encodeURIComponent(q);
+    if (person === 'ttakdaki') return 'https://www.youtube.com/@1mincook/search?query=' + encodeURIComponent(q);
+    return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q + ' 레시피');
   }
 
   /* ── 화면: 둘러보기 ─────────────────────────────────────── */
