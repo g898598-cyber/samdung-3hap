@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.2-1';
+const VERSION = 's3hap-v2.9.2-snack1';
 const SHELL = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const SHELL = [
   './assets/js/chefcard.js',
   './assets/js/step-inline.js',
   './assets/js/app.js',
+  './assets/images/chicken-snack-wrap-recipe.png',
   './assets/js/channels.js',
   './assets/js/extras.js',
   './assets/fonts/Pretendard-Regular.woff2',
