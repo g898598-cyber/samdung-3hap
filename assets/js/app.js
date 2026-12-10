@@ -9,7 +9,8 @@
   'use strict';
 
   const DATA = window.APP_DATA || { meta: {}, people: {}, recipes: [] };
-  const RECIPES = DATA.recipes || [];
+  const SNACK_WRAP = {"id":"chicken-snack-wrap","name":"치킨스낵랩","dish":"치킨스낵랩","aka":"치킨 스낵랩 치킨랩 또띠아랩","category":"간식","cats":["간식"],"tagline":"5개 기준","intro":"","rank":99999,"baseServings":5,"image":"assets/images/chicken-snack-wrap-recipe.png","recipeSheet":true,"recipeAlt":"치킨스낵랩, 5개 기준. 재료: 치킨텐더 5개, 또띠아 5장, 양상추 1/4통, 토마토 1개, 양파 1/2개, 슬라이스치즈 5장. 소스: 계량스푼 1T=15ml, 마요네즈 3T, 허니머스타드 2T, 홀그레인머스타드 1T, 알룰로스 1T. 1. 치킨텐더를 에어프라이어에 바삭하게 굽는다. 2. 양파는 채썰어 찬물에 10분 담가 매운맛을 빼고 물기를 제거한다. 3. 토마토는 얇게 썬다. 4. 소스 재료를 모두 섞어 소스를 만든다. 5. 또띠아를 살짝 구워 따뜻하게 데운다. 6. 또띠아에 소스를 바르고 양상추, 양파, 토마토, 치킨텐더, 슬라이스치즈를 올린다. 7. 양옆을 접어 돌돌 말아주면 완성!","ingredients":{"main":[{"n":"치킨텐더","q":5,"u":"개"},{"n":"또띠아","q":5,"u":"장"},{"n":"양상추","q":0.25,"u":"통"},{"n":"토마토","q":1,"u":"개"},{"n":"양파","q":0.5,"u":"개"},{"n":"슬라이스치즈","q":5,"u":"장"}],"sauce":[{"n":"마요네즈","q":3,"u":"큰술"},{"n":"허니머스타드","q":2,"u":"큰술"},{"n":"홀그레인머스타드","q":1,"u":"큰술"},{"n":"알룰로스","q":1,"u":"큰술"}]},"steps":[{"title":"치킨텐더를 에어프라이어에 바삭하게 굽는다.","desc":"치킨텐더를 에어프라이어에 바삭하게 굽는다.","timer":null},{"title":"양파는 채썰어 찬물에 10분 담가 매운맛을 빼고 물기를 제거한다.","desc":"양파는 채썰어 찬물에 10분 담가 매운맛을 빼고 물기를 제거한다.","timer":600},{"title":"토마토는 얇게 썬다.","desc":"토마토는 얇게 썬다.","timer":null},{"title":"소스 재료를 모두 섞어 소스를 만든다.","desc":"소스 재료를 모두 섞어 소스를 만든다.","timer":null},{"title":"또띠아를 살짝 구워 따뜻하게 데운다.","desc":"또띠아를 살짝 구워 따뜻하게 데운다.","timer":null},{"title":"또띠아에 소스를 바르고 양상추, 양파, 토마토, 치킨텐더, 슬라이스치즈를 올린다.","desc":"또띠아에 소스를 바르고 양상추, 양파, 토마토, 치킨텐더, 슬라이스치즈를 올린다.","timer":null},{"title":"양옆을 접어 돌돌 말아주면 완성!","desc":"양옆을 접어 돌돌 말아주면 완성!","timer":null}]};
+  const RECIPES = (DATA.recipes || []).concat(SNACK_WRAP);
   /* v2.3.0 · 상위 요리 '조리 과정' 짧은 영상(무음 자동재생 MP4) — tools/build_cook_videos.py 가 만든다 */
   const COOK = (DATA.cookVideos && DATA.cookVideos.items) || {};
   const PERSON_ORDER = ['chuchu', 'eonam', 'ttakdaki'];   // 공식 3합
@@ -36,7 +37,7 @@
     { id: '세계요리', label: '세계요리' },
     { id: '꿀팁', label: '꿀팁' }
   ];
-  const CATS = CATS_MAIN.concat(CATS_SUB);
+  const CATS = CATS_MAIN.concat(CATS_SUB, { id: '간식', label: '간식' });
   /* v2.6.3 · 디저트 안의 소분류 — 명절·성탄 음식 (레시피의 party 값으로 거른다) */
   const DESSERT_SUBS = [
     { id: '설', label: '설 음식' },
@@ -311,6 +312,7 @@
     const tk = tokens();
     let out = RECIPES.filter(function (r) {
       if (state.cat !== '전체' && (r.cats || []).indexOf(state.cat) === -1) return false;
+      if (r === SNACK_WRAP && state.cat === '전체' && tk.length === 1 && tk[0] === '치킨') return false;
       if (state.cat === '디저트' && state.party && (r.party || []).indexOf(state.party) === -1) return false;
       if (state.fast && r.time > 20) return false;
       if (tk.length) {
@@ -465,7 +467,7 @@
         '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
         '<a class="card__body" href="#r/' + r.id + '">' +
           '<b class="card__name">' + esc(title) + '</b>' +
-          '<span class="card__meta">' + r.time + '분 <i>·</i> ' + esc(r.difficulty) + '</span>' +
+          '<span class="card__meta">' + (r.recipeSheet ? esc(r.tagline) : r.time + '분 <i>·</i> ' + esc(r.difficulty)) + '</span>' +
         '</a>' +
       '</div>'
     );
@@ -736,6 +738,8 @@
         (PUB.loaded && shownPub.length >= state.spage * 30 ? '<button class="pmore" type="button" data-act="smore">공개 레시피 더 보기</button>' : '') +
         (!nameHit() && list.length ? watchStrip(state.q.trim()) : '') +
         (PUB.loaded && !shownPub.length && !list.length ? '<div class="emptyacts"><button type="button" data-act="clear-q">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>' : '');
+    } else if (state.cat === '간식') {
+      body = list.length ? '<div class="grid grid--3">' + list.map(cardHTML).join('') + '</div>' : emptyHTML('조건에 맞는 간식이 없어요', '필터를 풀어 보세요');
     } else if (state.cat === '꿀팁') {
       body = tipsGrid();
     } else {
@@ -802,7 +806,7 @@
   function viewTypes() {
     const picks = { '세계요리': 'malatang', '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim',
       '디저트': 'dubai-cookie', '찌개': 'kimchi-jjigae', '면': 'janchi-guksu', '비법소스': 'magic-soy', '김치': 'po-gi-kimchi',
-      '베이커리': 'garlic-baguette', '꿀팁': 'jeyuk' };
+      '베이커리': 'garlic-baguette', '꿀팁': 'jeyuk', '간식': SNACK_WRAP.id };
     const cards = CATS.filter(function (c) { return c.id !== '전체' && c.id !== '꿀팁'; }).map(function (c) {
       const r = byId(picks[c.id]) || RECIPES[0];
       const n = RECIPES.filter(function (x) { return (x.cats || []).indexOf(c.id) > -1; }).length;
@@ -1217,6 +1221,14 @@
 
   function viewDetail(r) {
     const on = store.fav.indexOf(r.id) > -1;
+    if (r.recipeSheet) {
+      return '<div class="detail detail--one">' +
+        '<div class="dtop"><button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
+        '<div class="dtop__t"><h1>' + esc(r.name) + '</h1><p>간식 · ' + esc(r.tagline) + '</p></div>' +
+        '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + esc(r.id) + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button></div>' +
+        '<img src="' + esc(r.image) + '" alt="' + esc(r.recipeAlt) + '" width="941" height="1672" style="display:block;width:100%;height:auto" decoding="async" />' +
+        '</div>';
+    }
     const base = r.baseServings || 2;
     const servings = state.servings[r.id] || base;
     /* v3 · 비법 ①·②·③ — 채널·사람 이름 없이 카드와 같은 비법을 보여 준다 */
