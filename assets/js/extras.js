@@ -1596,18 +1596,22 @@
       '</section></div>';
   }
 
-  /* 챗 FAB */
+  /* 챗 FAB — v2.9.5 · 대표님 지시(#60418 ③): '화이팅 AI' → '코스 추천 bot' */
   function mountFab() {
     if (document.getElementById('xAiFab')) return;
     var b = document.createElement('button');
     b.id = 'xAiFab';
     b.className = 'x-fab';
     b.type = 'button';
-    b.setAttribute('aria-label', 'AI 척척요리사에게 물어보기');
+    b.setAttribute('aria-label', '코스 추천 — 오늘 상황에 맞춰 메인·반찬·디저트를 골라 드려요');
     b.innerHTML = '<span class="x-fab__pulse" aria-hidden="true"></span>' +
-      '<img src="' + BOY + '" alt="" />' +
-      '<b>AI</b>';
-    b.addEventListener('click', function () { openChat(); });
+      '<span class="x-fab__lb" aria-hidden="true">코스 추천</span>' +
+      '<span class="x-fab__ph" aria-hidden="true"><img src="' + BOY + '" alt="" /></span>' +
+      '<b>bot</b>';
+    b.addEventListener('click', function () {
+      if ((location.hash || '') === '#ai') { openChat(); return; }
+      location.hash = '#ai';
+    });
     document.body.appendChild(b);
   }
 

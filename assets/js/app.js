@@ -454,15 +454,18 @@
 
   /* v2.7.1 · 3열 컴팩트 카드 — 사진 + 요리명 + 시간·난이도 (사진 위 큰 글씨 오버레이 없음)
      전상숙 님이 가리킨 3열 카드와 같은 형태. 찜 하트는 우상단에 작게. */
-  function cardHTML(r) {
+  function cardHTML(r, sauce) {
     const on = store.fav.indexOf(r.id) > -1;
     const pt = popTitle(r);
     /* 제목: 짧은 요리명은 그대로, 긴 후킹 이름은 요리명(dish)만 — 3열 카드에서 두 줄 안에 들어오게 */
     const title = (String(r.name).length <= 13 ? r.name : (pt.dish || r.name));
+    /* v2.9.5 · 비법소스(#60418 ⑤) — 사진 위에 어떤 소스인지 썸네일처럼 굵게 */
+    const over = sauce ? (pt.dish || title) : '';
     return (
-      '<div class="card">' +
-        '<a class="card__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
+      '<div class="card' + (sauce ? ' card--sauce' : '') + '">' +
+        '<a class="card__img' + (sauce ? ' card__img--sauce' : '') + '" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
           '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
+          (over ? '<span class="sauce__nm">' + esc(over) + '</span>' : '') +
         '</a>' +
         '<button class="card__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
         '<a class="card__body" href="#r/' + r.id + '">' +
@@ -599,21 +602,22 @@
   const TIPS = DATA.tips || [];
   /* v2.4.0 · 꿀팁도 다른 카테고리처럼 2열 썸네일 카드 → 누르면 그 꿀팁 카드뉴스가 열린다 */
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  /* v2.9.5 · 대표님 지시(#60418 ④) — 썸네일 위 검정 필름(어두운 그라데이션)을 모두 걷어냈다.
+     사진은 밝고 쨍하게 그대로 보이고, 꿀팁 이름은 사진 아래 깨끗한 흰 영역에 적는다. */
   function tipsGrid() {
     if (!TIPS.length) return '<p class="note-line">꿀팁을 불러오는 중이에요.</p>';
     const cards = TIPS.map(function (t, i) {
       const title = String(t.title || '');
-      const size = title.length > 12 ? ' card__hook--xs' : title.length > 9 ? ' card__hook--s' : title.length > 7 ? ' card__hook--m' : '';
       return '<div class="card card--tip">' +
-        '<button class="card__img" type="button" data-act="tipcard" data-i="' + i + '" aria-label="' + esc(title) + ' 꿀팁 열기">' +
+        '<button class="card__img tip__ph" type="button" data-act="tipcard" data-i="' + i + '" aria-label="' + esc(title) + ' 꿀팁 열기">' +
           '<img src="' + esc(t.image || 'assets/images/jeyuk.jpg') + '" alt="" loading="lazy" decoding="async" />' +
-          '<span class="card__pop">' +
-            '<span class="card__top"><span class="card__num" aria-hidden="true">' + pad2(i + 1) + '</span>' +
-              '<b class="card__dish">' + esc(t.tag || '꿀팁') + '</b></span>' +
-            '<em class="card__hook' + size + '">' + esc(title) + '</em>' +
-          '</span>' +
+          '<span class="tip__no" aria-hidden="true">' + pad2(i + 1) + '</span>' +
         '</button>' +
-        '<div class="card__body"><p class="card__meta">' + esc(t.sub || '') + '</p></div>' +
+        '<div class="tip__b">' +
+          '<span class="tip__tag">' + esc(t.tag || '꿀팁') + '</span>' +
+          '<b class="tip__t">' + esc(title) + '</b>' +
+          (t.sub ? '<p class="tip__s">' + esc(t.sub) + '</p>' : '') +
+        '</div>' +
       '</div>';
     }).join('');
     return '<div class="grid">' + cards + '</div>' +
@@ -647,11 +651,16 @@
        '오늘의 추천' 히어로 카드 · 3열 그리드.
      '집밥 비법 채널' 박스와 채널·사람 이름은 홈에서 완전히 뺐다(저작권·상표권 안전).
      검색 · 카테고리 필터 · 찜 · 장보기 · 내 레시피는 그대로 동작한다. */
-  const QUICK = [
-    { act: 'fast', label: '20분 요리', ico: I.clock },
-    { act: 'cat', cat: '꿀팁', label: '주방 꿀팁', ico: I.tip },
-    { act: 'cat', cat: '세계요리', label: '세계요리', ico: I.globe },
-    { href: '#ai', label: 'AI 코스추천', ico: I.spark }
+  /* v2.9.5 · 대표님 지시(#60418 ②) — 첫 화면 버튼을 사진 타일로 다시 배치
+     · '20분 요리' 버튼은 없앴다 (필터 줄의 '20분 이내'는 그대로)
+     · 주방 꿀팁은 위 · 반찬은 그 아래 / 세계 요리 위 · 디저트 아래 (2열)
+     · 메인 요리는 맨 아래에 화면 크게(전폭 와이드) */
+  const TILES = [
+    { cat: '꿀팁', label: '주방 꿀팁', sub: TIPS.length + '가지 요령', img: 'assets/images/tips/tip-03.jpg' },
+    { cat: '세계요리', label: '세계 요리', sub: '중·일·양식', imgId: 'malatang' },
+    { cat: '반찬', label: '반찬', sub: '한 접시', imgId: 'dubu-jorim' },
+    { cat: '디저트', label: '디저트', sub: '달콤하게', imgId: 'dubai-cookie' },
+    { cat: '메인요리', label: '메인 요리', sub: '오늘의 한 상', imgId: 'bossam', big: true }
   ];
   const WEEKDAY = ['일', '월', '화', '수', '목', '금', '토'];
 
@@ -660,41 +669,71 @@
     return (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + WEEKDAY[d.getDay()] + '요일';
   }
 
-  function quickRow() {
-    return '<nav class="pquick" aria-label="빠른 메뉴">' + QUICK.map(function (q) {
-      const inner = '<span class="pquick__i">' + q.ico + '</span><span>' + esc(q.label) + '</span>';
-      return q.href
-        ? '<a class="pquick__b" href="' + q.href + '">' + inner + '</a>'
-        : '<button class="pquick__b" type="button" data-act="' + q.act + '"' + (q.cat ? ' data-cat="' + esc(q.cat) + '"' : '') + '>' + inner + '</button>';
-    }).join('') + '</nav>';
+  function tileRow() {
+    const one = function (t) {
+      const dish = t.imgId ? byId(t.imgId) : null;
+      let src = t.img || (dish ? dish.image : '');
+      if (!src && TIPS[0] && TIPS[0].image) src = TIPS[0].image;
+      if (!src) src = 'assets/images/jeyuk.jpg';
+      return '<button class="htile' + (t.big ? ' htile--big' : '') + '" type="button" data-act="cat" data-cat="' + esc(t.cat) + '" aria-label="' + esc(t.label) + ' 보기">' +
+        '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" />' +
+        '<span class="htile__lb"><b>' + esc(t.label) + '</b><i>' + esc(t.sub) + '</i></span>' +
+      '</button>';
+    };
+    return '<nav class="htiles" aria-label="카테고리 바로가기">' + TILES.map(one).join('') + '</nav>' +
+      '<a class="htmore" href="#types">카테고리 전체 보기<i>밥 · 국 · 찌개 · 면 · 비법소스 · 김치 · 베이커리 · 간식</i></a>';
   }
 
-  function homeHero(r) {
+  /* 그 요리의 실제 유튜브 영상 주소 (없으면 채널 검색으로) */
+  function ytUrlOf(r) {
+    const V = r.videos || {};
+    const order = PERSON_ORDER.concat(REF_ORDER);
+    for (let i = 0; i < order.length; i++) {
+      const v = V[order[i]];
+      if (v && v.url) return v.url;
+    }
+    return searchUrl(PERSON_ORDER[0], r.name);
+  }
+
+  /* v2.9.5 · 대표님 지시(#60418 ①) — 오늘의 추천은 요리 2가지를 반반으로,
+     어두운 그라데이션 없이 밝게. 사진을 누르면 그 요리 유튜브 영상이 바로 열린다. */
+  function heroCard(r) {
     if (!r) return '';
     const on = store.fav.indexOf(r.id) > -1;
     const name = String(r.name || '');
-    const dish = r.dish || name;
-    const title = name.length > 15 ? dish : name;
-    return '<section class="phero" aria-label="오늘의 추천">' +
-      '<div class="phero__head"><span class="phero__t">오늘의 추천</span><span class="phero__d">' + esc(todayKor()) + '</span></div>' +
-      '<div class="phero__card">' +
-        '<img src="' + r.image + '" alt="' + esc(name) + '" decoding="async" />' +
-        '<span class="phero__shade" aria-hidden="true"></span>' +
-        '<a class="phero__link" href="#r/' + r.id + '" aria-label="' + esc(name) + ' 레시피 열기"></a>' +
-        '<span class="phero__eb"><i></i>오늘 뭐 먹지?</span>' +
-        '<button class="phero__save' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
-        '<span class="phero__body"><span class="phero__name">' + esc(title) + '</span>' +
-          '<span class="phero__meta"><b>' + r.time + '분</b> · ' + esc(r.difficulty) + ' · ' + (r.baseServings || 2) + '인분 · ' + allCount().toLocaleString() + '개 중 ' + (r.rank || 1) + '위</span></span>' +
-        '<span class="phero__go" aria-hidden="true">' + I.arrow + '</span>' +
-      '</div></section>';
+    const pt = popTitle(r);
+    const title = name.length <= 13 ? name : (pt.dish || name);
+    const yt = ytUrlOf(r);
+    return '<div class="duo__c">' +
+      '<a class="duo__ph" href="' + esc(yt) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(name) + ' 유튜브 영상 보기">' +
+        '<img src="' + esc(r.image) + '" alt="' + esc(name) + '" decoding="async" />' +
+        '<span class="duo__play" aria-hidden="true">' + I.play + '</span>' +
+        '<span class="duo__yt" aria-hidden="true">YouTube</span>' +
+      '</a>' +
+      '<button class="duo__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+      '<a class="duo__b" href="#r/' + r.id + '">' +
+        '<b class="duo__n">' + esc(title) + '</b>' +
+        '<i class="duo__m">' + r.time + '분 · ' + esc(r.difficulty) + ' · ' + (r.baseServings || 2) + '인분</i>' +
+      '</a>' +
+    '</div>';
+  }
+
+  function homeHero(pair) {
+    if (!pair || !pair.length) return '';
+    return '<section class="phe" aria-label="오늘의 추천">' +
+      '<div class="phe__head"><span class="phe__t">오늘의 추천</span><span class="phe__d">' + esc(todayKor()) + '</span></div>' +
+      '<div class="duo">' + pair.map(heroCard).join('') + '</div>' +
+      '<p class="phe__hint">' + I.play + '사진 → 유튜브 영상 바로 재생</p>' +
+    '</section>';
   }
 
   function viewHome() {
     const list = listRecipes();
     const tk = tokens();
     const isDefault = !tk.length && !state.world;
-    const showHero = isDefault && (!state.cat || state.cat === '전체');
-    const heroR = showHero ? list[0] : null;
+    const plainHome = isDefault && (!state.cat || state.cat === '전체');
+    const showHero = plainHome;
+    const heroPair = showHero ? list.slice(0, 2) : [];
 
     /* 가로 카테고리 탭 — 전체 + 12개 (손가락으로 옆으로 넘긴다) */
     const tabBtn = function (id, label) {
@@ -747,10 +786,11 @@
       const isCat = state.cat && state.cat !== '전체';
       const isWorldCat = state.cat === '세계요리';
       const pl = isWorldCat ? publicWorld(page) : (isCat ? publicByCat(state.cat, page) : publicList('한식', page));
-      const gridList = heroR ? list.filter(function (r) { return r.id !== heroR.id; }) : list;
+      const gridList = heroPair.length ? list.filter(function (r) { return heroPair.indexOf(r) === -1; }) : list;
+      const sauceCat = state.cat === '비법소스';
       body =
         '' +
-        (gridList.length ? '<div class="grid grid--3">' + gridList.map(cardHTML).join('') + '</div>'
+        (gridList.length ? '<div class="grid grid--3">' + gridList.map(function (r) { return cardHTML(r, sauceCat); }).join('') + '</div>'
           : emptyHTML('조건에 맞는 요리가 없어요', '필터를 풀거나 다른 재료로 검색해 보세요') +
             '<div class="emptyacts"><button type="button" data-act="reset-filters">전체 레시피 보기</button><button type="button" data-act="chicken">🍗 치킨 인기 요리</button></div>') +
         '<div class="arch-head"><div><h2>' + (isWorldCat ? '세계요리 공개 레시피' : (isCat ? esc(state.cat) + ' 공개 레시피' : '한식 공개 레시피')) + '</h2>' +
@@ -776,9 +816,9 @@
           '<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="요리·재료를 검색해 보세요" value="' + esc(state.q) + '" aria-label="요리명·재료 검색" />' +
           '<button class="search__clear" type="button" data-act="clear-q" aria-label="검색어 지우기">' + I.close + '</button>' +
         '</div>' +
-        tabs +
-        (isDefault ? quickRow() : '') +
-        (heroR ? homeHero(heroR) : '') +
+        (plainHome ? '' : tabs) +
+        (plainHome ? tileRow() : '') +
+        (heroPair.length ? homeHero(heroPair) : '') +
         (isDefault && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
         '<div class="filterbar">' +
           '<h2 class="filterbar__title">' + barTitle + '</h2>' +
@@ -2432,8 +2472,8 @@
     }
     const filters = $('.filters');
     if (filters) filters.style.display = (tk.length || state.world) ? 'none' : '';
-    /* 검색·세계요리 중에는 히어로·빠른 메뉴를 접는다 (확정 시안: 홈 기본 화면에서만) */
-    ['.phero', '.pquick'].forEach(function (sel) {
+    /* 검색·세계요리 중에는 오늘의 추천·카테고리 타일을 접는다 (확정 시안: 홈 기본 화면에서만) */
+    ['.phe', '.pquick', '.htiles', '.htmore'].forEach(function (sel) {
       const els = document.querySelectorAll('#view .page > ' + sel);
       for (let i = 0; i < els.length; i++) els[i].style.display = (tk.length || state.world) ? 'none' : '';
     });
