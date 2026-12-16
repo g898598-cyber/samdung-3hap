@@ -459,11 +459,14 @@
     const pt = popTitle(r);
     /* 제목: 짧은 요리명은 그대로, 긴 후킹 이름은 요리명(dish)만 — 3열 카드에서 두 줄 안에 들어오게 */
     const title = (String(r.name).length <= 13 ? r.name : (pt.dish || r.name));
-    /* v2.9.5 · 비법소스(#60418 ⑤) — 사진 위에 어떤 소스인지 썸네일처럼 굵게 */
-    const over = sauce ? (pt.dish || title) : '';
+    /* v2.9.5 · 비법소스(#60418 ⑤) — 사진 위에 어떤 소스인지 썸네일처럼 굵게.
+       list.map(cardHTML) 처럼 두 번째 인자로 인덱스가 들어오는 자리가 있어
+       '=== true' 로만 켜도록 한다. */
+    const isSauce = sauce === true;
+    const over = isSauce ? (pt.dish || title) : '';
     return (
-      '<div class="card' + (sauce ? ' card--sauce' : '') + '">' +
-        '<a class="card__img' + (sauce ? ' card__img--sauce' : '') + '" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
+      '<div class="card' + (isSauce ? ' card--sauce' : '') + '">' +
+        '<a class="card__img' + (isSauce ? ' card__img--sauce' : '') + '" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
           '<img src="' + r.image + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async" />' +
           (over ? '<span class="sauce__nm">' + esc(over) + '</span>' : '') +
         '</a>' +
@@ -787,7 +790,7 @@
       const isWorldCat = state.cat === '세계요리';
       const pl = isWorldCat ? publicWorld(page) : (isCat ? publicByCat(state.cat, page) : publicList('한식', page));
       const gridList = heroPair.length ? list.filter(function (r) { return heroPair.indexOf(r) === -1; }) : list;
-      const sauceCat = state.cat === '비법소스';
+      const sauceCat = (state.cat === '비법소스');
       body =
         '' +
         (gridList.length ? '<div class="grid grid--3">' + gridList.map(function (r) { return cardHTML(r, sauceCat); }).join('') + '</div>'
