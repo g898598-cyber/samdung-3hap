@@ -23,18 +23,20 @@ with sync_playwright() as p:
     pg.screenshot(path=os.path.join(DL, "삼둥3합_개편_홈화면.png"))
 
     home = pg.evaluate("""() => ({
-      tiles: [...document.querySelectorAll('.htile')].map(e => e.innerText.replace(/\\n/g,' ').trim()),
+      big: [...document.querySelectorAll('.pquick__b')].map(e => e.innerText.replace(/\\n/g,' ').trim()),
+      main: (document.querySelector('.pmain')||{}).innerText,
+      tabs: [...document.querySelectorAll('.ptab')].map(e => e.innerText.trim()),
       duo: [...document.querySelectorAll('.duo__c')].map(e => ({t:e.innerText.replace(/\\n/g,' ').trim(),
             yt:(e.querySelector('.duo__ph')||{}).href, play: !!e.querySelector('.duo__play')})),
       fab: (document.getElementById('xAiFab')||{}).innerText,
       dark: document.querySelectorAll('.card__pop, .phero__shade').length,
-      quick20: [...document.querySelectorAll('.pquick__b')].filter(e=>/20분/.test(e.innerText)).length,
+      quick20: [...document.querySelectorAll('.pquick__b, .pmain')].filter(e=>/20분/.test(e.innerText)).length,
       css: [...document.styleSheets].map(s=>s.href).filter(Boolean)
     })""")
     print("HOME", json.dumps(home, ensure_ascii=False, indent=1))
 
     # 주방 꿀팁
-    pg.locator('.htile[data-cat="꿀팁"]').click()
+    pg.locator('.pquick__b[data-cat="꿀팁"]').click()
     pg.wait_for_timeout(1500)
     pg.screenshot(path=os.path.join(DL, "삼둥3합_개편_주방꿀팁.png"))
     tips = pg.evaluate("""() => ({cards: document.querySelectorAll('.card--tip').length,
@@ -58,5 +60,11 @@ with sync_playwright() as p:
     pg.locator("#xAiFab").click(force=True); pg.wait_for_timeout(1500)
     print("FAB ->", pg.url, "| heading:", pg.evaluate("()=>(document.querySelector('.x-top h1')||{}).innerText"))
     pg.screenshot(path=os.path.join(DL, "삼둥3합_개편_코스추천.png"))
+
+    # 회귀: 검색·찜 카드에는 소스 글씨가 붙지 않아야 한다
+    pg.goto(BASE, wait_until="load"); pg.wait_for_timeout(1800)
+    pg.locator('#q').fill("김치"); pg.wait_for_timeout(1200)
+    print("SEARCH sauce overlay:", pg.evaluate("()=>document.querySelectorAll('.sauce__nm').length"),
+          "cards:", pg.evaluate("()=>document.querySelectorAll('#resultArea .card').length"))
     print("errors:", errs[:5])
     b.close()

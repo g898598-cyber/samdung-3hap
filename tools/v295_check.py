@@ -38,7 +38,9 @@ with sync_playwright() as p:
     info = pg.evaluate("""() => {
       const out = {};
       out.tabsOnHome = document.querySelectorAll('.ptab').length;
-      out.tiles = [...document.querySelectorAll('.htile')].map(e => e.innerText.replace(/\\n/g,' ').trim());
+      out.big = [...document.querySelectorAll('.pquick__b')].map(e => e.innerText.replace(/\\n/g,' ').trim());
+      out.main = (document.querySelector('.pmain')||{}).innerText;
+      out.tabs = [...document.querySelectorAll('.ptab')].map(e => e.innerText.trim());
       out.duo = [...document.querySelectorAll('.duo__c')].map(e => ({t:e.innerText.replace(/\\n/g,' ').trim(), yt:(e.querySelector('.duo__ph')||{}).href}));
       out.fab = (document.getElementById('xAiFab')||{}).innerText;
       out.fabBadge = (document.querySelector('#xAiFab b')||{}).innerText;
@@ -50,7 +52,7 @@ with sync_playwright() as p:
     print(json.dumps(info, ensure_ascii=False, indent=1))
 
     # 주방 꿀팁 (타일 클릭)
-    pg.locator('.htile[data-cat="꿀팁"]').click()
+    pg.locator('.pquick__b[data-cat="꿀팁"]').click()
     pg.wait_for_timeout(1200)
     pg.screenshot(path=os.path.join(OUT, "tips.png"))
     pg.screenshot(path=os.path.join(OUT, "tips_full.png"), full_page=True)
@@ -68,11 +70,11 @@ with sync_playwright() as p:
                                cards: document.querySelectorAll('.card--sauce').length})""")
     print("sauce:", json.dumps(s, ensure_ascii=False))
 
-    # 카테고리 전체 보기
+    # 메인 요리 큰 버튼
     pg.goto(base, wait_until="load"); pg.wait_for_timeout(1200)
-    pg.locator('.htmore').click(); pg.wait_for_timeout(1000)
-    pg.screenshot(path=os.path.join(OUT, "types.png"))
-    print("url:", pg.url)
+    pg.locator('.pmain').click(); pg.wait_for_timeout(1100)
+    pg.screenshot(path=os.path.join(OUT, "main.png"))
+    print("main:", pg.evaluate("()=>(document.querySelector('.filterbar__title')||{}).innerText"))
 
     # 코스 추천 bot 버튼
     pg.goto(base, wait_until="load"); pg.wait_for_timeout(1200)

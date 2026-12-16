@@ -3408,53 +3408,26 @@ html.large .card--tip .card__dish { font-size: .6rem; }
    ⑤ 비법소스 = 사진 위에 소스 이름 썸네일 글씨
    ══════════════════════════════════════════════════════════════ */
 
-/* ── ② 사진 타일 (홈 카테고리 버튼) ─────────────────────────── */
-.htiles {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-  margin: 12px -18px 0; padding: 0 18px 2px;
+/* ── ② 카테고리 버튼 — 원래 모양(큰 버튼 = 4칸 빠른 메뉴, 작은 버튼 = 가로 탭) 그대로,
+      위·아래 위치만 바꿨다: 큰 버튼이 위, 작은 탭이 그 아래 ─────────────── */
+.pquick--big { padding: 13px 18px; }
+.pquick--big .pquick__b { gap: 7px; }
+.pquick--big .pquick__i { width: 23px; height: 23px; }
+.pquick--big .pquick__i svg { width: 23px; height: 23px; stroke-width: 1.5; }
+.pquick--big .pquick__b > span:last-child { font-size: .76rem; font-weight: 600; color: #4C4842; }
+
+/* 메인 요리 — 같은 큰 버튼 모양 그대로, 화면 크게(전폭) */
+.pmain {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; width: calc(100% + 36px); margin: 0 -18px; padding: 13px 18px 14px;
+  border: 0; border-bottom: 1px solid #ECE8E1; background: #FCFAF6; color: #2B2823;
 }
-.htile {
-  position: relative; display: block; padding: 0; border: 0;
-  height: 92px; border-radius: 14px; overflow: hidden;
-  background: #EFE9DF; box-shadow: 0 7px 18px -14px rgba(40, 26, 14, .95);
-  text-align: left;
-}
-.htile > img {
-  display: block; width: 100%; height: 100%; object-fit: cover;
-  filter: brightness(1.1) saturate(1.12) contrast(1.03);
-}
-.htile:active > img { transform: scale(1.03); }
-.htile__lb {
-  position: absolute; left: 9px; bottom: 9px; right: 8px;
-  display: flex; flex-direction: column; gap: 1px;
-}
-.htile__lb b {
-  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400;
-  font-size: 1.06rem; line-height: 1.08; color: #fff; letter-spacing: -.01em;
-  text-shadow:
-    -1.6px -1.6px 0 rgba(48, 14, 0, .85), 1.6px -1.6px 0 rgba(48, 14, 0, .85),
-    -1.6px 1.6px 0 rgba(48, 14, 0, .85), 1.6px 1.6px 0 rgba(48, 14, 0, .85),
-    0 -1.6px 0 rgba(48, 14, 0, .85), 0 1.6px 0 rgba(48, 14, 0, .85),
-    -1.6px 0 0 rgba(48, 14, 0, .85), 1.6px 0 0 rgba(48, 14, 0, .85),
-    0 4px 10px rgba(0, 0, 0, .7);
-}
-.htile__lb i {
-  align-self: flex-start; display: inline-flex; align-items: center;
-  height: 16px; padding: 0 5px; margin-top: 2px; border-radius: 5px;
-  background: rgba(255, 255, 255, .93); color: #6B5546;
-  font-style: normal; font-size: .56rem; font-weight: 800;
-  letter-spacing: -.01em; text-shadow: none;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
-}
-/* 메인 요리 — 맨 아래 전폭, 화면 크게 */
-.htile--big { grid-column: 1 / -1; height: 122px; border-radius: 16px; }
-.htile--big .htile__lb { left: 13px; bottom: 13px; }
-.htile--big .htile__lb b { font-size: 1.44rem; }
-.htile--big .htile__lb i { font-size: .68rem; }
-html.large .htile { height: 104px; }
-html.large .htile--big { height: 136px; }
-html.large .htile__lb b { font-size: 1.16rem; }
-html.large .htile--big .htile__lb b { font-size: 1.58rem; }
+.pmain__i { display: flex; width: 27px; height: 27px; color: #4C4842; }
+.pmain__i svg { width: 27px; height: 27px; stroke-width: 1.5; }
+.pmain__l { font-size: 1.02rem; font-weight: 700; letter-spacing: -.03em; color: #1B1A17; }
+.pmain:active { background: #F6F1E9; }
+html.large .pquick--big .pquick__b > span:last-child { font-size: .82rem; }
+html.large .pmain__l { font-size: 1.1rem; }
 
 /* ── ① 오늘의 추천: 2가지 반반 ───────────────────────────────── */
 .phe { padding: 14px 0 0; }
@@ -3555,8 +3528,6 @@ html.large .tip__t { font-size: .86rem; }
 html.large .sauce__nm { font-size: 1.1rem; }
 @media (max-width: 359px) {
   .sauce__nm { font-size: .94rem; }
-  .htile { height: 86px; }
-  .htile--big { height: 112px; }
 }
 
 /* ── ③ 플로팅 '코스 추천 bot' 버튼 ───────────────────────────── */
@@ -3576,14 +3547,3 @@ html.large .sauce__nm { font-size: 1.1rem; }
   top: auto; bottom: -5px; right: -5px; min-width: 26px; height: 20px;
   border-radius: 10px; font-size: .58rem; letter-spacing: .01em;
 }
-
-/* v2.9.5 · 타일 아래 '카테고리 전체 보기' 한 줄 */
-.htmore {
-  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
-  margin: 9px 0 0; padding: 0 1px;
-  font-size: .7rem; font-weight: 700; color: #C2410C; letter-spacing: -.02em;
-}
-.htmore i {
-  font-style: normal; font-size: .62rem; font-weight: 500; color: #A29A90; letter-spacing: -.01em;
-}
-.htmore::after { content: '›'; font-size: .8rem; color: #C2410C; }

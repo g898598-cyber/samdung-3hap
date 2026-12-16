@@ -34,7 +34,11 @@ with sync_playwright() as p:
 
     for cat in ["반찬", "디저트", "세계요리", "메인요리", "꿀팁"]:
         pg.goto(base, wait_until="load"); pg.wait_for_timeout(1100)
-        pg.locator('.htile[data-cat="%s"]' % cat).click()
+        big = pg.locator('.pquick__b[data-cat="%s"], .pmain[data-cat="%s"]' % (cat, cat))
+        if big.count():
+            big.first.click()
+        else:
+            pg.locator('.ptab[data-cat="%s"]' % cat).click()
         pg.wait_for_timeout(1000)
         info = pg.evaluate("""() => ({tabs: document.querySelectorAll('.ptab').length,
             on: (document.querySelector('.ptab.is-on')||{}).innerText,
