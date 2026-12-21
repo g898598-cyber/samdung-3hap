@@ -3547,3 +3547,322 @@ html.large .sauce__nm { font-size: 1.1rem; }
   top: auto; bottom: -5px; right: -5px; min-width: 26px; height: 20px;
   border-radius: 10px; font-size: .58rem; letter-spacing: .01em;
 }
+
+
+
+/* ══════════════════════════════════════════════════════════════
+   v2.9.7 · 2026-12-21 홈 카테고리 6열 × 2줄(12개) 슬림 버튼 그리드
+   윗줄: 전체·메인요리·반찬·밥·국·찌개 / 아랫줄: 면·김치·디저트·세계요리·비법소스·주방꿀팁
+   (대표님 지시 #75994 통합 · #76012 심플·낮은 높이 · 선택만 주황 포인트)
+   ══════════════════════════════════════════════════════════════ */
+.pcats {
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 5px; margin: 8px 0 10px;
+}
+.pcat {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  min-width: 0; height: 46px; padding: 3px 1px;
+  border-radius: 9px; border: 1px solid #E8E3DA; background: #FDFCFA;
+  color: #8A8378; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: transform .08s ease, background .1s ease, border-color .1s ease, color .1s ease;
+}
+.pcat:active { transform: scale(.96); }
+.pcat__i { display: flex; width: 16px; height: 16px; }
+.pcat__i svg {
+  width: 16px; height: 16px; fill: none; stroke: currentColor;
+  stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+}
+.pcat__l {
+  max-width: 100%; font-size: .6rem; font-weight: 600; color: #5A554E;
+  letter-spacing: -.05em; line-height: 1.15; white-space: nowrap;
+}
+/* 선택된 버튼만 — 주황 테두리 + 연한 주황 바탕 + 주황 글씨 */
+.pcat.is-on { border-color: #D9541E; background: #FFF3EA; color: #C2410C; box-shadow: 0 0 0 1px rgba(217, 84, 30, .18); }
+.pcat.is-on .pcat__l { color: #B4400F; font-weight: 800; }
+html.large .pcat { height: 50px; }
+html.large .pcat__i, html.large .pcat__i svg { width: 17px; height: 17px; }
+html.large .pcat__l { font-size: .66rem; }
+@media (max-width: 359px) {
+  .pcats { gap: 4px; }
+  .pcat { height: 43px; border-radius: 8px; }
+  .pcat__i, .pcat__i svg { width: 15px; height: 15px; }
+  .pcat__l { font-size: .55rem; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   v2.9.7 · 2026-12-21 한 장 레시피 v4 (대표님 확정 시안
+   `시안_삼둥3합_지코바치킨_손글씨최종_20261221.png`)
+   흰 카드 1장 안에 재료 · 양념 · 조리 순서 딱 3칸
+   숫자만 빨강(#CD2D2D) · 단위 검정 · 괄호 약칭 작은 회색(#78716C)
+   조리 순서 글씨체 GowunDodum 중간 굵기
+   ══════════════════════════════════════════════════════════════ */
+.tc3.rc {
+  margin: 10px 12px 0; padding: 0;
+  background: transparent; border: 0; border-radius: 0;
+}
+.rc__head { display: flex; align-items: flex-start; gap: 10px; padding: 2px 4px 0; }
+.rc__txt { flex: 1; min-width: 0; }
+.rc__title {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px;
+  font-family: 'Jua', 'Pretendard', sans-serif; font-weight: 400; line-height: 1.06;
+}
+.rc__brand { font-size: 1.5rem; color: #15130F; letter-spacing: -.02em; }
+.rc__title i { font-style: normal; font-size: .95rem; color: #C7AB8A; }
+.rc__title em { font-style: normal; font-size: 1.82rem; color: #C2410C; letter-spacing: -.03em; word-break: keep-all; }
+.rc__sub { margin-top: 5px; font-size: .74rem; font-weight: 500; color: #7C756C; letter-spacing: -.02em; }
+.rc__ph {
+  flex: none; width: 72px; height: 72px; border-radius: 50%; overflow: hidden;
+  background: #F2E3D2; box-shadow: 0 6px 14px rgba(120, 88, 52, .16);
+}
+.rc__ph img { width: 100%; height: 100%; object-fit: cover; }
+.rc__card {
+  margin-top: 12px; padding: 4px 16px 6px;
+  background: #FFFFFF; border: 1px solid #E9E4DB; border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(80, 60, 30, .05);
+}
+.rc__sec { padding: 12px 0 11px; }
+.rc__lab {
+  font-family: 'Pretendard', -apple-system, sans-serif; font-size: .96rem; font-weight: 800;
+  color: #C9481C; letter-spacing: -.02em; line-height: 1.25;
+  padding-bottom: 7px; border-bottom: 1px solid #EEEAE3;
+}
+.rc__line {
+  margin-top: 8px; font-family: 'Pretendard', -apple-system, sans-serif;
+  font-size: .84rem; font-weight: 700; color: #15130F; line-height: 1.74; letter-spacing: -.02em;
+  word-break: keep-all; vertical-align: baseline;
+}
+.rc__ing { vertical-align: baseline; }
+.rc__dot { font-style: normal; color: #B9B3AA; margin: 0 5px; font-weight: 500; vertical-align: baseline; }
+.rc__num { color: #CD2D2D; font-weight: 800; vertical-align: baseline; }
+.rc__unit { color: #15130F; vertical-align: baseline; }
+.rc__note { font-style: normal; color: #78716C; font-size: 13px; font-weight: 600; letter-spacing: 0; vertical-align: baseline; }
+.rc__steps { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.rc__st { display: flex; align-items: baseline; gap: 6px; }
+.rc__n {
+  flex: none; font-family: 'Pretendard', -apple-system, sans-serif; font-weight: 800;
+  font-size: .9rem; color: #D24A1E; line-height: 1.5; vertical-align: baseline;
+}
+.rc__t {
+  flex: 1; min-width: 0;
+  font-family: 'Gowun', 'GowunDodum', 'Pretendard', sans-serif; font-weight: 400;
+  font-size: .92rem; line-height: 1.5; letter-spacing: -.01em; color: #15130F;
+  word-break: keep-all; vertical-align: baseline;
+  -webkit-text-stroke: 0.35px #15130F;
+}
+.rc__t .rc__num { color: #CD2D2D; -webkit-text-stroke-color: #CD2D2D; }
+.rc__t .rc__note { -webkit-text-stroke: 0; font-family: 'Gowun', 'GowunDodum', 'Pretendard', sans-serif; font-weight: 400; }
+.rc__foot {
+  margin: 10px 4px 0; font-family: 'Pretendard', -apple-system, sans-serif;
+  font-size: .68rem; font-weight: 500; color: #8E8880; letter-spacing: -.01em;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   v2.9.7 · 2026-12-21 오늘의 추천 반반 + 오늘의 요리 달력 (지시 #76046)
+   ══════════════════════════════════════════════════════════════ */
+.phe2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 9px; align-items: stretch; }
+.phe2 .duo__c { min-width: 0; }
+.calcard {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 5px;
+  min-width: 0; padding: 11px 11px 9px; border-radius: 14px;
+  border: 1.5px solid #F3D6B8; background: linear-gradient(160deg, #FFF8EF, #FFF1E2);
+  text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 8px 20px -14px rgba(120, 70, 20, .45);
+  transition: transform .08s ease;
+}
+.calcard:active { transform: scale(.985); }
+.calcard__top { display: flex; flex-direction: column; gap: 1px; }
+.calcard__top b { font-size: .84rem; font-weight: 800; color: #B4400F; letter-spacing: -.04em; line-height: 1.2; }
+.calcard__top i { font-style: normal; font-size: .64rem; font-weight: 600; color: #8D7A66; letter-spacing: -.02em; }
+.calcard__list { display: flex; flex-direction: column; gap: 4px; }
+.calcard__row { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+.calcard__row em {
+  flex: none; width: 29px; text-align: center; font-style: normal;
+  font-size: .56rem; font-weight: 800; color: #fff; background: #D9541E;
+  border-radius: 5px; padding: 2px 0; line-height: 1.15;
+}
+.calcard__row:nth-child(1) em { background: #D99A1E; }
+.calcard__row:nth-child(2) em { background: #C98A1B; }
+.calcard__row:nth-child(4) em { background: #5FA34E; }
+.calcard__row span {
+  flex: 1; min-width: 0; font-size: .68rem; font-weight: 700; color: #3D3A34;
+  letter-spacing: -.035em; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.calcard__more { font-size: .6rem; font-weight: 700; color: #C2410C; letter-spacing: -.02em; }
+.calcard__more u { text-decoration: none; }
+html.large .calcard__top b { font-size: .9rem; }
+html.large .calcard__row span { font-size: .72rem; }
+html.large .calcard__more { font-size: .66rem; }
+
+/* 한 달 식단표 전체 화면 */
+.x-cal-wrap { position: fixed; inset: 0; z-index: 240; background: #F7F6F2; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.x-cal {
+  min-height: 100%; max-width: 520px; margin: 0 auto;
+  padding: calc(12px + env(safe-area-inset-top)) 14px calc(28px + env(safe-area-inset-bottom));
+}
+.x-cal__top { display: flex; align-items: center; gap: 8px; padding: 4px 0 12px; }
+.x-cal__x {
+  flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #E5E0D7;
+  background: #fff; display: grid; place-items: center; color: #3D3A34; cursor: pointer;
+}
+.x-cal__x svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.x-cal h2 { flex: 1; min-width: 0; font-size: 1.02rem; font-weight: 800; letter-spacing: -.04em; color: #1B1A17; }
+.x-cal__nav { display: flex; align-items: center; gap: 4px; }
+.x-cal__nav button {
+  width: 30px; height: 30px; border-radius: 50%; border: 1px solid #E5E0D7; background: #fff;
+  font-size: 1.1rem; line-height: 1; color: #5A554E; cursor: pointer;
+}
+.x-cal__nav span { min-width: 26px; text-align: center; font-size: .74rem; font-weight: 700; color: #5A554E; }
+.x-cal__wk { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: .66rem; font-weight: 700; color: #8A8378; padding-bottom: 5px; }
+.x-cal__wk .is-sun { color: #D24A1E; }
+.x-cal__wk .is-sat { color: #3E7BC2; }
+.x-cal__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.x-cal__c {
+  position: relative; min-height: 54px; padding: 4px 2px 3px; border-radius: 9px;
+  border: 1px solid #ECE7DF; background: #fff; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+}
+.x-cal__c.is-empty { background: transparent; border-color: transparent; cursor: default; }
+.x-cal__c b { font-size: .74rem; font-weight: 700; color: #3D3A34; line-height: 1.1; }
+.x-cal__c i {
+  font-style: normal; font-size: .5rem; font-weight: 600; color: #7C756C; line-height: 1.15;
+  letter-spacing: -.05em; width: 100%; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.x-cal__c.is-sel { border-color: #D9541E; background: #FFF3EA; box-shadow: 0 0 0 1.5px rgba(217, 84, 30, .22); }
+.x-cal__c.is-today b { color: #fff; background: #D9541E; border-radius: 999px; min-width: 20px; height: 20px; line-height: 20px; padding: 0 4px; }
+.x-cal__c.is-today.is-sel { background: #FFE9D8; }
+.x-cal__detail { margin-top: 14px; padding: 14px 14px 12px; border-radius: 16px; background: #fff; border: 1px solid #E9E4DB; }
+.x-cal__dh { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.x-cal__dh b { font-size: .95rem; font-weight: 800; color: #1B1A17; letter-spacing: -.03em; }
+.x-cal__dh span { font-size: .66rem; color: #8A8378; font-weight: 500; }
+.x-cal__rows { display: flex; flex-direction: column; gap: 8px; }
+.x-cal__r { display: flex; align-items: flex-start; gap: 8px; }
+.x-cal__r em {
+  flex: none; width: 40px; text-align: center; font-style: normal; font-size: .64rem; font-weight: 800;
+  color: #fff; background: #D9541E; border-radius: 6px; padding: 5px 0;
+}
+.x-cal__r:nth-child(1) em { background: #D99A1E; }
+.x-cal__r:nth-child(2) em { background: #C98A1B; }
+.x-cal__r:nth-child(4) em { background: #5FA34E; }
+.x-cal__r > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.x-cal__dish {
+  display: inline-flex; align-items: center; min-height: 30px; padding: 3px 10px; border-radius: 999px;
+  border: 1px solid #F0D9C2; background: #FFF8F0; font-size: .8rem; font-weight: 700;
+  color: #2C2925; letter-spacing: -.02em; cursor: pointer;
+}
+.x-cal__dish.is-plain { border-color: #E7E2DA; background: #FAF8F4; color: #5A554E; cursor: default; }
+.x-cal__hint { margin-top: 10px; font-size: .62rem; color: #9A938A; }
+.x-cal__today {
+  display: block; margin: 14px auto 0; padding: 9px 18px; border-radius: 999px;
+  border: 1px solid #E5E0D7; background: #fff; font-size: .74rem; font-weight: 700; color: #5A554E; cursor: pointer;
+}
+
+/* ── v2.9.7 · 2026-12-21 대표님 수정 (#76089)
+      ① 오늘의 추천 반반 — 세로 높이 축소
+      ② 오늘의 요리 달력 카드 — 흰 메모지(얇은 가로 줄) · 국/메인/반찬만 · 색 배지 제거
+      ③ 한 달 식단표 — 칸마다 국·메인·반찬을 모두 넣어 급식표처럼 ── */
+.phe { padding-top: 10px; }
+.phe__head { margin-bottom: 6px; }
+.phe2 .duo__ph { aspect-ratio: 16 / 10; border-radius: 13px; }
+.phe2 .duo__play { width: 32px; height: 32px; }
+.phe2 .duo__play svg { width: 14px; height: 14px; }
+.phe2 .duo__yt { height: 16px; font-size: .48rem; padding: 0 5px; left: 5px; bottom: 5px; }
+.phe2 .duo__fav { width: 27px; height: 27px; right: 5px; top: 5px; }
+.phe2 .duo__fav svg { width: 13px; height: 13px; }
+.phe2 .duo__b { padding-top: 5px; }
+.phe2 .duo__n { font-size: .82rem; }
+.phe2 .duo__m { font-size: .62rem; }
+.phe__hint { margin-top: 6px; font-size: .6rem; }
+
+.calcard {
+  background: #FFFFFF; border: 1.5px solid #E7E2DA; border-radius: 13px;
+  box-shadow: 0 6px 16px -12px rgba(60, 40, 20, .35);
+  padding: 8px 11px 7px; gap: 0; justify-content: flex-start;
+}
+.calcard__top {
+  flex-direction: row; align-items: baseline; justify-content: space-between; gap: 4px;
+  padding-bottom: 5px; border-bottom: 1px solid #E9E4DB;
+}
+.calcard__top b { font-size: .76rem; font-weight: 800; color: #1B1A17; letter-spacing: -.04em; }
+.calcard__top i { font-size: .6rem; font-weight: 500; color: #9A938A; }
+.calcard__list { flex: 1; gap: 0; margin-top: 2px; }
+.calcard__row { display: flex; align-items: baseline; gap: 6px; padding: 5px 0; border-bottom: 1px solid #F0ECE6; }
+.calcard__row:last-child { border-bottom: 0; }
+.calcard__row em {
+  flex: none; width: 24px; text-align: left; background: none; color: #9A938A;
+  font-size: .62rem; font-weight: 700; padding: 0; border-radius: 0; line-height: 1.25;
+}
+.calcard__row span {
+  flex: 1; min-width: 0; font-size: .72rem; font-weight: 600; color: #2B2823;
+  letter-spacing: -.03em; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.calcard__more { font-size: .6rem; font-weight: 700; color: #8D867C; padding-top: 5px; border-top: 1px solid #E9E4DB; }
+html.large .calcard__top b { font-size: .8rem; }
+html.large .calcard__row span { font-size: .76rem; }
+html.large .calcard__more { font-size: .64rem; }
+
+/* 한 달 급식표 달력 — 7열, 칸마다 국·메인·반찬 요리 이름 (밥 없음) */
+.x-cal { padding: calc(10px + env(safe-area-inset-top)) 5px calc(24px + env(safe-area-inset-bottom)); max-width: 560px; }
+.x-cal__top { padding: 2px 8px 10px; }
+.x-cal__wk { padding: 0 0 4px; }
+.x-cal__grid { gap: 3px; }
+.x-cal__c {
+  min-height: 74px; padding: 3px 1px 3px; border-radius: 7px; gap: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  border: 1px solid #E7E2DA; background: #FFFFFF;
+}
+.x-cal__c.is-empty { background: transparent; border-color: transparent; }
+.x-cal__c b { font-size: .62rem; font-weight: 700; color: #5A554E; line-height: 1.2; margin-bottom: 2px; }
+.x-cal__c.is-today { border: 1.5px solid #D9541E; background: #FFF6EF; }
+.x-cal__c.is-today b { color: #fff; background: #D9541E; border-radius: 999px; min-width: 15px; height: 15px; line-height: 15px; padding: 0 3px; font-size: .58rem; text-align: center; }
+.x-cal__d {
+  display: block; width: 100%; padding: 1px 0; border: 0; background: transparent;
+  font-family: 'Pretendard', -apple-system, sans-serif; font-size: 8px; font-weight: 600;
+  color: #2B2823; letter-spacing: -.08em; line-height: 1.32; text-align: center;
+  white-space: nowrap; cursor: pointer; border-radius: 3px;
+}
+.x-cal__d:active { background: #FFE9D8; }
+.x-cal__d.is-plain { color: #8D867C; cursor: default; }
+.x-cal__hint { margin: 10px 8px 0; font-size: .62rem; color: #9A938A; text-align: center; }
+.x-cal__today { margin: 10px auto 0; }
+
+/* #76089 · 달력 메모지 줄 — 색 배지 완전 제거 (nth-child 색 규칙보다 뒤에서 덮는다) */
+.calcard .calcard__row:nth-child(n) em {
+  background: none; color: #9A938A; border-radius: 0; padding: 0;
+  width: 26px; text-align: left; font-size: .62rem; font-weight: 700;
+}
+
+/* #76140 · 한 달 급식표 달력 최종 — 화면 세로 끝까지 꽉 차게(100dvh · 행 균등) + 국·메인·반찬 색 구분 */
+.x-cal-wrap { height: 100vh; height: 100dvh; overflow: hidden; }
+.x-cal {
+  height: 100vh; height: 100dvh; min-height: 0; max-width: 560px; margin: 0 auto;
+  display: flex; flex-direction: column;
+  padding: calc(8px + env(safe-area-inset-top)) 4px calc(10px + env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+.x-cal__top { flex: none; padding: 2px 8px 8px; }
+.x-cal__wk { flex: none; padding: 0 0 4px; }
+.x-cal__grid {
+  flex: 1; min-height: 0;
+  grid-template-rows: repeat(6, minmax(0, 1fr)); grid-auto-rows: 1fr;
+}
+.x-cal__c {
+  height: 100%; min-height: 0; padding: 5px 1px 5px; border-radius: 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1px;
+}
+.x-cal__c b { font-size: .68rem; line-height: 1.2; margin-bottom: 2px; flex: none; }
+.x-cal__c.is-today b { min-width: 17px; height: 17px; line-height: 17px; font-size: .62rem; }
+.x-cal__d {
+  flex: 1 1 0; display: flex; align-items: center; justify-content: center;
+  width: 100%; min-height: 0; max-height: 30px; padding: 2px 0;
+  font-size: 8.5px; font-weight: 600; line-height: 1.25; letter-spacing: -.09em;
+  white-space: nowrap; border-radius: 5px;
+}
+.x-cal__d.is-g { color: #1D4ED8; }
+.x-cal__d.is-m { color: #C2410C; font-weight: 800; }
+.x-cal__d.is-b { color: #374151; }
+.x-cal__d.is-plain { color: #8D867C; }
+.x-cal__d.is-g:active { background: #E8EFFC; }
+.x-cal__d.is-m:active { background: #FFE9D8; }
+.x-cal__d.is-b:active { background: #EEF0F3; }
+.x-cal__hint { flex: none; margin: 8px 8px 0; }
+.x-cal__today { flex: none; }
