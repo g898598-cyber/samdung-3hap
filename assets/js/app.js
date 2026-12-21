@@ -161,6 +161,21 @@
       try { history.replaceState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
     }
   }
+  /* v2.9.7 · 2026-12-21 대표님 지시 — "뒤로 백하면 항상 왔던 길로"
+     달력·챗 시트 위에서 레시피를 열면, 그 시트의 기록 한 칸은 그대로 남겨 두고
+     어떤 시트였는지(달력은 그 달, 챗은 대화)를 기록에 적어 둔다. 레시피 화면은 새 한 칸으로 쌓는다.
+     뒤로가기(popstate)로 그 기록에 돌아오면 시트를 그 상태 그대로 다시 띄운다. */
+  function ovKeepState(key, val) {
+    if (!history.state || history.state.s3 !== 'ov') return;
+    const st = Object.assign({}, history.state);
+    st[key] = val;
+    try { history.replaceState(st, '', location.href); } catch (e) { }
+  }
+  /* 이미 돌아온 시트 기록 위에 겹침 스택만 다시 올린다 — history 는 새로 쌓지 않는다 */
+  function ovAdopt(name, closeFn) {
+    for (let i = 0; i < OV.length; i++) if (OV[i].name === name) return;
+    OV.push({ name: name, close: closeFn });
+  }
 
   /* ── 저장소 ─────────────────────────────────────────────── */
   const KEY = 's3hap.v1';
@@ -1783,7 +1798,9 @@
   const appbar = $('#appbar');
   const tabbar = $('#tabbar');
 
+  let renderedHash = (location.hash || '#home');   /* 지금 화면에 그려져 있는 주소 — 뒤로가기 복귀 판단에 쓴다 */
   function route(keepScroll) {
+    renderedHash = location.hash || '#home';
     const keepY = keepScroll ? window.scrollY : 0;
     const h = location.hash.replace(/^#/, '') || 'home';
     let html = '', tab = 'home', isDetail = false;
@@ -2598,11 +2615,11 @@
   /* ── 화면 이동 기록 ──────────────────────────────────────────
      v2.0.0 · 안드로이드 뒤로가기 = 앱 종료가 아니라 들어온 순서대로 한 칸씩
      (홈 → 디저트 → 크리스마스 음식 → 상세 → 뒤로: 상세 → 크리스마스 음식 → 디저트 → 홈) */
-  function snap() {
+  function snap(y0) {
     return {
       cat: state.cat, party: state.party, q: state.q, world: state.world,
       sort: state.sort, fast: state.fast, page: state.page || 1, spage: state.spage || 1,
-      hash: location.hash || '#home', y: window.scrollY || 0
+      hash: location.hash || '#home', y: (typeof y0 === 'number' ? y0 : (window.scrollY || 0))
     };
   }
   function navKey() {
@@ -2622,8 +2639,15 @@
     if (location.hash !== (s.hash || '#home')) setHash(s.hash || '#home');
   }
   /* 새 기록을 쌓는다(뒤로가기 한 칸) */
-  function pushNav() {
-    try { history.pushState({ s3: 'st', st: snap() }, '', location.href); } catch (e) { }
+  function pushNav(y0) {
+    try { history.pushState({ s3: 'st', st: snap(y0) }, '', location.href); } catch (e) { }
+  }
+  /* v2.9.7 · 2026-12-21 — 화면을 떠나기 직전, 지금 기록(한 칸)에 보던 스크롤 자리·필터 상태를 새긴다.
+     이렇게 해야 뒤로가기로 돌아왔을 때 그 자리 그대로 복원된다. */
+  function writeHere(st) {
+    const cur = history.state;
+    if (!cur || (cur.s3 !== 'st' && cur.s3 !== 'base')) return;
+    try { history.replaceState({ s3: cur.s3, st: st }, '', location.href); } catch (e) { }
   }
   /* 주소 해시를 기록 없이 바꾼다 — 기록은 pushNav 가 한 번만 쌓는다 */
   function setHash(h) {
@@ -2865,9 +2889,13 @@
     const act = el.dataset.act;
     const before = navKey();
     const wasDetail = state.detailId;
+    const leaveSnap = snap();
     handleClickAct(e);
     if (MODAL_ACTS[act]) { pushNav(); return; }
-    if (NAV_ACTS[act] && (navKey() !== before || state.detailId !== wasDetail)) pushNav();
+    if (NAV_ACTS[act] && (navKey() !== before || state.detailId !== wasDetail)) {
+      writeHere(leaveSnap);
+      pushNav();
+    }
   }, false);
 
   /* 카드·탭 링크(#r/…)도 같은 기록 규칙으로 쌓는다 */
@@ -2877,6 +2905,8 @@
     const h = a.getAttribute('href');
     if (!h || h === '#') return;
     e.preventDefault();
+    /* v2.9.7 · 2026-12-21 — route() 가 맨 위로 올리기 전에 보던 스크롤 위치를 떠나는 기록에 새겨 둔다(뒤로가기 때 그 자리로) */
+    writeHere(snap());
     if (location.hash !== h) setHash(h);
     route();
     pushNav();
@@ -3188,19 +3218,40 @@
     window.addEventListener('popstate', function (ev) {
       const stt = ev.state;
 
-      /* ④ X·배경·ESC 로 모달을 닫으면서 우리가 부른 back — 화면은 이미 닫혔다 */
-      if (ovByCode) { ovByCode = false; return; }
+      /* ④ X·배경·ESC 로 모달을 닫으면서 우리가 부른 back — 화면은 이미 닫혔다
+         다만 모달 위에 다른 화면(레시피)을 열어 둔 채 돌아온 것이면 그 밑 화면으로 되돌린다 */
+      if (ovByCode) {
+        ovByCode = false;
+        if (stt && stt.st && (stt.st.hash || '#home') !== renderedHash) {
+          applySnap(stt.st);
+          route();
+          if (stt.st.y) setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
+        }
+        return;
+      }
 
-      /* ⑤ 남아 있던 모달 기록으로 '앞으로' 돌아온 경우 — 모달은 이미 닫혔으니 무시 */
-      if (stt && stt.s3 === 'ov') { return; }
+      /* ⑤ 모달 기록으로 돌아온 경우
+         · 달력·챗 시트 위에서 레시피를 보고 '뒤로' 온 것이면 그 시트를 그대로 다시 띄운다 (왔던 길 복귀)
+         · 그 밖의 남아 있던 모달 기록(앞으로 이동 등)은 모달이 이미 닫혔으니 무시 */
+      if (stt && stt.s3 === 'ov') {
+        clearTimeout(pend);
+        if (stt.cal && window.S3X && window.S3X.openCalendar) {
+          window.S3X.openCalendar({ restore: true, cal: stt.cal });
+        } else if (stt.chat && window.S3X && window.S3X.reopenChat) {
+          window.S3X.reopenChat();
+        }
+        return;
+      }
 
       /* ① 겹쳐 열린 모달이 있으면 — 지금 보고 있던 화면은 그대로 두고 맨 위 모달 하나만 닫는다 */
       if (OV.length) {
         clearTimeout(pend);
         const top = OV[OV.length - 1];
         try { top.close(); } catch (e) { }
-        if (!OV.length && stt && stt.st && stt.st.y) {
-          setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
+        if (!OV.length && stt && stt.st) {
+          /* 달력 위 레시피 → 뒤로 → 달력 → 뒤로 처럼, 모달 밑에 다른 화면이 남아 있었으면 그 화면으로 되돌린다 */
+          if ((stt.st.hash || '#home') !== renderedHash) { applySnap(stt.st); route(); }
+          if (stt.st.y) setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
         }
         return;
       }
@@ -3269,7 +3320,7 @@
     store: store, saveStore: saveStore, route: route, setHash: setHash, pushNav: pushNav,
     toast: toast, cardHTML: cardHTML, popTitle: popTitle, qtyText: qtyText,
     ovOpen: ovOpen, ovClose: ovClose, ovIsOpen: ovIsOpen, ovNames: ovNames, ovCloseAll: ovCloseAll,
-    ovDrop: ovDrop, ovMarkScreen: ovMarkScreen,
+    ovDrop: ovDrop, ovMarkScreen: ovMarkScreen, ovKeepState: ovKeepState, ovAdopt: ovAdopt,
     addToShop: addToShop, fmtDur: fmtDur, I: I, CFG: CFG, SHOP_URL: SHOP_URL,
     listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto
   };

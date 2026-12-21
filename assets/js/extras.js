@@ -51,6 +51,9 @@
   /* v2.7.1 · 모달도 뒤로가기 한 칸 — app.js 의 겹침 화면 관리자에게 알린다 */
   function ovOpen(name, closeFn) { if (S.ovOpen) S.ovOpen(name, closeFn); }
   function ovClose(name) { if (S.ovClose) S.ovClose(name); }
+  /* v2.9.7 · 2026-12-21 — 시트 위 레시피를 열 때 시트 기록에 표시를 남기고, 돌아오면 그 기록 위에 다시 올린다 */
+  function ovKeepState(key, val) { if (S.ovKeepState) S.ovKeepState(key, val); }
+  function ovAdopt(name, closeFn) { if (S.ovAdopt) S.ovAdopt(name, closeFn); }
 
   /* ── 사진 저장소 (기기 안 · localStorage 별도 키) ───────────── */
   var PK = 's3hap.photos.v1';
@@ -931,6 +934,15 @@
     X.chatOpen = false;
     if (!silent) ovClose('chat');
   }
+  /* v2.9.7 · 2026-12-21 — 챗 시트 위 레시피를 보고 뒤로가기로 돌아왔을 때: 이미 돌아와 있는 기록 위에 챗 시트를 다시 띄운다 */
+  function reopenChat() {
+    if (X.chatOpen) return;
+    var el = chatSheet();
+    el.hidden = false;
+    X.chatOpen = true;
+    ovAdopt('chat', closeChat);
+    renderChat();
+  }
   function renderChat() {
     var log = document.getElementById('xChatLog2');
     if (!log) return;
@@ -1176,7 +1188,7 @@
     var m = CARD.model ? CARD.model(r, sv) : null;
     if (!m) return Promise.resolve(null);
     var W = 1080, PAD = 44, INNER = W - PAD * 2;
-    var RED2 = '#CD2D2D', NOTE2 = '#78716C', ORANGE = '#C2410C', HEAD = '#C9481C', INK2 = '#15130F';
+    var RED2 = '#CD2D2D', NOTE2 = '#9CA3AF', ORANGE = '#C2410C', HEAD = '#C9481C', INK2 = '#15130F';
     function fT(px) { return '400 ' + px + 'px "S3Jua", "Jua", sans-serif'; }
     function fP(px, w) {
       var name = (w && w >= 700) ? '"S3Bold"' : ((w && w >= 600) ? '"S3Semi"' : '"S3Reg"');
@@ -1190,7 +1202,7 @@
       parts.forEach(function (pt) {
         if (!pt) return;
         if (pt.charAt(0) === '(' && pt.charAt(pt.length - 1) === ')') {
-          out.push({ t: pt, color: NOTE2, font: fP(noteSize, 600), stroke: false });
+          out.push({ t: pt, color: NOTE2, font: fP(noteSize, 500), stroke: false });
           return;
         }
         var last = 0, mm; NUM_RE.lastIndex = 0;
@@ -1227,7 +1239,7 @@
           if (it.unit) sg.push({ t: it.unit, color: INK2, font: fP(size, 700) });
           chunks.push({ segs: sg, pre: size * 0.34 });
         }
-        if (it.note) chunks.push({ segs: [{ t: '(' + it.note + ')', color: NOTE2, font: fP(noteSize, 600) }], pre: size * 0.06 });
+        if (it.note) chunks.push({ segs: [{ t: '(' + it.note + ')', color: NOTE2, font: fP(noteSize, 500) }], pre: size * 0.06 });
       });
       return chunks;
     }
@@ -1262,8 +1274,8 @@
     }
 
     var mc = document.createElement('canvas').getContext('2d');
-    var H = 0, ING_SIZE = 30, ING_NOTE = 23, ING_LH = 46;
-    var STEP_SIZE = 32, STEP_NOTE = 24, STEP_LH = 48, STEP_GAP = 12;
+    var H = 0, ING_SIZE = 30, ING_NOTE = 18, ING_LH = 46;
+    var STEP_SIZE = 32, STEP_NOTE = 19, STEP_LH = 48, STEP_GAP = 12;
     var HEAD_SIZE = 33, PADX = 34;
 
     function drawSheet(g, draw) {
@@ -1545,7 +1557,9 @@
     if (h === 'channels' || h === 'chlist') bindChSearch();
     if (h === 'share') bindChatInput();
     if (h === 'talk') bindTalk();
-    if (X.chatOpen) closeChat();
+    /* v2.9.7 · 2026-12-21 — 화면이 바뀔 때 챗 시트는 history 를 건드리지 않고 조용히 닫는다(달력과 같게)
+       레시피로 넘어갈 때 챗 기록을 남겨 두고 뒤로가기로 다시 열기 위해서다. */
+    if (X.chatOpen) { closeChat(true); if (S.ovDrop) S.ovDrop('chat'); }
   }
   function bindChSearch() {
     var i = document.getElementById('xChQ');
@@ -1723,12 +1737,15 @@
       e.preventDefault();
       var href = el.getAttribute('href') || '';
       if (href.indexOf('#') === 0 && S.setHash && S.route) {
-        /* v2.7.1 · 채팅 기록을 '레시피 화면' 기록으로 바꿔 뒤로가기 한 칸이 어긋나지 않게 */
+        /* v2.9.7 · 2026-12-21 — 대표님 지시 "뒤로 백하면 항상 왔던 길로"
+           채팅 시트 기록 한 칸은 그대로 남겨 두고(chat: 1), 레시피 화면을 새 한 칸으로 쌓는다.
+           뒤로가기로 돌아오면 보던 챗 시트가 다시 열린다. */
+        ovKeepState('chat', 1);
         S.setHash(href);
         S.route();
-        if (S.ovMarkScreen) S.ovMarkScreen();
         if (S.ovDrop) S.ovDrop('chat');
         closeChat(true);
+        if (S.pushNav) S.pushNav();
       } else {
         closeChat();
       }
@@ -1760,11 +1777,15 @@
     if (act === 'x-cal-dish') {
       var ridc = el.dataset.id;
       if (!ridc || !S.byId || !S.byId(ridc)) return;
+      /* v2.9.7 · 2026-12-21 — 대표님 지시: 달력에서 요리를 열고 뒤로가기 → 달력(그 달 그대로)으로
+         달력 기록 한 칸에 '그 달'을 적어 두고, 레시피 화면은 새 한 칸으로 쌓는다. */
+      var cst = { y: X.calY, m: X.calM, sel: X.calSel };
       closeCalendar(true);
+      if (S.ovDrop) S.ovDrop('cal');
+      ovKeepState('cal', cst);
       if (S.setHash) S.setHash('#r/' + ridc);
       if (S.route) S.route();
-      if (S.ovMarkScreen) S.ovMarkScreen();
-      if (S.ovDrop) S.ovDrop('cal');
+      if (S.pushNav) S.pushNav();
       return;
     }
     if (act === 'x-house-join') {
@@ -2037,7 +2058,7 @@
       (isThisMonth ? '' : '<button class="x-cal__today" type="button" data-act="x-cal-today">오늘로 돌아가기</button>') +
     '</div>';
   }
-  function openCalendar() {
+  function openCalendar(opts) {
     var sheet = document.getElementById('xCalSheet');
     if (!sheet) {
       sheet = document.createElement('div');
@@ -2045,11 +2066,17 @@
       document.body.appendChild(sheet);
       sheet.addEventListener('click', function (e) { if (e.target === sheet) closeCalendar(); });
     }
-    calInit();
+    if (opts && opts.restore && opts.cal) {
+      /* v2.9.7 · 2026-12-21 — 레시피에서 '뒤로' 돌아왔다: 보던 달·선택 그대로 다시 띄운다 */
+      X.calY = opts.cal.y; X.calM = opts.cal.m; X.calSel = opts.cal.sel;
+    } else {
+      calInit();
+    }
     renderCalendar();
     sheet.hidden = false;
     X.calOpen = true;
-    ovOpen('cal', closeCalendar);
+    if (opts && opts.restore) ovAdopt('cal', closeCalendar);
+    else ovOpen('cal', closeCalendar);
   }
   function closeCalendar(silent) {
     var el = document.getElementById('xCalSheet');
@@ -2062,7 +2089,7 @@
   window.S3X = {
     handles: handles, view: view, title: titleOf, onRoute: onRoute,
     actionRow: actionRow, homeBlocks: homeBlocks, downloadBtn: downloadBtn,
-    openChat: openChat, isPinned: isPinned, channels: CH, openCalendar: openCalendar,
+    openChat: openChat, reopenChat: reopenChat, isPinned: isPinned, channels: CH, openCalendar: openCalendar,
     _ing: ingLines, _build: buildCard
   };
 
