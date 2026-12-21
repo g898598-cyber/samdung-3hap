@@ -3635,7 +3635,7 @@ html.large .pcat__l { font-size: .66rem; }
 .rc__dot { font-style: normal; color: #B9B3AA; margin: 0 5px; font-weight: 500; vertical-align: baseline; }
 .rc__num { color: #CD2D2D; font-weight: 800; vertical-align: baseline; }
 .rc__unit { color: #15130F; vertical-align: baseline; }
-.rc__note { font-style: normal; color: #78716C; font-size: 13px; font-weight: 600; letter-spacing: 0; vertical-align: baseline; }
+.rc__note { font-style: normal; color: #9CA3AF; font-size: 10.5px; font-weight: 500; letter-spacing: 0; vertical-align: baseline; }
 .rc__steps { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
 .rc__st { display: flex; align-items: baseline; gap: 6px; }
 .rc__n {
