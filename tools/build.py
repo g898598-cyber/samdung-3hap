@@ -24,6 +24,8 @@ def main():
     chef = load("data/chef_cards.json") if os.path.exists(os.path.join(ROOT, "data/chef_cards.json")) else {"cards": {}}
     # v3 · 무이름 한 장 레시피(확정 시안 v3) — 3인 카드에서 비법 3개·조리 순서를 묶는다 (tools/build_combo_cards.py)
     combo = load("data/combo_cards.json") if os.path.exists(os.path.join(ROOT, "data/combo_cards.json")) else {"cards": {}}
+    # v2.9.7 · 한 달 가정식 식단표 (오늘의 요리 달력)
+    meal = load("data/meal_plan.json") if os.path.exists(os.path.join(ROOT, "data/meal_plan.json")) else {"days": []}
 
     ids = [r["id"] for r in recipes["recipes"]]
     missing = [i for i in ids if i not in yt]
@@ -53,6 +55,7 @@ def main():
         "cookVideos": cook,
         "chefCards": chef,
         "comboCards": combo,
+        "mealPlan": meal,
     }
     # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
     photos = []

@@ -1,27 +1,23 @@
 /* ══════════════════════════════════════════════════════════════
-   삼둥3합 · chefcard.js — 무이름 안전판 v3 '한 장 레시피'
-   전상숙 님 2026-12-09 확정 시안 (`삼둥3합_안전판_시안_v3.png`)
-     · 제목 `삼둥3합 · 요리명` · 부제 `3대 유명 셰프 스타일을 합친 3합 요리`
-     · `3합 핵심 비법` 박스 — 비법 ①·②·③ (조리 순서 아래 · 가로 3줄)
-     · 컴팩트 재료/양념 · 진한 검정(#0D0D0D) + 빨간 핵심어(#DC2626) 조리 순서
-     · 단계 오른쪽 `비법 ①` 태그 · 푸터 `사진 출처 + 삼둥3합`
-   특정인·채널 이름은 만들지도 쓰지도 않는다 (저작권·상표권 안전).
+   삼둥3합 · chefcard.js — 한 장 레시피 v4 (2026-12-21 확정)
+   전상숙 님 확정 시안 (`시안_삼둥3합_지코바치킨_손글씨최종_20261221.png`)
+     · 흰 카드 1장 안에 `재료` · `양념` · `조리 순서` 딱 3칸
+     · 재료·양념은 ` · `로 이어 흐르게, 큰술→T · 작은술→t
+     · 숫자만 빨강(#CD2D2D), 단위는 검정 · 괄호 약칭만 작은 회색(#78716C)
+     · 조리 순서 글씨체 GowunDodum (중간 굵기)
    화면(app.js)과 다운로드 PNG(extras.js)가 같은 model() 을 쓴다.
-   데이터: data/combo_cards.json → APP_DATA.comboCards (tools/build_combo_cards.py)
+   데이터: data/combo_cards.json (v4) → APP_DATA.comboCards (tools/build_combo_cards.py)
    ══════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
 
   var INK = '#0D0D0D';
-  var INK_SUB = '#5B4A38';
-  var RED = '#DC2626';
+  var RED = '#CD2D2D';
   var ORANGE = '#C2410C';
-  var ACC = [
-    { ac: '#C2410C', tint: '#FFF2E8', deep: '#9A3412' },
-    { ac: '#047857', tint: '#E7F7EF', deep: '#065F46' },
-    { ac: '#1E40AF', tint: '#EAF2FE', deep: '#1E3A8A' }
-  ];
-  var NUMS = ['①', '②', '③', '④', '⑤'];
+  var NOTE = '#78716C';
+  var NUM_RE = /(\d+\/\d+|\d+(?:\.\d+)?(?:\s*[~∼-]\s*\d+(?:\.\d+)?)?)/g;
+  var COUNT_UNITS = ['개', '모', '대', '쪽', '장', '마리', '봉', '캔', '알', '토막', '뿌리', '컵', '인분', '줄기', '팩', 'L', '공기', '줌', '통', '줄', '톨'];
+  var FRACTIONS = [[0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -29,86 +25,63 @@
     });
   }
 
-  /* ── 빨간 강조 규칙 (2026-12-09 전상숙 님 지시로 전면 교체) ──────────
-     서술어·동사(볶습니다·끓입니다·넣습니다·굽습니다·섞습니다·냅니다·봅니다 …)는
-     절대 빨갛게 하지 않는다. 오직 수량·시간·온도·불 세기 + 핵심 명사만 빨갛게.
-     · 데이터의 k(옛 키워드)에 서술어가 섞여 있어도 화면·PNG가 같은 규칙을 쓴다.
-     · 그래서 segs(text, keys) 는 keys 를 쓰지 않고 글자에서 직접 핵심어를 뽑는다. */
-  var FIRE = ['중약불', '센 불', '센불', '중불', '약불', '강불', '약한 불', '약한불'];
-  var CORE = ['물기', '핏물', '밑간', '잡내', '잡냄새', '뚜껑', '여열', '키친타월',
-    '계량', '숟가락', '노릇', '끓는 물', '찬물', '비율', '꾹'];
-  var QTY_SRC = '(\\d[\\d.,~/]*\\s?(?:분|초|시간|도|g|kg|ml|mL|L|cm|mm|개|모|장|쪽|대|컵|큰술|작은술|T|t|%|덩이|공기|팩|줌|인분|배))'
-    + '|(\\d+\\/\\d+)'
-    + '|((?:한|두|세|네|반)\\s?(?:큰술|작은술|컵|개|모|장|대|쪽|줌|공기|팩|분|시간))';
-
-  function coreMarks(text) {
-    var out = [], m, re = new RegExp(QTY_SRC, 'g');
-    while ((m = re.exec(text))) {
-      var w = m[0].replace(/\s+$/, '');
-      if (w.length > 1) out.push([m.index, m.index + w.length]);
+  /* ── 수량 표기: 큰술→T, 작은술→t 는 데이터 단계에서 이미 바뀌어 있다 ── */
+  function fmtNum(v, unit) {
+    var u = unit || '';
+    if (u === 'g' || u === 'ml' || u === 'mL') {
+      var n = v >= 100 ? Math.round(v / 10) * 10 : Math.max(5, Math.round(v / 5) * 5);
+      return String(n);
     }
-    FIRE.concat(CORE).forEach(function (word) {
-      var from = 0, at;
-      while ((at = text.indexOf(word, from)) > -1) {
-        out.push([at, at + word.length]);
-        from = at + word.length;
+    if (u === 'T' || u === 't') {
+      var m = Math.round(v * 2) / 2;
+      if (m < 0.5) return '';
+      return Number.isInteger(m) ? String(m) : m.toFixed(1);
+    }
+    if (COUNT_UNITS.indexOf(u) > -1) {
+      if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
+      var best = FRACTIONS[0], diff = 9;
+      FRACTIONS.forEach(function (f) { var d = Math.abs(v - f[0]); if (d < diff) { diff = d; best = f; } });
+      if (Math.abs(v - 1) < 0.1) return '1';
+      return best[1];
+    }
+    if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
+    return String(Math.round(v * 10) / 10);
+  }
+
+  /* 수량(q)과 단위(u)를 인분(servings)에 맞춰 {num, unit} 로 */
+  function scaleQty(q, u, base, sv) {
+    var unit = u || '';
+    if (q == null || q === '') {
+      if (unit === '약간' || unit === '적당량' || unit === '조금' || unit === '넉넉히') return { num: '', unit: unit };
+      return { num: '', unit: unit };
+    }
+    var f = (sv && base && sv !== base) ? sv / base : 1;
+    if (typeof q === 'string') {
+      var s = q;
+      if (f !== 1) {
+        s = s.replace(/\d+(?:\.\d+)?/g, function (x) { return String(Math.round(Number(x) * f * 10) / 10); });
       }
-    });
-    out.sort(function (a, b) { return a[0] - b[0]; });
-    var merged = [];
-    out.forEach(function (r) {
-      var last = merged[merged.length - 1];
-      if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]);
-      else merged.push([r[0], r[1]]);
-    });
-    return merged;
+      return { num: s, unit: unit };
+    }
+    var v = q * f;
+    if (unit === 'T' || unit === 't') {
+      var n = fmtNum(v, unit);
+      if (n === '') return { num: '', unit: '약간' };
+      return { num: n, unit: unit };
+    }
+    var num = fmtNum(v, unit);
+    return { num: num, unit: unit };
   }
 
-  /* 글자 → [{t, hl}]  ·  핵심어(수량·시간·온도·불 세기·핵심 명사)만 빨갛게 */
-  function segs(text) {
-    text = String(text == null ? '' : text);
-    var marks = coreMarks(text);
-    var out = [], i = 0;
-    marks.forEach(function (m) {
-      if (m[0] > i) out.push({ t: text.slice(i, m[0]), hl: false });
-      out.push({ t: text.slice(m[0], m[1]), hl: true });
-      i = m[1];
+  function listOf(arr, base, sv, qtyText) {
+    return (arr || []).map(function (it) {
+      var q = scaleQty(it.q, it.u, base, sv);
+      return { n: it.n || '', num: q.num, unit: q.unit, note: it.note || '' };
     });
-    if (i < text.length) out.push({ t: text.slice(i), hl: false });
-    if (!out.length) out.push({ t: text, hl: false });
-    return out;
   }
 
-  /* 재료 — 인분에 맞춰 양을 계산한다. 양념이 모두 큰술이면 '모두 큰술' 표기 */
-  function ingredients(r, servings, qtyText) {
-    var base = r.baseServings || 2;
-    var q = function (x) {
-      if (qtyText) return qtyText(x, base, servings);
-      return x.q == null ? (x.u || '약간') : (x.q + (x.u || ''));
-    };
-    var main = (r.ingredients && r.ingredients.main ? r.ingredients.main : []).map(function (x) {
-      return [x.n, q(x)];
-    });
-    var sauce = (r.ingredients && r.ingredients.sauce ? r.ingredients.sauce : []).map(function (x) {
-      return [x.n, q(x)];
-    });
-    var units = (r.ingredients && r.ingredients.sauce ? r.ingredients.sauce : []).map(function (x) { return x.u; });
-    var allSpoon = units.length > 0 && units.every(function (u) { return u === '큰술'; });
-    var allSmall = units.length > 0 && units.every(function (u) { return u === '작은술'; });
-    return {
-      main: main, sauce: sauce,
-      unitNote: allSpoon ? '모두 큰술' : (allSmall ? '모두 작은술' : '')
-    };
-  }
-
-  function db() {
-    return (window.APP_DATA && window.APP_DATA.comboCards && window.APP_DATA.comboCards.cards) || {};
-  }
-
-  /* 이 요리의 비법 3개 (없으면 3인 카드 데이터에서 그 자리에서 만든다) */
+  /* 이 요리의 비법 3개 — 상세 아래 '3합 비법' 박스(app.js)가 쓴다 (기존 그대로 유지) */
   function powers(r) {
-    var cc = db()[r.id];
-    if (cc && cc.powers && cc.powers.length) return cc.powers;
     var old = (window.APP_DATA && window.APP_DATA.chefCards && window.APP_DATA.chefCards.cards) || {};
     var oc = old[r.id];
     if (!oc || !oc.cards) return [];
@@ -116,103 +89,111 @@
       var tips = c.tips || [];
       return {
         v: tips[0] ? tips[0].t : '',
-        kv: tips[0] ? tips[0].k || [] : [],
+        kv: tips[0] ? (tips[0].k || []) : [],
         d: tips[1] ? tips[1].t : '',
-        kd: tips[1] ? tips[1].k || [] : []
+        kd: tips[1] ? (tips[1].k || []) : []
       };
     });
   }
 
-  function model(r, servings, qtyText) {
+  function db() {
+    return (window.APP_DATA && window.APP_DATA.comboCards && window.APP_DATA.comboCards.cards) || {};
+  }
+
+  function model(r, servings) {
     var cc = db()[r.id];
     if (!cc) return null;
-    var sv = servings || r.baseServings || 2;
+    var base = cc.base || r.baseServings || 2;
+    var sv = servings || base;
+    var ings = cc.ing || [];
+    var sauce = cc.sauce || [];
+    if (!ings.length && !sauce.length && r.ingredients) {
+      /* 옛 데이터 호환 — recipes.json 재료에서 그대로 */
+      var conv = function (x) {
+        var u = x.u === '큰술' ? 'T' : (x.u === '작은술' ? 't' : x.u);
+        return { n: x.n, q: x.q, u: u, note: '' };
+      };
+      ings = (r.ingredients.main || []).map(conv);
+      sauce = (r.ingredients.sauce || []).map(conv);
+    }
+    var time = cc.time || r.time || 20;
+    var diff = cc.diff || r.difficulty || '쉬움';
+    var sub = '총 ' + time + '분 · ' + sv + '인분' + (cc.top ? ' · 인기 조회수 TOP ' + cc.top : ' · 난이도 ' + diff);
     return {
       title: cc.title || r.dish || String(r.name || '').replace(/^.*!\s*/, ''),
-      lead: '3대 유명 셰프 스타일을 합친 3합 요리',
-      photo: r.image || '',
-      servings: sv,
-      time: cc.time || r.time || 20,
-      diff: cc.diff || r.difficulty || '쉬움',
-      powers: powers(r),
-      ings: ingredients(r, sv, qtyText),
+      time: time, diff: diff, top: cc.top || 0, sub: sub,
+      photo: r.image || '', base: base, servings: sv,
+      ing: listOf(ings, base, sv),
+      sauce: listOf(sauce, base, sv),
       steps: cc.steps || []
     };
   }
 
-  /* ── 화면용 HTML ─────────────────────────────────────────── */
-  function segHTML(text, keys) {
-    return segs(text, keys).map(function (s) {
-      var t = esc(s.t).replace(/\n/g, '<br>');
-      return s.hl ? '<b class="hl">' + t + '</b>' : t;
-    }).join('');
+  /* ── HTML 토큰 ───────────────────────────────────────────── */
+  function qtyHTML(num, unit) {
+    var out = '';
+    if (num) out += '<b class="rc__num">' + esc(num) + '</b>';
+    if (unit) out += '<span class="rc__unit">' + esc(unit) + '</span>';
+    return out;
   }
-
-  function ingLine(items) {
+  function noteHTML(note) {
+    return note ? '<em class="rc__note">(' + esc(note) + ')</em>' : '';
+  }
+  function textHTML(text) {
+    /* 괄호 → 작은 회색, 숫자 → 빨강, 나머지 → 검정 */
+    var out = '', parts = String(text == null ? '' : text).split(/(\([^)]*\))/);
+    parts.forEach(function (pt) {
+      if (!pt) return;
+      if (pt.charAt(0) === '(' && pt.charAt(pt.length - 1) === ')') {
+        out += '<em class="rc__note">' + esc(pt) + '</em>';
+        return;
+      }
+      var last = 0, m;
+      NUM_RE.lastIndex = 0;
+      while ((m = NUM_RE.exec(pt))) {
+        if (m.index > last) out += esc(pt.slice(last, m.index));
+        out += '<b class="rc__num">' + esc(m[0]) + '</b>';
+        last = m.index + m[0].length;
+      }
+      if (last < pt.length) out += esc(pt.slice(last));
+    });
+    return out;
+  }
+  function lineHTML(items) {
     if (!items.length) return '';
     return items.map(function (it) {
-      return '<span class="tc3__ig">' + esc(it[0]) + ' <b>' + esc(it[1]) + '</b></span>';
-    }).join('<i class="tc3__dot">·</i>');
+      return '<span class="rc__ing">' + esc(it.n) +
+        ((it.num || it.unit) ? ' ' + qtyHTML(it.num, it.unit) : '') +
+        noteHTML(it.note) + '</span>';
+    }).join('<i class="rc__dot">·</i>');
   }
 
-  function tagHTML(tag) {
-    if (!tag || !tag.length) return '';
-    var nums = tag.map(function (n) { return NUMS[n - 1] || ''; }).join('·');
-    return '<span class="tc3__tag"><u>비법 ' + esc(nums) + '</u></span>';
-  }
-
-  function sheetHTML(r, servings, qtyText) {
-    var m = model(r, servings, qtyText);
+  function sheetHTML(r, servings) {
+    var m = model(r, servings);
     if (!m) return '';
-    /* v2.9.2 · 비법 한 칸 = 가로 1줄(보조 설명은 카드에서 뺀다) — 세로 높이를 확 줄인다 */
-    var ps = m.powers.map(function (p, i) {
-      return '<div class="tc3__p is-' + (i + 1) + '">' +
-        '<span class="tc3__pn">비법 <b>' + NUMS[i] + '</b></span>' +
-        '<p class="tc3__v">' + segHTML(p.v, p.kv) + '</p>' +
-      '</div>';
-    }).join('');
     var steps = m.steps.map(function (s, i) {
-      return '<li class="tc3__st">' +
-        '<span class="tc3__n">' + (i + 1) + '</span>' +
-        '<p class="tc3__t">' + segHTML(s.t, s.k) + '</p>' +
-        '<span class="tc3__tagbox">' + tagHTML(s.tag) + '<i>' + esc(s.label || '') + '</i></span>' +
-      '</li>';
+      return '<li class="rc__st"><span class="rc__n">' + (i + 1) + '.</span>' +
+        '<p class="rc__t">' + textHTML(s.t) + '</p></li>';
     }).join('');
-    var ingRows = '';
-    if (m.ings.main.length) {
-      ingRows += '<div class="tc3__ir"><span class="tc3__lab">재료</span><p class="tc3__in">' + ingLine(m.ings.main) + '</p></div>';
-    }
-    if (m.ings.sauce.length) {
-      ingRows += '<div class="tc3__ir"><span class="tc3__lab is-sauce">양념</span><p class="tc3__in">' +
-        (m.ings.unitNote ? '<em class="tc3__unit">' + esc(m.ings.unitNote) + '</em>' : '') + ingLine(m.ings.sauce) + '</p></div>';
-    }
-    var cr = (r.photo && r.photo.artist) ? ('사진 · ' + r.photo.artist + (r.photo.license ? ' · ' + r.photo.license : '')) : '';
-    return '<section class="tc3" id="secCard" aria-label="한 장 레시피">' +
-      '<div class="tc3__head">' +
-        '<div class="tc3__txt">' +
-          '<p class="tc3__eb"><i></i>한 장 레시피</p>' +
-          '<h2 class="tc3__title"><span class="tc3__brand">삼둥3합</span><i>·</i><em>' + esc(m.title) + '</em></h2>' +
-          '<p class="tc3__sub">3대 유명 셰프 스타일을 합친 <b>3합 요리</b></p>' +
-          '<div class="tc3__chips"><span>총 <b>약 ' + esc(m.time) + '분</b></span><span><b>' + m.servings + '인분</b></span><span>난이도 <b>' + esc(m.diff) + '</b></span></div>' +
+    var sec = '';
+    if (m.ing.length) sec += '<div class="rc__sec"><h3 class="rc__lab">재료</h3><p class="rc__line">' + lineHTML(m.ing) + '</p></div>';
+    if (m.sauce.length) sec += '<div class="rc__sec"><h3 class="rc__lab">양념</h3><p class="rc__line">' + lineHTML(m.sauce) + '</p></div>';
+    if (m.steps.length) sec += '<div class="rc__sec"><h3 class="rc__lab">조리 순서</h3><ol class="rc__steps">' + steps + '</ol></div>';
+    return '<section class="tc3 rc" id="secCard" aria-label="한 장 레시피">' +
+      '<div class="rc__head">' +
+        '<div class="rc__txt">' +
+          '<h2 class="rc__title"><span class="rc__brand">삼둥3합</span><i>·</i><em>' + esc(m.title) + '</em></h2>' +
+          '<p class="rc__sub">' + esc(m.sub) + '</p>' +
         '</div>' +
-        (m.photo ? '<span class="tc3__ph"><img src="' + esc(m.photo) + '" alt="" loading="lazy" decoding="async"></span>' : '') +
+        (m.photo ? '<span class="rc__ph"><img src="' + esc(m.photo) + '" alt="" loading="lazy" decoding="async"></span>' : '') +
       '</div>' +
-      (ingRows ? '<div class="tc3__box tc3__ings">' + ingRows + '</div>' : '') +
-      '<div class="tc3__how">' +
-        '<div class="tc3__htop"><span class="tc3__hk">조리 순서</span><span class="tc3__ht">1번부터 ' + m.steps.length + '번까지 그대로 따라 하세요</span></div>' +
-        '<ol class="tc3__steps">' + steps + '</ol>' +
-      '</div>' +
-      '<div class="tc3__box tc3__powers">' +
-        '<div class="tc3__ptop"><span class="tc3__pk">3합 핵심 비법</span><span class="tc3__pt">이 세 가지만 지키면 실패가 없어요</span></div>' +
-        '<div class="tc3__prow">' + ps + '</div>' +
-      '</div>' +
-      '<div class="tc3__foot"><span>시간은 재료 준비와 도구에 따라 달라져요 · ' + m.servings + '인분 기준</span><b>삼둥3합</b></div>' +
-      (cr ? '<p class="tc3__cr">' + esc(cr) + '</p>' : '') +
+      '<div class="rc__card">' + sec + '</div>' +
+      '<p class="rc__foot">삼둥3합 한 장 레시피 · 1T=15cc / 1t=5cc</p>' +
     '</section>';
   }
 
   window.S3CH = {
-    INK: INK, INK_SUB: INK_SUB, RED: RED, ORANGE: ORANGE, ACC: ACC, NUMS: NUMS,
-    esc: esc, segs: segs, model: model, powers: powers, sheetHTML: sheetHTML
+    INK: INK, RED: RED, ORANGE: ORANGE, NOTE: NOTE, NOTE_HEX: NOTE,
+    esc: esc, scaleQty: scaleQty, textHTML: textHTML, model: model, powers: powers, sheetHTML: sheetHTML
   };
 })();
