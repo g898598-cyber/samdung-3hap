@@ -3866,3 +3866,12 @@ html.large .calcard__more { font-size: .64rem; }
 .x-cal__d.is-b:active { background: #EEF0F3; }
 .x-cal__hint { flex: none; margin: 8px 8px 0; }
 .x-cal__today { flex: none; }
+
+/* ── v2.9.8 · 2026-12-21 대표님 지시(#77814) — 명절·절기 배지 + 달별 제철 테마 ── */
+.x-cal__c i.x-cal__hol {
+  flex: none; font-size: .5rem; font-weight: 800; color: #C2410C;
+  letter-spacing: -.07em; line-height: 1.1; margin-bottom: 1px;
+}
+.x-cal__c.is-today i.x-cal__hol { color: #9A3412; }
+.x-cal__theme { font-weight: 800; color: #B45309; }
+html.large .x-cal__c i.x-cal__hol { font-size: .56rem; }

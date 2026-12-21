@@ -735,10 +735,24 @@
     const doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 86400000);
     return arr[doy % arr.length];
   }
-  function dayMeal(d) {
-    const mp = (DATA.mealPlan && DATA.mealPlan.days) || [];
-    if (!mp.length) return null;
-    return mp[(d.getDate() - 1) % mp.length];
+  /* v2.9.8 · 2026-12-21 대표님 지시(#77814) — 오늘의 요리 달력
+     · 달(1~12월)마다 제철·명절 식단이 따로 있고, 설날·추석·복날·동지 같은 날은
+       mealPlan.holidays(그 해 날짜) / mealPlan.annual(양력 고정일)의 명절상이 우선이다. */
+  function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+  function mealForDate(d) {
+    const mp = (DATA.mealPlan) || {};
+    const y = d.getFullYear(), m = d.getMonth() + 1, dd = d.getDate();
+    const key = y + '-' + pad2(m) + '-' + pad2(dd);
+    const hol = (mp.holidays && mp.holidays[key]) || (mp.annual && mp.annual[pad2(m) + '-' + pad2(dd)]);
+    if (hol && (hol.guk || hol.main)) {
+      return { bap: hol.bap || null, guk: hol.guk || null, main: hol.main || null,
+        banchan: hol.banchan || [], holiday: hol.name || '' };
+    }
+    const byM = mp.months || {};
+    const arr = byM[String(m)] || mp.days || [];
+    if (!arr.length) return null;
+    const day = arr[(dd - 1) % arr.length];
+    return day ? Object.assign({}, day, { theme: (mp.themes && mp.themes[String(m)]) || '' }) : null;
   }
   function homeHero(r) {
     if (!r) return '';
@@ -748,7 +762,7 @@
     const title = name.length <= 13 ? name : (pt.dish || name);
     const yt = ytUrlOf(r);
     const d = new Date();
-    const meal = dayMeal(d);
+    const meal = mealForDate(d);
     let rows = '';
     if (meal) {
       const ban = (meal.banchan || []).map(function (b) { return b.t; }).join(' · ');
@@ -758,7 +772,7 @@
         }).join('');
     }
     return '<section class="phe" aria-label="오늘의 추천">' +
-      '<div class="phe__head"><span class="phe__t">오늘의 추천</span><span class="phe__d">' + esc(todayKor()) + '</span></div>' +
+      '<div class="phe__head"><span class="phe__t">오늘의 추천</span><span class="phe__d">' + esc(todayKor() + (meal && meal.holiday ? ' · ' + meal.holiday : '')) + '</span></div>' +
       '<div class="phe2">' +
         '<div class="duo__c">' +
           '<a class="duo__ph" href="' + esc(yt) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(name) + ' 유튜브 영상 보기">' +
@@ -3322,7 +3336,8 @@
     ovOpen: ovOpen, ovClose: ovClose, ovIsOpen: ovIsOpen, ovNames: ovNames, ovCloseAll: ovCloseAll,
     ovDrop: ovDrop, ovMarkScreen: ovMarkScreen, ovKeepState: ovKeepState, ovAdopt: ovAdopt,
     addToShop: addToShop, fmtDur: fmtDur, I: I, CFG: CFG, SHOP_URL: SHOP_URL,
-    listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto
+    listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto,
+    mealForDate: mealForDate
   };
 
   window.addEventListener('hashchange', route);
