@@ -2062,9 +2062,11 @@
         '<h2 id="xCalTitle">' + y + '. ' + (m + 1) + '월 가정식 식단표</h2>' +
         '<div class="x-cal__nav"><button type="button" data-act="x-cal-prev" aria-label="이전 달">‹</button><span>' + (m + 1) + '월</span><button type="button" data-act="x-cal-next" aria-label="다음 달">›</button></div>' +
       '</div>' +
+      /* v2.9.10 · 2026-12-22 대표님 [#81320 · #81325] — 모든 달 공통, 요일 헤더 바로 위 고정 컬러 배지 */
+      '<div class="x-cal__badge" role="note"><span aria-hidden="true">👆</span>음식을 누르면 레시피가 열려요</div>' +
       '<div class="x-cal__wk">' + CAL_W.map(function (w, i) { return '<span' + (i === 0 ? ' class="is-sun"' : (i === 6 ? ' class="is-sat"' : '')) + '>' + w + '</span>'; }).join('') + '</div>' +
       '<div class="x-cal__grid" style="grid-template-rows:repeat(' + weeks + ',minmax(0,1fr))">' + cells + '</div>' +
-      '<p class="x-cal__hint">' + (theme ? '<b class="x-cal__theme">' + esc(theme) + '</b> · ' : '') + '요리 이름을 누르면 바로 레시피가 열려요</p>' +
+      (theme ? '<p class="x-cal__hint"><b class="x-cal__theme">' + esc(theme) + '</b></p>' : '') +
       (isThisMonth ? '' : '<button class="x-cal__today" type="button" data-act="x-cal-today">오늘로 돌아가기</button>') +
     '</div>';
   }

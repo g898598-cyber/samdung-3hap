@@ -720,21 +720,6 @@
     return searchUrl(PERSON_ORDER[0], r.name);
   }
 
-  /* v2.9.7 · 2026-12-21 대표님 지시(#76046) — 오늘의 추천 = 가로 2칸 반반
-     · 왼쪽: 오늘의 추천 요리 1장 (먹음직스러운 클로즈업 사진만 — 뚝배기·어둡고 투박한 그릇 컷 제외)
-     · 오른쪽: 오늘의 요리 달력 카드 (오늘 날짜의 밥·국·메인·반찬) → 누르면 한 달 식단표 전체 화면 */
-  const HERO_IDS = ['jeyuk', 'yangnyeom-chicken', 'dakgalbi', 'dakbokkeumtang', 'sobulgogi', 'galbi-jjim',
-    'jjimdak', 'dwaeji-galbi-jjim', 'bossam', 'gochujang-bulgogi', 'dwaeji-bulbaek', 'cheese-buldak',
-    'kimchi-jjim', 'donkkaseu', 'tangsuyuk', 'dakgangjeong', 'ganjang-chicken', 'dwaeji-duruchigi',
-    'ojingeo-bokkeum', 'jjukkumi-bokkeum', 'kkanpunggi', 'mapo-tofu', 'sausage-bokkeum'];
-  function heroPick(list) {
-    const pool = list.filter(function (r) { return HERO_IDS.indexOf(r.id) > -1; });
-    const arr = pool.length ? pool : list;
-    if (!arr.length) return null;
-    const d = new Date();
-    const doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 86400000);
-    return arr[doy % arr.length];
-  }
   /* v2.9.8 · 2026-12-21 대표님 지시(#77814) — 오늘의 요리 달력
      · 달(1~12월)마다 제철·명절 식단이 따로 있고, 설날·추석·복날·동지 같은 날은
        mealPlan.holidays(그 해 날짜) / mealPlan.annual(양력 고정일)의 명절상이 우선이다. */
@@ -754,15 +739,75 @@
     const day = arr[(dd - 1) % arr.length];
     return day ? Object.assign({}, day, { theme: (mp.themes && mp.themes[String(m)]) || '' }) : null;
   }
-  function homeHero(r) {
-    if (!r) return '';
-    const on = store.fav.indexOf(r.id) > -1;
-    const name = String(r.name || '');
-    const pt = popTitle(r);
-    const title = name.length <= 13 ? name : (pt.dish || name);
-    const yt = ytUrlOf(r);
+  /* ══ v2.9.10 · 2026-12-22 대표님 #81501 확정 — 홈 A안(나란히 카드형)
+     왼쪽 '오늘의 추천' 자리 → '💬 해봤어요! 한 줄 후기' 카드
+     오른쪽 → '오늘의 요리 달력' (2px 베이지 테두리 나란히)
+     · 실제 등록된 한 줄 후기(localStorage s3hap.reviews.v1)가 있으면 최신 3줄,
+       없으면 가짜 예시 후기 없이 따뜻한 빈 상태 안내만 보여 준다.
+     · 지금은 이 기기 localStorage 에만 저장한다(서버·Firebase 연결 없음).
+       나중에 서버를 붙일 때는 rvLoad / rvSave 두 함수만 바꾸면
+       홈 카드·상세 목록·작성 모달이 그대로 이어진다. ══ */
+  const RV_KEY = 's3hap.reviews.v1';
+  const MM_KEY = 's3hap.memos.v1';
+  function rvLoad() {
+    try { const a = JSON.parse(localStorage.getItem(RV_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+    catch (e) { return []; }
+  }
+  /* 저장 실패(용량 초과) 시 오래된 후기 사진부터 비우고 다시 시도한다 */
+  function rvSave(list) {
+    try { localStorage.setItem(RV_KEY, JSON.stringify(list)); return true; }
+    catch (e) {
+      for (let i = list.length - 1; i >= 0; i--) {
+        if (list[i].img) {
+          list[i].img = '';
+          try { localStorage.setItem(RV_KEY, JSON.stringify(list)); return true; } catch (e2) { }
+        }
+      }
+      return false;
+    }
+  }
+  function mmLoad() {
+    try { const o = JSON.parse(localStorage.getItem(MM_KEY) || '{}'); return (o && typeof o === 'object') ? o : {}; }
+    catch (e) { return {}; }
+  }
+  function mmGet(rid) { const m = mmLoad(); return String(m[rid] || ''); }
+  function mmSave(rid, text) {
+    const m = mmLoad();
+    if (text && text.trim()) m[rid] = text; else delete m[rid];
+    try { localStorage.setItem(MM_KEY, JSON.stringify(m)); return true; } catch (e) { return false; }
+  }
+  function rvWho() { return (store.house && store.house.me) || '나'; }
+  function rvAgo(t) {
+    const s = Math.max(0, Math.floor((Date.now() - (t || 0)) / 1000));
+    if (s < 60) return '방금';
+    if (s < 3600) return Math.floor(s / 60) + '분 전';
+    if (s < 86400) return Math.floor(s / 3600) + '시간 전';
+    if (s < 86400 * 7) return Math.floor(s / 86400) + '일 전';
+    const d = new Date(t || 0);
+    return (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+  }
+  function homeReviews() {
     const d = new Date();
     const meal = mealForDate(d);
+    const dtxt = todayKor() + (meal && meal.holiday ? ' · ' + meal.holiday : '');
+    const all = rvLoad().sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
+    const top = all.slice(0, 3);
+    let inner = '';
+    if (top.length) {
+      inner = '<ul class="rv-list">' + top.map(function (rv) {
+        return '<li>' +
+          '<span class="rv-li__t"><b class="rv-li__d">' + esc(rv.rname || '요리') + '</b>' +
+            '<i class="rv-li__a">' + esc(rv.who || '나') + ' · ' + esc(rvAgo(rv.t)) + '</i></span>' +
+          '<span class="rv-li__q">“' + esc(rv.text || '') + '”</span>' +
+        '</li>';
+      }).join('') + '</ul>';
+    } else {
+      inner = '<div class="rv-empty">' +
+        '<span class="rv-empty__ico" aria-hidden="true">💬</span>' +
+        '<p class="rv-empty__t">첫 번째 한 줄 후기를<br>남겨 보세요!</p>' +
+        '<p class="rv-empty__s">해 본 요리 느낌을 한 줄로 남기면 여기에 모여요</p>' +
+      '</div>';
+    }
     let rows = '';
     if (meal) {
       const ban = (meal.banchan || []).map(function (b) { return b.t; }).join(' · ');
@@ -771,28 +816,23 @@
           return '<span class="calcard__row"><em>' + kv[0] + '</em><span>' + esc(kv[1] || '') + '</span></span>';
         }).join('');
     }
-    return '<section class="phe" aria-label="오늘의 추천">' +
-      '<div class="phe__head"><span class="phe__t">오늘의 추천</span><span class="phe__d">' + esc(todayKor() + (meal && meal.holiday ? ' · ' + meal.holiday : '')) + '</span></div>' +
+    return '<section class="phe" aria-label="해봤어요! 한 줄 후기">' +
+      '<div class="phe__head rv-head">' +
+        '<span class="rv-head__t">💬 해봤어요! <em>한 줄 후기</em></span>' +
+        '<span class="rv-head__d">' + esc(dtxt) + '</span>' +
+      '</div>' +
       '<div class="phe2">' +
-        '<div class="duo__c">' +
-          '<a class="duo__ph" href="' + esc(yt) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(name) + ' 유튜브 영상 보기">' +
-            '<img src="' + esc(r.image) + '" alt="' + esc(name) + '" decoding="async" />' +
-            '<span class="duo__play" aria-hidden="true">' + I.play + '</span>' +
-            '<span class="duo__yt" aria-hidden="true">YouTube</span>' +
-          '</a>' +
-          '<button class="duo__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
-          '<a class="duo__b" href="#r/' + r.id + '">' +
-            '<b class="duo__n">' + esc(title) + '</b>' +
-            '<i class="duo__m">' + r.time + '분 · ' + esc(r.difficulty) + ' · ' + (r.baseServings || 2) + '인분</i>' +
-          '</a>' +
+        '<div class="rv-card rv-rev" aria-label="해봤어요! 한 줄 후기">' +
+          inner +
+          '<button class="rv-write" type="button" data-act="rv-open">✏️ 글·사진 남기기 +</button>' +
         '</div>' +
-        '<button class="calcard" type="button" data-act="x-cal-open" aria-label="오늘의 요리 달력 — ' + (d.getMonth() + 1) + '월 한 달 식단표 보기">' +
+        '<button class="calcard rv-cal" type="button" data-act="x-cal-open" aria-label="오늘의 요리 달력 — ' + (d.getMonth() + 1) + '월 한 달 식단표 보기">' +
           '<span class="calcard__top"><b>오늘의 요리 달력</b><i>' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + WEEKDAY[d.getDay()] + '요일</i></span>' +
           '<span class="calcard__list">' + rows + '</span>' +
           '<span class="calcard__more">한 달 식단표 보기 <u>›</u></span>' +
         '</button>' +
       '</div>' +
-      '<p class="phe__hint">' + I.play + '사진 → 유튜브 영상 · 달력 → 한 달 식단표</p>' +
+      '<p class="phe__hint">💬 레시피마다 한 줄 후기 · 🔒 나만 보는 요리 메모도 함께</p>' +
     '</section>';
   }
 
@@ -802,7 +842,6 @@
     const isDefault = !tk.length && !state.world;
     const plainHome = isDefault && (!state.cat || state.cat === '전체');
     const showHero = plainHome;
-    const heroR = showHero ? heroPick(list) : null;
 
     /* 가로 카테고리 탭(작은 버튼) — 전체 + 12개 (손가락으로 옆으로 넘긴다)
        v2.9.5 · 홈 기본 화면에서는 큰 버튼으로 올린 3개(꿀팁·세계요리·메인요리)를 빼고,
@@ -861,7 +900,7 @@
       const isCat = state.cat && state.cat !== '전체';
       const isWorldCat = state.cat === '세계요리';
       const pl = isWorldCat ? publicWorld(page) : (isCat ? publicByCat(state.cat, page) : publicList('한식', page));
-      const gridList = heroR ? list.filter(function (r) { return r.id !== heroR.id; }) : list;
+      const gridList = list;
       const sauceCat = (state.cat === '비법소스');
       body =
         '' +
@@ -893,7 +932,7 @@
         '</div>' +
         (plainNow ? bigRow() : '') +
         tabs +
-        (heroR ? homeHero(heroR) : '') +
+        (showHero ? homeReviews() : '') +
         (isDefault && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
         '<div class="filterbar">' +
           '<h2 class="filterbar__title">' + barTitle + '</h2>' +
@@ -1547,8 +1586,208 @@
         '<a href="privacy.html" rel="noopener">개인정보처리방침</a></div>' +
       '</div></details>' +
 
+      memoReviewBlock(r) +
       '<div class="foot"><p>삼둥3합 · 집밥 한 끼</p></div>' +
     '</div>';
+  }
+
+  /* ══ v2.9.10 · 2026-12-22 대표님 #81501 확정 — 레시피 상세 맨 아래 2칸
+     · 🔒 나만 보는 요리 메모 (레시피별 자동 저장 localStorage · 다른 사람에게 안 보임)
+     · 💬 해봤어요! 한 줄 후기 (한 줄만 써도 OK · 사진 선택 · 홈 카드에도 바로 반영)
+     시안 정본: work/s3hap_home_preview/20261222_rank3/preview_memo.png (rv_memo.css) ══ */
+  function memoReviewBlock(r) {
+    const rid = String(r.id || '');
+    if (!rid) return '';
+    const name = String(r.name || r.dish || '');
+    const img = r.image || (pubPhoto(r).src || '');
+    const memo = mmGet(rid);
+    const mine = rvLoad().filter(function (x) { return x.rid === rid; })
+      .sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
+    const feed = mine.length ? mine.map(function (rv) {
+      return '<div class="memo-feed__item">' +
+        (rv.img ? '<img class="memo-feed__img" src="' + esc(rv.img) + '" alt="후기 사진" loading="lazy" />' : '') +
+        '<b>' + esc(rv.who || '나') + '</b>' +
+        '<span class="memo-feed__tx">' + esc(rv.rname || name) + (rv.text ? ' · ' + esc(rv.text) : '') + '</span>' +
+        '<i>' + esc(rvAgo(rv.t)) + '</i></div>';
+    }).join('') : '<p class="memo-feed__none">아직 이 요리에 남긴 한 줄 후기가 없어요. 첫 후기를 남겨 보세요!</p>';
+    return '<section class="memo-card" id="rvMemoCard" aria-label="나만 보는 요리 메모와 한 줄 후기">' +
+      '<div class="memo-head">' +
+        '<div class="memo-recipe">' +
+          (img ? '<img src="' + esc(img) + '" alt="' + esc(name) + '" loading="lazy" />' : '') +
+          '<div><b>' + esc(name) + '</b><i>이 요리에만 따로 남겨요 · 나만 보는 메모</i></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="memo-grid">' +
+        '<section class="memo-cell">' +
+          '<div class="memo-cell__t"><span class="ic" aria-hidden="true">🔒</span><b>나만 보는 요리 메모</b><i>나만 봐요 · 마음 편히 적어 두세요</i></div>' +
+          '<div class="memo-box">' +
+            '<textarea id="rvMemo" data-rid="' + esc(rid) + '" rows="2" maxlength="400" aria-label="나만 보는 요리 메모" placeholder="예: 간장 반 스푼 줄이니 딱! 다음엔 5분 덜 끓이기">' + esc(memo) + '</textarea>' +
+            '<span class="saved' + (memo ? ' is-on' : '') + '" id="rvMemoSaved">' + (memo ? '저장됨 ✓' : '자동 저장') + '</span>' +
+          '</div>' +
+          '<p class="memo-help">내 입맛 팁을 레시피마다 따로 적어 둘 수 있어요. 다른 사람에게는 보이지 않아요.</p>' +
+        '</section>' +
+        '<section class="memo-cell">' +
+          '<div class="memo-cell__t"><span class="ic" aria-hidden="true">💬</span><b>해봤어요! 한 줄 후기</b><i>사진 없이 한 줄만 OK · 사진은 선택</i></div>' +
+          '<div class="memo-feed" id="rvFeed">' + feed + '</div>' +
+          '<div class="memo-input">' +
+            '<input id="rvOne" type="text" maxlength="80" autocomplete="off" placeholder="한 줄 후기 — 예: 애들이 두 그릇 먹었어요 👍" aria-label="한 줄 후기" />' +
+            '<div class="memo-input__acts">' +
+              '<button class="memo-photo" type="button" data-act="rv-photo-inline" data-rid="' + esc(rid) + '">📷 사진 추가 <small>선택</small></button>' +
+              '<span id="rvInlinePrev"></span>' +
+              '<button class="memo-send" type="button" data-act="rv-send" data-rid="' + esc(rid) + '">올리기</button>' +
+            '</div>' +
+          '</div>' +
+          '<p class="memo-help">한 줄만 써도 충분해요. 사진은 있으면 좋고, 없어도 OK!</p>' +
+        '</section>' +
+      '</div>' +
+      '<p class="memo-foot"><b>💬 한 줄 후기</b>는 홈 ‘해봤어요!’에 바로 올라가고 · <b>🔒 요리 메모</b>는 나만 봐요</p>' +
+    '</section>';
+  }
+
+  /* ── 한 줄 후기 작성 모달 (홈 ‘✏️ 글·사진 남기기 +’) ─────────── */
+  const RV_PENDING = { img: '' };   /* 모달에서 고른 사진 */
+  const RV_INLINE = { img: '', rid: '' };   /* 상세 인라인 입력에서 고른 사진 */
+  function rvShrink(file, cb) {
+    const fr = new FileReader();
+    fr.onload = function () {
+      const im = new Image();
+      im.onload = function () {
+        const w = im.width, h = im.height, sc = Math.min(1, 720 / Math.max(w, h));
+        const c = document.createElement('canvas');
+        c.width = Math.round(w * sc); c.height = Math.round(h * sc);
+        const g = c.getContext('2d');
+        g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+        g.drawImage(im, 0, 0, c.width, c.height);
+        cb(c.toDataURL('image/jpeg', 0.68));
+      };
+      im.onerror = function () { toast('사진을 읽지 못했어요'); };
+      im.src = fr.result;
+    };
+    fr.onerror = function () { toast('사진을 읽지 못했어요'); };
+    fr.readAsDataURL(file);
+  }
+  function rvRenderPhoto(kind) {
+    if (kind === 'inline') {
+      const box = document.getElementById('rvInlinePrev');
+      if (box) box.innerHTML = RV_INLINE.img ?
+        '<span class="rv-prev"><img src="' + esc(RV_INLINE.img) + '" alt="후기 사진" /><button type="button" data-act="rv-photo-del" data-kind="inline" aria-label="사진 빼기">✕</button></span>' : '';
+    } else {
+      const box = document.getElementById('rvPhotoPrev');
+      if (box) box.innerHTML = RV_PENDING.img ?
+        '<span class="rv-prev"><img src="' + esc(RV_PENDING.img) + '" alt="후기 사진" /><button type="button" data-act="rv-photo-del" data-kind="sheet" aria-label="사진 빼기">✕</button></span>' : '';
+    }
+  }
+  function rvAskPhoto(kind, rid) {
+    let inp = document.getElementById('rvFileInput');
+    if (!inp) {
+      inp = document.createElement('input');
+      inp.type = 'file'; inp.accept = 'image/*'; inp.id = 'rvFileInput';
+      inp.style.display = 'none';
+      document.body.appendChild(inp);
+      inp.addEventListener('change', function () {
+        const f = inp.files && inp.files[0];
+        inp.value = '';
+        if (!f) return;
+        const k = inp.dataset.kind || 'sheet';
+        rvShrink(f, function (url) {
+          if (k === 'inline') { RV_INLINE.img = url; RV_INLINE.rid = inp.dataset.rid || ''; }
+          else RV_PENDING.img = url;
+          rvRenderPhoto(k);
+        });
+      });
+    }
+    inp.dataset.kind = kind;
+    inp.dataset.rid = rid || '';
+    inp.click();
+  }
+  function rvSheetEl() {
+    let sheet = document.getElementById('rvSheet');
+    if (sheet) return sheet;
+    sheet = document.createElement('div');
+    sheet.className = 'sheet rv-sheet';
+    sheet.id = 'rvSheet';
+    sheet.hidden = true;
+    const opts = RECIPES.slice().sort(function (a, b) {
+      return String(a.name || '').localeCompare(String(b.name || ''), 'ko');
+    }).map(function (r) {
+      return '<option value="' + esc(r.id) + '">' + esc(r.name) + '</option>';
+    }).join('');
+    sheet.innerHTML = '<div class="sheet__panel rv-panel" role="dialog" aria-modal="true" aria-labelledby="rvSheetT">' +
+      '<div class="sheet__grip"></div>' +
+      '<div class="rv-panel__h">' +
+        '<div><b id="rvSheetT">💬 해봤어요! 한 줄 후기</b><i>해 본 요리, 한 줄이면 충분해요</i></div>' +
+        '<button class="rv-x" type="button" data-act="rv-close" aria-label="닫기">' + I.close + '</button>' +
+      '</div>' +
+      '<label class="rv-field"><span>어떤 요리였나요? <em>필수</em></span>' +
+        '<select id="rvRecipe"><option value="">요리를 골라 주세요</option>' + opts + '</select></label>' +
+      '<label class="rv-field"><span>한 줄 후기 <em>필수</em></span>' +
+        '<input id="rvText" type="text" maxlength="80" autocomplete="off" placeholder="예: 간장 반 스푼 줄이니 딱!" /></label>' +
+      '<div class="rv-field"><span>사진 <em>선택</em></span>' +
+        '<div class="rv-photo-row"><button class="rv-photo" type="button" data-act="rv-photo">📷 사진 추가</button>' +
+        '<div class="rv-photo-prev" id="rvPhotoPrev"></div></div></div>' +
+      '<button class="rv-submit" type="button" data-act="rv-save">올리기</button>' +
+      '<p class="rv-note">한 줄 후기는 지금 이 기기에만 저장돼요.</p>' +
+    '</div>';
+    document.body.appendChild(sheet);
+    sheet.addEventListener('click', function (e) { if (e.target === sheet) closeReviewSheet(); });
+    return sheet;
+  }
+  function openReviewSheet(rid) {
+    const sheet = rvSheetEl();
+    RV_PENDING.img = '';
+    rvRenderPhoto('sheet');
+    const sel = document.getElementById('rvRecipe');
+    const txt = document.getElementById('rvText');
+    if (rid) {
+      const r = byId(rid) || (PUB.loaded ? pubById(rid) : null);
+      if (r && !sel.querySelector('option[value="' + rid + '"]')) {
+        const o = document.createElement('option');
+        o.value = rid; o.textContent = r.name; sel.appendChild(o);
+      }
+      sel.value = rid;
+    } else sel.value = '';
+    if (txt) txt.value = '';
+    sheet.hidden = false;
+    ovOpen('rv', closeReviewSheet);
+    setTimeout(function () { if (txt) txt.focus(); }, 60);
+  }
+  function closeReviewSheet() {
+    const s = document.getElementById('rvSheet');
+    if (s) s.hidden = true;
+    ovClose('rv');
+  }
+  function rvAdd(rid, text, img) {
+    const r = byId(rid) || (PUB.loaded ? pubById(rid) : null);
+    if (!r) { toast('요리를 찾지 못했어요'); return false; }
+    const list = rvLoad();
+    list.unshift({ id: 'rv' + Date.now(), rid: r.id, rname: (r.dish || r.name), text: text, img: img || '', who: rvWho(), t: Date.now() });
+    if (list.length > 200) list.length = 200;
+    if (!rvSave(list)) { toast('후기를 저장하지 못했어요. 기기 저장 공간을 확인해 주세요'); return false; }
+    return true;
+  }
+  function rvSubmitSheet() {
+    const sel = document.getElementById('rvRecipe');
+    const txt = document.getElementById('rvText');
+    const rid = sel ? sel.value : '';
+    const v = txt ? txt.value.trim() : '';
+    if (!rid) { toast('어떤 요리였는지 골라 주세요'); if (sel) sel.focus(); return; }
+    if (!v) { toast('한 줄 후기를 적어 주세요'); if (txt) txt.focus(); return; }
+    if (!rvAdd(rid, v.slice(0, 80), RV_PENDING.img)) return;
+    RV_PENDING.img = '';
+    closeReviewSheet();
+    route(true);
+    toast('한 줄 후기를 남겼어요');
+  }
+  function rvSubmitInline(rid) {
+    const inp = document.getElementById('rvOne');
+    const v = inp ? inp.value.trim() : '';
+    if (!rid) return;
+    if (!v) { toast('한 줄 후기를 적어 주세요'); if (inp) inp.focus(); return; }
+    const img = (RV_INLINE.rid === rid) ? RV_INLINE.img : '';
+    if (!rvAdd(rid, v.slice(0, 80), img)) return;
+    RV_INLINE.img = ''; RV_INLINE.rid = '';
+    route(true);
+    toast('한 줄 후기를 남겼어요');
   }
 
   /* ── 화면: 공개 레시피 상세 (v1.2 · 원스크린 + 한국어 번역) ── */
@@ -1649,6 +1888,7 @@
 
       (window.S3X ? window.S3X.downloadBtn(r) : '') +
       recipeShopSec(r) +
+      memoReviewBlock(r) +
       ((r.steps || []).length > 12 ? '' : '<div class="foot"><p>삼둥3합 · 공개 레시피(한국어 번역)</p></div>') +
     '</div>';
   }
@@ -2895,7 +3135,34 @@
       } else { toast('복사할 수 없는 환경이에요'); }
       return;
     }
+    /* ── v2.9.10 · 2026-12-22 한 줄 후기 · 나만 보는 요리 메모 ── */
+    if (act === 'rv-open') { e.preventDefault(); openReviewSheet(el.dataset.rid || ''); return; }
+    if (act === 'rv-close') { closeReviewSheet(); return; }
+    if (act === 'rv-photo') { rvAskPhoto('sheet', ''); return; }
+    if (act === 'rv-photo-inline') { rvAskPhoto('inline', el.dataset.rid || ''); return; }
+    if (act === 'rv-photo-del') {
+      if (el.dataset.kind === 'inline') { RV_INLINE.img = ''; RV_INLINE.rid = ''; }
+      else RV_PENDING.img = '';
+      rvRenderPhoto(el.dataset.kind === 'inline' ? 'inline' : 'sheet');
+      return;
+    }
+    if (act === 'rv-save') { rvSubmitSheet(); return; }
+    if (act === 'rv-send') { rvSubmitInline(el.dataset.rid || ''); return; }
   }
+
+  /* 🔒 나만 보는 요리 메모 — 적는 대로 바로 이 기기에 자동 저장 */
+  document.addEventListener('input', function (e) {
+    const t = e.target;
+    if (!t || t.id !== 'rvMemo') return;
+    const rid = t.dataset.rid || '';
+    if (!rid) return;
+    const ok = mmSave(rid, t.value);
+    const ind = document.getElementById('rvMemoSaved');
+    if (ind) {
+      ind.textContent = ok ? '저장됨 ✓' : '저장 실패';
+      ind.classList.add('is-on');
+    }
+  }, false);
 
   document.addEventListener('click', function (e) {
     const el = e.target.closest ? e.target.closest('[data-act]') : null;
@@ -2969,11 +3236,21 @@
     $('#sortClose').addEventListener('click', closeSortSheet);
   }
   document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target && e.target.id === 'rvText') { e.preventDefault(); rvSubmitSheet(); return; }
+    if (e.key === 'Enter' && e.target && e.target.id === 'rvOne') {
+      e.preventDefault();
+      const box = e.target.closest ? e.target.closest('.memo-input') : null;
+      const btn = box ? box.querySelector('[data-act="rv-send"]') : null;
+      rvSubmitInline(btn ? (btn.dataset.rid || '') : '');
+      return;
+    }
     if (e.key !== 'Escape') return;
     if (shortSheet && !shortSheet.hidden) closeShort();
     if (previewSheet && !previewSheet.hidden) closePreview();
     if (sortSheet && !sortSheet.hidden) closeSortSheet();
     if (tipCardSheet && !tipCardSheet.hidden) closeTipCard();
+    const rvS = document.getElementById('rvSheet');
+    if (rvS && !rvS.hidden) closeReviewSheet();
   });
 
   /* ── 글씨 크기 ──────────────────────────────────────────── */
