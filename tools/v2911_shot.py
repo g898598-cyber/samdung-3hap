@@ -144,6 +144,7 @@ with sync_playwright() as p:
       gridN: document.querySelectorAll('#resultArea .grid .card').length,
       chip: (document.querySelector('.chip--theme') || {}).innerText,
     })"""), ensure_ascii=False))
+    pg.screenshot(path=os.path.join(OUT, MODE + "-07-soup-list.png"))
     pg.locator(".chip--theme").click()
     pg.wait_for_timeout(700)
     print("THEME CLEAR", json.dumps(pg.evaluate("""() => ({hash: location.hash, themes: !!document.querySelector('.x-themes'), gridTitle: (document.querySelector('.filterbar__title')||{}).innerText})"""), ensure_ascii=False))
