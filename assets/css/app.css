@@ -4132,3 +4132,47 @@ html.large .pcats .pcat__l { font-size: .66rem; }
   box-shadow: 0 3px 10px -4px rgba(180, 60, 15, .6);
 }
 html.large .x-cal__badge { font-size: .86rem; }
+
+/* ══════════════════════════════════════════════════════════════
+   v2.9.11 · 2026-12-22 대표님 [#82528] 최종 승인 — 홈 상황별 가로 테마 줄 3줄
+   확정 시안: downloads/삼둥3합_홈_테마줄_시안_20261222.png 그대로
+   ⏱️ 10분 뚝딱 한 끼 · 🍱 들고 나가는 도시락 · 🍲 뜨끈한 국·찌개
+   위치: .phe(후기 카드 + 오늘의 요리 달력) 바로 아래, .filterbar 바로 위
+   ══════════════════════════════════════════════════════════════ */
+.x-themes { margin: 13px 0 0; }
+.x-theme { margin: 0 0 14px; }
+.x-theme:last-child { margin-bottom: 0; }
+.x-theme__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 8px; }
+.x-theme__t { display: flex; align-items: center; gap: 5px; min-width: 0; margin: 0; font-size: 15px; font-weight: 800; color: #1E1A15; letter-spacing: -0.045em; line-height: 1.2; white-space: nowrap; }
+.x-theme__t .xi { font-size: 14px; line-height: 1; }
+.x-theme__more { flex: none; display: inline-flex; align-items: center; gap: 3px; padding: 8px 2px 8px 8px; margin: -8px -2px -8px 0; border: 0; background: none; font-family: inherit; font-size: 11.5px; font-weight: 700; color: #7B7062; letter-spacing: -0.02em; white-space: nowrap; cursor: pointer; }
+.x-theme__more b { font-weight: 800; color: #5F5344; }
+.x-theme__more .ar { font-size: 15px; font-weight: 700; line-height: 1; color: #8B8174; margin-top: -2px; }
+.x-theme__more:active { opacity: .6; }
+.x-theme__rail { display: flex; gap: 10px; margin: 0 -18px; padding: 0 18px; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.x-theme__rail::-webkit-scrollbar { display: none; }
+.x-tcard { position: relative; flex: none; width: 140px; display: block; }
+.x-tcard__img { position: relative; display: block; width: 140px; height: 100px; border-radius: 14px; overflow: hidden; background: #EDE7DC; box-shadow: 0 6px 14px -11px rgba(38, 30, 22, .75); }
+.x-tcard__img img { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(1.20) contrast(0.93) saturate(0.86) !important; }
+.x-tcard:active .x-tcard__img img { filter: brightness(1.22) contrast(0.93) saturate(0.86) !important; }
+.x-tcard__fav { position: absolute; right: 6px; top: 6px; width: 25px; height: 25px; border-radius: 50%; display: grid; place-items: center; padding: 0; border: 0; background: rgba(255, 255, 255, .92); color: #6B6862; box-shadow: 0 2px 6px rgba(0, 0, 0, .16); cursor: pointer; }
+.x-tcard__fav svg { width: 13px; height: 13px; }
+.x-tcard__fav.is-on { color: var(--brand); }
+.x-tcard__fav.is-on svg { fill: var(--brand); stroke: var(--brand); }
+.x-tcard__fav:active { transform: scale(.9); }
+.x-tcard__body { display: block; text-decoration: none; color: inherit; }
+.x-tcard__n { display: block; margin: 6px 1px 0; font-size: 12.5px; font-weight: 700; color: #211D18; letter-spacing: -0.035em; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.x-tcard__m { display: block; margin: 2px 1px 0; font-size: 10px; font-weight: 600; color: #8F8679; letter-spacing: -0.02em; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.x-tcard__m em { font-style: normal; font-weight: 800; color: #6B5C4A; }
+html.large .x-theme__t { font-size: 16px; }
+html.large .x-theme__more { font-size: 12.5px; }
+html.large .x-tcard__n { font-size: 14px; }
+html.large .x-tcard__m { font-size: 11px; }
+@media (max-width: 359px) {
+  .x-tcard, .x-tcard__img { width: 128px; }
+  .x-tcard__img { height: 92px; }
+  .x-tcard__n { font-size: 12px; }
+}
+/* 테마 필터 목록으로 들어왔을 때 — 풀기 칩 */
+body.is-pro-home .chip--theme,
+body.is-pro-home .chip--theme.is-on { background: #FFF1E8 !important; border: 1px solid #F3C6B1 !important; color: #B4400F !important; font-weight: 700 !important; }
