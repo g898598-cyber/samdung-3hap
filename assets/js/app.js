@@ -3067,11 +3067,16 @@
     const savedPref = JSON.parse(localStorage.getItem('s3hap.v1') || '{}');
     if (savedPref && savedPref.bgm === 'off') store.bgm = 'off';
   } catch (e) { }
-  /* v2.6.2 · 앱에 들어오면 BGM 이 바로 깔리고, 볼륨은 예전(0.55)의 절반 아래인 0.25 로 은은하게 */
+  /* v2.6.2 · 볼륨은 예전(0.55)의 절반 아래인 0.25 로 은은하게
+     v2.9.9 (#81110) · 앱을 열거나 화면을 옮길 때는 소리가 나지 않는다.
+     사용자가 [🎵 음악감상] 버튼을 직접 눌러 켠(bgmUserOn) 뒤에만 이어진다. */
   const BGM_VOLUME = 0.25;
   let bgmUnlockArmed = false;
   let bgmHoldFired = false;              // 길게 눌러 곡을 넘겼으면 뒤따라오는 click 은 무시
   let bgmResumeAfterVideo = false;       // 영상 소리 때문에 잠시 멈춘 경우, 닫으면 다시 켠다
+  let bgmUserOn = false;                 // v2.9.9 — [음악감상] 버튼 클릭으로 켠 상태에서만 true
+  let bgmUserGesture = false;            // v2.9.9 — 버튼 클릭 핸들러가 실행 중인 순간에만 true
+  function bgmWithGesture(fn) { bgmUserGesture = true; try { return fn(); } finally { bgmUserGesture = false; } }
 
   function bgmPaint() {
     if (!bgmEl) return;
@@ -3111,6 +3116,8 @@
   }
   function bgmPlay(silent) {
     if (!bgmEl) return;
+    /* v2.9.9 (#81110·#81122) — [음악감상] 버튼을 직접 누른 순간이 아니면 절대 재생하지 않는다 */
+    if (!bgmUserGesture && !bgmUserOn) { bgmState.on = false; bgmPaint(); return; }
     if (!bgmState.started) {
       bgmState.started = true;
       bgmLoad(bgmState.idx);
@@ -3120,7 +3127,7 @@
     const p = bgmEl.play();
     if (p && p.catch) p.catch(function () {
       /* 브라우저가 소리를 막았다 — 다음에 버튼을 누를 때 다시 시도한다(자동 재생은 하지 않는다) */
-      bgmState.on = false; bgmPaint();
+      bgmState.on = false; bgmUserOn = false; bgmPaint();
     });
     store.bgm = 'on'; saveStore();
   }
@@ -3128,15 +3135,18 @@
   function bgmToggle() {
     if (!bgmEl) return;
     if (bgmState.on) {
+      bgmUserOn = false;
       bgmEl.pause();
       store.bgm = 'off'; saveStore();
       return;
     }
+    bgmUserOn = true;
     bgmPlay();
   }
 
   function bgmNext(silent) {
     if (!bgmEl) return;
+    if (!bgmUserGesture && !bgmUserOn) return;   /* v2.9.9 — 버튼 클릭·켜 둔 곡의 다음 곡일 때만 */
     bgmState.started = true;
     bgmLoad(bgmState.idx + 1);
     bgmPlay();
@@ -3168,7 +3178,7 @@
       clearTimeout(hold);
       hold = setTimeout(function () {
         bgmHoldFired = true;
-        bgmNext();
+        if (bgmState.on || bgmUserOn) bgmWithGesture(function () { bgmNext(); });
       }, 550);
     });
     ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) {
@@ -3177,7 +3187,7 @@
     el.addEventListener('contextmenu', function (e) { e.preventDefault(); });
     el.addEventListener('click', function () {
       if (bgmHoldFired) { bgmHoldFired = false; return; }
-      bgmToggle();
+      bgmWithGesture(bgmToggle);
     });
   }
 
@@ -3201,15 +3211,16 @@
     if (bgmNextEl) bgmNextEl.addEventListener('click', function (e) {
       e.preventDefault();
       e.stopPropagation();
-      bgmNext();
+      if (bgmState.on || bgmUserOn) bgmWithGesture(function () { bgmNext(); });
     });
     bgmPaint();
-    /* v2.9.2 · 앱에 들어와도 음악은 켜지 않는다 — [🎵 음악감상] 을 눌렀을 때만 재생 */
+    /* v2.9.2 · v2.9.9 (#81110·#81122) · 앱에 들어와도 음악은 켜지 않는다 — [🎵 음악감상] 을 직접 눌렀을 때만 재생 */
     if ('mediaSession' in navigator && navigator.mediaSession && navigator.mediaSession.setActionHandler) {
       try {
-        navigator.mediaSession.setActionHandler('play', bgmPlay);
+        /* v2.9.9 (#81110) — 잠금 화면·이어폰 버튼의 재생(play)은 [음악감상] 버튼을 누른 것으로 보지 않는다 → 재생 연결 안 함 */
+        navigator.mediaSession.setActionHandler('play', function () { });
         navigator.mediaSession.setActionHandler('pause', function () { bgmEl.pause(); });
-        navigator.mediaSession.setActionHandler('nexttrack', bgmNext);
+        navigator.mediaSession.setActionHandler('nexttrack', function () { if (bgmUserOn) bgmWithGesture(function () { bgmNext(true); }); });
       } catch (e) { }
     }
   }
