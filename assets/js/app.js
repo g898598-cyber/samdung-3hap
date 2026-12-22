@@ -254,6 +254,7 @@
     fast: false,
     sort: '추천 순',
     world: null,        // null=한식 중심, '중식'|'일식'|'양식'|'기타'
+    theme: null,        // v2.9.11 · 홈 상황별 가로 테마 줄 필터 ('fast'|'lunch'|'soup')
     page: 1,
     spage: 1,
     detailId: null,
@@ -325,7 +326,17 @@
   }
   function listRecipes() {
     const tk = tokens();
+    /* v2.9.11 · 홈 상황별 가로 테마 줄에서 들어온 목록 (검색 중에는 테마를 풀고 전체에서 찾는다) */
+    let themeOrder = null;
+    if (state.theme && !tk.length) {
+      const th = themeById(state.theme);
+      if (th) {
+        themeOrder = {};
+        themeRecipes(th).forEach(function (r, i) { themeOrder[r.id] = i; });
+      }
+    }
     let out = RECIPES.filter(function (r) {
+      if (themeOrder && themeOrder[r.id] === undefined) return false;
       if (state.cat !== '전체' && (r.cats || []).indexOf(state.cat) === -1) return false;
       if (r === SNACK_WRAP && state.cat === '전체' && tk.length === 1 && tk[0] === '치킨') return false;
       if (state.cat === '디저트' && state.party && (r.party || []).indexOf(state.party) === -1) return false;
@@ -360,6 +371,8 @@
       out = out.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
     } else {
       out = out.slice().sort(function (a, b) {
+        /* v2.9.11 · 테마 목록은 가로 테마 줄과 같은 순서(시안 앞줄 → 추천 순)로 */
+        if (themeOrder) return themeOrder[a.id] - themeOrder[b.id];
         /* v2.6.3 · 디저트 '전체' 에서는 진짜 디저트(디저트가 첫 분류)를 먼저,
            명절·파티 음식(잡채·갈비찜처럼 다른 분류에서 온 요리)은 뒤에 둔다. */
         if (state.cat === '디저트') {
@@ -836,10 +849,92 @@
     '</section>';
   }
 
+  /* ══ v2.9.11 · 2026-12-22 대표님 [#82528] 최종 승인 — 홈 상황별 가로 테마 줄 3줄
+     확정 시안: downloads/삼둥3합_홈_테마줄_시안_20261222.png 그대로
+     · 위치: 💬 해봤어요! 한 줄 후기 + 오늘의 요리 달력 바로 아래, .filterbar 바로 위
+     · 실제 data.js 자체 레시피·사진만 (타사 로고·광고 0건)
+     · 카드 → #r/<id> 상세 · 우상단 ♥ → 기존 찜(data-act="fav") · 레시피 N개 › → 테마 필터 목록 ══ */
+  const HOME_THEMES = [
+    { id: 'fast', ico: '⏱️', title: '10분 뚝딱 한 끼',
+      match: function (r) {
+        return (r.time || 99) <= 10 && (r.cats || []).some(function (c) {
+          return c === '밥' || c === '면' || c === '국' || c === '메인요리';
+        });
+      },
+      lead: ['tuna-mayo-deopbap', 'spam-mayo', 'ganjang-gyeranbap', 'bibim-myeon', 'gyeran-guk', 'jjajang-ramyeon'],
+      ing: { 'tuna-mayo-deopbap': '참치캔·오이', 'spam-mayo': '스팸·계란', 'ganjang-gyeranbap': '달걀·버터', 'bibim-myeon': '오이·달걀', 'gyeran-guk': '달걀·대파', 'jjajang-ramyeon': '양파·달걀' } },
+    { id: 'lunch', ico: '🍱', title: '들고 나가는 도시락',
+      ids: ['gimbap', 'tuna-jumeokbap', 'club-sandwich', 'gilgeori-toast', 'gyeranmari', 'eomuk-bokkeum', 'sausage-bokkeum', 'burrito', 'vienna-roll'],
+      ing: { 'gimbap': '김·계란', 'tuna-jumeokbap': '참치캔·김가루', 'club-sandwich': '식빵·닭가슴살', 'gilgeori-toast': '식빵·달걀', 'gyeranmari': '달걀·당근', 'eomuk-bokkeum': '어묵·양파', 'burrito': '토르티야·소고기' } },
+    { id: 'soup', ico: '🍲', title: '뜨끈한 국·찌개',
+      match: function (r) {
+        return (r.cats || []).some(function (c) { return c === '국' || c === '찌개'; });
+      },
+      lead: ['kimchi-jjigae', 'sundubu-jjigae', 'doenjang-jjigae', 'budae-jjigae', 'miyeokguk', 'tteokguk'],
+      ing: { 'kimchi-jjigae': '묵은지·두부', 'sundubu-jjigae': '순두부·바지락', 'doenjang-jjigae': '두부·애호박', 'budae-jjigae': '스팸·김치', 'miyeokguk': '미역·소고기', 'tteokguk': '가래떡·소고기' } }
+  ];
+  function themeById(id) {
+    for (let i = 0; i < HOME_THEMES.length; i++) if (HOME_THEMES[i].id === id) return HOME_THEMES[i];
+    return null;
+  }
+  function themeRecipes(th) {
+    if (!th) return [];
+    if (th.ids) return th.ids.map(function (id) { return byId(id); }).filter(Boolean);
+    const all = RECIPES.filter(th.match);
+    /* 시안의 앞줄 카드(lead)를 먼저, 나머지는 추천 순(rank)대로 */
+    const lead = (th.lead || []).map(function (id) { return byId(id); }).filter(function (r) { return r && all.indexOf(r) > -1; });
+    const rest = all.filter(function (r) { return lead.indexOf(r) === -1; }).sort(function (a, b) { return (a.rank || 0) - (b.rank || 0); });
+    return lead.concat(rest);
+  }
+  /* 카드 둘째 줄의 핵심 재료 2개 — 실제 ingredients.main 이름에서만 뽑는다 */
+  const THEME_SKIP_ING = ['물', '온수', '찬물', '얼음', '뜨거운 물', '소금', '굵은소금', '설탕', '후추', '식용유', '깨', '통깨', '참기름', '밥', '김가루', '다시마', '멸치', '육수', '사골육수', '밀가루'];
+  function themeIngText(r) {
+    const out = [];
+    const main = (r.ingredients && r.ingredients.main) || [];
+    for (let i = 0; i < main.length && out.length < 2; i++) {
+      let n = String(main[i].n || '').replace(/\(.*?\)/g, '').trim();
+      if (!n || THEME_SKIP_ING.indexOf(n) > -1) continue;
+      n = n.replace(/^(삶은|데친|다진|썬|불린|구운|익힌|손질)\s*/, '');
+      const w = n.split(/\s+/);
+      if (w.length > 1 && w[0].length >= 2 && ['돼지', '소', '닭', '한우'].indexOf(w[0]) === -1) n = w[0];
+      if (!n || THEME_SKIP_ING.indexOf(n) > -1 || out.indexOf(n) > -1) continue;
+      out.push(n);
+    }
+    return out.join('·');
+  }
+  function themeCardHTML(r, th) {
+    const on = store.fav.indexOf(r.id) > -1;
+    const nm = String(r.dish || r.name || '');
+    const ing = (th.ing && th.ing[r.id]) || themeIngText(r) || r.difficulty || '';
+    return '<div class="x-tcard">' +
+      '<a class="x-tcard__img" href="#r/' + r.id + '" aria-label="' + esc(r.name) + ' 레시피 열기">' +
+        '<img src="' + r.image + '" alt="' + esc(nm) + '" loading="lazy" decoding="async" />' +
+      '</a>' +
+      '<button class="x-tcard__fav' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="' + esc(r.name) + ' 찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
+      '<a class="x-tcard__body" href="#r/' + r.id + '">' +
+        '<span class="x-tcard__n">' + esc(nm) + '</span>' +
+        '<span class="x-tcard__m"><em>' + esc(r.time) + '분</em> · ' + esc(ing) + '</span>' +
+      '</a>' +
+    '</div>';
+  }
+  function homeThemes() {
+    return '<section class="x-themes" aria-label="상황별 가로 테마">' + HOME_THEMES.map(function (th) {
+      const arr = themeRecipes(th);
+      if (!arr.length) return '';
+      return '<div class="x-theme" data-theme="' + th.id + '">' +
+        '<div class="x-theme__head">' +
+          '<h2 class="x-theme__t"><span class="xi" aria-hidden="true">' + th.ico + '</span>' + esc(th.title) + '</h2>' +
+          '<button class="x-theme__more" type="button" data-act="theme" data-theme="' + th.id + '" aria-label="' + esc(th.title) + ' 레시피 ' + arr.length + '개 모아 보기">레시피 <b>' + arr.length + '개</b> <span class="ar" aria-hidden="true">›</span></button>' +
+        '</div>' +
+        '<div class="x-theme__rail" aria-label="' + esc(th.title) + ' 레시피">' + arr.map(function (r) { return themeCardHTML(r, th); }).join('') + '</div>' +
+      '</div>';
+    }).join('') + '</section>';
+  }
+
   function viewHome() {
     const list = listRecipes();
     const tk = tokens();
-    const isDefault = !tk.length && !state.world;
+    const isDefault = !tk.length && !state.world && !state.theme;
     const plainHome = isDefault && (!state.cat || state.cat === '전체');
     const showHero = plainHome;
 
@@ -916,12 +1011,15 @@
     }
 
     /* 기본 화면 제목 줄 — 시안의 '지금 많이 찾는 집밥' + 개수 */
+    const thNow = state.theme ? themeById(state.theme) : null;
     const barTitle = state.world
       ? esc(state.world) + ' <span>' + (PUB.loaded ? pubCount(state.world === '기타' ? '동남아·기타' : state.world) : '') + '</span>'
       : (tk.length ? '검색 결과 <span>' + (list.length + (PUB.loaded ? searchPublic(60).length : 0)) + '</span>'
-        : ((state.cat && state.cat !== '전체')
-          ? esc(state.cat) + (state.party ? ' · ' + esc((DESSERT_SUBS.filter(function (x) { return x.id === state.party; })[0] || {}).label || state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length + '가지 요령' : list.length) + '</span>'
-          : '지금 많이 찾는 집밥 <span>' + allCount().toLocaleString() + '개</span>'));
+        : (thNow
+          ? thNow.ico + ' ' + esc(thNow.title) + ' <span>' + list.length + '개</span>'
+          : ((state.cat && state.cat !== '전체')
+            ? esc(state.cat) + (state.party ? ' · ' + esc((DESSERT_SUBS.filter(function (x) { return x.id === state.party; })[0] || {}).label || state.party) : '') + ' <span>' + (state.cat === '꿀팁' ? TIPS.length + '가지 요령' : list.length) + '</span>'
+            : '지금 많이 찾는 집밥 <span>' + allCount().toLocaleString() + '개</span>')));
 
     return '' +
       '<div class="page page--pro">' +
@@ -933,10 +1031,12 @@
         (plainNow ? bigRow() : '') +
         tabs +
         (showHero ? homeReviews() : '') +
+        (showHero ? homeThemes() : '') +
         (isDefault && state.cat === '디저트' ? '<div class="pchips">' + dessertChips + '</div>' : '') +
         '<div class="filterbar">' +
           '<h2 class="filterbar__title">' + barTitle + '</h2>' +
           '<div class="filters">' +
+            (thNow ? '<button class="chip chip--theme is-on" type="button" data-act="theme-clear" aria-label="' + esc(thNow.title) + ' 테마 풀고 전체 보기">' + thNow.ico + ' ' + esc(thNow.title) + ' ✕</button>' : '') +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip chip--chicken" type="button" data-act="chicken">🍗 치킨</button>' : '') +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip' + (state.fast ? ' is-on' : '') + '" type="button" data-act="fast" aria-pressed="' + state.fast + '">' + I.clock + '20분 이내</button>' : '') +
             (!state.world && !tk.length && state.cat !== '꿀팁' ? '<button class="chip chip--select" type="button" data-act="sort">' + esc(state.sort) + '</button>' : '') +
@@ -2790,7 +2890,7 @@
     const filters = $('.filters');
     if (filters) filters.style.display = (tk.length || state.world) ? 'none' : '';
     /* 검색·세계요리 중에는 오늘의 추천을 접는다 (확정 시안: 홈 기본 화면에서만) */
-    ['.phero', '.pcats', '.phe', '.pquick', '.pmain'].forEach(function (sel) {
+    ['.phero', '.pcats', '.phe', '.x-themes', '.pquick', '.pmain'].forEach(function (sel) {
       const els = document.querySelectorAll('#view .page > ' + sel);
       for (let i = 0; i < els.length; i++) els[i].style.display = (tk.length || state.world) ? 'none' : '';
     });
@@ -2872,13 +2972,13 @@
   function snap(y0) {
     return {
       cat: state.cat, party: state.party, q: state.q, world: state.world,
-      sort: state.sort, fast: state.fast, page: state.page || 1, spage: state.spage || 1,
+      sort: state.sort, fast: state.fast, theme: state.theme, page: state.page || 1, spage: state.spage || 1,
       hash: location.hash || '#home', y: (typeof y0 === 'number' ? y0 : (window.scrollY || 0))
     };
   }
   function navKey() {
     return JSON.stringify([state.cat, state.party, state.q, state.world, state.sort,
-      state.fast, state.page, state.spage, location.hash]);
+      state.fast, state.theme, state.page, state.spage, location.hash]);
   }
   function applySnap(s) {
     if (!s) return;
@@ -2888,6 +2988,7 @@
     state.world = s.world || null;
     if (s.sort) state.sort = s.sort;
     state.fast = !!s.fast;
+    state.theme = s.theme || null;
     state.page = s.page || 1;
     state.spage = s.spage || 1;
     if (location.hash !== (s.hash || '#home')) setHash(s.hash || '#home');
@@ -2909,7 +3010,7 @@
     catch (e) { location.hash = h; }
   }
   const NAV_ACTS = { cat: 1, party: 1, world: 1, time: 1, chicken: 1, 'clear-q': 1,
-    'reset-filters': 1, fast: 1, sort: 1, tip: 1 };
+    'reset-filters': 1, fast: 1, sort: 1, tip: 1, theme: 1, 'theme-clear': 1 };
   const MODAL_ACTS = {};   /* v2.7.1 · 모달은 열릴 때 스스로 history 한 칸을 쌓는다(이중 기록 방지) */
 
   function handleClickAct(e) {
@@ -2934,6 +3035,7 @@
       if (state.cat === next && next !== '김치') { /* 같은 버튼을 다시 눌러도 그대로 */ }
       state.cat = next;
       state.party = null;
+      state.theme = null;
       state.page = 1;
       setHash('#home');
       route();
@@ -2946,6 +3048,7 @@
       state.page = 1;
       state.q = '';
       state.fast = false;
+      state.theme = null;
       state.cat = '전체';
       if (!PUB.loaded) loadPublic();
       setHash('#home');
@@ -2964,7 +3067,7 @@
       return;
     }
     if (act === 'chicken') {
-      state.q = '치킨'; state.cat = '전체'; state.page = 1; state.spage = 1;
+      state.q = '치킨'; state.cat = '전체'; state.theme = null; state.page = 1; state.spage = 1;
       route(true);
       const q = $('#q'); if (q) q.value = '치킨';
       return;
@@ -2973,6 +3076,27 @@
       state.fast = !state.fast;
       state.page = 1;
       route(true);
+      return;
+    }
+    /* ── v2.9.11 · 홈 상황별 가로 테마 줄 — '레시피 N개 ›' → 테마 필터 목록 · 칩 ✕ → 해제 ── */
+    if (act === 'theme') {
+      e.preventDefault();
+      const th = themeById(el.dataset.theme);
+      if (!th) return;
+      state.theme = th.id;
+      state.cat = '전체'; state.party = null; state.fast = false;
+      state.q = ''; state.world = null; state.page = 1; state.spage = 1; state.sort = '추천 순';
+      setHash('#home');
+      route();
+      toast(th.ico + ' ' + th.title + ' · 레시피 ' + themeRecipes(th).length + '개를 모아 봤어요');
+      return;
+    }
+    if (act === 'theme-clear') {
+      e.preventDefault();
+      state.theme = null;
+      state.page = 1;
+      setHash('#home');
+      route();
       return;
     }
     if (act === 'sort') { openSortSheet(); return; }
@@ -2997,7 +3121,7 @@
     }
     if (act === 'reset-filters') {
       state.q = ''; state.cat = '전체'; state.party = null; state.fast = false; state.sort = '추천 순';
-      state.world = null; state.page = 1; state.spage = 1;
+      state.world = null; state.theme = null; state.page = 1; state.spage = 1;
       route();
       toast('전체 레시피를 보여 드려요');
       return;
@@ -3006,6 +3130,7 @@
       const max = Number(el.dataset.max);
       state.fast = max <= 20;
       state.cat = '전체';
+      state.theme = null;
       state.sort = '추천 순';
       state.world = null;
       setHash('#home');
@@ -3258,8 +3383,8 @@
   document.addEventListener('click', function (e) {
     const t = e.target.closest ? e.target.closest('.tab') : null;
     if (!t || t.dataset.tab !== 'home') return;
-    if (!state.q && !state.world && !state.fast && state.cat === '전체') return;
-    state.q = ''; state.world = null; state.fast = false; state.cat = '전체'; state.party = null;
+    if (!state.q && !state.world && !state.fast && !state.theme && state.cat === '전체') return;
+    state.q = ''; state.world = null; state.fast = false; state.theme = null; state.cat = '전체'; state.party = null;
     state.page = 1; state.spage = 1;
     if (location.hash === '#home' || location.hash === '') {
       e.preventDefault();
@@ -3511,7 +3636,7 @@
      그래서 항상 ‘문지기’ 히스토리를 하나 쌓아 두고, 뒤로가기가 들어오면 다시 쌓아
      앱이 끝나지 않게 한 뒤 화면을 홈으로 돌린다. */
   (function backGuard() {
-    const HOME = { cat: '전체', party: null, q: '', world: null, fast: false, page: 1, spage: 1, hash: '#home' };
+    const HOME = { cat: '전체', party: null, q: '', world: null, fast: false, theme: null, page: 1, spage: 1, hash: '#home' };
     try {
       history.replaceState({ s3: 'base', st: snap() }, '', location.href);
       history.pushState({ s3: 'st', st: snap() }, '', location.href);
@@ -3608,7 +3733,7 @@
       /* 홈 맨 윗면(필터·검색·카테고리 없음)에서만 종료 — 네이티브가 "한 번 더" 안내 후 끝낸다 */
       const h = String(location.hash || '#home').replace(/^#/, '');
       const root = (h === '' || h === 'home') && state.cat === '전체' && !state.party &&
-        !state.q && !state.world && !state.fast && (state.page || 1) === 1 &&
+        !state.q && !state.world && !state.fast && !state.theme && (state.page || 1) === 1 &&
         (state.sort || '추천 순') === '추천 순';
       if (root) return 'exit';
       history.back();
