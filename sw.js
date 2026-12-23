@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.11';
+const VERSION = 's3hap-v2.9.12';
 const SHELL = [
   './',
   './index.html',
@@ -67,7 +67,9 @@ self.addEventListener('install', function (e) {
 self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
-      return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+      // 이 앱(삼둥3합)의 옛 버전 캐시만 전부 삭제한다. (같은 github.io origin 을 쓰는 다른 앱 캐시는 건드리지 않음)
+      var isOurs = function (k) { return /^(s3hap-|samdung-3hap|3hap-)/.test(k); };
+      return Promise.all(keys.filter(function (k) { return isOurs(k) && k !== VERSION; }).map(function (k) { return caches.delete(k); }));
     }).then(function () { return self.clients.claim(); })
   );
 });
@@ -78,11 +80,11 @@ self.addEventListener('fetch', function (e) {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // 유튜브·네이버 등 외부 링크는 그대로 통과
 
-  // 화면·스크립트·데이터는 네트워크 우선(업데이트가 바로 보이게), 실패하면 캐시
-  const isDoc = req.mode === 'navigate' || /\.(html|js|css|json)$/.test(url.pathname);
+  // 화면·스크립트·스타일·데이터는 네트워크 우선 + 브라우저 HTTP 캐시도 건너뛴다(업데이트가 바로 보이게). 실패하면 캐시
+  const isDoc = req.mode === 'navigate' || /\/$/.test(url.pathname) || /\.(html|js|css|json)$/.test(url.pathname);
   if (isDoc) {
     e.respondWith(
-      fetch(req).then(function (res) {
+      fetch(req, { cache: 'no-store' }).then(function (res) {
         if (res && res.ok) {
           const copy = res.clone();
           caches.open(VERSION).then(function (c) { c.put(req, copy); });
