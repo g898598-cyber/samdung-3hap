@@ -3768,10 +3768,44 @@
     })
     .catch(function () { });
 
-  // 서비스워커 (http/https 에서만)
+  // 서비스워커 (http/https 에서만) — 앱을 열거나 다시 볼 때마다 업데이트를 확인하고, 새 버전이 제어권을 잡으면 한 번만 새로고침한다.
   if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () { });
+    var swHadController = !!navigator.serviceWorker.controller; // 앱을 처음 설치한 직후(컨트롤러 없음)인지 구분
+    var SW_RELOAD_KEY = 's3hap-sw-reloaded';
+    var swReloadTimer = null;
+    // 새로고침 뒤 일정 시간이 지나면 플래그를 지워, 다음 업데이트 때도 한 번 더 새로고침될 수 있게 한다(루프 방지용 1회 플래그).
+    try {
+      if (sessionStorage.getItem(SW_RELOAD_KEY)) {
+        swReloadTimer = setTimeout(function () { try { sessionStorage.removeItem(SW_RELOAD_KEY); } catch (e) { } }, 4000);
+      }
+    } catch (e) { }
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!swHadController) { swHadController = true; return; } // 첫 설치·클레임은 새로고침 불필요
+      var already = false;
+      try { already = !!sessionStorage.getItem(SW_RELOAD_KEY); } catch (e) { already = true; }
+      if (already) return; // 루프 방지
+      try { sessionStorage.setItem(SW_RELOAD_KEY, '1'); } catch (e) { return; }
+      location.reload();
     });
+    var swReg = null;
+    var swCheckUpdate = function () {
+      if (document.visibilityState === 'hidden') return;
+      if (swReg) { try { swReg.update().catch(function () { }); } catch (e) { } return; }
+      if (navigator.serviceWorker.getRegistration) {
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (reg) { swReg = reg; return reg.update(); }
+        }).catch(function () { });
+      }
+    };
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+        swReg = reg;
+        if (reg.waiting) { try { reg.waiting.postMessage({ type: 'SKIP_WAITING' }); } catch (e) { } }
+        try { reg.update().catch(function () { }); } catch (e) { }
+      }).catch(function () { });
+    });
+    document.addEventListener('visibilitychange', swCheckUpdate); // 앱으로 돌아왔을 때
+    window.addEventListener('focus', swCheckUpdate);               // 창이 다시 활성화될 때
+    window.addEventListener('pageshow', function (ev) { if (ev.persisted) swCheckUpdate(); }); // bfcache 복귀
   }
 })();
