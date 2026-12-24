@@ -425,3 +425,28 @@
 | 김치 냄비 냄새 없애기 | 국립민속박물관 | KOGL Type 1 | https://commons.wikimedia.org/wiki/File:Banchan_and_kimchi_bowl_01.jpg |
 | 수세미 삶아 소독하기 | Moebius1 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Haushaltsschwaemme.jpg |
 | 남은 와인 요리에 쓰기 | André Karwath | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg |
+
+## 샐러드 20종 (Pexels 무료 라이선스)
+
+| 요리 | 지은이 | 라이선스 | 원본 |
+|---|---|---|---|
+| 그릴 닭가슴살 코브 샐러드 | René Roa | Pexels License | https://www.pexels.com/photo/food-on-table-12261078/ |
+| 아보카도 새우 방울토마토 샐러드 | Nadin Sh | Pexels License | https://www.pexels.com/photo/salad-with-shrimps-on-plate-25315536/ |
+| 그릴 흰살생선 그린빈 샐러드 | Loong Ken | Pexels License | https://www.pexels.com/photo/grilled-fish-steaks-served-with-vegetables-and-sauces-4013725/ |
+| 적양배추 적양파 요거트 슬로 | Engin Akyurt | Pexels License | https://www.pexels.com/photo/vegetable-salad-on-white-ceramic-bowl-7362673/ |
+| 오이 옥수수 새우 요거트 샐러드 | Nadin Sh | Pexels License | https://www.pexels.com/photo/overhead-view-of-a-salad-with-shrimps-and-corn-23645806/ |
+| 브로콜리 파프리카 컬러 샐러드 | Valeria Boltneva | Pexels License | https://www.pexels.com/photo/vegetable-salad-on-a-plate-on-the-table-11213742/ |
+| 허브 알감자 크리미 샐러드 | Valeria Boltneva | Pexels License | https://www.pexels.com/photo/bowl-with-potatoes-18058378/ |
+| 부라타 치즈 방울토마토 샐러드 | Valeria Boltneva | Pexels License | https://www.pexels.com/photo/delicious-burrata-salad-with-fresh-ingredients-31235429/ |
+| 훈제오리 루꼴라 샐러드 | Follow Fauzia | Pexels License | https://www.pexels.com/photo/gourmet-salad-with-roast-duck-in-bangkok-33958130/ |
+| 크래미 아보카도 오이 샐러드 | Luis Yañez | Pexels License | https://www.pexels.com/photo/close-up-on-a-salad-in-the-bowl-26161226/ |
+| 스크램블 에그 토마토 브런치 | Selma Nigar Baştürk | Pexels License | https://www.pexels.com/photo/a-plate-with-scrambled-eggs-tomatoes-and-other-ingredients-27221310/ |
+| 써니사이드 에그 아보카도 브런치 | Daka | Pexels License | https://www.pexels.com/photo/sunny-side-up-and-red-tomatoes-on-a-blue-plate-11229124/ |
+| 삶은계란 토마토 호밀빵 브런치 | Vedih Akbaş | Pexels License | https://www.pexels.com/photo/close-up-shot-of-a-food-on-a-plate-14827255/ |
+| 연어 아보카도 오이 보울 샐러드 | Kei Scampa | Pexels License | https://www.pexels.com/photo/fresh-poke-bowl-on-marble-table-4770328/ |
+| 두부 구이 브로콜리 보울 샐러드 | Tansholpan Barney | Pexels License | https://www.pexels.com/photo/colorful-vegan-buddha-bowl-with-tofu-and-avocado-37074445/ |
+| 치킨 시저 로메인 샐러드 | Nadin Sh | Pexels License | https://www.pexels.com/photo/meat-with-lettuce-20352390/ |
+| 방울토마토 모짜렐라 카프레제 | khezez | Pexels License | https://www.pexels.com/photo/italian-caprese-salad-with-fresh-mozzarella-29935505/ |
+| 베리 키위 그릭요거트 보울 | Antoni Shkraba | Pexels License | https://www.pexels.com/photo/smoothie-bowl-with-fruit-and-nuts-6823325/ |
+| 퀴노아 검은콩 아보카도 보울 | Raphael Loquellano | Pexels License | https://www.pexels.com/photo/salad-in-bowl-16123121/ |
+| 그릭 샐러드 페타 올리브 | Christina Petsos | Pexels License | https://www.pexels.com/photo/top-view-of-a-salad-on-white-plate-14016727/ |
