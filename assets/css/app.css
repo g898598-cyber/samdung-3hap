@@ -4246,3 +4246,9 @@ html.large .x-cal--month .x-cal__d { font-size:calc(var(--cal-text) + 1px); }
 html.large .x-cal--month .x-cal__suffix { font-size:calc(var(--cal-sub) + 1px); }
 @media(min-height:760px) { .x-cal--month[data-weeks="5"] { --cal-row-min:96px; } }
 @media(min-height:850px) { .x-cal--month { --cal-row-min:104px; } }
+
+/* 월간 식단: 화면 내에 가능한 최대한 맞추고 안전 영역과 작은 기기에는 스크롤을 허용. */
+.x-cal--month { height:100vh; height:100dvh; min-height:calc(var(--weeks) * var(--cal-row-min) + 194px + var(--safe-b)); }
+.x-cal__month-group { flex:var(--rows) 1 0; min-height:calc(var(--rows) * var(--cal-row-min) + 14px); }
+.x-cal__month-group:first-of-type { min-height:calc(var(--rows) * var(--cal-row-min) + 27px); }
+.x-cal--month .x-cal__grid { flex:1 1 0; }

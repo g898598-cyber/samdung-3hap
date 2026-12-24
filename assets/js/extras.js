@@ -2133,10 +2133,11 @@
   /* ── ⑦ 오늘의 요리 달력 — 한 달 가정식 식단표 (v2.9.7 · 2026-12-21) ──── */
   var CAL_W = ['일', '월', '화', '수', '목', '금', '토'];
   function calInit() {
-    if (X.calY == null) {
-      var d = new Date();
-      X.calY = d.getFullYear(); X.calM = d.getMonth(); X.calSel = d.getDate();
+    var d=new Date(),monthKey=d.getFullYear()+'-'+d.getMonth();
+    if(X.calY==null || (X.calHomeMonth && X.calHomeMonth!==monthKey)){
+      X.calY=d.getFullYear(); X.calM=d.getMonth(); X.calSel=d.getDate();
     }
+    X.calHomeMonth=monthKey;
   }
   /* v2.9.8 · 2026-12-21 — 달마다 제철·명절 식단(mealPlan.months) + 그 날 명절상(holidays/annual) */
   function calMeal(y, m, dd) {
@@ -2155,7 +2156,7 @@
     return '<span class="x-cal__dish is-plain">' + esc(t) + '</span>';
   }
   /* 승인받은 흰색 한달 달력: 달력 7열, 2주 단위 구분, 식재료 큰글자. */
-  var CAL_SUFFIX = ['된장찌개','김치찌개','된장국','장조림','찌개','볶음탕','볶음','불고기','갈비찜','스테이크','주물럭','겉절이','나물','무침','조림','장아찌','전골','통닭','구이','김치','디저트','치킨','죽','국','탕','찜','전','딥','트리'];
+  var CAL_SUFFIX = ['짜글이','냉국','된장찌개','김치찌개','된장국','장조림','찌개','볶음탕','볶음','불고기','갈비찜','스테이크','주물럭','겉절이','나물','무침','조림','장아찌','전골','통닭','구이','김치','디저트','치킨','죽','국','탕','찜','전','딥','트리'];
   function calName(t) {
     if(t.length<=4) return '<span class="x-cal__name">'+esc(t)+'</span>';
     var head='',tail='';

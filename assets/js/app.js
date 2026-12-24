@@ -742,7 +742,7 @@
   /* 한 끼 식품군 다양성 계획: 2021 한국인을 위한 식생활지침 참고.
      정확한 영양소/나트륨 계산이나 하루 전체 충족을 보장하지 않음. */
   const balancedMainPools={fish:['godeungeo-gui','samchi-gui','galchi-gui','jogi-gui','tuna-steak','honey-butter-salmon','garlic-butter-shrimp'],red:['bossam','sobulgogi','buchae-sal-steak','dwaeji-bulbaek','dwaeji-galbi-jjim','galbi-jjim'],poultry:['jjimdak','dakgalbi','maneul-tongdak','dakbokkeumtang','jamaica-chicken'],bean:['dubu-jorim','dubu-jjageuli'],egg:['gyeran-jjim','gyeranmari']};
-  const balancedSoupMild=['kongnamul-guk','miyeokguk','gamja-guk','bukeo-guk','geundae-guk','baechu-guk','bajirak-guk','honghap-tang','miyeok-oi-naengguk','gyeran-guk'];
+  const balancedSoupMild=['kongnamul-guk','miyeokguk','gamja-guk','bukeo-guk','geundae-guk','baechu-guk','bajirak-guk','honghap-tang','miyeok-oi-naengguk','gyeran-guk','sogogi-muguk','dakgomtang'];
   const balancedSoupSeason=[['baechu-guk','bukeo-guk','honghap-tang','ugeoji-guk'],['baechu-guk','sigeumchi-doenjangguk','bukeo-guk','honghap-tang'],['naengi-doenjangguk','kongnamul-guk','geundae-guk','bajirak-guk'],['naengi-doenjangguk','geundae-guk','bajirak-guk','miyeokguk'],['auk-guk','hobak-doenjangguk','geundae-guk','miyeokguk'],['hobak-doenjangguk','geundae-guk','miyeok-oi-naengguk','kongnamul-guk'],['miyeok-oi-naengguk','jaecheop-guk','kongnamul-guk','gamja-guk'],['miyeok-oi-naengguk','jaecheop-guk','kongnamul-guk','geundae-guk'],['auk-guk','gamja-guk','kongnamul-guk','miyeokguk'],['siraegi-guk','baechu-guk','bukeo-guk','miyeokguk'],['siraegi-guk','baechu-guk','ugeoji-guk','bukeo-guk'],['baechu-guk','bukeo-guk','honghap-tang','ugeoji-guk']];
   const balancedVeg1=['sigeumchi-namul','kongnamul-muchim','gosari-namul','gaji-bokkeum','hobak-bokkeum','oi-muchim','mu-saengchae','gamjachae-bokkeum','garlic-stem-bokkeum'];
   const balancedVeg2=['miyeokjulgi-bokkeum','yeongeun-jorim','ueong-jorim','gamja-jorim','kongjaban','bomdong-geotjeori','baechu-geotjeori','albaeji-geotjeori','baek-kimchi','dongchimi','nabak-kimchi','yeolmu-kimchi','buchu-geotjeori','oi-sobagi'];
@@ -765,7 +765,10 @@
     let slot=0;
     days.forEach((day,i)=>{const h=hols[i],month=day.getMonth(),mp=DATA.mealPlan||{};if(h){plan.set(balancedDateKey(day),{bap:h.bap||null,guk:h.guk||null,main:h.main||null,banchan:h.banchan||[],holiday:h.name||''});return;}
     const g=ordered[slot++],main=take(balancedMainPools[g],Object.values(balancedMainPools).flat(),i*3),salty=balancedHighSaltMain.has(main&&main.id),soups=balancedSoupSeason[month];
-    const guk=take(salty?soups.filter(id=>balancedSoupMild.includes(id)):soups,balancedSoupMild,i*5,id=>(g==='egg'&&id==='gyeran-guk')||(g==='fish'&&['bukeo-guk','bajirak-guk','honghap-tang','jaecheop-guk'].includes(id)));
+    const seasonOK=id=>id!=='miyeok-oi-naengguk'||(month>=5&&month<=8);
+    const mild=balancedSoupMild.filter(seasonOK);
+    const preferred=(salty?soups.filter(id=>mild.includes(id)):soups).filter(seasonOK);
+    const guk=take(preferred,mild,i*5,id=>(g==='egg'&&id==='gyeran-guk')||(g==='fish'&&['bukeo-guk','bajirak-guk','honghap-tang','jaecheop-guk'].includes(id))||(g==='red'&&id==='sogogi-muguk')||(g==='poultry'&&id==='dakgomtang'));
     const veg=balancedVegSeason[month],b1=take(veg.filter(id=>balancedVeg1.includes(id)),balancedVeg1,i*7),b2=take(veg.filter(id=>balancedVeg2.includes(id)),balancedVeg2,i*9,salty?id=>balancedSaltyVeg.has(id):null);
     plan.set(balancedDateKey(day),{d:day.getDate(),bap:{t:'잡곡밥'},guk,main,banchan:[b1,b2].filter(Boolean),theme:(mp.themes||{})[String(month+1)]||''});});
     if(balancedCache.size>100)balancedCache.delete(balancedCache.keys().next().value);balancedCache.set(wk,plan);return plan;
