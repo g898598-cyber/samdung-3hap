@@ -427,6 +427,7 @@
     return store.house;
   }
   function baseUrl() { return location.origin + location.pathname; }
+  function ogUrl() { return location.origin + location.pathname.replace(/[^/]*$/, '') + 'assets/images/og-share.png?v=2911'; }
 
   function menuPayload() {
     var h = houseCode();
@@ -439,13 +440,39 @@
     return baseUrl() + '#menu/' + encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(p)))));
   }
 
-  function shareText(text, title) {
-    if (navigator.share) {
-      navigator.share({ title: title || '삼둥3합', text: text }).catch(function () { });
-      return true;
+  /* 2026-12-24 · 공유하기 통일 — 3대 앱 공용 공유 시트(assets/js/share.js · BDShare)
+     카톡 피드 카드(이미지 + 문구 + [버튼])로 보내고, 버튼을 누르면 앱의 해당 화면이 열린다.
+     opts: { link, buttonTitle, cardTitle, desc, sheetTitle, sub } */
+  function shareText(text, title, opts) {
+    opts = opts || {};
+    var link = opts.link || baseUrl();
+    if (!window.BDShare) {
+      if (navigator.share) {
+        navigator.share({ title: title || '삼둥3합', text: text }).catch(function () { });
+        return true;
+      }
+      copyText(text, '카톡에 붙여넣을 수 있게 복사했어요');
+      return false;
     }
-    copyText(text, '카톡에 붙여넣을 수 있게 복사했어요');
-    return false;
+    window.BDShare.open({
+      title: opts.sheetTitle || '공유하기',
+      sub: opts.sub || (title || '삼둥3합'),
+      accent: '#F1592A',
+      link: link,
+      card: {
+        title: opts.cardTitle || title || '삼둥3합',
+        description: opts.desc || text,
+        link: link,
+        buttonTitle: opts.buttonTitle || '삼둥3합 열기',
+        imageUrl: ogUrl()
+      },
+      photoLabel: '문구·링크 보내기',
+      photoSub: '휴대폰 공유창(카톡·문자·SNS)으로 보내요',
+      photoTitle: title || '삼둥3합',
+      photoText: text,
+      toast: toast
+    });
+    return true;
   }
   function copyText(t, okMsg) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1452,23 +1479,47 @@
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     toast('레시피 이미지를 저장했어요');
   }
+  /* 2026-12-24 · 레시피 한 장 [카톡으로 보내기] — 3대 앱 공용 공유 시트(BDShare)
+     카톡 피드 카드: 한 장 레시피 이미지 + 문구 + [레시피 보러가기] 버튼(누르면 이 레시피가 앱으로 열림) */
   function shareCanvas() {
     if (!X.dlCanvas) { toast('아직 만드는 중이에요'); return; }
     var r = X.dlRecipe;
-    if (navigator.canShare) {
-      X.dlCanvas.toBlob(function (b) {
+    var rname = r.name || r.shortName || '레시피';
+    var link = baseUrl() + '#r/' + r.id;
+    function getFile() {
+      return new Promise(function (ok, no) {
         try {
-          var f = new File([b], dlName(r), { type: 'image/png' });
-          if (navigator.canShare({ files: [f] })) {
-            navigator.share({ files: [f], title: r.name, text: r.name + ' 레시피 (삼둥3합)' }).catch(function () { });
-            return;
+          if (X.dlCanvas.toBlob) {
+            X.dlCanvas.toBlob(function (b) { if (b) ok(new File([b], dlName(r), { type: 'image/png' })); else no(new Error('blob')); }, 'image/png');
+          } else {
+            ok(new File([X.dlCanvas.toDataURL('image/png')], dlName(r), { type: 'image/png' }));
           }
-        } catch (e) { }
-        shareText(r.name + ' 레시피예요 · ' + baseUrl() + '#r/' + r.id, r.name);
-      }, 'image/png');
-    } else {
-      saveCanvas();
+        } catch (e) { no(e); }
+      });
     }
+    if (!window.BDShare) { saveCanvas(); return; }
+    window.BDShare.open({
+      title: '레시피 공유하기',
+      sub: rname + ' 한 장 레시피 · 삼둥3합',
+      accent: '#F1592A',
+      link: link,
+      card: {
+        title: rname + ' 한 장 레시피',
+        description: (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 장 비법 레시피',
+        link: link,
+        buttonTitle: '레시피 보러가기',
+        imageUrl: ogUrl()
+      },
+      getFile: getFile,
+      onSave: function () { saveCanvas(); return true; },
+      saveLabel: 'PNG로 저장',
+      saveSub: '한 장 레시피 이미지를 저장해요',
+      photoLabel: '한 장 레시피 보내기',
+      photoSub: '휴대폰 공유창(카톡·문자·인스타)에 이미지로 보내요',
+      photoTitle: rname + ' 한 장 레시피',
+      photoText: rname + ' 레시피예요 · ' + link,
+      toast: toast
+    });
   }
 
   /* 상세 하단 큰 버튼 — '최저가 구매' 자리를 '레시피 다운로드'로 */
@@ -1627,7 +1678,12 @@
     if (act === 'x-invite') {
       var h2 = houseCode();
       var link = baseUrl() + '#house/' + h2.code + '/' + encodeURIComponent(h2.me || '나');
-      shareText(h2.me + ' 님의 ' + h2.name + '에 초대합니다!\n아래 링크를 열면 식단과 장보기 목록이 보여요.\n' + link + '\n초대 코드: ' + h2.code, h2.name + ' 초대');
+      shareText(h2.me + ' 님의 ' + h2.name + '에 초대합니다!\n아래 링크를 열면 식단과 장보기 목록이 보여요.\n' + link + '\n초대 코드: ' + h2.code, h2.name + ' 초대', {
+        link: link, buttonTitle: '우리 집 식단 보기',
+        cardTitle: h2.me + ' 님의 ' + h2.name + '에 초대합니다',
+        desc: '버튼을 누르면 식단과 장보기 목록이 열려요 · 초대 코드 ' + h2.code,
+        sub: '우리 집 초대 · 코드 ' + h2.code
+      });
       return;
     }
     if (act === 'x-photo-add') { pickPhoto(); return; }
@@ -1659,7 +1715,12 @@
     if (act === 'x-menu-share') {
       var p = menuPayload();
       var names = p.ids.map(function (id) { var r = S.byId(id); return r ? '- ' + r.name : ''; }).filter(Boolean).join('\n');
-      shareText(p.n + ' 님의 ' + p.h + ' 식단이에요!\n\n' + names + '\n\n링크를 열면 레시피와 장보기 목록이 보여요.\n' + menuLink(), p.h + ' 식단');
+      shareText(p.n + ' 님의 ' + p.h + ' 식단이에요!\n\n' + names + '\n\n링크를 열면 레시피와 장보기 목록이 보여요.\n' + menuLink(), p.h + ' 식단', {
+        link: menuLink(), buttonTitle: '오늘 식단 보기',
+        cardTitle: p.n + ' 님의 ' + p.h + ' 식단',
+        desc: names.replace(/\n/g, ', ') + ' — 버튼을 누르면 같은 식단이 열려요',
+        sub: '이번 주 식단 · 요리 ' + p.ids.length + '가지'
+      });
       return;
     }
     if (act === 'x-menu-shop') { menuShopAll(); return; }
@@ -1829,6 +1890,32 @@
     inp.click();
   }
   function shareImage(src, text) {
+    if (window.BDShare) {
+      window.BDShare.open({
+        title: '공유하기',
+        sub: '내가 만든 요리 사진 · 삼둥3합',
+        accent: '#F1592A',
+        link: baseUrl(),
+        card: {
+          title: '오늘 만든 요리예요 · 삼둥3합',
+          description: text || '오늘 만든 요리 사진',
+          link: baseUrl(),
+          buttonTitle: '삼둥3합 열기',
+          imageUrl: ogUrl()
+        },
+        getFile: function () {
+          return fetch(src).then(function (r) { return r.blob(); }).then(function (b) {
+            return new File([b], '삼둥3합-요리.jpg', { type: b.type || 'image/jpeg' });
+          });
+        },
+        photoLabel: '사진으로 보내기',
+        photoSub: '휴대폰 공유창(카톡·문자·인스타)에 사진으로 보내요',
+        photoTitle: '오늘 만든 요리예요 · 삼둥3합',
+        photoText: text || '오늘 만든 요리예요 · 삼둥3합',
+        toast: toast
+      });
+      return;
+    }
     function run(dataUrl) {
       fetch(dataUrl).then(function (r) { return r.blob(); }).then(function (b) {
         var f = new File([b], '삼둥3합-요리.jpg', { type: 'image/jpeg' });
