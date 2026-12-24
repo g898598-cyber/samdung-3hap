@@ -1300,6 +1300,15 @@ html.large .card__dish { font-size: 1.12rem; }
 .dtop2__acts .dact b { margin: 0; font-size: .84rem; letter-spacing: -.045em; line-height: 1.15; text-align: left; white-space: nowrap; }
 html.large .dtop2__acts .dact b { font-size: .9rem; }
 .dact--deal { background: linear-gradient(155deg, #6E7CFF 0%, #4453E8 52%, #2C35C4 100%); color: #FFF; text-decoration: none; }
+/* ══ 2026-12-24 · 상세 2번째 버튼 '공유하기'(3합 비법 버튼 자리) — 카톡 노랑(#FEE500) + 검은색 둥근 공유 스티커 ══ */
+.dtop2__acts .dact--share { background: linear-gradient(155deg, #FFE24A 0%, #FEE500 46%, #EFC900 100%); color: #191919; box-shadow: 0 9px 18px -9px rgba(120, 96, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .55); }
+.dtop2__acts .dact--share b { text-shadow: none; }
+.dtop2__acts .dact--share .dact__ico { width: 22px; height: 22px; border-radius: 50%; background: #191919; color: #FEE500; box-shadow: 0 1px 2px rgba(0, 0, 0, .28); }
+.dtop2__acts .dact--share .dact__ico svg { width: 13px; height: 13px; stroke-width: 2.4; }
+@media (max-width: 359px) {
+  .dtop2__acts .dact--share .dact__ico { width: 20px; height: 20px; }
+  .dtop2__acts .dact--share .dact__ico svg { width: 12px; height: 12px; }
+}
 
 /* 재료는 전체 가로폭에서 콤팩트하게 — 손글씨(Gaegu) 크게 (조리 중 한눈에) */
 .dsec--ing { margin-top: 12px; }
@@ -2603,8 +2612,8 @@ html.large .creators__s { font-size: .7rem; }
   background: linear-gradient(180deg, transparent, rgba(0,0,0,.6)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .x-photo__b { position: absolute; top: 5px; right: 5px; display: flex; gap: 4px; }
 .x-photo__b button { height: 24px; min-width: 24px; padding: 0 7px; border-radius: 8px; background: rgba(255,255,255,.92); color: #23211B;
-  font-size: .6rem; font-weight: 800; display: grid; place-items: center; }
-.x-photo__b button svg { width: 12px; height: 12px; }
+  font-size: .6rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 3px; }
+.x-photo__b button svg { width: 11px; height: 11px; }
 
 /* 식단 고르기 */
 .x-menulist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; max-height: 320px; overflow-y: auto; }
