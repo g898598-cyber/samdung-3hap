@@ -2154,49 +2154,61 @@
     if (obj.id && S.byId && S.byId(obj.id)) return '<button class="x-cal__dish" type="button" data-act="x-cal-dish" data-id="' + esc(obj.id) + '">' + esc(t) + '</button>';
     return '<span class="x-cal__dish is-plain">' + esc(t) + '</span>';
   }
+  /* 승인받은 흰색 한달 달력: 달력 7열, 2주 단위 구분, 식재료 큰글자. */
+  var CAL_SUFFIX = ['된장찌개','김치찌개','된장국','장조림','찌개','볶음탕','볶음','불고기','갈비찜','스테이크','주물럭','겉절이','나물','무침','조림','장아찌','전골','통닭','구이','김치','디저트','치킨','죽','국','탕','찜','전','딥','트리'];
+  function calName(t) {
+    if(t.length<=4) return '<span class="x-cal__name">'+esc(t)+'</span>';
+    var head='',tail='';
+    for(var i=0;i<CAL_SUFFIX.length;i++){
+      var suffix=CAL_SUFFIX[i];
+      if(t.endsWith(suffix)&&t.length>suffix.length&&t.length-suffix.length<=4&&suffix.length<=4){head=t.slice(0,-suffix.length);tail=suffix;break;}
+    }
+    if(!head){var split=Math.ceil(t.length/2);head=t.slice(0,split);tail=t.slice(split);}
+    return '<span class="x-cal__name">'+esc(head)+'</span><small class="x-cal__suffix">'+esc(tail)+'</small>';
+  }
   function renderCalendar() {
     calInit();
-    var sheet = document.getElementById('xCalSheet');
-    if (!sheet) return;
-    var y = X.calY, m = X.calM, sel = X.calSel;
-    var today = new Date();
-    var isThisMonth = (today.getFullYear() === y && today.getMonth() === m);
-    var first = new Date(y, m, 1).getDay();
-    var nd = new Date(y, m + 1, 0).getDate();
-    var weeks = Math.ceil((first + nd) / 7);
-    var cells = '';
-    for (var i = 0; i < first; i++) cells += '<span class="x-cal__c is-empty"></span>';
-    for (var dd = 1; dd <= nd; dd++) {
-      var meal = calMeal(y, m, dd);
-      var cls = 'x-cal__c' + (isThisMonth && dd === today.getDate() ? ' is-today' : '');
-      var hol = (meal && meal.holiday) ? '<i class="x-cal__hol">' + esc(meal.holiday) + '</i>' : '';
-      var alld = [];
-      if (meal) {
-        if (meal.guk) alld.push({ o: meal.guk, k: 'g' });
-        if (meal.main) alld.push({ o: meal.main, k: 'm' });
-        (meal.banchan || []).forEach(function (b) { alld.push({ o: b, k: 'b' }); });
+    var sheet=document.getElementById('xCalSheet');
+    if(!sheet)return;
+    var y=X.calY,m=X.calM,today=new Date(),isThisMonth=today.getFullYear()===y&&today.getMonth()===m;
+    var first=new Date(y,m,1).getDay(),nd=new Date(y,m+1,0).getDate(),weeks=Math.ceil((first+nd)/7);
+    var cells=[];
+    for(var i=0;i<first;i++)cells.push('<span class="x-cal__c is-empty" aria-hidden="true"></span>');
+    for(var dd=1;dd<=nd;dd++){
+      var meal=calMeal(y,m,dd),dow=new Date(y,m,dd).getDay();
+      var cls='x-cal__c'+(isThisMonth&&dd===today.getDate()?' is-today':'')+(dow===0?' is-sun':dow===6?' is-sat':'');
+      var hol=meal&&meal.holiday?'<i class="x-cal__hol">'+esc(meal.holiday)+'</i>':'';
+      var alld=[];
+      if(meal){
+        if(meal.guk)alld.push({o:meal.guk,k:'g'});
+        if(meal.main)alld.push({o:meal.main,k:'m'});
+        (meal.banchan||[]).forEach(function(x){alld.push({o:x,k:'b'});});
       }
-      var inner = alld.map(function (it) {
-        var o = it.o, t = o.t || '';
-        if (o.id && S.byId && S.byId(o.id)) return '<button class="x-cal__d is-' + it.k + '" type="button" data-act="x-cal-dish" data-id="' + esc(o.id) + '" aria-label="' + esc(t) + ' 레시피 열기">' + esc(t) + '</button>';
-        return '<span class="x-cal__d is-' + it.k + ' is-plain">' + esc(t) + '</span>';
+      var inner=alld.map(function(it){
+        var o=it.o,t=o.t||'';
+        if(o.id&&S.byId&&S.byId(o.id))return '<button class="x-cal__d is-'+it.k+'" type="button" data-act="x-cal-dish" data-id="'+esc(o.id)+'" aria-label="'+esc(t)+' 레시피 열기">'+calName(t)+'</button>';
+        return '<span class="x-cal__d is-'+it.k+' is-plain">'+calName(t)+'</span>';
       }).join('');
-      cells += '<div class="' + cls + '" role="group" aria-label="' + (m + 1) + '월 ' + dd + '일' + (meal && meal.holiday ? ' ' + esc(meal.holiday) : '') + ' 식단"><b>' + dd + '</b>' + hol + inner + '</div>';
+      cells.push('<div class="'+cls+'" role="group" aria-label="'+(m+1)+'월 '+dd+'일'+(meal&&meal.holiday?' '+esc(meal.holiday):'')+' 식단"><div class="x-cal__datehead"><b>'+dd+'</b>'+hol+'</div>'+inner+'</div>');
     }
-    var theme = calTheme(m);
-    sheet.innerHTML = '<div class="x-cal" role="dialog" aria-modal="true" aria-labelledby="xCalTitle">' +
-      '<div class="x-cal__top">' +
-        '<button class="x-cal__x" type="button" data-act="x-cal-close" aria-label="닫기">' + IC.close + '</button>' +
-        '<h2 id="xCalTitle">' + y + '. ' + (m + 1) + '월 가정식 식단표</h2>' +
-        '<div class="x-cal__nav"><button type="button" data-act="x-cal-prev" aria-label="이전 달">‹</button><span>' + (m + 1) + '월</span><button type="button" data-act="x-cal-next" aria-label="다음 달">›</button></div>' +
-      '</div>' +
-      /* v2.9.10 · 2026-12-22 대표님 [#81320 · #81325] — 모든 달 공통, 요일 헤더 바로 위 고정 컬러 배지 */
-      '<div class="x-cal__badge" role="note"><span aria-hidden="true">👆</span>음식을 누르면 레시피가 열려요</div>' +
-      '<div class="x-cal__wk">' + CAL_W.map(function (w, i) { return '<span' + (i === 0 ? ' class="is-sun"' : (i === 6 ? ' class="is-sat"' : '')) + '>' + w + '</span>'; }).join('') + '</div>' +
-      '<div class="x-cal__grid" style="grid-template-rows:repeat(' + weeks + ',minmax(0,1fr))">' + cells + '</div>' +
-      (theme ? '<p class="x-cal__hint"><b class="x-cal__theme">' + esc(theme) + '</b></p>' : '') +
-      (isThisMonth ? '' : '<button class="x-cal__today" type="button" data-act="x-cal-today">오늘로 돌아가기</button>') +
-    '</div>';
+    while(cells.length<weeks*7)cells.push('<span class="x-cal__c is-empty" aria-hidden="true"></span>');
+    var groups='';
+    for(var wk=0;wk<weeks;wk+=2){
+      var count=Math.min(2,weeks-wk), title=(wk+1)+(count===2?'–'+(wk+2):'')+'주차';
+      groups+='<section class="x-cal__month-group" style="--rows:'+count+'"><h3 class="x-cal__group-label">'+title+'</h3>'+
+        (wk===0?'<div class="x-cal__wk">'+CAL_W.map(function(w,i){return '<span'+(i===0?' class="is-sun"':i===6?' class="is-sat"':'')+'>'+w+'</span>';}).join('')+'</div>':'')+
+        '<div class="x-cal__grid" style="grid-template-rows:repeat('+count+',minmax(0,1fr))">'+cells.slice(wk*7,(wk+count)*7).join('')+'</div></section>';
+      if(wk===0&&weeks>2)groups+='<div class="x-cal__badge x-cal__month-badge" role="note"><span aria-hidden="true">!</span>음식을 누르면 레시피가 나와요</div>';
+    }
+    var specials=S.seasonSpecials?S.seasonSpecials(m+1):[];
+    var seasonal=specials.length?'<section class="x-cal__season"><div class="x-cal__season-head"><h3>'+(m+1)+'월 특별 음식</h3><span>'+(m===11?'크리스마스 추천':'이달의 제철·절기')+'</span></div><div class="x-cal__season-grid">'+specials.map(function(o){
+      return '<button type="button" class="x-cal__season-card" data-act="x-cal-dish" data-id="'+esc(o.id)+'" aria-label="'+esc(o.t)+' 레시피 열기"><img src="'+esc(o.image)+'" alt=""><b>'+esc(o.t)+'</b></button>';
+    }).join('')+'</div></section>':'';
+    sheet.classList.add('x-cal-wrap--month');
+    sheet.innerHTML='<div class="x-cal x-cal--month" style="--weeks:'+weeks+'" data-weeks="'+weeks+'" role="dialog" aria-modal="true" aria-labelledby="xCalTitle">'+
+      '<div class="x-cal__top"><button class="x-cal__x" type="button" data-act="x-cal-close" aria-label="닫기">'+IC.close+'</button><h2 id="xCalTitle">'+y+'. '+(m+1)+'월 가정식 식단표</h2><div class="x-cal__nav"><button type="button" data-act="x-cal-prev" aria-label="이전 달">‹</button><button type="button" data-act="x-cal-next" aria-label="다음 달">›</button></div></div>'+
+      groups+seasonal+(isThisMonth?'':'<button class="x-cal__today" type="button" data-act="x-cal-today">오늘로 돌아가기</button>')+'</div>';
+    sheet.scrollTop=0;
   }
   function openCalendar(opts) {
     var sheet = document.getElementById('xCalSheet');
