@@ -1,10 +1,13 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.20';
+const VERSION = 's3hap-v2.9.21';
 const SHELL = [
   './',
   './index.html',
+  './recipe-share.html',
+  './assets/js/recipe-share.js',
+  './config/share-release.json',
   './manifest.json',
   './privacy.html',
   './assets/css/app.css',
@@ -36,7 +39,7 @@ const SHELL = [
   './assets/images/salad-quinoa-blackbean-bowl.jpg',
   './assets/images/salad-greek-feta.jpg',
   './assets/js/channels.js',
-  './assets/js/share.js?v=3',
+  './assets/js/share.js?v=4',
   './assets/js/extras.js',
   './assets/images/season-dec-roast-chicken.webp',
   './assets/images/season-dec-cream-wreath-dip.webp',
