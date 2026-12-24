@@ -4185,3 +4185,42 @@ html.large .x-tcard__m { font-size: 11px; }
 /* 테마 필터 목록으로 들어왔을 때 — 풀기 칩 */
 body.is-pro-home .chip--theme,
 body.is-pro-home .chip--theme.is-on { background: #FFF1E8 !important; border: 1px solid #F3C6B1 !important; color: #B4400F !important; font-weight: 700 !important; }
+
+/* 2026-12-24 · 식단표: 2주 단위, 날짜별 큰 레시피 버튼. 다른 화면에는 적용하지 않음. */
+.x-cal-wrap:has(.x-cal--senior) { overflow-y:auto; overflow-x:hidden; }
+.x-cal--senior { display:block; height:auto; min-height:100%; max-width:680px; padding:calc(5px + env(safe-area-inset-top)) 8px calc(12px + env(safe-area-inset-bottom)); }
+.x-cal--senior .x-cal__top { padding:0 0 6px; gap:6px; }
+.x-cal--senior h2 { font-size:clamp(18px,5.1vw,24px); font-weight:850; letter-spacing:-.045em; margin:0; }
+.x-cal--senior .x-cal__x, .x-cal--senior .x-cal__nav button { width:44px;height:44px;flex:none; }
+.x-cal--senior .x-cal__nav { gap:3px; }
+.x-cal--senior .x-cal__nav button { font-size:28px; }
+.x-cal__periods { display:flex; gap:5px; margin-bottom:7px; }
+.x-cal__period { flex:1; min-height:44px; border:1px solid #D7CFC4; background:#fff; border-radius:9px; font-family:inherit; font-weight:800; font-size:17px; color:#443B32; cursor:pointer; }
+.x-cal__period.is-active { color:white; background:#B9401B; border-color:#B9401B; }
+.x-cal__week { margin:0 0 7px; }
+.x-cal__week h3 { margin:0 0 4px; display:flex; align-items:center; justify-content:space-between; gap:4px; font-size:18px; color:#231E19; }
+.x-cal__week h3 span { font-size:14px; font-weight:700; color:#675C50; }
+.x-cal__day { display:grid; grid-template-columns:49px minmax(0,1fr); gap:3px; background:#fff; border:1px solid #E4DFD6; border-radius:8px; margin-bottom:4px; padding:2px; }
+.x-cal__date { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; background:#F3EFE7; border-radius:5px; color:#3B332A; min-width:0; }
+.x-cal__date strong { font-size:22px; line-height:1.13; font-weight:850; letter-spacing:-.07em; }
+.x-cal__date span { font-size:14px; line-height:1.18; font-weight:700; }
+.x-cal__day.is-sun .x-cal__date { color:#A93417; }
+.x-cal__day.is-sat .x-cal__date { color:#225994; }
+.x-cal__day.is-today { border:2px solid #B9401B; padding:1px; }
+.x-cal__day.is-today .x-cal__date { background:#B9401B; color:white; }
+.x-cal__date .x-cal__day-hol { font-size:11px; color:inherit; text-align:center; }
+.x-cal__day-menu, .x-cal__season-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; min-width:0; }
+.x-cal--senior .x-cal__d { min-height:44px; max-height:none; width:100%; height:auto; padding:3px 2px; display:flex; align-items:center; justify-content:center; font-family:inherit; font-size:clamp(17px,5vw,22px); font-weight:750; letter-spacing:-.045em; line-height:1.15; text-align:center; white-space:normal; word-break:keep-all; overflow-wrap:anywhere; border:0; border-radius:5px; background:#F6F5F2; color:#302B26; }
+.x-cal--senior .x-cal__d.is-g { color:#234D84; background:#EDF3FA; }
+.x-cal--senior .x-cal__d.is-m { color:#9C3517; background:#FCEDE4; font-weight:850; }
+.x-cal--senior .x-cal__d.is-plain { color:#645C56; background:#F5F3EF; }
+.x-cal--senior button.x-cal__d:focus-visible,.x-cal__period:focus-visible { outline:3px solid #1D5590; outline-offset:-3px; }
+.x-cal--senior button.x-cal__d:active { box-shadow:inset 0 0 0 2px #B9401B; }
+.x-cal__senior-note { display:flex; align-items:center; justify-content:center; padding:9px 5px; margin:7px 0 9px; background:#B9401B;color:white;border-radius:8px; font-size:clamp(17px,4.9vw,21px); font-weight:850; text-align:center; line-height:1.22; }
+.x-cal__season { margin-top:9px; padding:9px; border-radius:9px; background:#E8F0E8; border:1px solid #C6D6C6; }
+.x-cal__season h3 { margin:0; font-size:22px; color:#24553D; font-weight:850; }
+.x-cal__season p { margin:3px 0 7px; font-size:15px; font-weight:700; color:#355544; }
+.x-cal__season .x-cal__d.is-m { background:#fff; color:#24553D; }
+.x-cal--senior .x-cal__hint { margin:8px 0 0; font-size:15px; }
+html.large .x-cal--senior .x-cal__d { font-size:clamp(20px,5.5vw,25px); }
+@media(max-width:350px) { .x-cal--senior {padding-left:5px;padding-right:5px;} .x-cal__day { grid-template-columns:43px minmax(0,1fr); } .x-cal--senior .x-cal__d {font-size:17px;} }
