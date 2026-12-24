@@ -16,7 +16,7 @@ const SHELL = [
   './assets/images/airfryer-gyeranppang.jpg',
   './assets/images/one-pan-omurice.jpg',
   './assets/js/channels.js',
-  './assets/js/share.js',
+  './assets/js/share.js?v=2',
   './assets/js/extras.js',
   './assets/fonts/Pretendard-Regular.woff2',
   './assets/fonts/Pretendard-Medium.woff2',
