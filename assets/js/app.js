@@ -106,7 +106,9 @@
     short: '<svg viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="3"/><path d="M10.5 8.6v6.8l5-3.4z"/></svg>',
 
     /* v2.7.7 · 상세 상단 '다운로드' 버튼 (한 장 레시피 저장) */
-    down: '<svg viewBox="0 0 24 24"><path d="M12 4.2v10.4"/><path d="m7.6 10.6 4.4 4.4 4.4-4.4"/><path d="M5 19.4h14"/></svg>'
+    down: '<svg viewBox="0 0 24 24"><path d="M12 4.2v10.4"/><path d="m7.6 10.6 4.4 4.4 4.4-4.4"/><path d="M5 19.4h14"/></svg>',
+    /* 2026-12-24 · 상세 2번째 버튼 '공유하기' (3합 비법 버튼 자리) — 점 3개 연결 공유 스티커 */
+    share: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.35 10.7l7.3-4.4M8.35 13.3l7.3 4.4"/></svg>'
   };
   const CAT_ICON = {
     '전체': I.plate, '세계요리': I.globe, '메인요리': I.meat, '국': I.pot, '밥': I.rice, '반찬': I.bowl,
@@ -1637,11 +1639,10 @@
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
           '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
             '<span class="dact__ico">' + I.play + '</span><b>원본영상</b></button>' +
-          (r.tipsFrom === '바이럴'
-            ? '<button class="dact dact--tip" type="button" data-act="jump" data-to="secTips">' +
-                '<span class="dact__ico">' + I.spark + '</span><b>포인트</b></button>'
-            : '<button class="dact dact--tip" type="button" data-act="tip-sheet">' +
-                '<span class="dact__ico">' + I.spark + '</span><b>3합 비법</b></button>') +
+          /* 2026-12-24 · 대표님 지시 — '3합 비법'(바이럴은 '포인트') 버튼을 없애고 그 자리에 '공유하기'(점 3개 공유 스티커)를 넣는다.
+             3합 비법·만드는 포인트 내용은 버튼 없이도 아래 섹션에 그대로 보인다. */
+          '<button class="dact dact--share" type="button" data-act="x-recipe-share" data-id="' + r.id + '">' +
+            '<span class="dact__ico">' + I.share + '</span><b>공유하기</b></button>' +
           /* v2.7.7 · 전상숙 님 — '추천 상품' 버튼 자리에 '다운로드'(한 장 레시피 저장).
              추천 상품 목록은 버튼이 없어도 아래에 그대로 보인다. */
           '<button class="dact dact--shop dact--dl" type="button" data-act="x-dl" data-id="' + r.id + '">' +

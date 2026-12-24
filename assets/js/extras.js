@@ -514,7 +514,7 @@
         '<div class="x-house__code"><span>초대 코드</span><b>' + esc(h.code) + '</b>' +
           '<button type="button" data-act="x-copy" data-what="code">' + IC.copy + '복사</button></div>' +
         '<div class="x-house__acts">' +
-          '<button class="x-btn x-btn--main" type="button" data-act="x-invite">' + IC.share + '카톡으로 초대</button>' +
+          '<button class="x-btn x-btn--main" type="button" data-act="x-invite">' + IC.share + '공유하기</button>' +
           '<button class="x-btn" type="button" data-act="x-copy" data-what="link">' + IC.code + '초대 링크</button>' +
         '</div>' +
         '<ul class="x-members">' + members + '</ul>' +
@@ -528,7 +528,7 @@
         (ph.length ? '<div class="x-photos">' + ph.map(function (p, i) {
           return '<figure class="x-photo"><img src="' + p.src + '" alt="' + esc(p.note || '내 음식 사진') + '" />' +
             '<figcaption>' + esc(p.note || '') + '</figcaption>' +
-            '<div class="x-photo__b"><button type="button" data-act="x-photo-share" data-i="' + i + '">카톡</button>' +
+            '<div class="x-photo__b"><button type="button" data-act="x-photo-share" data-i="' + i + '">' + IC.share + '공유하기</button>' +
             '<button type="button" data-act="x-photo-del" data-i="' + i + '" aria-label="사진 지우기">' + IC.trash + '</button></div></figure>';
         }).join('') + '</div>' : '<p class="x-note">아직 올린 사진이 없어요. 첫 사진을 올려 보세요.</p>') +
       '</section>' +
@@ -543,7 +543,7 @@
             '<em>' + (on ? '담김' : '담기') + '</em></button></li>';
         }).join('') + '</ul>' +
         '<div class="x-house__acts">' +
-          '<button class="x-btn x-btn--main" type="button" data-act="x-menu-share">' + IC.share + '식단 카톡으로 보내기</button>' +
+          '<button class="x-btn x-btn--main" type="button" data-act="x-menu-share">' + IC.share + '공유하기</button>' +
           '<button class="x-btn" type="button" data-act="x-menu-link">' + IC.copy + '식단 링크 복사</button>' +
         '</div>' +
         '<p class="x-hint">고른 요리 ' + (sel.length || Math.min(8, (store.fav || []).length || 8)) + '개가 링크에 담겨요. 받은 사람은 링크만 열면 같은 식단을 보고 장보기 목록에 담을 수 있어요.</p>' +
@@ -555,7 +555,7 @@
           return '<div class="x-msg' + (m.me ? ' is-me' : '') + '"><span class="x-msg__a">' +
             (m.emo ? '<img src="' + EMO_URL + m.emo + '.webp" alt="" />' : esc(String(m.who || '가족').charAt(0))) + '</span>' +
             '<div class="x-msg__b"><b>' + esc(m.who || '나') + '</b><p>' + esc(m.text) + '</p>' +
-            '<span class="x-msg__t">' + ago(m.t) + '<button type="button" class="x-msg__share" data-act="x-chat-share" data-i="' + (store.chat || []).indexOf(m) + '">카톡</button></span></div></div>';
+            '<span class="x-msg__t">' + ago(m.t) + '<button type="button" class="x-msg__share" data-act="x-chat-share" data-i="' + (store.chat || []).indexOf(m) + '">공유하기</button></span></div></div>';
         }).join('') : '<p class="x-note">첫 인사를 남겨 보세요. 가족·친구에게 카톡으로 보낼 수도 있어요.</p>') + '</div>' +
         '<div class="x-sendbar"><input id="xChatIn" type="text" placeholder="가족·친구에게 한마디" aria-label="메시지" maxlength="200" />' +
           '<button type="button" data-act="x-chat-send" aria-label="보내기">' + IC.send + '</button></div>' +
@@ -1441,7 +1441,7 @@
         '<div class="x-dlpanel__prev" id="xDlPrev"><p class="x-note">만드는 중…</p></div>' +
         '<div class="x-dlpanel__acts">' +
           '<button class="x-btn x-btn--main" type="button" data-act="x-dl-save">' + IC.down + 'PNG로 저장</button>' +
-          '<button class="x-btn" type="button" data-act="x-dl-share">' + IC.share + '카톡으로 보내기</button>' +
+          '<button class="x-btn" type="button" data-act="x-dl-share">' + IC.share + '공유하기</button>' +
         '</div>' +
         '<p class="x-hint">저장한 이미지는 갤러리(다운로드 폴더)에 들어가요. 카톡·인쇄·레시피 북 어디에나 쓸 수 있어요.</p>' +
         '</div>';
@@ -1826,6 +1826,13 @@
       else toast('레시피를 찾지 못했어요');
       return;
     }
+    if (act === 'x-recipe-share') {
+      e.preventDefault();
+      var rr2 = S.byId(el.dataset.id) || (S.pubById ? S.pubById(el.dataset.id) : null);
+      if (rr2) shareRecipe(rr2);
+      else toast('레시피를 찾지 못했어요');
+      return;
+    }
     if (act === 'x-dl-close') { closeDownload(); return; }
     if (act === 'x-dl-save') { saveCanvas(); return; }
     if (act === 'x-dl-share') { shareCanvas(); return; }
@@ -1888,6 +1895,40 @@
       });
     }
     inp.click();
+  }
+  /* 2026-12-24 · 레시피 상세 [공유하기] (3합 비법 버튼 자리) — 3대 앱 공용 공유 시트(BDShare)
+     카톡 노란 버튼 → 이 레시피 카드(사진+문구+[레시피 보러가기] 버튼 → 누르면 앱의 이 레시피가 열림) · 사진 보내기 · 링크 복사 · 사진 저장 */
+  function shareRecipe(r) {
+    var rname = r.name || r.shortName || '레시피';
+    var link = baseUrl() + '#r/' + r.id;
+    var img = '';
+    try { img = r.image ? new URL(r.image, location.href).href : ''; } catch (e) { img = ''; }
+    var desc = (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 끼 레시피';
+    if (!window.BDShare) {
+      shareText(rname + ' 레시피예요 · 삼둥3합\n' + link, rname, { link: link, buttonTitle: '레시피 보러가기' });
+      return;
+    }
+    function getFile() {
+      if (!img) return Promise.resolve(null);
+      return fetch(img).then(function (res) { if (!res.ok) throw new Error('img'); return res.blob(); })
+        .then(function (b) { return new File([b], '삼둥3합_' + String(r.id) + '.jpg', { type: b.type || 'image/jpeg' }); });
+    }
+    window.BDShare.open({
+      title: '레시피 공유하기',
+      sub: rname + ' · 삼둥3합',
+      accent: '#F1592A',
+      link: link,
+      card: { title: rname + ' · 삼둥3합', description: desc, link: link, buttonTitle: '레시피 보러가기', imageUrl: img || ogUrl() },
+      getFile: getFile,
+      saveName: '삼둥3합_' + String(r.id) + '_레시피.jpg',
+      saveLabel: '사진 저장',
+      saveSub: '요리 사진을 다운로드에 저장해요',
+      photoLabel: '사진으로 보내기',
+      photoSub: '휴대폰 공유창(카톡·문자·인스타)에 요리 사진으로 보내요',
+      photoTitle: rname + ' · 삼둥3합',
+      photoText: rname + ' 레시피예요 · ' + link,
+      toast: toast
+    });
   }
   function shareImage(src, text) {
     if (window.BDShare) {
