@@ -30,6 +30,7 @@
     { id: '면', label: '면' }
   ];
   const CATS_SUB = [
+    { id: '샐러드', label: '샐러드' },
     { id: '비법소스', label: '비법소스' },
     { id: '김치', label: '김치' },
     { id: '디저트', label: '디저트' },
@@ -92,6 +93,8 @@
     grid: '<svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>',
     meat: '<svg viewBox="0 0 24 24"><path d="M15.5 4.5a5 5 0 0 1 3.9 8.1c-1.6 2-4.9 2.4-6.7 2.2l-3 3a2.5 2.5 0 0 1-3.5-3.5l3-3c-.2-1.8.2-5.1 2.2-6.7a5 5 0 0 1 4.1.9Z"/><circle cx="16.5" cy="9" r="1.4"/></svg>',
     bowl: '<svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M4 11a8 8 0 0 1 16 0"/><path d="M9 4.5c0 1-.8 1.4-.8 2.2M13 4.5c0 1-.8 1.4-.8 2.2"/></svg>',
+    /* 2026-12-24 · 홈 첫 버튼 '전체' → '샐러드' (다른 버튼과 같은 계열의 라인 아이콘) */
+    salad: '<svg viewBox="0 0 24 24"><path d="M4 11.5h16a8 8 0 0 1-16 0Z"/><path d="M8.2 10.8c-.7-2.3.2-4.3 2.5-5.6 1 1.8.8 4.1-.9 5.6"/><path d="M12.6 10.6c.3-2.3 1.8-3.9 4.1-4.2.3 2.1-1.2 4-3.6 4.5"/><circle cx="12" cy="15" r="1.1"/></svg>',
     noodle: '<svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M8 11V7.5M12 11V6.5M16 11V7.5"/></svg>',
     rice: '<svg viewBox="0 0 24 24"><path d="M4 12h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M7.5 12c0-3 2-5 4.5-5s4.5 2 4.5 5"/><path d="M12 3.5v1.5"/></svg>',
     plate: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg>',
@@ -420,6 +423,7 @@
     '디저트': /(케이크|쿠키|빵|타르트|푸딩|디저트|파이|도넛|아이스크림|화채|떡|약과)/,
     '베이커리': /(빵|쿠키|스콘|타르트|파이|도넛|마들렌|케이크)/,
     '비법소스': /(소스|양념|장|간장|드레싱)/,
+    '샐러드': /(샐러드|보울)/,
     '김치': /(김치|겉절이|깍두기|동치미|물김치|갓김치|파김치)/
   };
   function pubHayText(r) {
@@ -691,8 +695,10 @@
      대표님 지시(#76012) — 알록달록 스티커 대신 낮은 높이의 심플한 버튼,
      얇은 회색 테두리 + 작은 라인 아이콘, 선택된 버튼만 주황 포인트. */
   const IC_JJIGAE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11.5h15v3.5a4 4 0 0 1-4 4h-7a4 4 0 0 1-4-4z"/><path d="M3.5 11.5h17"/><circle cx="9" cy="7.6" r="1"/><circle cx="14" cy="6.4" r="1"/></svg>';
+  /* 2026-12-24 · 대표님 #89030 — 맨 앞 '전체' 버튼을 '샐러드' 버튼으로 바꾼다.
+     (전체로 돌아가기는 아래 탭 홈 · 뒤로가기 그대로 동작한다.) */
   const BIG_BTNS = [
-    { cat: '전체', label: '전체', ico: I.grid },
+    { cat: '샐러드', label: '샐러드', ico: I.salad },
     { cat: '메인요리', label: '메인요리', ico: I.meat },
     { cat: '반찬', label: '반찬', ico: I.bowl },
     { cat: '밥', label: '밥', ico: I.rice },
@@ -705,7 +711,8 @@
     { cat: '비법소스', label: '비법소스', ico: I.sauce },
     { cat: '꿀팁', label: '주방꿀팁', ico: I.tip }
   ];
-  const BIG_CATS = BIG_BTNS.map(function (b) { return b.cat; });
+  /* '전체'는 버튼은 없지만 기본 홈 상태이므로 그리드 카테고리로 함께 둔다(기본 홈에서 가로 탭 숨김 유지) */
+  const BIG_CATS = ['전체'].concat(BIG_BTNS.map(function (b) { return b.cat; }));
   const WEEKDAY = ['일', '월', '화', '수', '목', '금', '토'];
 
   function todayKor() {
@@ -1118,7 +1125,7 @@
 
   /* ── 화면: 요리 종류 ────────────────────────────────────── */
   function viewTypes() {
-    const picks = { '세계요리': 'malatang', '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim',
+    const picks = { '세계요리': 'malatang', '메인요리': 'jeyuk', '국': 'miyeokguk', '밥': 'bibimbap', '반찬': 'dubu-jorim', '샐러드': 'salad-chicken-cobb',
       '디저트': 'dubai-cookie', '찌개': 'kimchi-jjigae', '면': 'janchi-guksu', '비법소스': 'magic-soy', '김치': 'po-gi-kimchi',
       '베이커리': 'garlic-baguette', '꿀팁': 'jeyuk', '간식': SNACK_WRAP.id };
     const cards = CATS.filter(function (c) { return c.id !== '전체' && c.id !== '꿀팁'; }).map(function (c) {
@@ -1476,7 +1483,7 @@
     if (p.source === 'AI 생성 이미지') return '<p class="photo-cr">사진 · AI 생성 이미지 (삼둥3합)</p>';
     const who = p.artist ? esc(p.artist) : 'Wikimedia Commons';
     const lic = p.license ? ' · ' + esc(p.license) : '';
-    return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + (short ? '' : ' (Wikimedia Commons)') + '</p>';
+    return '<p class="photo-cr">사진 · ' + (p.page ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener noreferrer">' + who + '</a>' : who) + lic + (short ? '' : ' (' + esc(p.source || 'Wikimedia Commons') + ')') + '</p>';
   }
 
   function photoCreditText(r) {
@@ -1673,7 +1680,9 @@
         '<div class="dsec__h"><h2>만드는 포인트</h2><span>한 번에 성공하는 ' + ((r.tipPoints || []).length) + '가지</span></div>' +
         '<ul class="points">' + (r.tipPoints || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
         (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
-        '<p class="note-line">이 요리는 인스타·틱톡·스레드에서 화제가 된 공개 레시피를 정리한 것입니다. 원작자와 다를 수 있고, 정확한 과정은 위 짧은 영상으로 확인하세요.</p>' +
+        (r.viral === false
+          ? '<p class="note-line">이 요리는 삼둥3합에서 정리한 샐러드·브런치 레시피입니다. 집에 있는 재료로 바꿔도 좋아요.</p>'
+          : '<p class="note-line">이 요리는 인스타·틱톡·스레드에서 화제가 된 공개 레시피를 정리한 것입니다. 원작자와 다를 수 있고, 정확한 과정은 위 짧은 영상으로 확인하세요.</p>') +
       '</div>') : ('<div class="dsec dsec--tips" id="secTips">' +
         '<div class="dsec__h"><h2>3합 비법</h2><span>비법 ①·②·③ · 눌러서 하나씩 보기</span></div>' +
         '<div class="people">' + tipPills + '</div>' +
@@ -2059,6 +2068,8 @@
     const photos = C.photos || [];
     const selfMade = photos.filter(function (p) { return p.source === '자체 제작'; }).length;
     const aiMade = photos.filter(function (p) { return p.source === 'AI 생성 이미지'; }).length;
+    /* 2026-12-24 · 샐러드 20종은 Pexels 무료 라이선스 사진 */
+    const pexelsMade = photos.filter(function (p) { return p.source === 'Pexels'; }).length;
     const credits = C.byLicense || {};
     /* v2.7.3 · CC 라이선스는 ①저작자 ②라이선스명 ③라이선스 원문 링크 ④변경 사실 표시를 요구한다 */
     const LIC_URL = {
@@ -2074,7 +2085,8 @@
       'CC BY-SA 2.5': 'https://creativecommons.org/licenses/by-sa/2.5/deed.ko',
       'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/deed.ko',
       'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.ko',
-      'KOGL Type 1': 'https://www.kogl.or.kr/info/licenseType1.do'
+      'KOGL Type 1': 'https://www.kogl.or.kr/info/licenseType1.do',
+      'Pexels License': 'https://www.pexels.com/license/'
     };
     const licRows = Object.keys(credits).sort(function (a, b) { return credits[b] - credits[a]; })
       .map(function (k) {
@@ -2137,14 +2149,15 @@
       '<section class="aboutsec">' +
         '<h2>사진 출처 (' + (C.total || photos.length) + '장)</h2>' +
         '<p class="small">음식 사진은 ' + [
-          (photos.length - selfMade - aiMade) + '장은 Wikimedia Commons의 자유 이용 사진',
+          (photos.length - selfMade - aiMade - pexelsMade) + '장은 Wikimedia Commons의 자유 이용 사진',
+          pexelsMade ? pexelsMade + '장은 Pexels 무료 라이선스 사진' : '',
           selfMade ? selfMade + '장은 직접 제작한 사진' : '',
           aiMade ? aiMade + '장은 AI로 새로 만든 이미지' : ''
-        ].filter(Boolean).join(', ') + '입니다. 원본 사진은 정사각형으로 자르고 크기를 줄여 실었으며(변경 사실 표시), 그 2차적저작물은 원래 라이선스(CC BY · CC BY-SA 등)를 그대로 따릅니다. 라이선스 이름을 누르면 원문 조건을 볼 수 있습니다.</p>' +
+        ].filter(Boolean).join(', ') + '입니다. 원본 사진은 정사각형으로 자르고 크기를 줄여 실었으며(변경 사실 표시), 그 2차적저작물은 원래 라이선스(CC BY · CC BY-SA · Pexels License 등)를 그대로 따릅니다. 라이선스 이름을 누르면 원문 조건을 볼 수 있습니다.</p>' +
         '<div class="licrow">' + licRows + '</div>' +
         '<details class="crbox"><summary>사진별 지은이 · 라이선스 전체 보기 (' + photos.length + '장)</summary>' +
           '<ol class="crlist">' + list + '</ol></details>' +
-        '<p class="small">사진 이름을 누르면 원본 페이지(Wikimedia Commons)로 이동합니다. AI로 새로 만든 이미지는 앱을 위해 생성한 것이며 다른 사진을 쓰지 않았습니다.</p>' +
+        '<p class="small">사진 이름을 누르면 원본 페이지(사진 출처)로 이동합니다. AI로 새로 만든 이미지는 앱을 위해 생성한 것이며 다른 사진을 쓰지 않았습니다.</p>' +
       '</section>' +
 
       (C.tools && C.tools.length ? (

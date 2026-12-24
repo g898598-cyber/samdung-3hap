@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.18';
+const VERSION = 's3hap-v2.9.19';
 const SHELL = [
   './',
   './index.html',
@@ -15,6 +15,26 @@ const SHELL = [
   './assets/images/chicken-snack-wrap-recipe.png',
   './assets/images/airfryer-gyeranppang.jpg',
   './assets/images/one-pan-omurice.jpg',
+  './assets/images/salad-chicken-cobb.jpg',
+  './assets/images/salad-avocado-shrimp.jpg',
+  './assets/images/salad-grilled-fish-greenbean.jpg',
+  './assets/images/salad-red-cabbage-slaw.jpg',
+  './assets/images/salad-cucumber-corn-shrimp.jpg',
+  './assets/images/salad-broccoli-paprika.jpg',
+  './assets/images/salad-potato-herb.jpg',
+  './assets/images/salad-burrata-tomato-avocado.jpg',
+  './assets/images/salad-smoked-duck-arugula.jpg',
+  './assets/images/salad-crab-avocado.jpg',
+  './assets/images/salad-scrambled-egg-brunch.jpg',
+  './assets/images/salad-sunny-egg-avocado.jpg',
+  './assets/images/salad-boiled-egg-rye.jpg',
+  './assets/images/salad-salmon-avocado-bowl.jpg',
+  './assets/images/salad-tofu-broccoli-bowl.jpg',
+  './assets/images/salad-chicken-caesar.jpg',
+  './assets/images/salad-caprese-cherry.jpg',
+  './assets/images/salad-berry-kiwi-yogurt.jpg',
+  './assets/images/salad-quinoa-blackbean-bowl.jpg',
+  './assets/images/salad-greek-feta.jpg',
   './assets/js/channels.js',
   './assets/js/share.js?v=3',
   './assets/js/extras.js',
