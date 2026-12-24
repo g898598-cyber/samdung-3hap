@@ -427,6 +427,18 @@
     return store.house;
   }
   function baseUrl() { return location.origin + location.pathname; }
+  /* Share recipients must never receive a Capacitor localhost URL. */
+  var RECIPE_SHARE_ROOT = 'https://g898598-cyber.github.io/samdung-3hap/';
+  function recipeShareLinks(r, servings, kind) {
+    var u = new URL('recipe-share.html', RECIPE_SHARE_ROOT);
+    u.searchParams.set('id', r.id);
+    u.searchParams.set('servings', String(servings || r.baseServings || 2));
+    if (kind === 'photo') u.searchParams.set('kind', 'photo');
+    if (S.byId && !S.byId(r.id) && S.pubById && S.pubById(r.id)) u.searchParams.set('source', 'public');
+    var viewer = u.href;
+    u.searchParams.set('open', '1');
+    return { viewer: viewer, app: u.href };
+  }
   function ogUrl() { return location.origin + location.pathname.replace(/[^/]*$/, '') + 'assets/images/og-share.png?v=2911'; }
 
   function menuPayload() {
@@ -1453,6 +1465,7 @@
     prev.innerHTML = '<p class="x-note">한 장 레시피를 만드는 중…</p>';
     X.dlCanvas = null;
     X.dlRecipe = r;
+    X.dlServings = (S.state && S.state.servings && S.state.servings[r.id]) || r.baseServings || 2;
     var token = X.dlToken = (X.dlToken || 0) + 1;
     document.getElementById('xDlTitle').textContent = (r.shortName || r.name) + ' 한 장';
     ensureFonts().then(function () { return buildCard(r); }).then(function (cv) {
@@ -1487,15 +1500,17 @@
   function shareCanvas() {
     if (!X.dlCanvas) { toast('아직 만드는 중이에요'); return; }
     var r = X.dlRecipe;
+    var cv = X.dlCanvas;
     var rname = r.name || r.shortName || '레시피';
-    var link = baseUrl() + '#r/' + r.id;
+    var links = recipeShareLinks(r, X.dlServings, 'card');
+    var link = links.viewer;
     function getFile() {
       return new Promise(function (ok, no) {
         try {
-          if (X.dlCanvas.toBlob) {
-            X.dlCanvas.toBlob(function (b) { if (b) ok(new File([b], dlName(r), { type: 'image/png' })); else no(new Error('blob')); }, 'image/png');
+          if (cv.toBlob) {
+            cv.toBlob(function (b) { if (b) ok(new File([b], dlName(r), { type: 'image/png' })); else no(new Error('blob')); }, 'image/png');
           } else {
-            ok(new File([X.dlCanvas.toDataURL('image/png')], dlName(r), { type: 'image/png' }));
+            ok(new File([cv.toDataURL('image/png')], dlName(r), { type: 'image/png' }));
           }
         } catch (e) { no(e); }
       });
@@ -1510,8 +1525,9 @@
         title: rname + ' 한 장 레시피',
         description: (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 장 비법 레시피',
         link: link,
-        buttonTitle: '레시피 보러가기',
-        imageUrl: ogUrl()
+        buttonLink: links.app,
+        buttonTitle: '삼둥3합 레시피 보기',
+        imageUrl: RECIPE_SHARE_ROOT + 'assets/images/og-share.png?v=2911'
       },
       getFile: getFile,
       onSave: function () { saveCanvas(); return true; },
@@ -1903,7 +1919,8 @@
      카톡 노란 버튼 → 이 레시피 카드(사진+문구+[레시피 보러가기] 버튼 → 누르면 앱의 이 레시피가 열림) · 사진 보내기 · 링크 복사 · 사진 저장 */
   function shareRecipe(r) {
     var rname = r.name || r.shortName || '레시피';
-    var link = baseUrl() + '#r/' + r.id;
+    var links = recipeShareLinks(r, (S.state && S.state.servings && S.state.servings[r.id]), 'photo');
+    var link = links.viewer;
     var img = '';
     try { img = r.image ? new URL(r.image, location.href).href : ''; } catch (e) { img = ''; }
     var desc = (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 끼 레시피';
@@ -1921,7 +1938,7 @@
       sub: rname + ' · 삼둥3합',
       accent: '#F1592A',
       link: link,
-      card: { title: rname + ' · 삼둥3합', description: desc, link: link, buttonTitle: '레시피 보러가기', imageUrl: img || ogUrl() },
+      card: { title: rname + ' · 삼둥3합', description: desc, link: link, buttonLink: links.app, buttonTitle: '삼둥3합 레시피 보기', imageUrl: r.image ? new URL(r.image, RECIPE_SHARE_ROOT).href : RECIPE_SHARE_ROOT + 'assets/images/og-share.png?v=2911' },
       getFile: getFile,
       saveName: '삼둥3합_' + String(r.id) + '_레시피.jpg',
       saveLabel: '사진 저장',
@@ -2246,9 +2263,12 @@
     handles: handles, view: view, title: titleOf, onRoute: onRoute,
     actionRow: actionRow, homeBlocks: homeBlocks, downloadBtn: downloadBtn,
     openChat: openChat, reopenChat: reopenChat, isPinned: isPinned, channels: CH, openCalendar: openCalendar,
-    _ing: ingLines, _build: buildCard
+    _ing: ingLines, _build: buildCard,
+    renderShareCard: function (r) { return ensureFonts().then(function () { return buildCard(r); }); }
   };
 
+  /* Dedicated read-only share viewer uses the same high-res recipe renderer, not app UI. */
+  if (window.S3_SHARE_VIEWER) return;
   /* 첫 화면에서 바로 쓸 수 있게 준비 */
   data();
   /* app.js 는 이 파일보다 먼저 실행되므로, 새 화면 주소로 바로 들어온 경우 한 번 더 그린다 */

@@ -86,6 +86,7 @@
   /* WebView 전용 — kakaolink://send?… 로 카카오톡 공유 열기(intent:// 우회). 카카오톡을 열면 true */
   function kakaoLinkWebView(c, imageUrl) {
     var L = { web_url: c.link, mobile_web_url: c.link };
+    var B = { web_url: c.buttonLink || c.link, mobile_web_url: c.buttonLink || c.link };
     var tpl = {
       object_type: 'feed',
       content: {
@@ -94,7 +95,7 @@
         image_url: imageUrl,
         link: L
       },
-      buttons: [{ title: String(c.buttonTitle || '앱 열기').slice(0, 14), link: L }]
+      buttons: [{ title: String(c.buttonTitle || '앱 열기').slice(0, 14), link: B }]
     };
     var url = 'https://kapi.kakao.com/v2/api/kakaolink/talk/template/default?link_ver=4.0&template_object=' + encodeURIComponent(JSON.stringify(tpl));
     return fetch(url, {
@@ -112,6 +113,7 @@
     return initKakao().then(function (K) {
       var link = c.link;
       var L = { mobileWebUrl: link, webUrl: link };
+      var B = { mobileWebUrl: c.buttonLink || link, webUrl: c.buttonLink || link };
       function send(imageUrl) {
         if (isAndroidWebView()) return kakaoLinkWebView(c, imageUrl);
         var tpl = {
@@ -122,7 +124,7 @@
             imageUrl: imageUrl,
             link: L
           },
-          buttons: [{ title: String(c.buttonTitle || '앱 열기').slice(0, 14), link: L }],
+          buttons: [{ title: String(c.buttonTitle || '앱 열기').slice(0, 14), link: B }],
           installTalk: true
         };
         K.Share.sendDefault(tpl);
@@ -324,7 +326,7 @@
         close();
         kakaoCard({
           title: o.card.title, description: o.card.description, imageUrl: o.card.imageUrl,
-          link: o.card.link || o.link, buttonTitle: o.card.buttonTitle || btn, getFile: o.getFile
+          link: o.card.link || o.link, buttonLink: o.card.buttonLink, buttonTitle: o.card.buttonTitle || btn, getFile: o.getFile
         }).then(function (ok) {
           if (!ok) {
             copyText(o.card.link || o.link || '').then(function (copied) {
