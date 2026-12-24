@@ -4187,3 +4187,62 @@ html.large .x-tcard__m { font-size: 11px; }
 /* 테마 필터 목록으로 들어왔을 때 — 풀기 칩 */
 body.is-pro-home .chip--theme,
 body.is-pro-home .chip--theme.is-on { background: #FFF1E8 !important; border: 1px solid #F3C6B1 !important; color: #B4400F !important; font-weight: 700 !important; }
+
+/* 2026-12-24 승인: 흰색 월간 식단표와 첫 줄 시즌 요리. 다른 레이아웃은 유지. */
+.x-season-home { margin:0 0 15px; padding:9px 0 0; border-top:1px solid #EAE7E1; }
+.x-season-home__head { display:flex; align-items:baseline; justify-content:space-between; gap:4px; margin:0 0 7px; }
+.x-season-home__head h2 { margin:0; font-size:clamp(16px,4.3vw,20px); font-weight:800; color:#B52F2C; letter-spacing:-.045em; }
+.x-season-home__head > span { font-size:11px; font-weight:700; color:#2C6447; white-space:nowrap; }
+.x-season-home__grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:5px; }
+.x-season-home__card { display:flex; flex-direction:column; align-items:center; text-decoration:none; text-align:center; color:#231F1A; gap:2px; min-width:0; }
+.x-season-home__photo { width:100%; aspect-ratio:1; background:#fff; border:1px solid #E1E6DF; border-radius:10px; overflow:hidden; display:block; }
+.x-season-home__photo img { width:100%; height:100%; object-fit:contain; display:block; }
+.x-season-home__card strong { font-size:clamp(11px,3.05vw,15px); line-height:1.2; word-break:keep-all; overflow-wrap:anywhere; font-weight:800; }
+.x-season-home__card small { font-size:11px; color:#8B8072; }
+.x-season-home__card:focus-visible,.x-cal--month button:focus-visible { outline:2px solid #285C82; outline-offset:-2px; }
+
+.x-cal-wrap--month { background:#fff; overflow:auto; overscroll-behavior:contain; }
+.x-cal--month { --cal-row-min:89px; --cal-text:clamp(10px,3.1vw,15.5px); --cal-sub:clamp(8px,2.3vw,12px);
+  min-height:100vh; min-height:100dvh; height:auto; max-width:560px;
+  padding:calc(4px + env(safe-area-inset-top)) 3px calc(7px + var(--safe-b));
+  background:#fff; box-sizing:border-box; display:flex; flex-direction:column; gap:2px; }
+.x-cal--month[data-weeks="6"] { --cal-row-min:78px; --cal-text:clamp(9px,2.85vw,14px); --cal-sub:clamp(7.5px,2.15vw,11px); }
+.x-cal--month .x-cal__top { padding:0 3px 2px; gap:4px; border-bottom:1px solid #E1E1E1; margin-bottom:2px; }
+.x-cal--month .x-cal__x,.x-cal--month .x-cal__nav button { width:30px;height:30px; }
+.x-cal--month h2 { font-size:clamp(13px,4.1vw,21px); font-weight:800; letter-spacing:-.05em; white-space:nowrap; }
+.x-cal--month .x-cal__nav { gap:3px; }
+.x-cal__month-group { display:flex; flex-direction:column; flex:var(--rows) 0 auto; min-height:calc(var(--rows) * var(--cal-row-min)); gap:2px; }
+.x-cal__group-label { display:flex; align-items:center; gap:7px; margin:0 2px; font-size:10px; font-weight:700; color:#707070; line-height:1.1; }
+.x-cal__group-label::after { content:""; height:1px; background:#E3E3E3; flex:1; }
+.x-cal--month .x-cal__wk { flex:none; font-size:11px; font-weight:800; color:#4B4B4B; padding:0; }
+.x-cal--month .x-cal__grid { flex:1 0 auto; min-height:calc(var(--rows) * var(--cal-row-min)); gap:2px; grid-auto-rows:1fr; }
+.x-cal--month .x-cal__c { background:#fff; border:1px solid #E0E0E0; min-height:0;height:100%; border-radius:4px; padding:1px 0; gap:0; overflow:visible; align-items:stretch; justify-content:stretch; }
+.x-cal--month .x-cal__c.is-empty { border-color:transparent; background:transparent; }
+.x-cal--month .x-cal__c.is-today { border-color:#F03232; background:#fff; }
+.x-cal__datehead { flex:none; white-space:nowrap; min-height:14px; display:flex; align-items:center; justify-content:center; gap:2px; }
+.x-cal--month .x-cal__datehead b { margin:0; font-size:14px; font-weight:800; color:#2F3330; line-height:1.1; }
+.x-cal--month .x-cal__c.is-sun b { color:#A53B30; }
+.x-cal--month .x-cal__c.is-sat b { color:#285C82; }
+.x-cal--month .x-cal__c.is-today b { background:transparent; color:#F03232; height:auto; min-width:0; padding:0; line-height:1.1; font-size:14px; }
+.x-cal--month .x-cal__datehead .x-cal__hol { width:auto; color:#A53B30; font-size:clamp(6.5px,1.8vw,9px); line-height:1; margin:0; letter-spacing:-.06em; white-space:normal; overflow:visible; }
+.x-cal--month .x-cal__d { flex:1 1 auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; min-height:18px; max-height:none; border:0; border-radius:0; border-bottom:1px solid #F1F1F1; background:#fff; padding:1px 0; color:#282828; white-space:normal; font-size:var(--cal-text); font-weight:800; letter-spacing:-.07em; line-height:1.06; text-align:center; }
+.x-cal--month .x-cal__d:last-child { border-bottom:0; }
+.x-cal--month .x-cal__d.is-g { color:#285C82; } .x-cal--month .x-cal__d.is-m { color:#A53B30; }
+.x-cal--month .x-cal__d.is-plain { color:#555; }
+.x-cal--month .x-cal__name { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+.x-cal--month .x-cal__suffix { font-size:var(--cal-sub); font-weight:700; display:block; max-width:100%; line-height:1.02; }
+.x-cal--month .x-cal__month-badge { flex:none; border-radius:5px; background:#F03232; color:#fff; box-shadow:none; margin:3px 0; padding:5px 2px; font-size:clamp(13px,3.65vw,18px); font-weight:800; line-height:1.2; text-align:center; display:flex; justify-content:center; align-items:center; gap:6px; }
+.x-cal--month .x-cal__month-badge span { background:#fff; color:#F03232; border-radius:50%; width:16px;height:16px;text-align:center;line-height:16px;font-size:12px; }
+.x-cal__season { flex:none; border-top:1px solid #D9D9D9; padding:4px 3px 0; }
+.x-cal__season-head { display:flex; align-items:baseline; justify-content:space-between; gap:3px; margin-bottom:2px; }
+.x-cal__season-head h3 { margin:0; font-size:clamp(14px,3.8vw,19px); font-weight:800; color:#222; }
+.x-cal__season-head span { font-size:10px; color:#555; font-weight:700; }
+.x-cal__season-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:3px; }
+.x-cal__season-card { padding:0; background:#fff; border:0; color:#272727; display:flex; flex-direction:column; align-items:center; min-width:0; cursor:pointer; font-family:inherit; }
+.x-cal__season-card img { width:100%; height:clamp(47px,14vw,82px); object-fit:contain; display:block; }
+.x-cal__season-card b { font-size:clamp(10px,2.8vw,15px); font-weight:800; line-height:1.2; word-break:keep-all; overflow-wrap:anywhere; }
+.x-cal--month .x-cal__today { margin:2px auto; min-height:25px; }
+html.large .x-cal--month .x-cal__d { font-size:calc(var(--cal-text) + 1px); }
+html.large .x-cal--month .x-cal__suffix { font-size:calc(var(--cal-sub) + 1px); }
+@media(min-height:760px) { .x-cal--month[data-weeks="5"] { --cal-row-min:96px; } }
+@media(min-height:850px) { .x-cal--month { --cal-row-min:104px; } }

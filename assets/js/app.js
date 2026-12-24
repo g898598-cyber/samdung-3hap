@@ -739,21 +739,38 @@
      · 달(1~12월)마다 제철·명절 식단이 따로 있고, 설날·추석·복날·동지 같은 날은
        mealPlan.holidays(그 해 날짜) / mealPlan.annual(양력 고정일)의 명절상이 우선이다. */
   function pad2(n) { return n < 10 ? '0' + n : '' + n; }
-  function mealForDate(d) {
-    const mp = (DATA.mealPlan) || {};
-    const y = d.getFullYear(), m = d.getMonth() + 1, dd = d.getDate();
-    const key = y + '-' + pad2(m) + '-' + pad2(dd);
-    const hol = (mp.holidays && mp.holidays[key]) || (mp.annual && mp.annual[pad2(m) + '-' + pad2(dd)]);
-    if (hol && (hol.guk || hol.main)) {
-      return { bap: hol.bap || null, guk: hol.guk || null, main: hol.main || null,
-        banchan: hol.banchan || [], holiday: hol.name || '' };
-    }
-    const byM = mp.months || {};
-    const arr = byM[String(m)] || mp.days || [];
-    if (!arr.length) return null;
-    const day = arr[(dd - 1) % arr.length];
-    return day ? Object.assign({}, day, { theme: (mp.themes && mp.themes[String(m)]) || '' }) : null;
+  /* 한 끼 식품군 다양성 계획: 2021 한국인을 위한 식생활지침 참고.
+     정확한 영양소/나트륨 계산이나 하루 전체 충족을 보장하지 않음. */
+  const balancedMainPools={fish:['godeungeo-gui','samchi-gui','galchi-gui','jogi-gui','tuna-steak','honey-butter-salmon','garlic-butter-shrimp'],red:['bossam','sobulgogi','buchae-sal-steak','dwaeji-bulbaek','dwaeji-galbi-jjim','galbi-jjim'],poultry:['jjimdak','dakgalbi','maneul-tongdak','dakbokkeumtang','jamaica-chicken'],bean:['dubu-jorim','dubu-jjageuli'],egg:['gyeran-jjim','gyeranmari']};
+  const balancedSoupMild=['kongnamul-guk','miyeokguk','gamja-guk','bukeo-guk','geundae-guk','baechu-guk','bajirak-guk','honghap-tang','miyeok-oi-naengguk','gyeran-guk'];
+  const balancedSoupSeason=[['baechu-guk','bukeo-guk','honghap-tang','ugeoji-guk'],['baechu-guk','sigeumchi-doenjangguk','bukeo-guk','honghap-tang'],['naengi-doenjangguk','kongnamul-guk','geundae-guk','bajirak-guk'],['naengi-doenjangguk','geundae-guk','bajirak-guk','miyeokguk'],['auk-guk','hobak-doenjangguk','geundae-guk','miyeokguk'],['hobak-doenjangguk','geundae-guk','miyeok-oi-naengguk','kongnamul-guk'],['miyeok-oi-naengguk','jaecheop-guk','kongnamul-guk','gamja-guk'],['miyeok-oi-naengguk','jaecheop-guk','kongnamul-guk','geundae-guk'],['auk-guk','gamja-guk','kongnamul-guk','miyeokguk'],['siraegi-guk','baechu-guk','bukeo-guk','miyeokguk'],['siraegi-guk','baechu-guk','ugeoji-guk','bukeo-guk'],['baechu-guk','bukeo-guk','honghap-tang','ugeoji-guk']];
+  const balancedVeg1=['sigeumchi-namul','kongnamul-muchim','gosari-namul','gaji-bokkeum','hobak-bokkeum','oi-muchim','mu-saengchae','gamjachae-bokkeum','garlic-stem-bokkeum'];
+  const balancedVeg2=['miyeokjulgi-bokkeum','yeongeun-jorim','ueong-jorim','gamja-jorim','kongjaban','bomdong-geotjeori','baechu-geotjeori','albaeji-geotjeori','baek-kimchi','dongchimi','nabak-kimchi','yeolmu-kimchi','buchu-geotjeori','oi-sobagi'];
+  const balancedVegSeason=[['sigeumchi-namul','mu-saengchae','ueong-jorim','yeongeun-jorim','bomdong-geotjeori','dongchimi'],['sigeumchi-namul','mu-saengchae','ueong-jorim','yeongeun-jorim','bomdong-geotjeori','dongchimi'],['sigeumchi-namul','gosari-namul','kongnamul-muchim','bomdong-geotjeori','nabak-kimchi'],['gosari-namul','garlic-stem-bokkeum','kongnamul-muchim','oi-muchim','buchu-geotjeori'],['garlic-stem-bokkeum','gosari-namul','hobak-bokkeum','oi-muchim','buchu-geotjeori'],['gamjachae-bokkeum','oi-muchim','hobak-bokkeum','gaji-bokkeum','yeolmu-kimchi'],['gamjachae-bokkeum','oi-muchim','hobak-bokkeum','gaji-bokkeum','oi-sobagi','yeolmu-kimchi'],['gaji-bokkeum','hobak-bokkeum','oi-muchim','gamjachae-bokkeum','oi-sobagi','yeolmu-kimchi'],['gaji-bokkeum','hobak-bokkeum','mu-saengchae','yeongeun-jorim','albaeji-geotjeori'],['mu-saengchae','sigeumchi-namul','ueong-jorim','yeongeun-jorim','baechu-geotjeori'],['mu-saengchae','sigeumchi-namul','ueong-jorim','yeongeun-jorim','baechu-geotjeori'],['sigeumchi-namul','mu-saengchae','ueong-jorim','yeongeun-jorim','baek-kimchi','dongchimi']];
+  const balancedHighSaltMain=new Set(['dubu-jjageuli','dubu-jorim','sobulgogi','dwaeji-bulbaek','dwaeji-galbi-jjim','galbi-jjim','jjimdak','dakgalbi','dakbokkeumtang']);
+  const balancedSaltyVeg=new Set(['yeongeun-jorim','ueong-jorim','gamja-jorim','kongjaban','bomdong-geotjeori','baechu-geotjeori','albaeji-geotjeori','baek-kimchi','dongchimi','nabak-kimchi','yeolmu-kimchi','buchu-geotjeori','oi-sobagi']);
+  const balancedRecipes=Object.fromEntries((DATA.recipes||[]).map(r=>[r.id,r]));
+  const balancedCache=new Map();
+  function balancedDateKey(d){return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate());}
+  function balancedHoliday(d){const mp=DATA.mealPlan||{},k=balancedDateKey(d),h=(mp.holidays||{})[k]||(mp.annual||{})[k.slice(5)];return h&&(h.guk||h.main)?h:null;}
+  function balancedGroup(id){for(const g of Object.keys(balancedMainPools))if(balancedMainPools[g].includes(id))return g;if(['roast-chicken','samgyetang'].includes(id))return 'poultry';if(['bulgogi-jeongol','la-galbi','hambak-steak','tteokgalbi','dwaeji-duruchigi'].includes(id))return 'red';if(['jjukkumi-bokkeum','ojingeo-bokkeum'].includes(id))return 'fish';return null;}
+  function balancedWeek(start){
+    const wk=balancedDateKey(start);if(balancedCache.has(wk))return balancedCache.get(wk);
+    const days=Array.from({length:7},(_,i)=>new Date(start.getFullYear(),start.getMonth(),start.getDate()+i,12));
+    const hols=days.map(balancedHoliday),plan=new Map(),used=new Set(),quota={fish:2,red:2,poultry:1,bean:1,egg:1};
+    for(const h of hols)if(h){[h.guk,h.main,...(h.banchan||[])].forEach(x=>{if(x&&x.id)used.add(x.id)});const g=balancedGroup(h.main&&h.main.id);if(g)quota[g]--;}
+    const seed=Math.floor(Date.UTC(start.getFullYear(),start.getMonth(),start.getDate())/86400000/7),pattern=['fish','red','poultry','bean','fish','red','egg'],at=(seed%7+7)%7,rotated=pattern.slice(at).concat(pattern.slice(0,at)),free=7-hols.filter(Boolean).length;
+    let ordered=rotated.filter(g=>{if(quota[g]>0){quota[g]--;return true}return false});while(ordered.length<free)ordered.push(['bean','fish','poultry','egg','red'][ordered.length%5]);ordered=ordered.slice(0,free);
+    function take(preferred,backup,offset,avoid){const valid=list=>[...new Set(list)].filter(id=>balancedRecipes[id]&&!used.has(id));let candidates=valid(preferred).filter(id=>!avoid||!avoid(id));if(!candidates.length)candidates=valid(backup).filter(id=>!avoid||!avoid(id));if(!candidates.length)candidates=valid([...preferred,...backup]);if(!candidates.length)return null;const id=candidates[((seed+offset)%candidates.length+candidates.length)%candidates.length],r=balancedRecipes[id];used.add(id);return {t:id==='dubu-jjageuli'?'두부짜글이':r.dish||r.name,id};}
+    let slot=0;
+    days.forEach((day,i)=>{const h=hols[i],month=day.getMonth(),mp=DATA.mealPlan||{};if(h){plan.set(balancedDateKey(day),{bap:h.bap||null,guk:h.guk||null,main:h.main||null,banchan:h.banchan||[],holiday:h.name||''});return;}
+    const g=ordered[slot++],main=take(balancedMainPools[g],Object.values(balancedMainPools).flat(),i*3),salty=balancedHighSaltMain.has(main&&main.id),soups=balancedSoupSeason[month];
+    const guk=take(salty?soups.filter(id=>balancedSoupMild.includes(id)):soups,balancedSoupMild,i*5,id=>(g==='egg'&&id==='gyeran-guk')||(g==='fish'&&['bukeo-guk','bajirak-guk','honghap-tang','jaecheop-guk'].includes(id)));
+    const veg=balancedVegSeason[month],b1=take(veg.filter(id=>balancedVeg1.includes(id)),balancedVeg1,i*7),b2=take(veg.filter(id=>balancedVeg2.includes(id)),balancedVeg2,i*9,salty?id=>balancedSaltyVeg.has(id):null);
+    plan.set(balancedDateKey(day),{d:day.getDate(),bap:{t:'잡곡밥'},guk,main,banchan:[b1,b2].filter(Boolean),theme:(mp.themes||{})[String(month+1)]||''});});
+    if(balancedCache.size>100)balancedCache.delete(balancedCache.keys().next().value);balancedCache.set(wk,plan);return plan;
   }
+  function mealForDate(d){const start=new Date(d.getFullYear(),d.getMonth(),d.getDate()-d.getDay(),12);return balancedWeek(start).get(balancedDateKey(d))||null;}
   /* ══ v2.9.10 · 2026-12-22 대표님 #81501 확정 — 홈 A안(나란히 카드형)
      왼쪽 '오늘의 추천' 자리 → '💬 해봤어요! 한 줄 후기' 카드
      오른쪽 → '오늘의 요리 달력' (2px 베이지 테두리 나란히)
@@ -919,8 +936,46 @@
       '</a>' +
     '</div>';
   }
+  /* 사용자 승인 2026-12-24: 달력 바로 아래 월별 특별음식 4개, 기존 레시피에 연결. */
+  const MONTH_SPECIALS = {
+    1:['tteokguk','galbi-jjim','modum-jeon','dongchimi'],
+    2:['tteok-manduguk','japchae','sigeumchi-namul','bomdong-geotjeori'],
+    3:['naengi-doenjangguk','bomdong-geotjeori','bajirak-guk','strawberry-cake'],
+    4:['jjukkumi-bokkeum','naengi-doenjangguk','bibimbap','haemul-pajeon'],
+    5:['galbi-jjim','japchae','gimbap','strawberry-cake'],
+    6:['kong-guksu','miyeok-oi-naengguk','oi-sobagi','gaji-bokkeum'],
+    7:['samgyetang','mul-naengmyeon','kong-guksu','yeolmu-guksu'],
+    8:['jangeo-deopbap','samgyetang','yeolmu-guksu','oi-muchim'],
+    9:['songpyeon','modum-jeon','galbi-jjim','japchae'],
+    10:['beoseot-sotbap','beoseot-jjigae','hobakjuk','galchi-gui'],
+    11:['gimjang-kimchi','bossam','dongchimi','honghap-tang'],
+    12:['roast-chicken','cream-wreath-dip','red-lace-cups','cucumber-tree-skewers']
+  };
+  const DEC_SPECIAL_LABEL = {'roast-chicken':'로스트치킨','cream-wreath-dip':'크림치즈 딥','red-lace-cups':'딸기 디저트','cucumber-tree-skewers':'오이 트리'};
+  function seasonSpecials(month) {
+    return (MONTH_SPECIALS[month] || []).map(function(id){
+      const rec = byId(id);
+      if (!rec) return null;
+      return {id:id,t:month===12?DEC_SPECIAL_LABEL[id]:(rec.dish||rec.name),
+        time:rec.time, image:month===12?'assets/images/season-dec-'+id+'.webp':rec.image};
+    }).filter(Boolean);
+  }
+  function seasonHomeHTML(month) {
+    const items=seasonSpecials(month);
+    if (!items.length) return '';
+    return '<section class="x-season-home" data-season-month="'+month+'" aria-label="'+month+'월의 특별 음식">'+
+      '<div class="x-season-home__head"><h2>'+month+'월의 특별 음식</h2><span>'+(month===12?'크리스마스 추천':'이달의 제철·절기')+'</span></div>'+
+      '<div class="x-season-home__grid">'+items.map(function(item){
+        return '<a class="x-season-home__card" href="#r/'+esc(item.id)+'" aria-label="'+esc(item.t)+' 레시피 열기"><span class="x-season-home__photo"><img src="'+esc(item.image)+'" alt="'+esc(item.t)+'" loading="lazy" decoding="async"></span><strong>'+esc(item.t)+'</strong><small>'+esc(item.time)+'분</small></a>';
+      }).join('')+'</div></section>';
+  }
+  function refreshHomeSeason() {
+    const el=document.querySelector('.x-season-home[data-season-month]');
+    const month=new Date().getMonth()+1;
+    if (el && Number(el.dataset.seasonMonth)!==month) el.outerHTML=seasonHomeHTML(month);
+  }
   function homeThemes() {
-    return '<section class="x-themes" aria-label="상황별 가로 테마">' + HOME_THEMES.map(function (th) {
+    return '<section class="x-themes" aria-label="상황별 가로 테마">' + seasonHomeHTML(new Date().getMonth()+1) + HOME_THEMES.map(function (th) {
       const arr = themeRecipes(th);
       if (!arr.length) return '';
       return '<div class="x-theme" data-theme="' + th.id + '">' +
@@ -3751,10 +3806,12 @@
     ovDrop: ovDrop, ovMarkScreen: ovMarkScreen, ovKeepState: ovKeepState, ovAdopt: ovAdopt,
     addToShop: addToShop, fmtDur: fmtDur, I: I, CFG: CFG, SHOP_URL: SHOP_URL,
     listRecipes: listRecipes, pubById: pubById, viewDetail: viewDetail, pubPhoto: pubPhoto,
-    mealForDate: mealForDate
+    mealForDate: mealForDate, seasonSpecials: seasonSpecials
   };
 
   window.addEventListener('hashchange', route);
+  document.addEventListener('visibilitychange', function(){if(!document.hidden) refreshHomeSeason();});
+  setInterval(refreshHomeSeason,60000);
   route();
   setTimeout(loadPublic, 400);
 
