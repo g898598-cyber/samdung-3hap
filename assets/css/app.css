@@ -4252,3 +4252,9 @@ html.large .x-cal--month .x-cal__suffix { font-size:calc(var(--cal-sub) + 1px); 
 .x-cal__month-group { flex:var(--rows) 1 0; min-height:calc(var(--rows) * var(--cal-row-min) + 14px); }
 .x-cal__month-group:first-of-type { min-height:calc(var(--rows) * var(--cal-row-min) + 27px); }
 .x-cal--month .x-cal__grid { flex:1 1 0; }
+
+/* 레시피 상세 승인 핀셋: 기존 버튼 색상은 유지, 장보기 아이콘과 포인트 시트만. */
+.dact--video[data-act="add-shop"] .dact__ico svg { fill:none; stroke:currentColor; }
+#tipSheet .tsheet { max-height:86vh; max-height:86dvh; overflow-y:auto; }
+#tipSheetContent { margin:0 0 12px; }
+#tipSheetContent .points { margin:0 0 8px; }

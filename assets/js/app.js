@@ -1552,12 +1552,7 @@
     }
     const base = r.baseServings || 2;
     const servings = state.servings[r.id] || base;
-    /* v3 · 비법 ①·②·③ — 채널·사람 이름 없이 카드와 같은 비법을 보여 준다 */
-    const PW = (window.S3CH && window.S3CH.powers) ? window.S3CH.powers(r) : [];
     const NOS = ['①', '②', '③'];
-    const tipIdx = Math.min(Math.max(0, Number((state.tipOf && state.tipOf[r.id]) || 0)), Math.max(0, PW.length - 1));
-    const tip = PW[tipIdx] || { v: '', d: '' };
-    const tipText = tip.v + (tip.d ? ' — ' + tip.d : '');
 
     /* v1.7.10 · 그림은 핵심 주재료 2~4개에만. 양념·기름·물은 글씨만 */
     const ingIcons = (window.StepInline && window.StepInline.plan) ? window.StepInline.plan(r) : {};
@@ -1586,8 +1581,6 @@
         '</div>' +
         '</li>';
     }).join('');
-
-    const tipPills = powerPillHtml(tipIdx, 'data-act="tip"');
 
     /* v3 · 원본영상 카드 — 채널·사람 이름 없이 '원본 영상 ①·②·③ + 참고 영상'만.
        링크는 그대로 그 영상으로 간다(기능 유지). */
@@ -1675,21 +1668,6 @@
     /* v2.1.0 · 광고 없는 미리보기에 쓸 핵심 조리 3단계 */
     const pv = (r.steps || []).filter(function (st) { return st && st.title; }).slice(0, 3);
 
-    /* 바이럴 레시피는 비법 대신 '만드는 포인트'로 보여 준다 */
-    const tipsBlock = (r.tipsFrom === '바이럴') ? ('<div class="dsec dsec--tips" id="secTips">' +
-        '<div class="dsec__h"><h2>만드는 포인트</h2><span>한 번에 성공하는 ' + ((r.tipPoints || []).length) + '가지</span></div>' +
-        '<ul class="points">' + (r.tipPoints || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
-        (r.intro ? '<p class="dintro">' + esc(r.intro) + '</p>' : '') +
-        (r.viral === false
-          ? '<p class="note-line">이 요리는 삼둥3합에서 정리한 샐러드·브런치 레시피입니다. 집에 있는 재료로 바꿔도 좋아요.</p>'
-          : '<p class="note-line">이 요리는 인스타·틱톡·스레드에서 화제가 된 공개 레시피를 정리한 것입니다. 원작자와 다를 수 있고, 정확한 과정은 위 짧은 영상으로 확인하세요.</p>') +
-      '</div>') : ('<div class="dsec dsec--tips" id="secTips">' +
-        '<div class="dsec__h"><h2>3합 비법</h2><span>비법 ①·②·③ · 눌러서 하나씩 보기</span></div>' +
-        '<div class="people">' + tipPills + '</div>' +
-        '<div class="tipbox" style="--tip-color:#C2410C"><p class="tipbox__who">비법 ' + (NOS[tipIdx] || '①') + '</p><p class="tipbox__txt">' + esc(tipText || '이 요리의 비법을 아직 정리하지 못했어요.') + '</p></div>' +
-        '<p class="note-line">' + NOTICE.tip + '</p>' +
-      '</div>');
-
     /* v2.3.0 · 상단 미디어 = 그 요리의 실제 영상.
          · 실제 유튜브 영상이 있으면: 상단에서 바로 음소거 자동재생 (우하단 '소리')
          · 없으면: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다 */
@@ -1704,16 +1682,13 @@
           (COOK[r.id] || hasHeroVid ? '' : photoLine(r, true)) +
         '</div>' +
         '<div class="dtop2__acts" role="group" aria-label="빠른 실행">' +
-          '<button class="dact dact--video" type="button" data-act="jump" data-to="secVideos" data-open="1">' +
-            '<span class="dact__ico">' + I.play + '</span><b>원본영상</b></button>' +
-          /* 2026-12-24 · 대표님 지시 — '3합 비법'(바이럴은 '포인트') 버튼을 없애고 그 자리에 '공유하기'(점 3개 공유 스티커)를 넣는다.
-             3합 비법·만드는 포인트 내용은 버튼 없이도 아래 섹션에 그대로 보인다. */
-          '<button class="dact dact--share" type="button" data-act="x-recipe-share" data-id="' + r.id + '">' +
-            '<span class="dact__ico">' + I.share + '</span><b>공유하기</b></button>' +
-          /* v2.7.7 · 전상숙 님 — '추천 상품' 버튼 자리에 '다운로드'(한 장 레시피 저장).
-             추천 상품 목록은 버튼이 없어도 아래에 그대로 보인다. */
-          '<button class="dact dact--shop dact--dl" type="button" data-act="x-dl" data-id="' + r.id + '">' +
-            '<span class="dact__ico">' + I.down + '</span><b>다운로드</b></button>' +
+          '<button class="dact dact--video" type="button" data-act="add-shop" data-id="' + esc(r.id) + '">' +
+            '<span class="dact__ico">' + I.bag + '</span><b>장보기</b></button>' +
+          /* 2026-12-24 승인 · 기존 색상을 유지하고 중복 기능을 상단으로 모음. */
+          '<button class="dact dact--share" type="button" data-act="x-dl" data-id="' + esc(r.id) + '">' +
+            '<span class="dact__ico">' + I.share + '</span><b>공유/저장</b></button>' +
+          '<button class="dact dact--shop dact--dl" type="button" data-act="tip-sheet" data-id="' + esc(r.id) + '">' +
+            '<span class="dact__ico">' + I.tip + '</span><b>3합포인트</b></button>' +
           '<a class="dact dact--deal" href="' + SHOP_URL + '" target="_blank" rel="noopener sponsored nofollow" aria-label="쌈둥하우스 인포크링크에서 최저가로 장보기">' +
             '<span class="dact__ico">' + I.tag + '</span><b>최저가</b></a>' +
         '</div>' +
@@ -1722,18 +1697,10 @@
       /* v3 · 무이름 안전판 한 장 레시피 — 비법 ①·②·③ + 조리 순서.
          다운로드(PNG)도 같은 카드로 저장된다(chefcard.js model 공유). */
       (window.S3CH ? window.S3CH.sheetHTML(r, servings, qtyText) : '') +
-      '<div class="tchsheet__acts">' +
-        '<button class="ing-add ocr__add" type="button" data-act="add-shop" data-id="' + r.id + '">' + I.plus + ' 재료 ' + allIng.length + '가지 장보기 목록에 담기</button>' +
-      '</div>' +
-
-      tipsBlock +
-
       (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
 
-      (window.S3X ? window.S3X.downloadBtn(r) : bigBtnShop()) +
       recipeShopSec(r) +
 
-      bigBtnVideo() +
       /* v1.7.1 · 원본영상: 4명 채널 버튼 카드를 펼쳐서 (중복 얇은 줄 없음) */
       '<section class="dsec dsec--videos" id="secVideos">' +
         '<div class="dsec__h"><h2>원본영상</h2><span>영상 4개 · 참고 포함</span></div>' +
@@ -2461,32 +2428,25 @@
     const p = pw[Number(key) || 0] || { v: '', d: '' };
     return p.v + (p.d ? ' — ' + p.d : '');
   }
-  function paintTipSheet() {
-    const r = byId(state.detailId);
-    if (!r) return;
-    const key = tipKeyOf(r);
-    $('#tipSheetTitle').textContent = r.name;
-    $('#tipSheetPeople').innerHTML = powerPillHtml(key, 'data-tip-p');
-    const box = $('#tipSheetBox');
-    box.style.setProperty('--tip-color', '#C2410C');
-    $('#tipSheetWho').textContent = '비법 ' + (NOS3[Number(key)] || '①');
-    $('#tipSheetTxt').textContent = powerOf(r, key) || '이 요리의 비법을 아직 정리하지 못했어요.';
+  function pointSheetHTML(r) {
+    if (r.tipsFrom === '바이럴') {
+      const points=(r.tipPoints || []);
+      return '<ul class="points">'+points.map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>'+
+        (r.intro?'<p class="dintro">'+esc(r.intro)+'</p>':'')+
+        (r.viral===false
+          ? '<p class="note-line">이 요리는 삼둥3합에서 정리한 샐러드·브런치 레시피입니다. 집에 있는 재료로 바꿔도 좋아요.</p>'
+          : '<p class="note-line">이 요리는 인스타·틱톡·스레드에서 화제가 된 공개 레시피를 정리한 것입니다. 원작자와 다를 수 있고, 정확한 과정은 위 짧은 영상으로 확인하세요.</p>');
+    }
+    const powers=(window.S3CH && window.S3CH.powers)?window.S3CH.powers(r):[];
+    return (powers.length?'<ul class="points">'+powers.map(function(p,i){
+      return '<li><b>비법 '+(NOS3[i]||i+1)+'</b> '+esc((p.v||'')+(p.d?' — '+p.d:''))+'</li>';
+    }).join('')+'</ul>':'<p class="note-line">이 요리의 비법을 아직 정리하지 못했어요.</p>')+'<p class="note-line">'+NOTICE.tip+'</p>';
   }
-  function syncTipSection(r, key) {
-    $$('#view .dsec--tips .people .person').forEach(function (b) {
-      const on = String(b.dataset.p) === String(key);
-      b.classList.toggle('is-on', on);
-      b.style.setProperty('--tip-color', on ? '#C2410C' : '#8A8478');
-      const dot = b.querySelector('.person__dot');
-      if (dot) dot.style.background = on ? '#C2410C' : '#8A8478';
-    });
-    const box = $('#view .dsec--tips .tipbox');
-    if (!box) return;
-    box.style.setProperty('--tip-color', '#C2410C');
-    const who = box.querySelector('.tipbox__who');
-    const txt = box.querySelector('.tipbox__txt');
-    if (who) who.textContent = '비법 ' + (NOS3[Number(key)] || '①');
-    if (txt) txt.textContent = powerOf(r, key) || '이 요리의 비법을 아직 정리하지 못했어요.';
+  function paintTipSheet() {
+    const r=byId(state.detailId);
+    if(!r)return;
+    $('#tipSheetTitle').textContent=r.name;
+    $('#tipSheetContent').innerHTML=pointSheetHTML(r);
   }
   function openTipSheet() {
     const r = byId(state.detailId);
@@ -3492,19 +3452,8 @@
 
   /* ── 3합 비법 시트 이벤트 ────────────────────────────────── */
   if (tipSheet) {
-    tipSheet.addEventListener('click', function (e) {
-      if (e.target === tipSheet) { closeTipSheet(); return; }
-      const p = e.target.closest ? e.target.closest('[data-tip-p]') : null;
-      if (!p) return;
-      const r = byId(state.detailId);
-      if (!r) return;
-      state.tipOf = state.tipOf || {};
-      state.tipOf[r.id] = p.dataset.p;
-      paintTipSheet();
-      syncTipSection(r, p.dataset.p);
-    });
-    $('#tipSheetClose').addEventListener('click', closeTipSheet);
-    $('#tipSheetGo').addEventListener('click', function () { closeTipSheet(); jumpToTips(); });
+    tipSheet.addEventListener('click', function(e){if(e.target===tipSheet)closeTipSheet();});
+    $('#tipSheetClose').addEventListener('click',closeTipSheet);
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !tipSheet.hidden) closeTipSheet();
     });
