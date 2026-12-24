@@ -1451,17 +1451,20 @@
     ovOpen('dl', closeDownload);
     var prev = document.getElementById('xDlPrev');
     prev.innerHTML = '<p class="x-note">한 장 레시피를 만드는 중…</p>';
+    X.dlCanvas = null;
+    X.dlRecipe = r;
+    var token = X.dlToken = (X.dlToken || 0) + 1;
     document.getElementById('xDlTitle').textContent = (r.shortName || r.name) + ' 한 장';
     ensureFonts().then(function () { return buildCard(r); }).then(function (cv) {
+      if (token !== X.dlToken) return;
       X.dlCanvas = cv;
-      X.dlRecipe = r;
       prev.innerHTML = '';
       var im = document.createElement('img');
       im.alt = r.name + ' 한 장 레시피';
       im.src = cv.toDataURL('image/png');
       prev.appendChild(im);
     }).catch(function (e) {
-      prev.innerHTML = '<p class="x-note">이미지를 만들지 못했어요. 잠시 뒤 다시 눌러 주세요.</p>';
+      if (token === X.dlToken) prev.innerHTML = '<p class="x-note">이미지를 만들지 못했어요. 잠시 뒤 다시 눌러 주세요.</p>';
     });
   }
   /* v2.7.1 · 레시피 저장(한 장 인포그래픽) 화면 닫기 — 뒤로가기 기록도 함께 정리 */
