@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.13';
+const VERSION = 's3hap-v2.9.14';
 const SHELL = [
   './',
   './index.html',
@@ -16,6 +16,7 @@ const SHELL = [
   './assets/images/airfryer-gyeranppang.jpg',
   './assets/images/one-pan-omurice.jpg',
   './assets/js/channels.js',
+  './assets/js/share.js',
   './assets/js/extras.js',
   './assets/fonts/Pretendard-Regular.woff2',
   './assets/fonts/Pretendard-Medium.woff2',
