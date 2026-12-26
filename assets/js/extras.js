@@ -1615,7 +1615,10 @@
       '<b>bot</b>';
     b.addEventListener('click', function () {
       if ((location.hash || '') === '#ai') { openChat(); return; }
-      location.hash = '#ai';
+      /* 2026-12-27 · 대표님 핀셋 지침(#93567) — 다른 화면과 같은 기록 규칙(한 칸 push)으로 #ai 를 연다.
+         location.hash 로 바로 바꾸면 상태가 없는 기록 칸이 생겨 뒤로가기가 #ai 안에서만 맴돌았다. */
+      if (S.setHash && S.route && S.pushNav) { S.setHash('#ai'); S.route(); S.pushNav(); }
+      else { location.hash = '#ai'; }
     });
     document.body.appendChild(b);
   }
@@ -1821,6 +1824,7 @@
            채팅 시트 기록 한 칸은 그대로 남겨 두고(chat: 1), 레시피 화면을 새 한 칸으로 쌓는다.
            뒤로가기로 돌아오면 보던 챗 시트가 다시 열린다. */
         ovKeepState('chat', 1);
+        ovKeepState('bh', location.hash || '#ai');   /* 2026-12-27 · 돌아올 때 되돌릴 주소(#ai) — setHash 가 이 기록의 주소를 레시피로 바꿔 버리기 때문 */
         S.setHash(href);
         S.route();
         if (S.ovDrop) S.ovDrop('chat');
@@ -1870,6 +1874,7 @@
       closeCalendar(true);
       if (S.ovDrop) S.ovDrop('cal');
       ovKeepState('cal', cst);
+      ovKeepState('bh', location.hash || '#home');   /* 2026-12-27 · 돌아올 때 되돌릴 주소(달력을 열었던 화면) */
       if (S.setHash) S.setHash('#r/' + ridc);
       if (S.route) S.route();
       if (S.pushNav) S.pushNav();
