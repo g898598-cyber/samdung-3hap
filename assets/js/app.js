@@ -2691,6 +2691,9 @@
     shortSheet.hidden = true;
     try { shortFrame.src = 'about:blank'; } catch (e) { }
     bgmResumeFromVideo();
+    /* 2026-12-27 · 다른 시트처럼 닫을 때 뒤로가기 기록 한 칸도 함께 정리한다
+       (이 한 줄이 없어서 짧은 영상을 본 뒤 뒤로가기가 계속 먹히지 않았다 · #93567) */
+    ovClose('short');
   }
 
   /* ── v2.1.0 · 광고 없는 조리 미리보기 시트(9:16) ──────────────
@@ -3658,9 +3661,23 @@
      앱이 끝나지 않게 한 뒤 화면을 홈으로 돌린다. */
   (function backGuard() {
     const HOME = { cat: '전체', party: null, q: '', world: null, fast: false, theme: null, page: 1, spage: 1, hash: '#home' };
+    /* 2026-12-27 · 대표님 핀셋 지침(#93567) — 홈에서만 '한 번 더 → 종료', 다른 화면은 늘 왔던 길로.
+       부팅 기록을 세 경우로 나눈다.
+       · 새로고침으로 돌아옴(state 가 이미 우리 기록) → 쌓인 앞 화면들은 그대로 두고 지금 칸만 새로 적는다
+       · 모달을 연 채 새로고침(state 가 ov/bdsheet) → 사라진 모달 칸 하나를 걷어 내고 아래 화면에 선다
+       · 새로 켬 → 첫 칸(base)은 홈. #r/… 같은 주소로 바로 열었어도 뒤로 한 번에 홈으로 돌아온다 */
     try {
-      history.replaceState({ s3: 'base', st: snap() }, '', location.href);
-      history.pushState({ s3: 'st', st: snap() }, '', location.href);
+      const cur = history.state;
+      if (cur && (cur.s3 === 'st' || cur.s3 === 'base') && cur.st) {
+        history.replaceState({ s3: cur.s3, st: snap() }, '', location.href);
+      } else if (cur && (cur.s3 === 'ov' || cur.bdsheet)) {
+        history.back();
+      } else {
+        const h0 = String(location.hash || '#home').replace(/^#/, '');
+        const atRoot = (h0 === '' || h0 === 'home');
+        history.replaceState({ s3: 'base', st: atRoot ? snap() : HOME }, '', location.href);
+        history.pushState({ s3: 'st', st: snap() }, '', location.href);
+      }
     } catch (e) { }
     let pend = 0, rootNotice = 0;
     window.addEventListener('popstate', function (ev) {
@@ -3683,6 +3700,9 @@
          · 그 밖의 남아 있던 모달 기록(앞으로 이동 등)은 모달이 이미 닫혔으니 무시 */
       if (stt && stt.s3 === 'ov') {
         clearTimeout(pend);
+        /* 2026-12-27 · 시트 위에서 레시피를 열면 그 칸의 주소가 레시피 주소로 바뀌어 있었다 →
+           시트를 다시 띄우기 전에 원래 화면·주소(bh)부터 되돌린다 (route 는 이 두 시트를 닫지 않는다) */
+        if (stt.bh && location.hash !== stt.bh) { setHash(stt.bh); route(); }
         if (stt.cal && window.S3X && window.S3X.openCalendar) {
           window.S3X.openCalendar({ restore: true, cal: stt.cal });
         } else if (stt.chat && window.S3X && window.S3X.reopenChat) {
@@ -3710,10 +3730,13 @@
         applySnap(stt.st);
         route();
         if (stt.st.y) setTimeout(function () { window.scrollTo(0, stt.st.y); }, 30);
-        /* v2.7.1 · 홈 맨 밑까지 왔다는 신호 — 한 번 더 누르면 앱이 끝난다고 알려 준다 */
+        /* v2.7.1 · 홈 맨 밑까지 왔다는 신호 — 한 번 더 누르면 앱이 끝난다고 알려 준다
+           2026-12-27 · 앱(안드로이드 WebView)에서는 MainActivity 가 "한 번 더" 안내와 종료를 맡는다.
+           웹에서 또 띄우면 '한 번 더'라 해 놓고 한 번 더 눌러도 안내만 다시 나와 어긋난다. */
         if (stt.s3 === 'base') {
+          const inApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
           const now = Date.now();
-          if (now - rootNotice > 4000) { rootNotice = now; toast('한 번 더 누르면 앱을 종료해요'); }
+          if (!inApp && now - rootNotice > 4000) { rootNotice = now; toast('한 번 더 누르면 앱을 종료해요'); }
         }
         return;
       }
