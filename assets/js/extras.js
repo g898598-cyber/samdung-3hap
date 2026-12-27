@@ -434,10 +434,13 @@
     u.searchParams.set('id', r.id);
     u.searchParams.set('servings', String(servings || r.baseServings || 2));
     if (kind === 'photo') u.searchParams.set('kind', 'photo');
-    if (S.byId && !S.byId(r.id) && S.pubById && S.pubById(r.id)) u.searchParams.set('source', 'public');
+    var isPub = !!(S.byId && !S.byId(r.id) && S.pubById && S.pubById(r.id));
+    if (isPub) u.searchParams.set('source', 'public');
     var viewer = u.href;
     u.searchParams.set('open', '1');
-    return { viewer: viewer, app: u.href };
+    /* 2026-12-27 · 누르면 바로 앱의 그 레시피로 들어가는 주소 (#r/<id>, 공개 레시피는 #p/<id>) */
+    var direct = RECIPE_SHARE_ROOT + (isPub ? '#p/' : '#r/') + encodeURIComponent(r.id);
+    return { viewer: viewer, app: u.href, direct: direct };
   }
   function ogUrl() { return location.origin + location.pathname.replace(/[^/]*$/, '') + 'assets/images/og-share.png?v=2911'; }
 
@@ -1503,7 +1506,7 @@
     var cv = X.dlCanvas;
     var rname = r.name || r.shortName || '레시피';
     var links = recipeShareLinks(r, X.dlServings, 'card');
-    var link = links.viewer;
+    var link = links.direct;
     function getFile() {
       return new Promise(function (ok, no) {
         try {
@@ -1525,7 +1528,7 @@
         title: rname + ' 한 장 레시피',
         description: (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 장 비법 레시피',
         link: link,
-        buttonLink: links.app,
+        buttonLink: link,
         buttonTitle: '삼둥3합 레시피 보기',
         imageUrl: RECIPE_SHARE_ROOT + 'assets/images/og-share.png?v=2911'
       },
@@ -1925,7 +1928,7 @@
   function shareRecipe(r) {
     var rname = r.name || r.shortName || '레시피';
     var links = recipeShareLinks(r, (S.state && S.state.servings && S.state.servings[r.id]), 'photo');
-    var link = links.viewer;
+    var link = links.direct;
     var img = '';
     try { img = r.image ? new URL(r.image, location.href).href : ''; } catch (e) { img = ''; }
     var desc = (r.time ? r.time + '분 · ' : '') + (r.category ? r.category + ' · ' : '') + '삼둥3합 한 끼 레시피';
@@ -1943,7 +1946,7 @@
       sub: rname + ' · 삼둥3합',
       accent: '#F1592A',
       link: link,
-      card: { title: rname + ' · 삼둥3합', description: desc, link: link, buttonLink: links.app, buttonTitle: '삼둥3합 레시피 보기', imageUrl: r.image ? new URL(r.image, RECIPE_SHARE_ROOT).href : RECIPE_SHARE_ROOT + 'assets/images/og-share.png?v=2911' },
+      card: { title: rname + ' · 삼둥3합', description: desc, link: link, buttonLink: link, buttonTitle: '삼둥3합 레시피 보기', imageUrl: r.image ? new URL(r.image, RECIPE_SHARE_ROOT).href : RECIPE_SHARE_ROOT + 'assets/images/og-share.png?v=2911' },
       getFile: getFile,
       saveName: '삼둥3합_' + String(r.id) + '_레시피.jpg',
       saveLabel: '사진 저장',
