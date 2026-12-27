@@ -484,7 +484,8 @@
       photoLabel: '문구·링크 보내기',
       photoSub: '휴대폰 공유창(카톡·문자·SNS)으로 보내요',
       photoTitle: title || '삼둥3합',
-      photoText: text,
+      /* 2026-12-27 · 사진·문구를 보낼 때도 앱 주소가 빠지지 않게(문구에 이미 있으면 그대로) */
+      photoText: text + (text.indexOf(link) >= 0 ? '' : '\n' + link),
       toast: toast
     });
     return true;
@@ -1980,7 +1981,7 @@
         photoLabel: '사진으로 보내기',
         photoSub: '휴대폰 공유창(카톡·문자·인스타)에 사진으로 보내요',
         photoTitle: '오늘 만든 요리예요 · 삼둥3합',
-        photoText: text || '오늘 만든 요리예요 · 삼둥3합',
+        photoText: (text || '오늘 만든 요리예요 · 삼둥3합') + '\n' + baseUrl(),
         toast: toast
       });
       return;
