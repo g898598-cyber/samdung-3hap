@@ -1462,7 +1462,6 @@
       '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
       (r.image ? '<img class="dthumb" src="' + r.image + '" alt="" />' : '') +
       '<div class="dtop__t"><h1>' + esc(r.name) + '</h1><p>' + esc(sub || '') + '</p></div>' +
-      servPill(r, servings, true) +
       '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
       '</div>';
   }
@@ -1530,7 +1529,8 @@
           (o.photoBadge ? '<span class="ocr__badge">' + esc(o.photoBadge) + '</span>' : '') +
           '<img class="ocr__stk ocr__stk--a" src="' + OCR_STK_A + '" alt="" aria-hidden="true" loading="lazy" />' +
         '</figure>' +
-        '<div class="ocr__h"><h3>재료</h3><span>' + esc(o.ingNote || '') + '</span></div>' +
+        '<div class="ocr__h' + (o.servControl ? ' ocr__h--servings' : '') + '"><h3>재료</h3>' +
+          (o.servControl || '') + '<span class="ocr__ingnote">' + esc(o.ingNote || '') + '</span></div>' +
         (ing ? '<ul class="ocr__ing' + wide + '">' + ing + '</ul>' : '<p class="ocr__none">재료 정보가 없어요</p>') +
         (o.addBtn || '') +
         '<div class="ocr__h ocr__h--step"><h3>만드는 순서</h3><span>' + esc(o.stepNote || '') + '</span>' +
@@ -1696,7 +1696,7 @@
 
       /* v3 · 무이름 안전판 한 장 레시피 — 비법 ①·②·③ + 조리 순서.
          다운로드(PNG)도 같은 카드로 저장된다(chefcard.js model 공유). */
-      (window.S3CH ? window.S3CH.sheetHTML(r, servings, qtyText) : '') +
+      (window.S3CH ? window.S3CH.sheetHTML(r, servings, qtyText, servPill(r, servings, false)) : '') +
       (r.handling ? '<div class="dsec dsec--handling"><div class="handling">' + I.leaf + '<p><b>손질 팁</b>' + esc(r.handling) + '</p></div></div>' : '') +
 
       recipeShopSec(r) +
@@ -2010,6 +2010,7 @@
         photoBadge: pubPhoto(r).exact ? '완성 사진' : '참고 사진',
         ingNote: servings + '인분 기준 · ' + (r.ingredients || []).length + '가지 · ' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기'),
         ingWide: true,
+        servControl: servPill(r, servings, false),
         ing: (r.ingredients || []).map(function (x) { return { html: redQty(scaleText(x, f)) }; }),
         stepNote: (r.steps || []).length + '단계',
         steps: steps
