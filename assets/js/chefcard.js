@@ -38,11 +38,12 @@
       return Number.isInteger(m) ? String(m) : m.toFixed(1);
     }
     if (COUNT_UNITS.indexOf(u) > -1) {
-      if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
-      var best = FRACTIONS[0], diff = 9;
-      FRACTIONS.forEach(function (f) { var d = Math.abs(v - f[0]); if (d < diff) { diff = d; best = f; } });
-      if (Math.abs(v - 1) < 0.1) return '1';
-      return best[1];
+      if (Math.abs(v - Math.round(v)) < 1e-8) return String(Math.round(v));
+      if (v > 0 && v < 1) {
+        var fraction = FRACTIONS.find(function (f) { return Math.abs(v - f[0]) < 1e-8; });
+        if (fraction) return fraction[1];
+      }
+      return String(Math.round(v * 100) / 100);
     }
     if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
     return String(Math.round(v * 10) / 10);

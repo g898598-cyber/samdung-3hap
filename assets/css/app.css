@@ -3640,25 +3640,23 @@ html.large .pcat__l { font-size: .66rem; }
 /* 재료 제목과 인분 조절기를 같은 행에. 기존 상단 디자인은 그대로. */
 .rc__lab--servings { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .rc__lab--servings h3 { margin: 0; font: inherit; color: inherit; }
-.rc__lab--servings .servpill, .ocr__h--servings .servpill {
+.rc__lab--servings .servpill {
   flex: 0 0 auto; gap: 3px; padding: 3px; border-radius: 12px;
   border: 1px solid var(--line); background: var(--surface);
   color: var(--ink); letter-spacing: 0;
 }
-.rc__lab--servings .servpill button, .ocr__h--servings .servpill button {
+.rc__lab--servings .servpill button {
   min-width: 44px; min-height: 44px; width: 44px; height: 44px;
   border: 1px solid var(--line); border-radius: 9px;
   background: var(--surface-2); color: var(--ink-2);
   display: inline-flex; align-items: center; justify-content: center;
 }
-.rc__lab--servings .servpill button svg, .ocr__h--servings .servpill button svg { width: 20px; height: 20px; }
-.rc__lab--servings .servpill__val, .ocr__h--servings .servpill__val {
+.rc__lab--servings .servpill button svg { width: 20px; height: 20px; }
+.rc__lab--servings .servpill__val {
   min-width: 52px; font-size: .8rem; font-weight: 700; color: var(--ink-2); white-space: nowrap;
   text-align: center;
 }
-.rc__lab--servings .servpill__val b, .ocr__h--servings .servpill__val b { font-size: .95rem; color: var(--ink); font-weight: 800; }
-.ocr__h--servings { flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
-.ocr__h--servings .ocr__ingnote { flex: 1 1 100%; }
+.rc__lab--servings .servpill__val b { font-size: .95rem; color: var(--ink); font-weight: 800; }
 .rc__line {
   margin-top: 8px; font-family: 'Pretendard', -apple-system, sans-serif;
   font-size: .84rem; font-weight: 700; color: #15130F; line-height: 1.74; letter-spacing: -.02em;

@@ -1457,11 +1457,12 @@
       '</div>';
   }
 
-  function compactTop(r, servings, on, sub) {
+  function compactTop(r, servings, on, sub, moveServings) {
     return '<div class="dtop">' +
       '<button class="circle-btn" type="button" data-act="back" aria-label="뒤로">' + I.back + '</button>' +
       (r.image ? '<img class="dthumb" src="' + r.image + '" alt="" />' : '') +
       '<div class="dtop__t"><h1>' + esc(r.name) + '</h1><p>' + esc(sub || '') + '</p></div>' +
+      (moveServings ? '' : servPill(r, servings, true)) +
       '<button class="circle-btn' + (on ? ' is-on' : '') + '" type="button" data-act="fav" data-id="' + r.id + '" aria-label="찜하기" aria-pressed="' + on + '">' + I.heart + '</button>' +
       '</div>';
   }
@@ -1529,8 +1530,7 @@
           (o.photoBadge ? '<span class="ocr__badge">' + esc(o.photoBadge) + '</span>' : '') +
           '<img class="ocr__stk ocr__stk--a" src="' + OCR_STK_A + '" alt="" aria-hidden="true" loading="lazy" />' +
         '</figure>' +
-        '<div class="ocr__h' + (o.servControl ? ' ocr__h--servings' : '') + '"><h3>재료</h3>' +
-          (o.servControl || '') + '<span class="ocr__ingnote">' + esc(o.ingNote || '') + '</span></div>' +
+        '<div class="ocr__h"><h3>재료</h3><span>' + esc(o.ingNote || '') + '</span></div>' +
         (ing ? '<ul class="ocr__ing' + wide + '">' + ing + '</ul>' : '<p class="ocr__none">재료 정보가 없어요</p>') +
         (o.addBtn || '') +
         '<div class="ocr__h ocr__h--step"><h3>만드는 순서</h3><span>' + esc(o.stepNote || '') + '</span>' +
@@ -1673,7 +1673,7 @@
          · 없으면: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다 */
     const hasHeroVid = !!(r.short && r.short.type !== 'ig' && r.short.videoId);
     return '<div class="detail detail--one">' +
-      compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category) +
+      compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category, true) +
 
       '<div class="dtop2">' +
         '<div class="dtop2__pic">' +
@@ -2010,7 +2010,6 @@
         photoBadge: pubPhoto(r).exact ? '완성 사진' : '참고 사진',
         ingNote: servings + '인분 기준 · ' + (r.ingredients || []).length + '가지 · ' + (/TheMealDB/.test(r.source || '') ? '한국어 번역' : '원문 표기'),
         ingWide: true,
-        servControl: servPill(r, servings, false),
         ing: (r.ingredients || []).map(function (x) { return { html: redQty(scaleText(x, f)) }; }),
         stepNote: (r.steps || []).length + '단계',
         steps: steps
@@ -2860,6 +2859,35 @@
   }
 
   /* ── 장보기 담기 ────────────────────────────────────────── */
+  function recipeShopQty(r, servings) {
+    var card = window.S3CH && window.S3CH.model(r, servings);
+    var norm = function (name) { return String(name || '').replace(/\s/g, ''); };
+    return function (item, sauce) {
+      var match = card && (sauce ? card.sauce : card.ing).find(function (line) {
+        return norm(line.n) === norm(item.n);
+      });
+      if (match) return (match.num || '') + (match.unit || '') || '약간';
+      if (card && item.u && item.q != null && typeof item.q === 'number') {
+        var unit = item.u === '큰술' ? 'T' : (item.u === '작은술' ? 't' : item.u);
+        var scaled = window.S3CH.scaleQty(item.q, unit, r.baseServings || 2, servings);
+        return (scaled.num || '') + (scaled.unit || '') || '약간';
+      }
+      return qtyText(item, r.baseServings || 2, servings);
+    };
+  }
+
+  function updateShopServings(r, servings) {
+    var rows = store.shop.filter(function (item) { return item.recipeId === r.id; });
+    if (!rows.length || !r.ingredients || Array.isArray(r.ingredients)) return;
+    var getQty = recipeShopQty(r, servings);
+    rows.forEach(function (item) {
+      var group = item.sauce ? r.ingredients.sauce : r.ingredients.main;
+      var source = (group || []).find(function (x) { return x.n === item.name; });
+      if (source) item.qty = getQty(source, item.sauce);
+    });
+    saveStore();
+  }
+
   function addToShop(r) {
     const base = r.baseServings || 2;
     const servings = state.servings[r.id] || base;
@@ -2868,11 +2896,12 @@
       (r.ingredients.sauce || []).map(function (x) { return { x: x, sauce: true }; })
     );
     let added = 0;
+    const getQty = recipeShopQty(r, servings);
     all.forEach(function (o) {
       const key = r.id + '|' + o.x.n;
       if (store.shop.some(function (i) { return i.key === key; })) return;
       store.shop.push({
-        key: key, name: o.x.n, qty: qtyText(o.x, base, servings),
+        key: key, name: o.x.n, qty: getQty(o.x, o.sauce),
         recipeId: r.id, recipeName: r.name, sauce: o.sauce, done: false
       });
       added++;
@@ -3185,6 +3214,7 @@
       const next = Math.min(8, Math.max(1, cur + Number(el.dataset.d)));
       if (next === cur) return;
       state.servings[r.id] = next;
+      if (byId(r.id)) updateShopServings(r, next);
       route(true);
       return;
     }
