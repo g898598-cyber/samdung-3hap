@@ -3641,19 +3641,22 @@ html.large .pcat__l { font-size: .66rem; }
 .rc__lab--servings { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .rc__lab--servings h3 { margin: 0; font: inherit; color: inherit; }
 .rc__lab--servings .servpill {
-  flex: 0 0 auto; gap: 3px; padding: 3px; border-radius: 12px;
-  border: 1px solid var(--line); background: var(--surface);
+  flex: 0 0 auto; gap: 0; padding: 0; border-radius: 9px;
+  border: 0; background: transparent;
   color: var(--ink); letter-spacing: 0;
 }
 .rc__lab--servings .servpill button {
-  min-width: 44px; min-height: 44px; width: 44px; height: 44px;
-  border: 1px solid var(--line); border-radius: 9px;
+  min-width: 34px; min-height: 28px; width: 34px; height: 28px;
+  border: 1px solid var(--line); border-radius: 8px;
   background: var(--surface-2); color: var(--ink-2);
   display: inline-flex; align-items: center; justify-content: center;
 }
-.rc__lab--servings .servpill button svg { width: 20px; height: 20px; }
+.rc__lab--servings .servpill button svg { width: 16px; height: 16px; }
 .rc__lab--servings .servpill__val {
-  min-width: 52px; font-size: .8rem; font-weight: 700; color: var(--ink-2); white-space: nowrap;
+  min-width: 66px; height: 28px; padding: 0 5px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line); border-radius: 8px;
+  font-size: .9rem; font-weight: 800; color: var(--ink); white-space: nowrap;
   text-align: center;
 }
 .rc__lab--servings .servpill__val b { font-size: .95rem; color: var(--ink); font-weight: 800; }
