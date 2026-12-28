@@ -38,11 +38,12 @@
       return Number.isInteger(m) ? String(m) : m.toFixed(1);
     }
     if (COUNT_UNITS.indexOf(u) > -1) {
-      if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
-      var best = FRACTIONS[0], diff = 9;
-      FRACTIONS.forEach(function (f) { var d = Math.abs(v - f[0]); if (d < diff) { diff = d; best = f; } });
-      if (Math.abs(v - 1) < 0.1) return '1';
-      return best[1];
+      if (Math.abs(v - Math.round(v)) < 1e-8) return String(Math.round(v));
+      if (v > 0 && v < 1) {
+        var fraction = FRACTIONS.find(function (f) { return Math.abs(v - f[0]) < 1e-8; });
+        if (fraction) return fraction[1];
+      }
+      return String(Math.round(v * 100) / 100);
     }
     if (Math.abs(v - Math.round(v)) < 0.08) return String(Math.round(v));
     return String(Math.round(v * 10) / 10);
@@ -168,7 +169,7 @@
     }).join('<i class="rc__dot">·</i>');
   }
 
-  function sheetHTML(r, servings) {
+  function sheetHTML(r, servings, _qtyText, servControl) {
     var m = model(r, servings);
     if (!m) return '';
     var steps = m.steps.map(function (s, i) {
@@ -176,7 +177,9 @@
         '<p class="rc__t">' + textHTML(s.t) + '</p></li>';
     }).join('');
     var sec = '';
-    if (m.ing.length) sec += '<div class="rc__sec"><h3 class="rc__lab">재료</h3><p class="rc__line">' + lineHTML(m.ing) + '</p></div>';
+    if (m.ing.length) sec += '<div class="rc__sec">' +
+      (servControl ? '<div class="rc__lab rc__lab--servings"><h3>재료</h3>' + servControl + '</div>' : '<h3 class="rc__lab">재료</h3>') +
+      '<p class="rc__line">' + lineHTML(m.ing) + '</p></div>';
     if (m.sauce.length) sec += '<div class="rc__sec"><h3 class="rc__lab">양념</h3><p class="rc__line">' + lineHTML(m.sauce) + '</p></div>';
     if (m.steps.length) sec += '<div class="rc__sec"><h3 class="rc__lab">조리 순서</h3><ol class="rc__steps">' + steps + '</ol></div>';
     return '<section class="tc3 rc" id="secCard" aria-label="한 장 레시피">' +
