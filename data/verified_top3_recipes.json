@@ -31241,5 +31241,1048 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "dakgomtang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "닭 한 마리로 우린 담백한 닭곰탕",
+    "rankingMethod": "2026-12-29 원본 연결 공개 색인 조회수 비교. 조회수는 관측치 및 만 단위 반올림이며 전체 유튜브 전수 순위가 아님. 순살 급속/구이·닭다리 변형과 타인 레시피 재현은 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "kzYgtXDcGQ4",
+        "author": "백종원 PAIK JONG WON",
+        "creatorId": "백종원 PAIK JONG WON",
+        "title": "뽀오얀 국물이 제대로~ 더위 나기 보양식 '닭곰탕'",
+        "views": 2129778,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://hanip-recipe.github.io/recipes/kzYgtXDcGQ4/",
+        "videoUrl": "https://www.youtube.com/watch?v=kzYgtXDcGQ4",
+        "recipeEvidenceUrl": "https://hanip-recipe.github.io/recipes/kzYgtXDcGQ4/",
+        "primaryRecipeEvidence": "원본 연결 타임마커와 공개 설명 재료 교차. 4인 기준 닭(9호)1마리, 양파125g, 대파156g(육수100g, 고명56g), 물3060ml, 꽃소금1큰술, 밥4공기, 후추. 닭 30분 삶고 살 분리, 뼈를 되넣어 국물을 30분 더 끓여 졸임. 3인분 0.75배 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "mf9KC35SpUQ",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "진한~ 국물이 맛있는! 닭곰탕",
+        "views": 1214000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://tenb.io/trends/keyword/%EB%8B%AD%EA%B3%B0%ED%83%95",
+        "videoUrl": "https://www.youtube.com/watch?v=mf9KC35SpUQ",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/beEY6peg",
+        "primaryRecipeEvidence": "원본 연결 단계 기록 00:44, 육수 거른 뒤 무120g 네모 썬 것, 닭살 넣고 10분 중불 끓이기. 4인 기준 앱 3인 90g.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "VVvXypkGs7U",
+        "author": "성시경 SUNG SI KYUNG",
+        "creatorId": "성시경 SUNG SI KYUNG",
+        "title": "닭곰탕",
+        "views": 312000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/curation/940fd27b6f59-3",
+        "videoUrl": "https://www.youtube.com/watch?v=VVvXypkGs7U",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/XwPR6ReK",
+        "primaryRecipeEvidence": "원본 연결 조리 3단계에서 삼계탕용 한방약재 선택. 다른 원본 연계 https://www.yumatchu.com/recipes/272 에도 한방약재 선택 명시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "80분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chicken",
+            "name": "닭(9호)",
+            "quantity": 0.75,
+            "unit": "마리",
+            "usage": "뼈 있는 닭 675g 정도, 절단해도 됨"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 93.75,
+            "unit": "g"
+          },
+          {
+            "id": "leek",
+            "name": "대파 (육수용)",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 2295,
+            "unit": "ml",
+            "usage": "닭이 잠기도록 냄비 조절"
+          },
+          {
+            "id": "rice",
+            "name": "밥",
+            "quantity": 3,
+            "unit": "공기"
+          },
+          {
+            "id": "leek-garnish",
+            "name": "대파 (고명)",
+            "quantity": 42,
+            "unit": "g"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 90,
+            "unit": "g",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
+          },
+          {
+            "id": "herbs",
+            "name": "삼계탕용 한방약재",
+            "quantity": null,
+            "unit": "",
+            "amountText": "제품 사용량에 따라",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "꽃소금",
+            "quantity": 0.75,
+            "unit": "큰술",
+            "usage": "조금씩 넣으며 간 조절"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "닭은 뼈와 살이 있는 상태로 준비한다. 배 안쪽의 내장 잔여물 및 눈에 띄는 지방을 제거하고 키친타월로 닦는다."
+        },
+        {
+          "text": "한방 향을 좋아하면 닭을 삶기 전에 식용 삼계탕 약재를 제품 안내대로 준비해 냄비에 함께 넣는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+        },
+        {
+          "text": "큰 냄비에 닭·물·양파·육수용 대파를 넣어 끓이고 거품을 걷은 뒤 중불에서 약 30분 삶는다. 닭 속까지 완전히 익도록 중심 75℃ 이상 1분을 확인한다."
+        },
+        {
+          "text": "닭을 꺼내 한 김 식혀 살과 뼈를 분리한다. 살은 따로 두고 뼈를 육수에 다시 넣어 약 30분 더 끓이며 처음보다 국물이 진해지도록 졸인다."
+        },
+        {
+          "text": "뼈·양파·대파와 선택한 약재는 체로 걸러낸다. 꽃소금 조금씩 넣어 간을 맞춘다."
+        },
+        {
+          "text": "선택: 무를 작은 사각형으로 썰어 걸러낸 육수에 닭살과 함께 넣고 중불에서 10분, 무가 부드러워질 때까지 끓인다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
+        },
+        {
+          "text": "그릇에 밥과 찢은 닭살을 담고 뜨거운 국물을 부어 송송 썬 고명 대파·후추를 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "닭을 먼저 건져 살을 분리하고 뼈만 국물에 되넣어 추가로 끓이면 육수는 진해지고 살은 퍽퍽해지지 않는다."
+        },
+        {
+          "text": "무를 네모 썰어 닭살과 함께 마지막에 10분 익히면 더 시원한 국물을 즐길 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
+        },
+        {
+          "text": "한방 향을 원하면 닭을 삶을 때 삼계탕 약재를 넣고 나중에 건져낸다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "kongnamul-bap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "고소한 콩나물밥",
+    "rankingMethod": "2026-12-29 동일 요리 조리 유형 후보의 공개 링크 조회수 스냅샷(반올림 포함), 실시간·전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "MhI6ZMWGfjs",
+        "author": "1분요리 뚝딱이형",
+        "creatorId": "1분요리 뚝딱이형",
+        "title": "뚝딱이형 전기밥솥 소고기 콩나물밥",
+        "views": 600000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/dishes/콩나물밥",
+        "videoUrl": "https://www.youtube.com/watch?v=MhI6ZMWGfjs",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/zw5q4dw4",
+        "primaryRecipeEvidence": "0:07 고기 밑간, 0:12 쌀400g 물360ml 다시마3g, 0:17 콩나물300g 고기400g 대파70g 당근20g 표고60g, 0:22 백미취사, 0:25 부추양념. 출처 2인 표기지만 양은 쌀400g으로 4인 식사 분량 추정하여 앱 2인 절반 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "6rkOm6kbPqo",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Soybean sprouts bibimbap (kongnamulbap: 콩나물밥)",
+        "views": 413788,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.maangchi.com/recipe/kongnamulbap",
+        "videoUrl": "https://www.youtube.com/watch?v=6rkOm6kbPqo",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/kongnamulbap",
+        "primaryRecipeEvidence": "2~3인, 밥과 콩나물 고기에 달걀 프라이 고명 곁들임.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "D2Tr7Luuo4A",
+        "author": "요리공작소",
+        "creatorId": "요리공작소",
+        "title": "콩나물밥 만들기, 소고기·참기름 20분 완성",
+        "views": 187000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/dishes/콩나물밥",
+        "videoUrl": "https://www.youtube.com/watch?v=D2Tr7Luuo4A",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/lw0A0gB9",
+        "primaryRecipeEvidence": "01:02 대파에 칼집 내 안쪽 심 제거하고 다짐.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "쌀",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 1.5,
+            "unit": "g"
+          },
+          {
+            "id": "beef",
+            "name": "소고기 다짐육",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "sprout",
+            "name": "콩나물",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 35,
+            "unit": "g"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "optional": true,
+            "usage": "달걀 프라이용"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soupsauce",
+            "name": "국간장",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "고기 밑간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "chive",
+            "name": "부추",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "flakes",
+            "name": "고춧가루",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "plum",
+            "name": "매실액",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.25,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쌀을 깨끗이 씻어 물기를 뺀다. 콩나물은 씻고 당근은 다지며 표고는 얇게 썬다."
+        },
+        {
+          "text": "대파를 세로로 갈라 안쪽 심을 빼고 잘게 다지는 방법도 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "요리공작소 01:02 대파 칼집 내 안쪽 심 제거 후 다지기.",
+          "optional": true
+        },
+        {
+          "text": "기본 방식이면 대파를 그대로 잘게 다진다."
+        },
+        {
+          "text": "다진 소고기를 국간장과 후추로 밑간한다. 밥솥에 쌀과 물, 다시마를 넣는다."
+        },
+        {
+          "text": "고기, 콩나물, 대파, 당근, 표고를 차례로 올려 백미 취사한다. 밥솥 용량에 맞춰 재료를 조절하고 고기는 충분히 익힌다."
+        },
+        {
+          "text": "부추와 청양고추를 썰어 진간장·고춧가루·참기름·매실액·마늘·깨에 섞는다."
+        },
+        {
+          "text": "취사가 끝나면 다시마를 건지고 밥을 섞어 양념장을 조금씩 넣어 비빈다."
+        },
+        {
+          "text": "기호에 따라 달걀 프라이를 완숙으로 익혀 밥 위에 올린다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "콩나물 자체의 수분을 고려해 밥물을 줄인다."
+        },
+        {
+          "text": "달걀 프라이를 곁들이면 더 든든하다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+        },
+        {
+          "text": "대파를 가르고 안쪽 심을 빼서 잘게 다질 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "요리공작소 01:02 대파 칼집 내 안쪽 심 제거 후 다지기.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "mu-bap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "무 넣어 달큰한 무밥",
+    "rankingMethod": "2026-12-29 동일 요리 조리 유형 후보의 공개 링크 조회수 스냅샷(반올림 포함), 실시간·전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "4RnCNlE1b6U",
+        "author": "백종원 PAIK JONG WON",
+        "creatorId": "백종원 PAIK JONG WON",
+        "title": "초간단 \"무\"밥 이렇게 드세요",
+        "views": 411000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube-drop.com/ko/video/4RnCNlE1b6U/",
+        "videoUrl": "https://www.youtube.com/watch?v=4RnCNlE1b6U",
+        "recipeEvidenceUrl": "https://recicue.com/recipes/4RnCNlE1b6U",
+        "primaryRecipeEvidence": "2026-10-06 원작 3인분 쌀320g, 물360g, 무330g, 소고기100g, 표고40g, 참기름14g. 고기를 볶고 쌀을 살짝 볶아 15분 약불, 5분 뜸.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "VV4wAJadyLA",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Healthy Steamed Radish Rice (Mu-bap: 무밥)",
+        "views": 184757,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.maangchi.com/recipe/mu-bap",
+        "videoUrl": "https://www.youtube.com/watch?v=VV4wAJadyLA",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/mu-bap",
+        "primaryRecipeEvidence": "2인 무밥 양념장에 으깬 볶은 깨 2큰술.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "xgHh5ucp3ck",
+        "author": "꿀정보샷",
+        "creatorId": "꿀정보샷",
+        "title": "무밥 지을 때 무 그냥 썰어 넣지 마세요 🍚 40년 백반집 이모님의 질척하지 않은 가을 무밥 황금레시피, 밥솥 무밥 만드는 법",
+        "views": 126000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://trending-recipes.com/en/post/badce0c8-965e-48a6-a01a-fea9a04bd88a",
+        "videoUrl": "https://www.youtube.com/watch?v=xgHh5ucp3ck",
+        "recipeEvidenceUrl": "https://trending-recipes.com/en/post/badce0c8-965e-48a6-a01a-fea9a04bd88a",
+        "primaryRecipeEvidence": "12/29 갱신 원작 설명 무400g 소금1t 30분 절임, 절임액은 밥물에 포함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "50~60분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "쌀",
+            "quantity": 213.3,
+            "unit": "g"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 220,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 240,
+            "unit": "ml",
+            "usage": "선택 절임액 포함 합계"
+          },
+          {
+            "id": "beef",
+            "name": "소고기 다짐육",
+            "quantity": 66.7,
+            "unit": "g"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 26.7,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "참기름 (볶음용)",
+            "quantity": 9.3,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "무 절임 선택용",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "꿀정보샷 원작 무400g 소금1작은술 30분 절이고 절임액을 밥물에 포함. 앱 무220g에 0.5작은술 편집."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 33.3,
+            "unit": "g"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 6.7,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 6.7,
+            "unit": "g"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 33.3,
+            "unit": "g"
+          },
+          {
+            "id": "flakes",
+            "name": "고춧가루",
+            "quantity": 5.3,
+            "unit": "g"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름 (양념장)",
+            "quantity": 4.7,
+            "unit": "g"
+          },
+          {
+            "id": "sesame",
+            "name": "볶은 깨",
+            "quantity": 3.3,
+            "unit": "g"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쌀을 씻어 물에 30분 정도 불리고 물기를 뺀다. 무는 5mm 두께로 채 썰고 표고는 3mm 정도로 썬다."
+        },
+        {
+          "text": "무가 너무 물러지는 것이 걱정되면 소금으로 30분 절인 뒤 나온 물은 버리지 않고 밥물에 합쳐 총량을 맞춘다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "꿀정보샷 원작 무400g 소금1작은술 30분 절이고 절임액을 밥물에 포함. 앱 무220g에 0.5작은술 편집."
+        },
+        {
+          "text": "냄비에 볶음용 참기름과 소고기를 넣고 볶는다. 고기가 익어가면 잠시 불을 끈 뒤 불린 쌀을 넣고 가볍게 섞어 볶는다."
+        },
+        {
+          "text": "물 또는 절임액을 포함한 밥물을 붓고 무와 표고를 올린다. 뚜껑을 덮어 센 불로 끓인 뒤 약불에서 15분 익힌다."
+        },
+        {
+          "text": "대파와 청양고추를 다지고 진간장·마늘·고춧가루·양념장용 참기름을 섞는다."
+        },
+        {
+          "text": "볶은 깨를 가볍게 으깨 양념장에 넣는다.",
+          "sourceRank": 2,
+          "evidenceNote": "망치 원작 볶은 깨를 으깨서 양념장에 사용."
+        },
+        {
+          "text": "불을 끈 뒤 뚜껑을 닫은 상태에서 5분 뜸을 들인다. 밥알과 고기가 익었는지 확인한 뒤 섞어 양념장을 조금씩 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "무에서 물이 나오므로 계량한 밥물 이외에 물을 더 붓지 않는다."
+        },
+        {
+          "text": "볶은 깨를 으깨 양념장에 넣는다.",
+          "sourceRank": 2,
+          "evidenceNote": "망치 원작 볶은 깨를 으깨서 양념장에 사용."
+        },
+        {
+          "text": "선택 절임으로 무 수분을 미리 빼고 밥물에 절임액을 포함한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "꿀정보샷 원작 무400g 소금1작은술 30분 절이고 절임액을 밥물에 포함. 앱 무220g에 0.5작은술 편집."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "honghap-tang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "맑고 칼칼한 홍합탕",
+    "rankingMethod": "2026-12-29 확인 가능한 같은 맑은 홍합탕 원본 중 정량 및 독립적인 비법 확인 가능한 후보 순위. 상위 쿡톡 467061은 조리근거 없음, 심방골주부 178542와 오늘의부엌 150854는 독자적 비법 미확인으로 제외. 전체 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "t63aSsdvZKs",
+        "author": "백종원 PAIK JONG WON",
+        "creatorId": "백종원 PAIK JONG WON",
+        "title": "Try making some hearty mussel soup! l Paik Jong Won Recipe",
+        "views": 1054651,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=t63aSsdvZKs",
+        "videoUrl": "https://www.youtube.com/watch?v=t63aSsdvZKs",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=t63aSsdvZKs",
+        "primaryRecipeEvidence": "원본 공개 설명 5일 전 색인. 홍합700g, 양파150g, 대파70g, 청양고추18g, 홍고추10g, 풋고추15g, 물1.5L, 소금10g, 식초20g. 큰 양파·파·청양고추로 육수를 먼저 내고 건져낸 뒤 홍합을 끓이고 소금, 나머지 고추·파, 식초 선택. 원작 인분 불명, 3인으로 가정해 2/3 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "-z1oeoW1law",
+        "author": "김진옥요리가좋다",
+        "creatorId": "김진옥요리가좋다",
+        "title": "뜨끈한 국물이 생각날 때 홍합탕 만드는법#홍합탕#홍합탕레시피#홍합탕끓이는법#홍합탕만들",
+        "views": 253726,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=-z1oeoW1law",
+        "videoUrl": "https://www.youtube.com/watch?v=-z1oeoW1law",
+        "recipeEvidenceUrl": "https://m.10000recipe.com/recipe/6988850",
+        "primaryRecipeEvidence": "원작 영상 설명 253726(지난달 색인), 같은 저자 4인 정량/방법: 홍합1kg, 통마늘10쪽을 저며 사용, 물1300ml, 고추, 다진파, 간은 나중에 맛보고 필요시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "ZJabZ3MQzgc",
+        "author": "맘스레시피북 Mom's Recipe Book",
+        "creatorId": "맘스레시피북 Mom's Recipe Book",
+        "title": "찬 바람 불 땐 역시 이거지! 초간단 '홍합탕' 맑은 국물 황금레시피 대공개! #홍합 #홍합탕 #국물요리 #홍합요리 #해산물요리",
+        "views": 2350,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZJabZ3MQzgc",
+        "videoUrl": "https://www.youtube.com/watch?v=ZJabZ3MQzgc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ZJabZ3MQzgc",
+        "primaryRecipeEvidence": "원작 3주 전 색인, 홍합900g 물900g, 청주와 식초 각1큰술을 마지막에 넣고 1분 더 가열. 청주만 비법 채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20~25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mussel",
+            "name": "홍합",
+            "quantity": 467,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 47,
+            "unit": "g"
+          },
+          {
+            "id": "hotpepper",
+            "name": "청양고추",
+            "quantity": 12,
+            "unit": "g"
+          },
+          {
+            "id": "redpepper",
+            "name": "홍고추",
+            "quantity": 6.7,
+            "unit": "g"
+          },
+          {
+            "id": "greenpepper",
+            "name": "풋고추",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 1000,
+            "unit": "ml"
+          },
+          {
+            "id": "garlic",
+            "name": "통마늘",
+            "quantity": 5,
+            "unit": "쪽",
+            "sourceRank": 2,
+            "evidenceNote": "김진옥은 저민 통마늘을 사용해 다진 마늘이 떠다니지 않는 맑은 국물을 만듦. 원작 4인 10쪽을 2인 5쪽으로 환산.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 6.7,
+            "unit": "g",
+            "usage": "간을 본 뒤 필요량만"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 13.3,
+            "unit": "g",
+            "optional": true
+          },
+          {
+            "id": "wine",
+            "name": "청주",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "evidenceNote": "맘스레시피북 원작 설명: 홍합900g에 청주1큰술, 마지막에 넣고 1분 끓임. 앱 467g에 0.5큰술 선택.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "신선한 홍합의 족사를 제거하고 껍데기를 문질러 찬물로 여러 번 씻는다. 깨진 것과 살았을 때 두드려도 닫히지 않는 홍합은 버린다."
+        },
+        {
+          "text": "양파는 큼직하게 자르고 대파 반은 크게 썰고 반은 송송 썬다. 청양고추는 반으로 가르고 풋고추와 홍고추는 어슷 썬다."
+        },
+        {
+          "text": "물에 양파, 큰 대파, 청양고추를 넣고 끓여 향이 우러나면 채소를 건진다."
+        },
+        {
+          "text": "맑은 국물에 마늘 향이 필요하면 통마늘을 저며 넣는다.",
+          "sourceRank": 2,
+          "evidenceNote": "김진옥은 저민 통마늘을 사용해 다진 마늘이 떠다니지 않는 맑은 국물을 만듦. 원작 4인 10쪽을 2인 5쪽으로 환산.",
+          "optional": true
+        },
+        {
+          "text": "홍합을 넣어 끓인다. 입이 벌어지고 속까지 충분히 익으면 거품을 걷고 닫힌 홍합은 버린다."
+        },
+        {
+          "text": "먼저 맛을 본 뒤 소금을 필요한 만큼만 넣고 홍고추·풋고추·남은 대파를 넣는다."
+        },
+        {
+          "text": "청주를 조금 더해 1분 정도 끓여 향을 정리해도 좋다.",
+          "sourceRank": 3,
+          "evidenceNote": "맘스레시피북 원작 설명: 홍합900g에 청주1큰술, 마지막에 넣고 1분 끓임. 앱 467g에 0.5큰술 선택.",
+          "optional": true
+        },
+        {
+          "text": "식초는 기호에 따라 넣고 마무리한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "큰 채소는 국물만 우려 건져내고 홍합을 넣어 익힌다."
+        },
+        {
+          "text": "통마늘을 얇게 썰어 넣으면 국물에 마늘 부스러기가 적다.",
+          "sourceRank": 2,
+          "evidenceNote": "김진옥은 저민 통마늘을 사용해 다진 마늘이 떠다니지 않는 맑은 국물을 만듦. 원작 4인 10쪽을 2인 5쪽으로 환산.",
+          "optional": true
+        },
+        {
+          "text": "청주는 마지막에 살짝 더해 1분 정도 끓인다.",
+          "sourceRank": 3,
+          "evidenceNote": "맘스레시피북 원작 설명: 홍합900g에 청주1큰술, 마지막에 넣고 1분 끓임. 앱 467g에 0.5큰술 선택.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yakbap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "명절 별미 달콤한 찹쌀 약밥",
+    "rankingMethod": "2026-12-29 공개 검색 색인의 동일 약식 원작 조회 비교. 찜기 기본·전기압력밥솥 응용 모두 같은 음식이며 원작에서 각 방식의 적용 범위를 확인. 후다닥 979124 조회 후보는 같은 영상에서 직접 확인되는 차별화 비법 자료 부족으로 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "w_QL-oTsPOg",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Yaksik (Sweetened Rice with Dried Fruits & Nuts: 약식)",
+        "views": 1171284,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=w_QL-oTsPOg",
+        "videoUrl": "https://www.youtube.com/watch?v=w_QL-oTsPOg",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/yaksik",
+        "primaryRecipeEvidence": "본인 사이트에 9조각 분량 및 찹쌀 5시간 불림, 찜 40+20분, 소스·꿀·과일 섞어 30분 재찜, 20분 식힘. 압력밥솥 대안은 씻은 찹쌀2컵과 물1컵, 동일 소스 및 부재료로 취사. 앱 4인=4/9 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "8h7bvA0lrA0",
+        "author": "[윤이련]50년 요리비결",
+        "creatorId": "[윤이련]50년 요리비결",
+        "title": "추석 [약밥] 천하 쉽게 만드는 법. 간장 안넣어서 맛이 깔끔해요. 전기밥솥 약밥 만들기, 밥물 잡는 법.",
+        "views": 1058737,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=8h7bvA0lrA0",
+        "videoUrl": "https://www.youtube.com/watch?v=8h7bvA0lrA0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=8h7bvA0lrA0",
+        "primaryRecipeEvidence": "전기밥솥 160ml 컵 4+4, 1시간 불림, 흑설탕1컵 일반설탕0.5컵, 소금1.5~2스푼, 계핏가루0.5~1스푼, 밤15, 대추10, 참기름은 취사 후, 잣만 따로 넣음. 잣 마지막 팁만 채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "bo-9MKdlL1Y",
+        "author": "엄마의집밥",
+        "creatorId": "엄마의집밥",
+        "title": "약밥은 정말 맛있어, 전기 압력밥솥으로 약밥 만들기",
+        "views": 659899,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=bo-9MKdlL1Y",
+        "videoUrl": "https://www.youtube.com/watch?v=bo-9MKdlL1Y",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=bo-9MKdlL1Y",
+        "primaryRecipeEvidence": "찹쌀840g, 대추250g, 밤250g, 흑설탕40g, 진간장62g, 참기름26g, 계피물740ml, 건포도120g. 계피물은 통계피30g 물1.5L. 압력밥솥용 물 대체에만 적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "120분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "찹쌀",
+            "quantity": 0.8889,
+            "unit": "컵(240ml)"
+          },
+          {
+            "id": "dates",
+            "name": "씨 뺀 건대추",
+            "quantity": 7,
+            "unit": "개"
+          },
+          {
+            "id": "raisins",
+            "name": "건포도",
+            "quantity": 0.1111,
+            "unit": "컵(240ml)"
+          },
+          {
+            "id": "pine",
+            "name": "잣",
+            "quantity": 0.8889,
+            "unit": "큰술"
+          },
+          {
+            "id": "chestnut",
+            "name": "삶은 밤",
+            "quantity": 0.4444,
+            "unit": "캔"
+          },
+          {
+            "id": "cranberry",
+            "name": "건크랜베리",
+            "quantity": 0.8889,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "steamwater",
+            "name": "찜솥 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "찜기 용량에 맞춰 넉넉히, 물 부족 시 보충"
+          },
+          {
+            "id": "pressurewater",
+            "name": "압력밥솥 취사용 물",
+            "quantity": 106.7,
+            "unit": "ml",
+            "optional": true,
+            "usage": "전기압력밥솥 대체 조리 시에만"
+          },
+          {
+            "id": "cinnamonstick",
+            "name": "통계피",
+            "quantity": 2.13,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "엄마의집밥 설명의 계피물(물1.5L/통계피30g) 사용; 망치의 압력밥솥 방식에서 물을 대체하는 선택 응용.",
+            "usage": "압력밥솥 선택: 취사용 물에 우려낸 뒤 건진다"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "caramelsugar",
+            "name": "백설탕",
+            "quantity": 0.1111,
+            "unit": "컵(240ml)",
+            "usage": "카라멜용"
+          },
+          {
+            "id": "caramelwater",
+            "name": "카라멜용 물",
+            "quantity": 0.1111,
+            "unit": "컵(240ml)"
+          },
+          {
+            "id": "brownsugar",
+            "name": "흑설탕",
+            "quantity": 0.1111,
+            "unit": "컵(240ml)"
+          },
+          {
+            "id": "soy",
+            "name": "간장",
+            "quantity": 0.8889,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 0.8889,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 0.4444,
+            "unit": "큰술"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계핏가루",
+            "quantity": 0.2222,
+            "unit": "작은술"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 0.1111,
+            "unit": "컵(240ml)"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "기본 찜기 조리 또는 전기압력밥솥 대안 중 하나만 고른다. 찜기라면 찹쌀을 씻고 찬물에 냉장 5시간 불려 물기를 뺀다(불리는 시간은 조리시간 별도). 밥솥이라면 씻어 물기를 빼고 불리지 않는다. 대추 씨와 밤의 물기를 제거한다."
+        },
+        {
+          "text": "카라멜용 설탕에 계량한 물의 절반을 넣고 작은 냄비에서 가열한다. 숟가락으로 저어주지 않고 냄비를 살짝 돌려 설탕이 녹게 한 뒤 갈색이 되면 불을 끈다. 튀지 않게 남은 물을 아주 조금씩 조심스럽게 섞어 식힌다. 양이 적으므로 색과 상태를 보면서 가열 시간을 조절한다."
+        },
+        {
+          "text": "흑설탕, 간장, 식용유, 참기름, 계핏가루를 섞어 설탕을 녹인다. 대추·건포도·삶은 밤·잣(선택한 경우 제외)과 건크랜베리를 준비한다."
+        },
+        {
+          "text": "기본 찜기 방식에만 해당: 면보를 깐 찜기에 찹쌀을 펼쳐 물이 끓으면 중강불 40분 찐다. 위아래를 섞고 중불에서 약 20분 더 익힌다. 물이 모자라지 않게 확인한다. 밥솥 대안은 이 과정과 다음 재찜 과정을 건너뛴다."
+        },
+        {
+          "text": "기본 찜기 방식: 찐 밥에 준비한 과일·견과류, 카라멜, 양념, 꿀을 고루 섞어 면보에 다시 담는다. 찜솥 물을 보충한 뒤 중불로 30분 재찜하여 쌀 중심까지 익힌다."
+        },
+        {
+          "text": "잣 식감을 살리려면 찜기·밥솥 어느 방식이든 잣을 미리 빼 두고 조리가 끝난 후 섞는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "윤이련 원본 설명에서 잣은 밥에 넣고 익히지 않고 따로 넣음."
+        },
+        {
+          "text": "전기압력밥솥 대안에서 통계피물을 쓸 경우 취사 전에 통계피를 물에 우린 다음 건지고 식힌다. 손실된 물을 보충해 표시된 취사용 물의 최종 양만 사용한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의집밥 설명의 계피물(물1.5L/통계피30g) 사용; 망치의 압력밥솥 방식에서 물을 대체하는 선택 응용."
+        },
+        {
+          "text": "전기압력밥솥 대안에만 해당: 찌기와 재찜은 하지 않는다. 불리지 않은 씻은 찹쌀에 준비한 부재료·카라멜·양념·꿀 및 (선택 계피물을 포함한) 표시된 밥솥용 물을 넣고 기기 안내에 맞춰 취사한다. 최소 취사량에 미치지 않으면 인분을 늘린다."
+        },
+        {
+          "text": "선택한 조리가 끝나면 잣을 따로 준비한 경우 이때 섞는다. 밥을 그릇이나 틀에 담아 가볍게 눌러 모양 잡고 약 20분 식힌 뒤 나눈다. 오래 보관할 분량은 빠르게 식혀 냉동한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "카라멜과 양념, 과일·견과류를 찐 밥에 섞어 재찜하면 속까지 양념이 배고 알알이 쫀득해진다."
+        },
+        {
+          "text": "잣을 따로 두었다가 완성 후에 섞으면 식감을 살릴 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "윤이련 원본 설명에서 잣은 밥에 넣고 익히지 않고 따로 넣음."
+        },
+        {
+          "text": "전기압력밥솥 대안에서는 취사용 물을 통계피 우린 물로 바꾸어 은은한 향을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의집밥 설명의 계피물(물1.5L/통계피30g) 사용; 망치의 압력밥솥 방식에서 물을 대체하는 선택 응용."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

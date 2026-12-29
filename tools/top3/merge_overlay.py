@@ -25,6 +25,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'hwangtae-jjigae': {'Soon Cook TV': '순쿡', '
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'godeungeo-kimchi-jjigae': {'빅마마 이혜정':'빅마마','Soon Cook TV':'순쿡'}, 'ugeoji-guk': {'요미쿡 Yummy Cook':'요미쿡','구랑자랑 GU&JA':'구랑자랑'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'dakgomtang': {'성시경 SUNG SI KYUNG':'성시경'}, 'honghap-tang': {"맘스레시피북 Mom's Recipe Book":'맘스레시피북'}, 'yakbap': {'[윤이련]50년 요리비결':'윤이련'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
