@@ -46,6 +46,7 @@ def merge(data, overlay, validator=validate):
         r.update(ingredients=groups,steps=steps,handling=p.get('handling',''),tipPoints=tips,
                  tips={},time=time,difficulty=p['difficulty'],verifiedTop3=copy.deepcopy(src),
                  verifiedReview={'reviewedAt':rec['reviewedAt'],'style':rec['style'],'rankingMethod':rec['rankingMethod'],'timeLabel':p['time'],'status':rec['status'],'releaseBasis':rec.get('releaseBasis'),'playbackStatus':'confirmed' if all(s.get('playbackCheckedAt') for s in src) else 'pending'})
+        if p.get('tagline'): r['tagline']=p['tagline']
         # Old unverified short and videos are superseded only for this ID.
         r['short']={**src[0],'type':'yt','url':'https://www.youtube.com/watch?v='+src[0]['videoId']}
         r['videos']={}

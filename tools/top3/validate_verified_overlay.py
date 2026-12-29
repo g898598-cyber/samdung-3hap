@@ -65,6 +65,7 @@ def validate(data, complete=False, allow_recipe_ready=False):
         if not isinstance(recipe,dict): errors.append(f'{k}: no recipe');continue
         err(recipe.get('baseServings')==MANIFEST[k]['baseServings'],'base servings changed from app')
         err(nonempty(recipe.get('time')) and nonempty(recipe.get('difficulty')),'missing time/difficulty')
+        if 'tagline' in recipe: err(nonempty(recipe.get('tagline')), 'invalid recipe tagline')
         ingredients=recipe.get('ingredients')
         if not isinstance(ingredients,dict): errors.append(f'{k}: missing ingredients');continue
         ing=[]

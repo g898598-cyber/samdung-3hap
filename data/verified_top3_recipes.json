@@ -22450,5 +22450,1954 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "buchae-sal-steak": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "버터향 부채살 스테이크",
+    "rankingMethod": "2026-12-29 KST 검색에 색인된 원본 YouTube 스냅샷의 확인된 동형 후보 조회수 비교(색인 시점은 영상마다 다름, 전 세계 전수순위 아님). 3개 제작 채널 영상: Jamie Oliver 9,153,577 > 고기남자 2,517,649 > Yummy in my Tummy 106,062. 고기남자는 Gordon Ramsay 기법 자체 촬영 시연임을 명시.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "46eRIxVxkG8",
+        "author": "Jamie Oliver",
+        "creatorId": "Jamie Oliver",
+        "title": "How to Cook Perfect Steak | Jamie Oliver",
+        "views": 9153577,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2013-05-12",
+        "sourceUrl": "https://www.youtube.com/watch?v=46eRIxVxkG8",
+        "videoUrl": "https://www.youtube.com/watch?v=46eRIxVxkG8",
+        "recipeEvidenceUrl": "https://www.jamieoliver.com/inspiration/how-to-cook-the-perfect-steak/",
+        "primaryRecipeEvidence": "원본 연결 전사 https://www.vexplode.com/en/cooking/how-to-cook-perfect-steak-jamie-oliver/ 1:51~2:32 부채살 200g 및 두 사람은 두 배, 매분 뒤집기; 2:44~3:00 반쪽 마늘과 버터 문지르기, 허브; 공식 영상 소개 https://www.jamieoliver.com/inspiration/how-to-cook-steak-jamie-oliver/?playlist=meat . 약 2일 전 원본 색인 조회수. 정확한 소금·기름·버터량은 가정용 편집.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "taArWME9vc8",
+        "author": "고기남자",
+        "creatorId": "고기남자",
+        "title": "고든램지의 완벽하게 스테이크 굽는 법 | 코스트코 부채살 스테이크 굽기",
+        "views": 2517649,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2019-10-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=taArWME9vc8",
+        "videoUrl": "https://www.youtube.com/watch?v=taArWME9vc8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=taArWME9vc8",
+        "primaryRecipeEvidence": "원본 제작자가 Gordon Ramsay 방식으로 직접 촬영한 시연이며 출처를 명시했다. 영상 설명에 부채살, 버터, 마늘, 타임(선택), 고온용 오일 명시. 중복 없는 고온용 오일 선택만 차용. 오늘 색인된 원본 조회수.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "xUNL4W4AGo8",
+        "author": "Yummy in my Tummy",
+        "creatorId": "Yummy in my Tummy",
+        "title": "How To Cook the Perfect Flat Iron Steak - Cast Iron Cooking Recipe",
+        "views": 106062,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2016-05-25",
+        "sourceUrl": "https://www.youtube.com/watch?v=xUNL4W4AGo8",
+        "videoUrl": "https://www.youtube.com/watch?v=xUNL4W4AGo8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=xUNL4W4AGo8",
+        "primaryRecipeEvidence": "원제작자 영상 설명에 부채살, 소금, 후추, 마늘가루, 올리브유, 주물팬 각 면 2~4분, 버터 선택, 총 굽는 시간의 반만큼 휴지. 기본 재료/겹치는 방법 제외, 휴지 비율만 선택. 약 2달 전 색인 조회수.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15~25분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "스테이크용 부채살",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "butter",
+            "name": "무염 버터",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "통마늘",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "herbs",
+            "name": "로즈마리 또는 타임",
+            "quantity": 1,
+            "unit": "줄기",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "올리브유 또는 고온용 정제 식용유",
+            "quantity": 10,
+            "unit": "ml",
+            "usage": "둘 중 하나만 사용"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 3,
+            "unit": "g"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.5,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "손질된 스테이크용 부채살을 준비한다. 냉장고에서 30~60분 전에 꺼내고(실온에 2시간 넘기지 않기), 키친타월로 표면의 물기를 닦는다. 두께 약 2cm인 고기가 조리하기 편하다."
+        },
+        {
+          "text": "고기 양면에 기름을 얇게 바르고 소금·후추를 고르게 뿌린다. 아주 뜨거운 팬에서 기름의 연기가 걱정된다면 정제된 고온용 식용유로 바꿔 사용한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 고기남자 영상 설명에 발연점 높은 오일을 쓰도록 명시. 기본 올리브유와 중복되지 않는 대체법."
+        },
+        {
+          "text": "두꺼운 팬을 중강불로 달군 뒤 고기를 넣어 1분 간격으로 앞뒤를 번갈아 굽는다. 두께 2cm 기준 약 6~8분에서 익힘 온도를 확인하고, 팬이 너무 좁으면 나눠 굽는다."
+        },
+        {
+          "text": "겉면이 충분히 갈색을 띠면 중약불로 낮춘다. 버터, 반으로 자른 마늘, 허브를 넣고 약 1~2분 고기에 버터를 끼얹어 향을 입힌다. 버터가 검게 타지 않도록 주의한다."
+        },
+        {
+          "text": "가장 두꺼운 중심의 온도가 63℃ 이상이 될 때까지 필요한 만큼 더 익힌 후 접시에 옮긴다. 조리시간은 두께와 화력에 따라 달라지므로 색깔만 보고 판단하지 않는다. 연육 처리 제품은 포장에 적힌 안전 조리 지침을 따르고, 어린이·고령자·임신부 등은 충분히 익혀 먹는다."
+        },
+        {
+          "text": "전체 굽는 시간의 절반 정도(최소 3분 이상) 접시에서 쉬게 한 뒤, 고기 결에 직각이 되도록 썰고 접시에 흘러나온 육즙을 다시 고기에 끼얹는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Yummy in my Tummy 원본 설명에 굽는 시간의 절반 휴지. 안전상 최소 3분 확보."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "두꺼운 팬에서 고기를 일정 간격으로 뒤집고 버터와 향채는 끝에 넣어 타지 않게 한다."
+        },
+        {
+          "text": "기름 연기가 많을 때에는 고온에 맞는 정제 식용유로 대체하고 팬을 과열하지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "고기남자 원본 설명의 발연점 높은 오일 선택."
+        },
+        {
+          "text": "굽는 데 걸린 시간의 절반을 휴지 시간으로 잡는다. 짧게 구웠어도 최소 3분은 기다린다.",
+          "sourceRank": 3,
+          "evidenceNote": "Yummy in my Tummy 원본 설명의 휴지 비율, FDA 안전 기준 반영."
+        }
+      ],
+      "handling": "냉장 보관에서 꺼내 두는 준비시간은 별도입니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "honey-butter-salmon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "달콤 꿀버터 연어구이",
+    "rankingMethod": "동일 메뉴 핵심의 직접 원본 영상 3편과 공개 조회수 스냅샷(검색 크롤값/2026-12-28 집계)을 비교. 다른 변형·중복 제작자는 제외. 전수 순위나 실시간 재생 진단 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "CMefj_Lcock",
+        "author": "Cafe Delites",
+        "creatorId": "Cafe Delites",
+        "title": "Browned Butter Honey Garlic Salmon",
+        "views": 2732812,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UCTlY743tXwhrEsDqMRroS-A/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=CMefj_Lcock",
+        "recipeEvidenceUrl": "https://cafedelites.com/browned-butter-honey-garlic-salmon/",
+        "primaryRecipeEvidence": "4인분 연어250g×4, 버터·꿀 각 1/4컵, 마늘3쪽, 레몬즙1~2큰술, 레몬1개. 브라운 버터와 팬 구이 후 윗불.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "gxdSGcJGdvA",
+        "author": "Island Vibe Cooking",
+        "creatorId": "Island Vibe Cooking",
+        "title": "The Perfect Honey Butter Old Bay Salmon Recipe! Must Try",
+        "views": 1485044,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UCXCWl8R-bOixRza-Av-7ASw/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=gxdSGcJGdvA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=gxdSGcJGdvA",
+        "primaryRecipeEvidence": "원본 제목·설명에서 꿀버터와 Old Bay 양념 확인. 선택 양념량은 가정용 편집.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "tRMAdKdPULs",
+        "author": "Chef Jean-Pierre",
+        "creatorId": "Chef Jean-Pierre",
+        "title": "Honey Glazed Salmon",
+        "views": 273768,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=tRMAdKdPULs",
+        "videoUrl": "https://www.youtube.com/watch?v=tRMAdKdPULs",
+        "recipeEvidenceUrl": "https://chefjeanpierre.com/fish-recipes/honey-glazed-salmon-recipe/",
+        "primaryRecipeEvidence": "한 면 먼저 구운 뒤 뒤집고 소스 넣어 뚜껑을 덮어 약불에서 익히기. 팬만 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "salmon",
+            "name": "연어 스테이크",
+            "quantity": 500,
+            "unit": "g",
+            "usage": "기본 2인 기준 2조각"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "레몬 조각 곁들임"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 4,
+            "unit": "개",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "butter",
+            "name": "무염 버터",
+            "quantity": 28,
+            "unit": "g"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1.5,
+            "unit": "쪽"
+          },
+          {
+            "id": "lemon-juice",
+            "name": "레몬즙",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "한 꼬집"
+          },
+          {
+            "id": "old-bay",
+            "name": "올드베이 시즈닝",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "evidenceNote": "Island Vibe 꿀버터 Old Bay, 2인 가정용 편집량",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "연어의 가시와 물기를 제거하고 소금을 살짝 뿌린다. 곁들일 레몬은 얇게 썬다."
+        },
+        {
+          "text": "오븐 윗불을 예열한다. 오븐용 팬에 버터를 중불에서 약 3분 녹여 연한 갈색으로 변하고 견과 향이 날 때 불을 낮춘다."
+        },
+        {
+          "text": "꿀과 마늘, 레몬즙을 넣어 약 30초~1분 젓는다. 마늘이 타지 않게 한다."
+        },
+        {
+          "text": "올드베이 시즈닝을 선택하면 이때 추가하고 소금을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Island Vibe 원본 제목 Old Bay",
+          "optional": true
+        },
+        {
+          "text": "연어 껍질 쪽을 아래로 놓고 중불에서 3~4분 굽는 동안 꿀버터를 위로 끼얹는다."
+        },
+        {
+          "text": "기본은 오븐 윗불에서 5~6분 익힌다. 연어 두께와 오븐 상태에 맞추고 꿀이 검게 타기 전에 확인한다."
+        },
+        {
+          "text": "오븐이 없으면 뒤집고 소스를 끼얹은 뒤 약불에서 뚜껑을 덮고 4~6분 익히는 팬 전용 방법을 위 단계 대신 사용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jean-Pierre 팬 덮기",
+          "optional": true
+        },
+        {
+          "text": "두꺼운 부분 중심이 63℃ 이상인지 확인하고 레몬 조각과 방울토마토를 선택해 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "버터를 먼저 연한 갈색으로 만들어 견과 향을 낸 후 꿀과 마늘을 넣는다."
+        },
+        {
+          "text": "올드베이 시즈닝을 넣어 향신료 풍미를 더하고 소금을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Island Vibe Old Bay",
+          "optional": true
+        },
+        {
+          "text": "오븐 없이 팬에 뒤집어 약불로 덮어 익힐 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jean-Pierre 팬 마무리",
+          "optional": true
+        }
+      ],
+      "handling": "",
+      "tagline": "꿀·버터·레몬"
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "garlic-butter-shrimp": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "버터 갈릭 새우구이",
+    "rankingMethod": "동일 메뉴 핵심의 직접 원본 영상 3편과 공개 조회수 스냅샷(검색 크롤값/2026-12-28 집계)을 비교. 다른 변형·중복 제작자는 제외. 전수 순위나 실시간 재생 진단 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "vADWtbVfsyk",
+        "author": "Panlasang Pinoy",
+        "creatorId": "Panlasang Pinoy",
+        "title": "Buttered Garlic Shrimp",
+        "views": 6124761,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=vADWtbVfsyk",
+        "videoUrl": "https://www.youtube.com/watch?v=vADWtbVfsyk",
+        "recipeEvidenceUrl": "https://panlasangpinoy.com/buttered-garlic-shrimp/",
+        "primaryRecipeEvidence": "6인분 새우2lb, 레몬탄산1컵, 버터1/4컵, 마늘1통, 파슬리2큰술, 레몬즙1작은술. 10분 재움과 버터마늘 볶음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "QGAJokcwBXI",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "Garlic Shrimp Recipe",
+        "views": 5508881,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UCRIZtPl9nb9RiXc9btSTQNw/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=QGAJokcwBXI",
+        "recipeEvidenceUrl": "https://foodwishes.blogspot.com/2012/02/garlic-shrimp-not-necessarily-in-that.html",
+        "primaryRecipeEvidence": "새우1lb에 케이퍼절임물1큰술과 차가운 버터로 소스 유화.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "ihqiZsUwW2o",
+        "author": "Island Vibe Cooking",
+        "creatorId": "Island Vibe Cooking",
+        "title": "Quick and Easy Garlic Butter Shrimp Recipe | Garlic Shrimp Recipe",
+        "views": 5199117,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UCXCWl8R-bOixRza-Av-7ASw/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=ihqiZsUwW2o",
+        "recipeEvidenceUrl": "https://diyjoy.com/easy-garlic-butter-shrimp-recipe/",
+        "primaryRecipeEvidence": "30~35마리에 옥수수전분4큰술, 파프리카, Old Bay. 비법은 겉에 전분 살짝 코팅. 원본 연결은 eggheadforum의 garlic-butter-shrimp 스레드와 DIY Joy 영상 링크로 교차 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "shrimp",
+            "name": "큰 새우",
+            "quantity": 302,
+            "unit": "g",
+            "usage": "기본 2인 기준 껍질째 약 12마리"
+          },
+          {
+            "id": "parsley",
+            "name": "다진 파슬리",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 0.33,
+            "unit": "통",
+            "usage": "기본 2인 기준 약 3~4쪽"
+          },
+          {
+            "id": "cornstarch",
+            "name": "옥수수전분",
+            "quantity": 1,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "evidenceNote": "Island Vibe 전분 피막; 껍질 벗긴 경우에만 얇게 코팅",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon-soda",
+            "name": "레몬향 탄산음료",
+            "quantity": 80,
+            "unit": "ml",
+            "usage": "재운 후 버림"
+          },
+          {
+            "id": "butter",
+            "name": "무염 버터",
+            "quantity": 19,
+            "unit": "g"
+          },
+          {
+            "id": "lemon-juice",
+            "name": "레몬즙",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "caper-brine",
+            "name": "케이퍼 절임물",
+            "quantity": 1,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "evidenceNote": "Food Wishes 케이퍼 절임물; 짠 간 조절",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "새우는 냉장 해동하고 내장을 제거한다. 껍질과 꼬리는 그대로 두어도 좋다."
+        },
+        {
+          "text": "레몬향 탄산음료에 새우를 냉장 10분 재운다. 남은 액은 버리고 표면을 닦는다."
+        },
+        {
+          "text": "전분 방법을 선택하면 껍질을 벗긴 새우의 물기를 충분히 제거한 뒤 옥수수전분을 얇게 묻혀 잔가루를 턴다.",
+          "sourceRank": 3,
+          "evidenceNote": "Island Vibe 옥수수전분 코팅",
+          "optional": true
+        },
+        {
+          "text": "팬에 버터를 넣어 중약불에서 녹이고 다진 마늘을 연한 금색이 될 때까지 30초~1분 볶는다."
+        },
+        {
+          "text": "새우를 겹치지 않게 올리고 중불에서 한 면 2~3분씩 굽는다. 색이 오렌지빛으로 변하고 살 전체가 불투명하며 63℃ 이상 되면 익은 것이다."
+        },
+        {
+          "text": "소스에 깊은 짠맛을 더하고 싶으면 준비한 케이퍼 절임물을 넣고 소금을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Food Wishes 케이퍼 절임물",
+          "optional": true
+        },
+        {
+          "text": "불을 끄고 레몬즙과 파슬리를 뿌린다. 간을 보고 바로 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "레몬향 탄산음료에 10분 재운 뒤 버터와 마늘에 굽는다."
+        },
+        {
+          "text": "케이퍼 절임물을 조금 더해 감칠맛을 내고 소금을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Food Wishes",
+          "optional": true
+        },
+        {
+          "text": "껍질을 벗긴 새우에 전분을 아주 얇게 묻혀 구워 소스가 잘 붙게 한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Island Vibe Cooking",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "cream-chicken-steak": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "크림 닭다리살 스테이크",
+    "rankingMethod": "동일 메뉴 핵심의 직접 원본 영상 3편과 공개 조회수 스냅샷(검색 크롤값/2026-12-28 집계)을 비교. 다른 변형·중복 제작자는 제외. 전수 순위나 실시간 재생 진단 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ZPHdBJIaH4Y",
+        "author": "Cafe Delites",
+        "creatorId": "Cafe Delites",
+        "title": "Creamy Mushroom Chicken Thighs",
+        "views": 2609556,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZPHdBJIaH4Y",
+        "videoUrl": "https://www.youtube.com/watch?v=ZPHdBJIaH4Y",
+        "recipeEvidenceUrl": "https://cafedelites.com/chicken-thighs/comment-page-12/",
+        "primaryRecipeEvidence": "6인분 닭다리살700g, 버섯250g, 크림1.5컵, 파마산0.5컵. 고기와 버섯 분리 후 크림소스 합침.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "R9R7VI_ZqCU",
+        "author": "Chef Jack Ovens",
+        "creatorId": "Chef Jack Ovens",
+        "title": "Creamy Garlic Mushroom Chicken",
+        "views": 2148818,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://socialcounts.org/youtube-video-live-view-count/R9R7VI_ZqCU",
+        "videoUrl": "https://www.youtube.com/watch?v=R9R7VI_ZqCU",
+        "recipeEvidenceUrl": "https://www.cliprecipe.com/recipe/d1f4c993-b1bb-4f69-a76b-471ad3c7e4b3",
+        "primaryRecipeEvidence": "닭다리살8개, 샬롯2, 버섯300g, 크림300g; 잘게 썬 샬롯을 소스 바닥에 볶기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "plULD-loOWQ",
+        "author": "Friend-Cheap Menu",
+        "creatorId": "Friend-Cheap Menu",
+        "title": "Creamy Mushroom Chicken",
+        "views": 335927,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=plULD-loOWQ",
+        "videoUrl": "https://www.youtube.com/watch?v=plULD-loOWQ",
+        "recipeEvidenceUrl": "https://www.friendcheapmenu.com/creamy-mushroom-chicken/",
+        "primaryRecipeEvidence": "닭다리4개, 원문은 뼈 붙은 닭도 허용하며 뼈 없는 살로 대체 가능. 설탕으로 크림소스 단맛을 조절하는 필리핀식 양념.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chicken",
+            "name": "뼈 없는 닭다리살",
+            "quantity": 235,
+            "unit": "g",
+            "usage": "기본 2인 기준 2조각"
+          },
+          {
+            "id": "mushroom",
+            "name": "양송이버섯",
+            "quantity": 83,
+            "unit": "g"
+          },
+          {
+            "id": "olive-oil",
+            "name": "올리브유",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1.33,
+            "unit": "쪽"
+          },
+          {
+            "id": "parsley",
+            "name": "파슬리",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "shallot",
+            "name": "샬롯",
+            "quantity": 0.5,
+            "unit": "개",
+            "sourceRank": 2,
+            "evidenceNote": "Chef Jack Ovens 소스에 샬롯 볶기",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "onion-powder",
+            "name": "양파가루",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic-powder",
+            "name": "마늘가루",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "thyme",
+            "name": "말린 타임",
+            "quantity": 0.33,
+            "unit": "작은술",
+            "usage": "밑간과 소스에 나누어"
+          },
+          {
+            "id": "rosemary",
+            "name": "말린 로즈마리",
+            "quantity": 0.33,
+            "unit": "작은술",
+            "usage": "밑간과 소스에 나누어"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.17,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "한 꼬집"
+          },
+          {
+            "id": "butter",
+            "name": "버터",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "cream",
+            "name": "생크림",
+            "quantity": 120,
+            "unit": "ml"
+          },
+          {
+            "id": "parmesan",
+            "name": "파마산 치즈",
+            "quantity": 16,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "Friend-Cheap Menu 필리핀식 단맛. 원본보다 소량으로 가정용 조절",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "닭다리살 물기를 닦고 양파가루, 마늘가루, 타임·로즈마리의 절반, 소금, 후추로 밑간한다. 버섯은 0.5cm 두께로 자른다."
+        },
+        {
+          "text": "팬을 중불로 달구어 올리브유를 두른다. 닭을 한 면 6~8분씩 노릇하게 구워 두꺼운 살의 중심이 75℃ 이상에서 1분 유지되도록 익힌다. 접시에 옮긴다."
+        },
+        {
+          "text": "같은 팬에 버터를 녹인다. 샬롯을 쓸 경우 잘게 썰어 1~2분 먼저 볶는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef Jack Ovens 샬롯 향미 베이스",
+          "optional": true
+        },
+        {
+          "text": "버섯을 넣고 중불에서 3분 볶아 수분을 날린다. 마늘, 파슬리, 남은 허브를 넣고 약 1분 볶는다."
+        },
+        {
+          "text": "생크림을 붓고 약불에서 부드럽게 끓이다 파마산 치즈를 저어 녹인다. 2~3분 걸쭉하게 만들되 센불로 팔팔 끓이지 않는다."
+        },
+        {
+          "text": "필리핀식 단맛을 원하면 설탕을 아주 조금 넣고 간을 확인한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Friend-Cheap Menu 설탕",
+          "optional": true
+        },
+        {
+          "text": "구운 닭을 크림소스에 다시 넣고 1~2분 따뜻하게 하며 소스를 끼얹는다. 버섯과 크림소스를 함께 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고기를 먼저 완전히 구운 팬에 버섯을 볶아 구운 고기의 풍미를 살린다."
+        },
+        {
+          "text": "잘게 썬 샬롯을 버터에 먼저 볶아 달큰한 향을 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef Jack Ovens 샬롯",
+          "optional": true
+        },
+        {
+          "text": "필리핀식으로 설탕을 소량 더해 크림소스의 맛을 조절한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Friend-Cheap Menu",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pork-ribs-bbq": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "달콤 매콤 폭립",
+    "rankingMethod": "2026-12-29 원본 YouTube 공개 색인 (TOP1 4개월 전, TOP2 지난주, TOP3 2주 전 크롤)의 달콤매콤 에어프라이어 폭립 단독 영상 후보 내 비교. 전체 영상 전수 순위 아님. 강쉪 세 종류 등갈비 모음은 전체 조회수로 단일 영상 순위 대입 불가.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6mJt4MHBM-Q",
+        "author": "1분요리 뚝딱이형",
+        "creatorId": "1분요리 뚝딱이형",
+        "title": "If you buy this much outside, it will cost you 50,000 won, right?",
+        "views": 1477495,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=6mJt4MHBM-Q",
+        "videoUrl": "https://www.youtube.com/watch?v=6mJt4MHBM-Q",
+        "recipeEvidenceUrl": "https://www.hemogry.com/recipes/5362ea7c-27ac-4ea2-9db7-b001b09f8870",
+        "primaryRecipeEvidence": "원본 연결 공개 스냅샷 1kg 등갈비, 바베큐소스180ml, 케첩·고추장·맛술 각2스푼, 물엿3, 마늘1; 160도 60분 포일 조리 후 180도10분. 레시피오 https://www.recipio.kr/recipes/Le7avdwx 의 원본 ID도 일치. 절임 시간·인분 표기는 서로 다르므로 사용자가 원래 보유한 등갈비700g/3인으로 중량 비례 편집.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ureI4m3iSfU",
+        "author": "Lulu's cooking",
+        "creatorId": "Lulu's cooking",
+        "title": "등갈비바베큐 : 에어프라이어로 한 시간만에 만드는 등갈비 바베큐 (+짱짱맛 소스까지)",
+        "views": 73089,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=ureI4m3iSfU",
+        "videoUrl": "https://www.youtube.com/watch?v=ureI4m3iSfU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ureI4m3iSfU",
+        "primaryRecipeEvidence": "원본 직접 설명 800g 등갈비, 간장·케첩·돈까스소스3T, 핫소스1T, 마늘·설탕 1T. 180도 15분 두번, 소스 200도10분(제작자는 탄 경험 언급). TOP1 포일 익히기 유지. 핫소스는 별도 선택 소량 대체만.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "x_F4eF3Gsic",
+        "author": "Cooking queen",
+        "creatorId": "Cooking queen",
+        "title": "코스트코 쪽갈비 등갈비 에어프라이어 홈파티 요리 레시피 ㅣ등갈비구이 ㅣ 바베큐 폭립 만들기",
+        "views": 1395,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=x_F4eF3Gsic",
+        "videoUrl": "https://www.youtube.com/watch?v=x_F4eF3Gsic",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=x_F4eF3Gsic",
+        "primaryRecipeEvidence": "원본 1.5kg, 압력솥 월계수 익힘 후 BBQ 소스·토마토·고추장·꿀 양념, 190도10분; 중간 뒤집고 소스 한 번 더 바름. TOP1 포일 조리와 상충하는 압력솥·반나절 숙성 미채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "80~90분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "ribs",
+            "name": "돼지 등갈비",
+            "quantity": 700,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추 (밑간용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "bbq",
+            "name": "바베큐소스",
+            "quantity": 126,
+            "unit": "ml"
+          },
+          {
+            "id": "ketchup",
+            "name": "케첩",
+            "quantity": 1.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 1.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 1.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "syrup",
+            "name": "물엿",
+            "quantity": 2.1,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.7,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper2",
+            "name": "후추 (양념용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "hot-sauce",
+            "name": "핫소스",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "evidenceNote": "Lulu 원본 핫소스 사용, 매운맛 및 짠맛 중복을 피하도록 삼둥 소량 대체",
+            "optional": true,
+            "usage": "고추장 일부 대신"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "키친타월로 등갈비 표면을 닦아 뼛가루를 정리한다. 냉장 찬물에 30~60분 담가 두었다가 물기를 닦는 방법은 선택이다. 뼈 뒤의 얇은 근막을 벗기고 소금·후추로 가볍게 밑간한다."
+        },
+        {
+          "text": "등갈비를 식품용 포일로 잘 감싸 공기 흡입구를 가리지 않게 한다. 기기 설명서에서 포일 사용 가능 여부를 먼저 확인한다. 160℃로 예열한 에어프라이어에서 약60분 익힌다. 포일을 쓸 수 없다면 오븐용 뚜껑 있는 용기에 담아 오븐 설명서에 맞춰 조리한다."
+        },
+        {
+          "text": "그동안 바베큐소스, 케첩, 고추장, 맛술, 물엿, 다진 마늘과 후추를 섞는다. 사용할 양은 소스의 짠맛을 보고 조절하고 남길 소스는 별도 깨끗한 그릇에 덜어놓는다."
+        },
+        {
+          "text": "핫소스의 새콤하고 매콤한 향을 원할 때만 고추장 일부 대신 소량 넣는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Lulu 원본 핫소스, 기존 고추장 양념 과다 방지를 위해 감량",
+          "optional": true
+        },
+        {
+          "text": "포일을 열 때 뜨거운 증기를 얼굴에서 멀리 보낸다. 고기 중심 75℃ 이상 1분이 됐는지 확인하고 부드러워지지 않았으면 초벌을 10~15분씩 연장한다. 익은 등갈비에 양념을 고루 바른다."
+        },
+        {
+          "text": "180℃에서 10분 정도 더 굽는다. 5분 뒤 뒤집고 별도 덜어둔 소스를 얇게 한 번 더 바르는 방법도 가능하다. 소스가 타기 전에 꺼낸다."
+        },
+        {
+          "text": "고기와 뼈가 뜨거우니 잠시 식혀 접시에 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "먼저 포일 속에서 부드럽게 익히고 소스는 마지막에 발라 짧게 굽는다."
+        },
+        {
+          "text": "원하면 핫소스로 매콤새콤한 향을 조절한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Lulu 핫소스",
+          "optional": true
+        },
+        {
+          "text": "중간에 뒤집고 얇게 양념을 한 번 더 바르는 방법은 취향대로 선택한다."
+        }
+      ],
+      "handling": "선택 핏물 제거 30~60분과 추가 초벌 시간은 별도입니다. TOP2·3은 같은 스타일의 확인된 후보이며 TOP3 조회수는 약 1,395회로 대규모 바이럴로 단정하지 않습니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "chadol-sukju-bokkeum": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "기름 없이 차돌 숙주볶음",
+    "rankingMethod": "2026-12-29 공개 YouTube 색인 원작 조회수 관측(3일~지난주 크롤), 차돌·숙주·굴소스 및 추가 식용유 없이 볶는 후보 세 편 내 비교. 3위 영상의 볶음면은 남은 차돌볶음 뒤에 하는 활용이며 영상 전체 조회수다. 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "oXAd3ZkJCVo",
+        "author": "성시경 SUNG SI KYUNG",
+        "creatorId": "성시경 SUNG SI KYUNG",
+        "title": "[성시경 레시피] 차돌 숙주 볶음 l Sung Si Kyung Recipe - Stir-Fried Beef Brisket With Bean Sprouts",
+        "views": 936255,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=oXAd3ZkJCVo",
+        "videoUrl": "https://www.youtube.com/watch?v=oXAd3ZkJCVo",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/ZJDYXxw6",
+        "primaryRecipeEvidence": "2인 보조 원작 정리, 고기·숙주·꽈리고추를 고기 자체 기름으로 볶고 굴소스2스푼, 맛술1스푼, 마늘, 간장, 미원 기호. 현재 상세 일부 적당량, 이전 검색 카드에 각각300g 표기. 기존 2인 중량 300/200 유지하며 꽈리고추40g, 마늘 등은 가정 편집값. 독립 교차 https://www.yumatchu.com/recipes/150.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "fKdCek4R_Fg",
+        "author": "유귀열 (EBS 최고의 요리비결)",
+        "creatorId": "유귀열 (EBS 최고의 요리비결)",
+        "title": "[최요비] 차돌박이는 기름 없이 볶아주세요🫰🏻 밥 위에 올려 먹으면 무릎을 탁 치는 맛 '차돌박이숙주볶음' 만드는 법ㅣ유귀열",
+        "views": 59127,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=fKdCek4R_Fg",
+        "videoUrl": "https://www.youtube.com/watch?v=fKdCek4R_Fg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=fKdCek4R_Fg",
+        "primaryRecipeEvidence": "원본 설명 차돌150g, 숙주100g, 청경채70g, 양파20g, 파프리카15g; 마늘2t, 양조간장2t, 굴소스1.5t, 전분 0.5T+물1T. 원본 전분물의 소스 코팅 방법 선택만 호환.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "f91tagdTL5Q",
+        "author": "원영호 셰프 (알토란)",
+        "creatorId": "원영호 셰프 (알토란)",
+        "title": "[야식] 차돌박이숙주볶음과 중국식 볶음면 .. 한여름밤의 야식 '술과 함께",
+        "views": 4789,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=f91tagdTL5Q",
+        "videoUrl": "https://www.youtube.com/watch?v=f91tagdTL5Q",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=f91tagdTL5Q",
+        "primaryRecipeEvidence": "원본 설명 차돌300g, 숙주250g, 꽈리고추50g, 진간장20ml, 굴소스20ml, 설탕5g, 배즙2t. 볶음에 배즙을 소량 추가; 별도 마장·라조장 및 남은 볶음면은 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "10~15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "차돌박이",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "sprouts",
+            "name": "숙주",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "shishito",
+            "name": "꽈리고추",
+            "quantity": 40,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "간 보고 추가"
+          },
+          {
+            "id": "msg",
+            "name": "미원",
+            "quantity": null,
+            "unit": "",
+            "optional": true,
+            "amountText": "한 꼬집"
+          },
+          {
+            "id": "starch",
+            "name": "전분",
+            "quantity": 1,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "evidenceNote": "유귀열 원본 전분물, 가정 소량 편집",
+            "optional": true
+          },
+          {
+            "id": "water",
+            "name": "물 (전분물용)",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "pear-juice",
+            "name": "배즙",
+            "quantity": 2,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원영호 원본 배즙2작은술",
+            "optional": true,
+            "usage": "단맛 원할 때만"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "차돌박이는 냉동이면 냉장 해동하여 한 장씩 떼어 낸다. 숙주를 씻어 체에 충분히 밭치고 꽈리고추 꼭지를 떼어 한입 크기로 자른다."
+        },
+        {
+          "text": "달군 넓은 팬에 식용유 없이 차돌박이를 펼쳐 센불에 볶고 소금과 후추로 가볍게 간한다. 고기가 붉은 부분 없이 익으면 접시에 덜고 팬에 남은 고기 기름 일부만 남긴다."
+        },
+        {
+          "text": "같은 팬에 꽈리고추를 먼저 넣어 향을 낸 뒤 숙주를 넣고 센불로 30초 정도 빠르게 볶는다."
+        },
+        {
+          "text": "굴소스와 맛술, 다진 마늘, 선택 미원을 넣고 섞는다. 간이 부족할 때만 간장을 조금 더한다."
+        },
+        {
+          "text": "부드러운 단맛을 원할 때는 배를 갈아 짠 즙을 양념에 소량 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "원영호 원본 배즙",
+          "optional": true
+        },
+        {
+          "text": "소스가 줄기에 더 붙기를 원하면 전분과 물을 섞어 팬 가장자리로 조금 넣고 짧게 끓여 투명해지도록 볶는다.",
+          "sourceRank": 2,
+          "evidenceNote": "유귀열 원본 전분물 코팅",
+          "optional": true
+        },
+        {
+          "text": "차돌을 다시 넣어 빠르게 버무리고 고기는 완전히 익으며 숙주의 풋내가 사라지고 아삭할 때 불을 끈다. 어린이·고령자 등은 숙주를 충분히 가열한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "차돌박이를 먼저 노릇하게 익혀 덜어낸 뒤 고기 자체 기름만 사용한다."
+        },
+        {
+          "text": "양념 코팅이 필요하면 전분물을 소량 넣어 빠르게 익힌다.",
+          "sourceRank": 2,
+          "evidenceNote": "유귀열 전분물",
+          "optional": true
+        },
+        {
+          "text": "배즙으로 단맛을 소량 더하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "원영호 배즙",
+          "optional": true
+        }
+      ],
+      "handling": "TOP1 양념법을 기준으로 기존 앱 2인분 고기와 숙주 중량을 유지한 가정용 편집입니다. TOP3 조회수는 볶음면을 포함한 원본 영상 전체 기준입니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "smoked-duck-buchu": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "훈제오리 부추볶음",
+    "rankingMethod": "2026-12-29 공개 YouTube 색인(5일~3주 전 크롤)의 훈제오리와 부추가 중심인 따로 볶은 오리·무침이 아닌 한 팬 볶음 요리 후보 내 비교. 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "xMNNd8Evq-8",
+        "author": "최경숙 (EBS 최고의 요리비결)",
+        "creatorId": "최경숙 (EBS 최고의 요리비결)",
+        "title": "[최요비] '환상 궁합💯' 오리고기와 부추를 꼭 함께 드세요! 젓가락질이 멈추지 않는 레시피 '오리부추볶음' 만드는 법 | 최경숙",
+        "views": 125982,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=xMNNd8Evq-8",
+        "videoUrl": "https://www.youtube.com/watch?v=xMNNd8Evq-8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=xMNNd8Evq-8",
+        "primaryRecipeEvidence": "원본 설명 훈제오리300g, 부추100g, 양파1개, 양배추100g, 대파120g, 전분1t, 마늘20g, 양조간장2t, 꿀2t, 식초1/2T, 맛술1T·소금1/4t·청홍고추. 팬에 마늘·오리·양배추·양파 소금 넣어 뚜껑 덮고, 전분 묻힌 대파와 맛술·고추 뒤 마지막 산미양념과 부추.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "5WPp2hehNP0",
+        "author": "랄라제이 레시피",
+        "creatorId": "랄라제이 레시피",
+        "title": "근사한 요리가 되는 훈제오리부추볶음👍",
+        "views": 6997,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=5WPp2hehNP0",
+        "videoUrl": "https://www.youtube.com/watch?v=5WPp2hehNP0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=5WPp2hehNP0",
+        "primaryRecipeEvidence": "원본 설명 훈제오리400~500g, 부추 한줌, 양파 반, 파15cm, 청양고추2, 통마늘8, 간장·굴소스·맛술1T, 설탕0.5T. 상세 순서 미노출이므로 근거가 없는 조리기법을 새로 만들지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "2FRfABAEyuE",
+        "author": "Soon Cook TV (순쿡)",
+        "creatorId": "Soon Cook TV (순쿡)",
+        "title": "훈제오리 부추볶음, 간단하고 깔끔해요! 저녁 반찬으로 추천",
+        "views": 5175,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=2FRfABAEyuE",
+        "videoUrl": "https://www.youtube.com/watch?v=2FRfABAEyuE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=2FRfABAEyuE",
+        "primaryRecipeEvidence": "원본 설명 훈제오리300g, 양파1/2, 부추, 마늘1T, 굴소스1T, 올리고당1T, 깨. 채반에 올린 훈제오리에 뜨거운 물을 부어서 기름기를 줄이는 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "duck",
+            "name": "훈제오리",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "편마늘",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "hot-chili",
+            "name": "청양고추",
+            "quantity": 1,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "red-chili",
+            "name": "홍고추",
+            "quantity": 1,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "water",
+            "name": "뜨거운 물 (선택 기름 제거용)",
+            "quantity": null,
+            "unit": "",
+            "optional": true,
+            "amountText": "밥그릇 2~3개 정도"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "starch",
+            "name": "전분",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "usage": "훈제 제품 염도에 맞춰 생략 가능"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "양조간장",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파는 채 썰고 양배추는 두툼하게, 부추는 4~5cm 길이로 자른다. 대파에 전분을 고루 묻혀 놓고 마늘은 얇게 썬다."
+        },
+        {
+          "text": "기름기를 덜고 싶으면 훈제오리를 한 장씩 떼어 채반에 올린 뒤 뜨거운 물을 부어 겉 기름을 줄이고 물기를 충분히 뺀다. 뜨거운 물과 증기에 주의한다.",
+          "sourceRank": 3,
+          "evidenceNote": "순쿡 원작 채반 뜨거운 물",
+          "optional": true
+        },
+        {
+          "text": "기름을 별도로 넣지 않은 팬에 편마늘, 훈제오리, 양배추, 양파를 넣고 소금은 제품 간을 보아 소량 사용한다. 뚜껑을 덮어 중불에서 익힌다."
+        },
+        {
+          "text": "맛술, 전분 묻힌 대파와 청양고추를 넣고 섞어 채소를 익힌다. 훈제오리는 포장 조리 안내에 따라 속까지 가열하고 비가열 제품은 중심75℃ 이상 1분 유지한다."
+        },
+        {
+          "text": "양조간장, 꿀, 식초, 홍고추와 부추를 마지막에 넣고 짧게 볶아 향을 살린다. 간이 과하면 더 넣지 않는다."
+        },
+        {
+          "text": "접시에 담고 통깨를 살짝 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "대파에 전분을 미리 묻혀 오리 기름이 채소에 고루 붙게 한다."
+        },
+        {
+          "text": "식초·꿀·간장과 부추는 마지막에 넣어 향과 산미를 살린다."
+        },
+        {
+          "text": "훈제오리를 채반에 놓고 뜨거운 물을 부어 겉기름을 덜어내는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "순쿡 뜨거운 물",
+          "optional": true
+        }
+      ],
+      "handling": "TOP2와 TOP3은 같은 메뉴형의 원본 후보이며 조회수 약 6,997회·5,175회로 대규모 바이럴로 단정하지 않습니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "dakddongjip-bokkeum": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "쫄깃쫄깃 닭똥집볶음",
+    "rankingMethod": "2026-12-29 확인한 동일 조리 형태의 원본 연결 조회수 스냅샷 비교. 레시피오 표시 근사치는 반올림 숫자로 저장했으며 전체 유튜브 순위나 실시간 수치가 아님. 12/29 직접 원본 메타가 있을 때 별도 최신 조회수 및 재생 가능 표기만 추가; 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "aBiV1Ea2Z_4",
+        "author": "백수남편",
+        "creatorId": "UC3rFnfYeJv2en0iZJ2StK3Q",
+        "title": "가성비 1티어 닭똥집 볶음",
+        "views": 2668000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/dishes/닭똥집볶음",
+        "videoUrl": "https://www.youtube.com/watch?v=aBiV1Ea2Z_4",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/lBgWWRBZ",
+        "primaryRecipeEvidence": "원작 1인 160g, 굴소스/간장/미림/설탕 1T씩, 마늘5쪽, 양파0.3, 고추1. 5분 삶고 팬 볶음, 야채 마지막.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "IasQ3XURCTI",
+        "author": "백종원",
+        "creatorId": "UCyn-K7rZLXjGl7VXGweIlcA",
+        "title": "닭똥집볶음에 맥주 한 잔!",
+        "views": 1315000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/dishes/닭똥집볶음",
+        "videoUrl": "https://www.youtube.com/watch?v=IasQ3XURCTI",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/LB1aVmBk",
+        "primaryRecipeEvidence": "원작 02:54 결 반대로 가로 썰어 볼록한 부분과 쫄깃한 부분 함께 남기기. 소금양념 별법은 미채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "TxK7iRA38Uk",
+        "author": "유지남자",
+        "creatorId": "UC4G0jqfVp8mT_mwAo9qS8sg",
+        "title": "닭근위 마늘볶음",
+        "views": 505000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.recipio.kr/dishes/닭똥집볶음",
+        "videoUrl": "https://www.youtube.com/watch?v=TxK7iRA38Uk",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/lJxoMzeA",
+        "primaryRecipeEvidence": "원작 5분 삶기, 마늘과 양파·청양고추 볶기. 기본과 중복; 별도 고유 팁 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20~25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "gizzard",
+            "name": "손질 닭똥집",
+            "quantity": 320,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 10,
+            "unit": "쪽"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.6,
+            "unit": "개"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 2,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "butter",
+            "name": "버터",
+            "quantity": 5,
+            "unit": "g",
+            "optional": true,
+            "usage": "앱 기존 태그라인 선택"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "절반부터 간 보며"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "절반부터 간 보며"
+          },
+          {
+            "id": "mirin",
+            "name": "미림",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "취향에 따라 감량"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "냉동 닭똥집은 냉장 해동해 노란 막, 기름, 이물질을 제거하고 물기를 닦는다. 날고기와 채소 도구 및 손을 분리해 세척한다."
+        },
+        {
+          "text": "결 반대 가로 방향으로 자르면 볼록한 부분과 가운데 쫄깃한 부분을 한 조각에 함께 남길 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "원작 02:54 결 반대로 썰기"
+        },
+        {
+          "text": "끓는 물에 넣어 다시 끓으면 약 5분 초벌 삶아 물기를 충분히 뺀다. 초벌만으로 충분히 익은 것으로 보지 않는다."
+        },
+        {
+          "text": "식용유를 두른 팬에 닭똥집을 펼쳐 중불에서 3~5분 노릇하게 볶는다. 마늘은 두툼하게 편 썰고 양파는 한입 크기, 청양고추는 어슷 썬다."
+        },
+        {
+          "text": "굴소스와 간장은 먼저 절반씩, 미림과 설탕을 넣고 1~2분 볶는다. 마늘·양파·고추를 더해 2~3분 볶는다. 마늘이 먼저 노릇해지면 잠깐 덜어두고 닭똥집 중심 75℃에서 1분까지 충분히 익힌다. 마늘을 다시 섞으며 간을 본다."
+        },
+        {
+          "text": "불을 끄고 통깨와 후추로 마무리한다. 버터 풍미를 원하면 준비한 버터를 잔열에 녹여 섞는다. 버터는 기존 앱 태그라인 보완 선택이며 원작 비법이 아니다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "5분 초벌 삶아 물기를 제거하고, 노릇하게 볶은 뒤 양념과 채소를 차례로 넣는다."
+        },
+        {
+          "text": "가로로 결 반대 방향으로 잘라 두 종류 조직을 함께 씹게 한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원작"
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tuna-steak": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "겉만 익힌 참치 스테이크",
+    "rankingMethod": "2026-12-29 확인한 동일 조리 형태의 원본 연결 조회수 스냅샷 비교. 레시피오 표시 근사치는 반올림 숫자로 저장했으며 전체 유튜브 순위나 실시간 수치가 아님. 12/29 직접 원본 메타가 있을 때 별도 최신 조회수 및 재생 가능 표기만 추가; 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Troq_NgcerM",
+        "author": "Ryan Michael Carter TV",
+        "creatorId": "Ryan Michael Carter TV",
+        "title": "Pan Seared Ahi Tuna",
+        "views": 1424352,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=Troq_NgcerM",
+        "videoUrl": "https://www.youtube.com/watch?v=Troq_NgcerM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Troq_NgcerM",
+        "primaryRecipeEvidence": "원본 설명 2lb 회용 참치, 간장3T 참기름1t, 깨1/3컵 황설탕1T 마늘/양파 가루1t씩 소금1t, 넓은 면45~60초.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "h89rT8UL4Wo",
+        "author": "Jennifer Banz",
+        "creatorId": "Jennifer Banz",
+        "title": "Sesame Crusted Ahi Tuna Steaks",
+        "views": 13300,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=h89rT8UL4Wo",
+        "videoUrl": "https://www.youtube.com/watch?v=h89rT8UL4Wo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=h89rT8UL4Wo",
+        "primaryRecipeEvidence": "원본 설명 4oz 참치2, 참기름1t 간장2T 검은깨2T, 면당1분. 기본 기법과 중복, 고유팁 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "y-oykHn0emE",
+        "author": "Let's Celebrate TV",
+        "creatorId": "Let's Celebrate TV",
+        "title": "Delicious And Easy: How To Make Seared Sesame Tuna Just Like A Restaurant!",
+        "views": 8150,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=y-oykHn0emE",
+        "videoUrl": "https://www.youtube.com/watch?v=y-oykHn0emE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=y-oykHn0emE",
+        "primaryRecipeEvidence": "원본 설명 별도 생강·간장·꿀·참기름·쌀식초 찍는 소스, 00:53~02:39.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15~20분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "tuna",
+            "name": "생식용 참치 스테이크",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "tomatoes",
+            "name": "방울토마토",
+            "quantity": 6,
+            "unit": "개"
+          },
+          {
+            "id": "greens",
+            "name": "어린잎 채소",
+            "quantity": 1,
+            "unit": "줌"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "greenonion",
+            "name": "쪽파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "작은술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "생선 밑간용"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 0.3333333333333333,
+            "unit": "작은술",
+            "usage": "생선 밑간용"
+          },
+          {
+            "id": "seeds",
+            "name": "참깨",
+            "quantity": 1.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "황설탕",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic-powder",
+            "name": "마늘가루",
+            "quantity": 0.3333333333333333,
+            "unit": "작은술"
+          },
+          {
+            "id": "onion-powder",
+            "name": "양파가루",
+            "quantity": 0.3333333333333333,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "usage": "최대, 염도에 맞춰 감량"
+          },
+          {
+            "id": "smoked-salt",
+            "name": "훈연소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          },
+          {
+            "id": "dip-soy",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "usage": "선택 생강소스"
+          },
+          {
+            "id": "ginger",
+            "name": "간 생강",
+            "quantity": 0.125,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원작 찍는 소스",
+            "optional": true
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 0.75,
+            "unit": "작은술",
+            "optional": true
+          },
+          {
+            "id": "dip-oil",
+            "name": "참기름",
+            "quantity": 0.75,
+            "unit": "작은술",
+            "optional": true,
+            "usage": "선택 생강소스"
+          },
+          {
+            "id": "rice-vinegar",
+            "name": "쌀식초",
+            "quantity": 1.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원작 찍는 소스",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "생식용 참치를 차갑게 보관하고 냉동이면 냉장 해동한다. 날생선 도구와 채소 도구는 분리한다. 겉만 익히는 참치는 식중독 위험이 남으므로 안전한 방법은 중심 63℃까지 완전히 익히기. 어린이·임신부·고령자·면역저하자는 반드시 완전히 익힌다."
+        },
+        {
+          "text": "참치를 키친타월로 닦아 생선 밑간용 간장·참기름을 바르고 냉장 10분 둔다. 깨, 황설탕, 마늘·양파가루와 소금을 섞어 겉에 눌러 붙인다."
+        },
+        {
+          "text": "선택으로 별도 깨끗한 그릇에 찍어먹는 간장, 간 생강, 꿀, 참기름, 쌀식초를 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작 별도 생강 간장 소스",
+          "optional": true
+        },
+        {
+          "text": "팬을 중강불에서 예열하고 식용유를 두른다. 원작은 레어 형태로 각 넓은 면 45~60초 굽고 좁은 면도 짧게 굽는다. 완전 가열할 때는 중불로 낮춰 중심 63℃까지 익힌다. 생선의 두께마다 시간이 다르며 색과 시간만으로 안전을 판단하지 않는다."
+        },
+        {
+          "text": "깨끗한 도구로 참치를 썰고 씻은 채소·방울토마토·레몬과 쪽파를 곁들인다. 훈연소금은 선택이며 찍는 소스가 짜면 생략한다. 남은 날생선 밑간은 버리고 소스는 별도 사용해 즉시 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "간장·참기름을 묻혀 마늘·양파가루·깨 코팅 후 빠르게 겉을 굽는다. 고위험군은 중심 63℃까지 익힌다."
+        },
+        {
+          "text": "생강과 쌀식초로 별도 찍는 소스.",
+          "sourceRank": 3,
+          "evidenceNote": "원작",
+          "optional": true
+        }
+      ],
+      "handling": "원본 레어 방식은 생식용으로 판매하는 제품에 한해 가능하나 식중독 위험이 남습니다. 가정에서는 중심 63℃ 이상 완전 가열을 권장합니다. TOP2·3은 같은 유형의 원본 후보이며 조회수 약 13,300회·8,150회입니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ojingeo-bokkeum": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "칼집 넣어 매콤 오징어볶음",
+    "rankingMethod": "칼집 실제 확인하며 팬에 볶는 원본 동일 유형만 비교. TOP1 12/28 19:05 실제 원본 조회수, TOP2 12/29 검색 색인(2일 전 크롤) 및 기존 레시피오 327.5만, TOP3 12/21 RankTube 집계 269만 12/29 재확인. 서로 다른 수집일, 전수 순위 아님. 찜 초벌의 추추는 칼집 미입증, 이 남자의 cook 칼집 없음, 재현 영상 다른 창작자 랭킹에서 배제.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "8jR2CQRyzf4",
+        "author": "1분요리 뚝딱이형",
+        "creatorId": "UC0htUSwcxfSGNfK_5Q28JkA",
+        "title": "기사식당 스타일 오징어볶음",
+        "views": 4871242,
+        "checkedAt": "2026-12-28T19:05:00+09:00",
+        "sourceUrl": "https://www.youtube.com/watch?v=8jR2CQRyzf4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=8jR2CQRyzf4",
+        "primaryRecipeEvidence": "batch5_retry.md 19:05 직접 원본 페이지·공식 채널·자막 확인. 0~8초 칼집; 16~24초 고춧가루3T·고추장3T·물엿4T(설탕3T 대체)·굴소스1T·마늘2T. 30~37초 양배추·양파에 고춧가루2T·간장3T, 37초 당근·애호박, 46초 맛술2T 후 빠르게 볶기. 기존 레시피오의 불고기소스/15t 표기 오기를 직접 증거가 우선함. 2인분 감량 및 야채 양은 가정 편집.",
+        "videoUrl": "https://www.youtube.com/watch?v=8jR2CQRyzf4",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "sT5KsSpq8w4",
+        "author": "류수영",
+        "creatorId": "류수영",
+        "title": "편스토랑 류수영 오징어볶음",
+        "views": 3664420,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=sT5KsSpq8w4",
+        "recipeEvidenceUrl": "https://www.chefclip.kr/recipe/sT5KsSpq8w4",
+        "primaryRecipeEvidence": "12/29 이전 원본 공개 검색에 조회수3,664,420(2일 전 크롤), ChefClip 동일 원본 재검수 1:23 칼집, 6:12 팬 가장자리 간장 끓이기. KBS 공식 보도 2023-02-17 오징어볶음 공개 https://mylovekbs.kbs.co.kr/index.html?contents_id=70000000399594&section_id=7200&sname=mylovekbs&source=mylovekbs&stype=blog. 조리법의 물기 없는 순서를 변경하지 않고 간장 공법만 적용.",
+        "videoUrl": "https://www.youtube.com/watch?v=sT5KsSpq8w4",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "fbndZ2yft3g",
+        "author": "신나는셰프 김선영",
+        "creatorId": "신나는셰프 김선영",
+        "title": "맛집보다 더 맛있는 오징어 볶음 레시피",
+        "views": 2690000,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://ranktube.co.kr/video/fbndZ2yft3g",
+        "recipeEvidenceUrl": "https://www.hemogry.com/recipes/3caf3c1d-b1ed-454e-87e2-f58486c1e535",
+        "primaryRecipeEvidence": "RankTube 기록일 2026-12-21 269만 반올림, 12/29 재열람. 원작 검색 설명 및 Hemogry 동일 원본 0:12 칼집, 1:36 카레가루2t 투입. 주 레시피와 중복 양념 대신 카레 소량만 옵션.",
+        "videoUrl": "https://www.youtube.com/watch?v=fbndZ2yft3g",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15~20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "squid",
+            "name": "손질 오징어",
+            "quantity": 400,
+            "unit": "g",
+            "usage": "기본 2인 기준 2마리 정도"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "zucchini",
+            "name": "애호박",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 1,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "sesame-oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gochugaru",
+            "name": "고춧가루",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "양념장 2/3, 채소 1/3"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "syrup",
+            "name": "물엿",
+            "quantity": 2.5,
+            "unit": "큰술",
+            "usage": "설탕으로 바꾸면 물엿 부피의 약 80%"
+          },
+          {
+            "id": "oyster-sauce",
+            "name": "굴소스",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "curry",
+            "name": "카레가루",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "김선영 원작 카레2t, 2인 통합용 소량 옵션"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오징어 몸통 안쪽에 격자로 얕게 칼집을 내어 2cm 폭으로 썬다. 다리는 빨판·입을 손질하고 먹기 좋은 길이로 썬 뒤 물기를 제거한다. 양파·양배추·당근·애호박·대파는 먹기 좋게 썬다."
+        },
+        {
+          "text": "고춧가루의 2/3, 고추장, 물엿, 굴소스, 다진 마늘, 잘게 썬 선택 고추 및 대파 일부를 섞어 오징어에 버무린다."
+        },
+        {
+          "text": "카레가루를 소량 선택해 양념장에 섞어 향을 더한다.",
+          "sourceRank": 3,
+          "evidenceNote": "김선영 원작 카레가루2t를 1/2t부터 쓰는 가정용 조정",
+          "optional": true
+        },
+        {
+          "text": "팬을 중강불로 달구어 식용유와 양파·양배추를 2~3분 볶는다."
+        },
+        {
+          "text": "팬 가장자리 빈 곳에 진간장을 넣고 약 5~10초 거품이 날 만큼 끓인 뒤 채소와 섞는다. 검게 태우지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "류수영 ChefClip 6:12 간장을 가장자리에서 가열",
+          "optional": true
+        },
+        {
+          "text": "남겨 둔 고춧가루를 넣어 타지 않도록 섞고 당근·애호박을 1분 더 볶는다. 양념한 오징어와 맛술을 넣고 센불로 2~3분 빠르게 볶는다. 가장 두꺼운 오징어까지 불투명하게 완전히 익었는지 확인하며 필요 시 30초씩 더 가열한다. 중심 75℃ 1분 기준으로 충분히 익힌다."
+        },
+        {
+          "text": "양념이 타려 하면 물을 아주 소량만 보충하고, 불 끄기 직전 남은 대파·참기름·통깨를 넣는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "오징어 몸통 안쪽에 칼집을 내고 채소를 볶은 뒤 양념한 오징어를 빠르게 볶는다."
+        },
+        {
+          "text": "간장을 팬 가장자리에서 순간 가열해 향을 살린다.",
+          "sourceRank": 2,
+          "evidenceNote": "류수영 ChefClip 6:12",
+          "optional": true
+        },
+        {
+          "text": "카레가루 소량으로 색다른 향.",
+          "sourceRank": 3,
+          "evidenceNote": "김선영 Hemogry 1:36",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
