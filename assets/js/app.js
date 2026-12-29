@@ -1761,7 +1761,7 @@
       '<section class="dsec dsec--videos" id="secVideos">' +
         '<div class="dsec__h"><h2>원본영상</h2><span>' + (ranked ? 'TOP2·TOP3 · TOP1은 위에' : '영상 4개 · 참고 포함') + '</span></div>' +
         '<div class="vch">' + chCards + '</div>' +
-        (ranked && ranked.some(function(v){return !v.playbackConfirmed;}) ? '<p class="note-line">원본 링크 확인 · 실제 재생은 추가 검수 중입니다.</p>' : '') +
+        (ranked && ranked.some(function(v){return !v.playbackConfirmed;}) ? '<p class="note-line">확인한 원본 후보 내 조회수 순위 · 실제 재생은 추가 검수 중입니다.</p>' : '') +
         '<p class="note-line">카드를 누르면 그 영상의 공식 유튜브로 이동합니다. 영상의 권리는 각 제작자에게 있으며, 이 앱은 각 채널과 제휴 관계가 없습니다.</p>' +
       '</section>' +
 
