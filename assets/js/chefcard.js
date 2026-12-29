@@ -74,9 +74,16 @@
     return { num: num, unit: unit };
   }
 
+  // Verified IDs only: do not inherit legacy rounding (e.g. 2.5ml -> 5ml).
+  function verifiedQty(item, base, sv) {
+    var unit = ({'큰술':'T','작은술':'t'})[item.u] || item.u || '';
+    if (item.q == null) return {num:'',unit:unit};
+    var n = item.q * sv / base;
+    return {num:String(Math.round(n * 1000)/1000),unit:unit};
+  }
   function listOf(arr, base, sv, qtyText) {
     return (arr || []).map(function (it) {
-      var q = scaleQty(it.q, it.u, base, sv);
+      var q = it.verifiedQuantity ? verifiedQty(it, base, sv) : scaleQty(it.q, it.u, base, sv);
       return { n: it.n || '', num: q.num, unit: q.unit, note: it.note || '' };
     });
   }
@@ -119,7 +126,8 @@
     }
     var time = cc.time || r.time || 20;
     var diff = cc.diff || r.difficulty || '쉬움';
-    var sub = '총 ' + time + '분 · ' + sv + '인분' + (cc.top ? ' · 인기 조회수 TOP ' + cc.top : ' · 난이도 ' + diff);
+    var timeLabel = r.verifiedReview && r.verifiedReview.timeLabel ? r.verifiedReview.timeLabel : time + '분';
+    var sub = '총 ' + timeLabel + ' · ' + sv + '인분' + (cc.top ? ' · 인기 조회수 TOP ' + cc.top : ' · 난이도 ' + diff);
     return {
       title: cc.title || r.dish || String(r.name || '').replace(/^.*!\s*/, ''),
       time: time, diff: diff, top: cc.top || 0, sub: sub,
@@ -197,6 +205,6 @@
 
   window.S3CH = {
     INK: INK, RED: RED, ORANGE: ORANGE, NOTE: NOTE, NOTE_HEX: NOTE,
-    esc: esc, scaleQty: scaleQty, textHTML: textHTML, model: model, powers: powers, sheetHTML: sheetHTML
+    esc: esc, scaleQty: scaleQty, verifiedQty: verifiedQty, textHTML: textHTML, model: model, powers: powers, sheetHTML: sheetHTML
   };
 })();
