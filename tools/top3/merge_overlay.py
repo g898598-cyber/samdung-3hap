@@ -28,6 +28,7 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'godeungeo-kimchi-jjigae': {'빅마마 이혜�
 DISPLAY_AUTHOR_BY_RECIPE.update({'dakgomtang': {'성시경 SUNG SI KYUNG':'성시경'}, 'honghap-tang': {"맘스레시피북 Mom's Recipe Book":'맘스레시피북'}, 'yakbap': {'[윤이련]50년 요리비결':'윤이련'}})
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'onigiri': {'kaede cooking':'카에데', 'まるみキッチン【簡単レシピ】':'마루미'}, 'jeonbok-sotbap': {'ENA 이엔에이':'ENA','Maangchi':'망치'}, 'ochazuke': {'Just One Cookbook':'나미','일본엄마 히데코':'히데코'}, 'taco-rice': {'孫六 ShowerTV【Japanese food &okinawa food guide】':'손로쿠','Just One Cookbook':'나미'}})
+DISPLAY_AUTHOR_BY_RECIPE.update({'gyeran-jjim': {'간단해요리 Gandan_Yori': '간단해요리'}, 'kongjaban': {'가루씨의 집밥Garussi home cooking': '가루씨', '듬삭레시피': '듬삭'}, 'mumallaengi-muchim': {'통령할미달장': '통령할미'}, 'soba': {'Just One Cookbook': '나미'}, 'jjapaguri': {'Seonkyoung Longest': '선경', 'Korean Bapsang': '코리안밥상'}, 'yakisoba': {'Cooking with Dog': '쿠킹위드독', "MASA's Cooking ABC": 'MASA'}, 'mazesoba': {'鳥羽周作のシズるチャンネル': '토바', 'ラーメンレシピルーム': '라멘레시피룸'}, 'tomato-pasta': {'弓削啓太（YUGETUBE）': '유게', 'Laura in the Kitchen': '로라'}})
 
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
