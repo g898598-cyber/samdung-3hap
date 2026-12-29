@@ -35347,5 +35347,1248 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "aglio-e-olio": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "마늘·올리브오일·매운 고추를 쓰는 스파게티",
+    "rankingMethod": "확인 가능한 동일 요리 원작 영상의 관측 조회수 순. Food Wishes/Nico 채널 색인과 Vincenzo 원본 검색 색인의 각기 다른 스냅숏 기준이며 전 플랫폼 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "bjmYkPkjnVo",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "Spaghetti Aglio e Olio Recipe - Spaghetti with Garlic and Olive Oil",
+        "views": 8856453,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UCRIZtPl9nb9RiXc9btSTQNw/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=bjmYkPkjnVo",
+        "recipeEvidenceUrl": "https://foodwishes.blogspot.com/2010/12/",
+        "primaryRecipeEvidence": "Chef John 공식 재료 4인: 스파게티 1lb, 마늘6쪽, 오일 1/2컵, 후추·소금, 고추 1/4작은술, 파슬리1/4컵, 파마산1컵. 원본 연결 조리 순서 https://www.chefchef.app/en/recipe/Spaghetti-Aglio-e-Olio-bjmYkPkjnVo 교차 대조. 오일은 공식 블로그 기준.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "oVGPaPGV5jQ",
+        "author": "Vincenzo's Plate",
+        "creatorId": "Vincenzo's Plate",
+        "title": "Spaghetti Aglio e Olio",
+        "views": 3857738,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=oVGPaPGV5jQ",
+        "videoUrl": "https://www.youtube.com/watch?v=oVGPaPGV5jQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=oVGPaPGV5jQ",
+        "primaryRecipeEvidence": "원본 영상 공개 설명의 마늘을 곱게 다지거나 눌러 으깨는 방식. 기본 편썰기와 대체이며 추가량 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Cl5L2Ss29_4",
+        "author": "Nico's Recipes",
+        "creatorId": "Nico's Recipes",
+        "title": "Spaghetti Aglio e Olio",
+        "views": 2651194,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UC4pEAoO0u3xM7HKNdtwliiA/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=Cl5L2Ss29_4",
+        "recipeEvidenceUrl": "https://theplantbasedschool.com/spaghetti-aglio-e-olio/",
+        "primaryRecipeEvidence": "동일 원작자 공식 레시피에 선택 레몬 제스트와 레몬즙을 마무리로 사용. 영상 재생 검증 아님.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pasta",
+            "name": "스파게티면",
+            "quantity": 227,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 3,
+            "unit": "쪽"
+          },
+          {
+            "id": "parsley",
+            "name": "다진 파슬리",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "cheese",
+            "name": "곱게 간 파마산치즈",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "water",
+            "name": "면 삶는 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "넉넉히"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루 플레이크",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬 제스트와 즙",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "동일 원작자 공식 레시피에 선택 레몬 제스트와 레몬즙을 마무리로 사용. 영상 재생 검증 아님."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "스파게티를 소금 넣은 끓는 물에 제품 표시대로 알맞게 삶는다. 마늘은 기본 방식인 편썰기 또는 다음 선택 방식 중 하나로 준비한다."
+        },
+        {
+          "text": "편썰기 대신 마늘을 곱게 다지거나 눌러 으깨 준비할 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 영상 공개 설명의 마늘을 곱게 다지거나 눌러 으깨는 방식. 기본 편썰기와 대체이며 추가량 없음."
+        },
+        {
+          "text": "차가운 팬에 마늘과 올리브오일을 넣고 중불에서 가열하다 기포가 생기면 약불로 낮춘다. 천천히 저어 옅은 금색이 되면 불에서 내린다. 검게 타지 않게 하고, 다진 마늘을 선택했으면 더 일찍 불에서 내린다."
+        },
+        {
+          "text": "팬을 불에서 내려 잠시 식힌 뒤 면수를 조금씩 조심스럽게 섞는다. 기름이 지나치게 뜨거울 때는 면수를 붓지 않는다. 물기 뺀 면은 헹구지 않고 소금·후추·고추로 간한다."
+        },
+        {
+          "text": "마늘 기름과 파슬리, 파마산 일부를 넣어 고루 섞고 남은 치즈를 위에 뿌린다."
+        },
+        {
+          "text": "기호에 따라 레몬 제스트와 레몬즙을 약간 더해 향긋하게 마무리한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "동일 원작자 공식 레시피에 선택 레몬 제스트와 레몬즙을 마무리로 사용. 영상 재생 검증 아님."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "마늘을 차가운 기름에서 천천히 익히고 색이 옅은 금색일 때 가열을 중단한다."
+        },
+        {
+          "text": "마늘은 편썰기 대신 다져 향을 내는 방법도 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 영상 공개 설명의 마늘을 곱게 다지거나 눌러 으깨는 방식. 기본 편썰기와 대체이며 추가량 없음."
+        },
+        {
+          "text": "레몬 제스트와 즙을 마지막에 소량 넣어 산뜻하게 마무리한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "동일 원작자 공식 레시피에 선택 레몬 제스트와 레몬즙을 마무리로 사용. 영상 재생 검증 아님."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "arrabbiata": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "캔 토마토·마늘·고추의 매운 토마토 파스타",
+    "rankingMethod": "동일한 토마토·고추 아라비아타 소스 원작 영상 중 조회수와 근거 확보된 레시피 순. 원본 검색과 채널 색인 스냅숏 날짜가 다르며 전 플랫폼 순위 아님. Gennaro는 정확한 조리 근거 확보 불가로 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "bym0FHJLu9w",
+        "author": "Nico's Recipes",
+        "creatorId": "Nico's Recipes",
+        "title": "Rigatoni Arrabbiata",
+        "views": 5933554,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UC4pEAoO0u3xM7HKNdtwliiA/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=bym0FHJLu9w",
+        "recipeEvidenceUrl": "https://theplantbasedschool.com/rigatoni-arrabbiata/",
+        "primaryRecipeEvidence": "공식 4인: 면340g, 통토마토800g, 캔 헹굼물120ml, 올리브오일3큰술, 마늘3쪽, 고추1/4작은술, 소금1작은술, 파슬리3큰술. 마늘 고추 약불 1분, 토마토 15분, 면 표시보다 3분 덜 삶아 소스에서 완료.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "1atJ3TzhIOw",
+        "author": "Chef Stefano Barbato",
+        "creatorId": "Chef Stefano Barbato",
+        "title": "Penne all’Arrabbiata",
+        "views": 1920579,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=1atJ3TzhIOw",
+        "videoUrl": "https://www.youtube.com/watch?v=1atJ3TzhIOw",
+        "recipeEvidenceUrl": "https://www.chefstefanobarbato.com/ita/ricette/penne-allarrabbiata/",
+        "primaryRecipeEvidence": "Barbato 공식 레시피에 토마토 산도가 강할 경우 식용 베이킹소다 한 꼬집을 넣는 선택. 필수 아님.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "1uH7Fms28AM",
+        "author": "Vincenzo's Plate",
+        "creatorId": "Vincenzo's Plate",
+        "title": "Penne all’Arrabbiata",
+        "views": 450401,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=1uH7Fms28AM",
+        "videoUrl": "https://www.youtube.com/watch?v=1uH7Fms28AM",
+        "recipeEvidenceUrl": "https://www.vincenzosplate.com/penne-all-arrabbiata/comment-page-1/",
+        "primaryRecipeEvidence": "Vincenzo 공식 조리법은 5분 익힌 후 토마토를 다시 눌러 즙이 더 나오도록 으깨는 방법. 초기 으깨기 후 추가 조리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pasta",
+            "name": "스파게티면 또는 펜네",
+            "quantity": 170,
+            "unit": "g"
+          },
+          {
+            "id": "tomato",
+            "name": "껍질 벗긴 통조림 토마토",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1.5,
+            "unit": "쪽"
+          },
+          {
+            "id": "parsley",
+            "name": "다진 파슬리",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "면 삶는 물",
+            "quantity": 1500,
+            "unit": "ml"
+          },
+          {
+            "id": "boilsalt",
+            "name": "면 삶는 소금",
+            "quantity": 10.5,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루 플레이크",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소스용 소금",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "rinse",
+            "name": "토마토 캔 헹굼물",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "soda",
+            "name": "식용 베이킹소다",
+            "quantity": null,
+            "unit": "",
+            "amountText": "아주 작은 한 꼬집",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "Barbato 공식 레시피에 토마토 산도가 강할 경우 식용 베이킹소다 한 꼬집을 넣는 선택. 필수 아님."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "마늘은 다지고 통조림 토마토를 그릇에 담아 으깬다. 캔에는 정량의 물을 넣어 남은 토마토즙을 헹군다."
+        },
+        {
+          "text": "팬에 올리브오일과 마늘, 고추를 넣고 약한 불로 약 1분간 향을 낸다. 토마토와 헹굼물, 소스용 소금을 넣고 약불에서 15분 조린다."
+        },
+        {
+          "text": "토마토가 부드러워지는 처음 5분 무렵에 국자로 다시 눌러 즙이 더 나오게 한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Vincenzo 공식 조리법은 5분 익힌 후 토마토를 다시 눌러 즙이 더 나오도록 으깨는 방법. 초기 으깨기 후 추가 조리."
+        },
+        {
+          "text": "소스의 신맛이 지나치면 식용 베이킹소다를 아주 작은 한 꼬집만 선택해 섞고 맛을 확인한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Barbato 공식 레시피에 토마토 산도가 강할 경우 식용 베이킹소다 한 꼬집을 넣는 선택. 필수 아님."
+        },
+        {
+          "text": "소금 넣은 끓는 물에 면을 제품 표시보다 약 3분 덜 삶아 건진다. 면수는 조금 남긴다."
+        },
+        {
+          "text": "면을 소스 팬에 옮겨 면수를 조금씩 넣으며 버무리고 면이 알맞게 익으면 불을 끈다. 다진 파슬리를 섞어 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "면을 조금 일찍 건져 소스에서 마저 익혀 매콤한 토마토 향을 면에 입힌다."
+        },
+        {
+          "text": "토마토 산도가 지나칠 때만 식용 베이킹소다를 극소량 선택한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Barbato 공식 레시피에 토마토 산도가 강할 경우 식용 베이킹소다 한 꼬집을 넣는 선택. 필수 아님."
+        },
+        {
+          "text": "익힌 토마토를 한 차례 더 눌러 즙을 충분히 빼는 방법.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Vincenzo 공식 조리법은 5분 익힌 후 토마토를 다시 눌러 즙이 더 나오도록 으깨는 방법. 초기 으깨기 후 추가 조리."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "curry-udon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "돼지고기와 카레 국물을 걸쭉하게 끓인 우동",
+    "rankingMethod": "2026-12-30 공개 영상 색인 조회수, 원작 설명 또는 원작자 글과 실제 같은 요리 확인 가능한 후보 비교. 실시간·전수 순위 아님. 식당 방문 및 남은 카레 재활용 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "zHa63OSMGo8",
+        "author": "Koh Kentetsu Kitchen【料理研究家コウケンテツ公式チャンネル】",
+        "creatorId": "Koh Kentetsu Kitchen【料理研究家コウケンテツ公式チャンネル】",
+        "title": "Easy and delicious at home! How to make grilled onion and pork curry udon",
+        "views": 525476,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=zHa63OSMGo8",
+        "videoUrl": "https://www.youtube.com/watch?v=zHa63OSMGo8",
+        "recipeEvidenceUrl": "https://xearts.xbiz.jp/en/recipe/3304/detail",
+        "primaryRecipeEvidence": "원본 설명 2인 돼지고기120g 대파4~5 카레가루2t 루40g 멘쯔유3배농축2T 물2.5컵 전분1t+물1t 우동2인 식용유1T. 원본 연계 타임라인 01:50 구운 파, 03:16 돼지고기 볶기, 04:32 물 3~4분 루 넣고 다시 3~4분, 전분으로 농도; 08:22 우동에 붓기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "tIG3NALt8lI",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make Curry Udon (Recipe) カレーうどんの作り方 (レシピ)",
+        "views": 228587,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=tIG3NALt8lI",
+        "videoUrl": "https://www.youtube.com/watch?v=tIG3NALt8lI",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/curry-udon/",
+        "primaryRecipeEvidence": "Just One Cookbook 원작의 다시 육수 사용; 기존 물 전량 대체로 양을 중복 추가하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "T0UytWDJcbo",
+        "author": "JapaneseCooking101",
+        "creatorId": "JapaneseCooking101",
+        "title": "Curry Udon Recipe - Japanese Cooking 101",
+        "views": 54315,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=T0UytWDJcbo",
+        "videoUrl": "https://www.youtube.com/watch?v=T0UytWDJcbo",
+        "recipeEvidenceUrl": "https://japanesecooking101.com/curry-udon-recipe-2/",
+        "primaryRecipeEvidence": "Japanese Cooking 101 원작 2인 당근1/2개를 가늘게 채 썰어 육수에서 부드럽게 익힘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "udon",
+            "name": "우동면",
+            "quantity": 2,
+            "unit": "인분"
+          },
+          {
+            "id": "pork",
+            "name": "얇게 썬 돼지고기 삼겹 또는 앞다리살",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 4,
+            "unit": "대",
+            "usage": "굵기와 크기에 맞춰 조절"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 500,
+            "unit": "ml",
+            "usage": "다시 육수 선택 시 제외"
+          },
+          {
+            "id": "dashi",
+            "name": "다시 육수",
+            "quantity": 500,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Just One Cookbook 원작의 다시 육수 사용; 기존 물 전량 대체로 양을 중복 추가하지 않음.",
+            "usage": "물 전량 대신"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Japanese Cooking 101 원작 2인 당근1/2개를 가늘게 채 썰어 육수에서 부드럽게 익힘."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "currypowder",
+            "name": "카레가루",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "roux",
+            "name": "고형 카레 루",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "id": "mentsuyu",
+            "name": "멘쯔유(3배 농축)",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "간을 보며 조금씩"
+          },
+          {
+            "id": "starch",
+            "name": "감자전분",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "slurrywater",
+            "name": "전분물용 물",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "대파를 굵게 썰고 마무리용 일부는 얇게 썬다. 돼지고기는 한입 크기로 썬다."
+        },
+        {
+          "text": "팬에 식용유를 두르고 굵게 썬 대파를 노릇하게 구운 뒤 따로 둔다. 같은 팬에 돼지고기를 볶는다."
+        },
+        {
+          "text": "고기가 익으면 소금 약간과 카레가루를 넣어 타지 않게 짧게 볶고 멘쯔유를 넣는다. 다시 육수 대안이 아니라면 계량한 물을 붓는다."
+        },
+        {
+          "text": "물 대신 같은 양의 다시 육수를 사용하면 일본식 육수 향을 더할 수 있다. 이 경우 물은 붓지 않는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Just One Cookbook 원작의 다시 육수 사용; 기존 물 전량 대체로 양을 중복 추가하지 않음."
+        },
+        {
+          "text": "당근은 가늘게 채 썰어 국물에 함께 넣고 부드러워질 때까지 익힌다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Japanese Cooking 101 원작 2인 당근1/2개를 가늘게 채 썰어 육수에서 부드럽게 익힘."
+        },
+        {
+          "text": "국물이 끓으면 거품을 걷고 중불 3~4분 끓인다. 불을 끄고 고형 카레 루를 풀어 다시 중약불에서 3~4분 끓인다."
+        },
+        {
+          "text": "구운 대파를 넣고 불을 끈다. 전분과 전분물용 물을 섞어 넣고 다시 약불로 끓여 농도를 맞춘다. 돼지고기는 완전히 익힌다."
+        },
+        {
+          "text": "별도로 우동면을 제품 표시대로 데쳐 물기를 빼고 그릇에 담는다. 걸쭉한 카레 국물을 부어 남겨 둔 대파를 얹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "대파를 먼저 구워 향이 배인 기름에 돼지고기와 카레가루를 볶는다."
+        },
+        {
+          "text": "물 대신 일본식 다시 육수를 사용한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Just One Cookbook 원작의 다시 육수 사용; 기존 물 전량 대체로 양을 중복 추가하지 않음."
+        },
+        {
+          "text": "당근을 얇게 채 썰어 국물에 부드럽게 익힌다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Japanese Cooking 101 원작 2인 당근1/2개를 가늘게 채 썰어 육수에서 부드럽게 익힘."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ramyeon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "분식집 스타일 달걀 대파 봉지라면",
+    "rankingMethod": "2026-12-30 확인한 국물 봉지라면 동일 요리 원작 조회수 비교. 검색 색인/원본 연결 페이지 기준이며 전체 유튜브 순위 아님. 볶음라면·우유라면·특수 변형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6ZDudn4o6RU",
+        "author": "충청오빠",
+        "creatorId": "충청오빠",
+        "title": "라면 맛있게 끓이는 4가지 포인트",
+        "views": 22203472,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=6ZDudn4o6RU",
+        "videoUrl": "https://www.youtube.com/watch?v=6ZDudn4o6RU",
+        "recipeEvidenceUrl": "https://www.wikitree.co.kr/articles/1124870",
+        "primaryRecipeEvidence": "원본 직접 색인 5개월 전 조회수, 영상 동일 제목·제작자 기사의 영상 캡처와 조리법 확인. 물500ml, 분말+건더기 스프와 대파 먼저, 달걀1+우유1숟갈을 끓을 때 저어 넣고 면, 마지막 식초 반 숟갈. 대파량 원문 미정량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "GMjx9GrF1nY",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "분식집 라면보다 10배 맛있게 끓이는 놀라운 비법",
+        "views": 6302654,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://hanip-recipe.github.io/recipes/GMjx9GrF1nY/",
+        "videoUrl": "https://www.youtube.com/watch?v=GMjx9GrF1nY",
+        "recipeEvidenceUrl": "https://hanip-recipe.github.io/recipes/GMjx9GrF1nY/",
+        "primaryRecipeEvidence": "김대석 영상 연계 정량: 라면 한 봉에 멸치액젓 1/4큰술로 감칠맛. 소금기 고려해 분말스프 일부 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "8AkOEjKdGUc",
+        "author": "하루한끼 one meal a day",
+        "creatorId": "하루한끼 one meal a day",
+        "title": "SUB) How to cook delicious Ramen :: #66",
+        "views": 4440419,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=8AkOEjKdGUc",
+        "videoUrl": "https://www.youtube.com/watch?v=8AkOEjKdGUc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=8AkOEjKdGUc",
+        "primaryRecipeEvidence": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 1,
+      "time": "10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodles",
+            "name": "국물라면 면",
+            "quantity": 1,
+            "unit": "봉"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 500,
+            "unit": "ml"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "powder",
+            "name": "라면 분말스프",
+            "quantity": 1,
+            "unit": "봉",
+            "usage": "라면 구성품, 간 보며 조절"
+          },
+          {
+            "id": "flakes",
+            "name": "라면 건더기스프",
+            "quantity": 1,
+            "unit": "봉",
+            "usage": "라면 구성품"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 0.25,
+            "unit": "큰술",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "김대석 영상 연계 정량: 라면 한 봉에 멸치액젓 1/4큰술로 감칠맛. 소금기 고려해 분말스프 일부 대신 선택.",
+            "usage": "선택, 분말스프 일부 대신"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2,
+            "unit": "쪽",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음."
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 1,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음."
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 2,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "대파를 굵직하게 썰고 달걀에 우유를 섞어 풀어 둔다."
+        },
+        {
+          "text": "마늘 고추기름을 선택할 때는 먼저 냄비에 기름을 두르고 편 썬 마늘과 고춧가루를 약불에서 볶다가 파를 넣어 잠깐 볶고 물을 붓는다. 고춧가루가 타지 않도록 한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음."
+        },
+        {
+          "text": "기본 방식은 냄비에 찬물과 분말스프, 건더기스프, 대파를 넣어 끓인다. 파기름을 선택했다면 볶은 파에 물과 스프를 넣어 끓인다. 액젓 선택 시 분말스프 일부를 미리 덜어 둔다."
+        },
+        {
+          "text": "감칠맛을 더하고 싶으면 덜어 둔 분말스프 일부 대신 멸치액젓을 조금씩 넣는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "김대석 영상 연계 정량: 라면 한 봉에 멸치액젓 1/4큰술로 감칠맛. 소금기 고려해 분말스프 일부 대신 선택."
+        },
+        {
+          "text": "국물이 끓으면 풀어둔 달걀물을 저어 넣고 면을 넣어 제품 포장의 조리시간에 맞춰 익힌다. 달걀은 묽은 부분이 남지 않도록 익힌다."
+        },
+        {
+          "text": "면이 거의 익으면 식초를 넣고 짧게 끓여 그릇에 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "물에 스프와 대파를 먼저 넣고 우유를 섞은 달걀물, 마지막 식초로 마무리한다."
+        },
+        {
+          "text": "멸치액젓은 분말스프 일부 대신 선택해서 감칠맛을 더한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "김대석 영상 연계 정량: 라면 한 봉에 멸치액젓 1/4큰술로 감칠맛. 소금기 고려해 분말스프 일부 대신 선택."
+        },
+        {
+          "text": "마늘과 고춧가루를 기름에 볶아 향을 낸 후 대파도 볶는 대안.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "하루한끼 원작 설명: 마늘 2톨과 고춧가루 한 숟갈을 식용유 2숟갈에 약불 볶고 대파 넣어 볶다가 물 부음."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jjajang-ramyeon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "양파 애호박을 볶는 간짜장 스타일 짜장라면",
+    "rankingMethod": "2026-12-30 조회한 동일 간짜장 스타일 짜장라면 원작 색인과 원본 영상 연결 자료 관측값 기준. 전체 유튜브 순위 아님. 짜파구리와 먹방, 타인 레시피 재현 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "VqCnfyPByBc",
+        "author": "맛연사",
+        "creatorId": "맛연사",
+        "title": "중식당 간짜장 보다 더맛있게 짜파게티 만드는방법/맛보면 식당가서 짜장면 못먹을껄~인생레시피",
+        "views": 3485230,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://hanip-recipe.github.io/recipes/VqCnfyPByBc/",
+        "videoUrl": "https://www.youtube.com/watch?v=VqCnfyPByBc",
+        "recipeEvidenceUrl": "https://hanip-recipe.github.io/recipes/VqCnfyPByBc/",
+        "primaryRecipeEvidence": "원본 연결 2인 기준: 양파100g, 애호박50g, 대파28g, 삼겹살125g, 기름15g, 마늘15g, 굴소스0.5T, 짜파게티2봉지, 면물1200ml, 소스에 물150ml 나누어 투입. 영상 타임라인 00:16~04:33. 동일 영상 자막 정리 https://lilys.ai/ko/notes/1024244 에서 채소·기름 계량 교차 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ZKna2gu4oEY",
+        "author": "Making simple Korean food",
+        "creatorId": "Making simple Korean food",
+        "title": "진짜 저 믿고 짜파게티에 이거 한숟갈만 넣어보세요",
+        "views": 317699,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZKna2gu4oEY",
+        "videoUrl": "https://www.youtube.com/watch?v=ZKna2gu4oEY",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ZKna2gu4oEY",
+        "primaryRecipeEvidence": "자취요리신 원본 설명: 짜파게티 한 봉분의 소스에 돈가스소스 한 숟갈, 마요네즈 한 숟갈을 분말스프와 함께 볶는다. 선택 시 기본 굴소스 생략·분말스프 일부 감량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "aQkgXY45UIM",
+        "author": "YAMMoo",
+        "creatorId": "YAMMoo",
+        "title": "[간단 자취요리] 짜파게티로 간짜장 만들기/ 짜장면 / 얌무yammoo",
+        "views": 46629,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=aQkgXY45UIM",
+        "videoUrl": "https://www.youtube.com/watch?v=aQkgXY45UIM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=aQkgXY45UIM",
+        "primaryRecipeEvidence": "얌무 원작 설명에서 기호에 따라 고춧가루를 조금 넣어 느끼한 맛을 줄이는 방법.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 1,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodles",
+            "name": "짜파게티 면",
+            "quantity": 1,
+            "unit": "봉"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "zucchini",
+            "name": "애호박",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 14,
+            "unit": "g"
+          },
+          {
+            "id": "pork",
+            "name": "삼겹살",
+            "quantity": 62.5,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "면 삶는 물",
+            "quantity": 600,
+            "unit": "ml"
+          },
+          {
+            "id": "saucewater",
+            "name": "소스용 물",
+            "quantity": 75,
+            "unit": "ml"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "flavouroil",
+            "name": "짜파게티 향미유",
+            "quantity": 1,
+            "unit": "봉",
+            "usage": "라면 구성품"
+          },
+          {
+            "id": "powder",
+            "name": "짜장 분말스프",
+            "quantity": 1,
+            "unit": "봉",
+            "usage": "라면 구성품, 간 보며 조절"
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 0.25,
+            "unit": "큰술"
+          },
+          {
+            "id": "tonkatsu",
+            "name": "돈가스소스",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "자취요리신 원본 설명: 짜파게티 한 봉분의 소스에 돈가스소스 한 숟갈, 마요네즈 한 숟갈을 분말스프와 함께 볶는다. 선택 시 기본 굴소스 생략·분말스프 일부 감량.",
+            "usage": "선택, 굴소스 대신"
+          },
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "자취요리신 원본 설명: 짜파게티 한 봉분의 소스에 돈가스소스 한 숟갈, 마요네즈 한 숟갈을 분말스프와 함께 볶는다. 선택 시 기본 굴소스 생략·분말스프 일부 감량."
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "얌무 원작 설명에서 기호에 따라 고춧가루를 조금 넣어 느끼한 맛을 줄이는 방법."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파와 애호박은 한입보다 작게 깍둑썰고 대파를 썬다. 삼겹살은 얇게 썬다."
+        },
+        {
+          "text": "팬에 식용유와 향미유를 두르고 대파부터 넣어 볶아 향을 낸다. 마늘을 더해 볶다가 삼겹살을 넣고 충분히 익힌다."
+        },
+        {
+          "text": "양파와 애호박을 넣고 아삭함을 살려 볶는다. 기본은 굴소스를 넣고, 돈가스소스 선택 시 굴소스를 생략한다."
+        },
+        {
+          "text": "분말스프를 넣고 소스용 물의 반 정도를 부어 섞으며 짜장 양념을 만든다. 돈가스소스 대안을 고르면 분말스프 일부를 미리 덜고 남은 것만 넣는다."
+        },
+        {
+          "text": "돈가스소스와 마요네즈를 넣어 색다른 맛을 내려면 기존 굴소스 대신 사용하고 분말스프 일부를 덜어 둔 상태에서 소스에 섞어 볶는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "자취요리신 원본 설명: 짜파게티 한 봉분의 소스에 돈가스소스 한 숟갈, 마요네즈 한 숟갈을 분말스프와 함께 볶는다. 선택 시 기본 굴소스 생략·분말스프 일부 감량."
+        },
+        {
+          "text": "별도 냄비에서 면을 포장 시간보다 약간 짧게 삶아 물기를 뺀다."
+        },
+        {
+          "text": "면을 양념 팬에 넣고 남은 소스용 물을 조금씩 더해 센 불에서 짧게 볶아 충분히 익힌다."
+        },
+        {
+          "text": "기호에 따라 고춧가루를 살짝 넣어 마무리한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "얌무 원작 설명에서 기호에 따라 고춧가루를 조금 넣어 느끼한 맛을 줄이는 방법."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "파기름에 고기와 채소를 볶고 덜 삶은 면을 소스에 넣어 짧게 볶아 식감을 살린다."
+        },
+        {
+          "text": "돈가스소스와 마요네즈를 선택 조합으로 더하되 굴소스는 빼고 분말스프를 줄여 짠맛을 조절한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "자취요리신 원본 설명: 짜파게티 한 봉분의 소스에 돈가스소스 한 숟갈, 마요네즈 한 숟갈을 분말스프와 함께 볶는다. 선택 시 기본 굴소스 생략·분말스프 일부 감량."
+        },
+        {
+          "text": "고춧가루를 약간 뿌리는 선택으로 느끼함을 줄인다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "얌무 원작 설명에서 기호에 따라 고춧가루를 조금 넣어 느끼한 맛을 줄이는 방법."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jjamppong": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "해물과 얇은 고기, 얼큰한 멸치다시마 국물 짬뽕",
+    "rankingMethod": "2026-12-30 확인된 원작 조회수 스냅샷 비교. 망치 공식 페이지 표기 3,491,838회. 동일 창작자의 구판은 중복, 고양이 AI/먹방 영상은 조리 원작 아님으로 제외. Chung·Mrs Culinary는 검색 색인 수치. 전수순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "7txoB9qnKWs",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Spicy seafood and meat mixed noodle soup (Jjamppong: 짬뽕)",
+        "views": 3491838,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=7txoB9qnKWs",
+        "videoUrl": "https://www.youtube.com/watch?v=7txoB9qnKWs",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/jjamppong",
+        "primaryRecipeEvidence": "창작자 2018개정판 글 2인: 육수 멸치 24마리·다시마 약 15×15cm·물12컵, 20+20분. 면1파운드, 해물·얇은 소고기·채소, 고춧가루5T 중 3T를 향신채·고기와 볶고 2T는 참기름1t에 개어 마지막에; 육수6컵과 해물 7~8분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "zkMhPVP1PvU",
+        "author": "Chung’s K Food",
+        "creatorId": "Chung’s K Food",
+        "title": "Korean Spicy Seafood Noodle | Jjamppong",
+        "views": 94090,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=zkMhPVP1PvU",
+        "videoUrl": "https://www.youtube.com/watch?v=zkMhPVP1PvU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=zkMhPVP1PvU",
+        "primaryRecipeEvidence": "창작자 영상 설명 2인, 채소와 고춧가루 볶은 뒤 물을 붓고 국물이 먼저 끓으면 해산물 투입. 청경채 잎은 나중에 넣음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "hooBEtf0U8g",
+        "author": "Mrs. Culinary",
+        "creatorId": "Mrs. Culinary",
+        "title": "Jjamppong Recipe (짬뽕) | Korean Spicy Seafood Noodle Soup - Restaurant Style",
+        "views": 42993,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=hooBEtf0U8g",
+        "videoUrl": "https://www.youtube.com/watch?v=hooBEtf0U8g",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=hooBEtf0U8g",
+        "primaryRecipeEvidence": "창작자 영상 설명 재료와 장 구분: 육수 만들기 00:46부터, 마른 표고 8개·면500g. 기본 생멸치 아닌 건멸치 육수에 표고 추가 선택, 비율을 면454g에 맞추어 약7개로 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "60분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodle",
+            "name": "생중화면",
+            "quantity": 454,
+            "unit": "g"
+          },
+          {
+            "id": "anchovy",
+            "name": "국물용 멸치",
+            "quantity": 28.35,
+            "unit": "g"
+          },
+          {
+            "id": "kelp",
+            "name": "마른 다시마",
+            "quantity": 1,
+            "unit": "장",
+            "usage": "약 15×15cm"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 2880,
+            "unit": "ml",
+            "usage": "육수 끓이는 물, 완성 육수 일부만 사용"
+          },
+          {
+            "id": "mussel",
+            "name": "홍합",
+            "quantity": 8,
+            "unit": "개"
+          },
+          {
+            "id": "shrimp",
+            "name": "큰 새우",
+            "quantity": 4,
+            "unit": "마리"
+          },
+          {
+            "id": "squid",
+            "name": "오징어 몸통",
+            "quantity": 113.4,
+            "unit": "g"
+          },
+          {
+            "id": "clam",
+            "name": "작은 조개",
+            "quantity": 24,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "beef",
+            "name": "얇게 썬 소고기",
+            "quantity": 113.4,
+            "unit": "g",
+            "usage": "해물 국물의 풍미 보조, 원작은 돼지고기 또는 닭고기로 대체 가능"
+          },
+          {
+            "id": "greenonion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "leek",
+            "name": "리크",
+            "quantity": 56.7,
+            "unit": "g"
+          },
+          {
+            "id": "bok",
+            "name": "청경채",
+            "quantity": 113.4,
+            "unit": "g"
+          },
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 85,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 113.4,
+            "unit": "g"
+          },
+          {
+            "id": "carrot",
+            "name": "작은 당근",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "mushroom",
+            "name": "마른 표고버섯",
+            "quantity": 7,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "창작자 영상 설명 재료와 장 구분: 육수 만들기 00:46부터, 마른 표고 8개·면500g. 기본 생멸치 아닌 건멸치 육수에 표고 추가 선택, 비율을 면454g에 맞추어 약7개로 환산.",
+            "usage": "선택 육수 부재료, 불린 후 사용"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 5,
+            "unit": "큰술",
+            "usage": "3/5는 볶고 2/5는 참기름과 섞음"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "ginger",
+            "name": "다진 생강",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "fishsauce",
+            "name": "액젓",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "간을 보며 나누어 넣기"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "멸치는 머리와 내장을 제거한다. 표고 육수를 선택하면 다음 단계에서 표고를 미리 준비한 뒤 멸치, 다시마, 계량한 물에 함께 넣는다. 기본은 멸치와 다시마만 넣고 중강불 20분, 약불 20분 끓여 체로 거른다."
+        },
+        {
+          "text": "표고향을 원하면 육수 끓이기 전에 마른 표고를 미리 불려 멸치·다시마와 함께 끓인다.",
+          "sourceRank": 3,
+          "evidenceNote": "창작자 영상 설명 재료와 장 구분: 육수 만들기 00:46부터, 마른 표고 8개·면500g. 기본 생멸치 아닌 건멸치 육수에 표고 추가 선택, 비율을 면454g에 맞추어 약7개로 환산.",
+          "optional": true
+        },
+        {
+          "text": "홍합과 조개는 소금물에 미리 충분히 해감하고 씻는다. 깨진 조개나 두드려도 닫히지 않는 것은 버린다. 홍합 수염과 새우 내장을 제거하고 오징어는 링으로 썬다. 고기와 채소는 먹기 좋은 크기로 준비한다."
+        },
+        {
+          "text": "고춧가루 계량분의 2/5와 참기름을 섞어 두고 나머지 고춧가루는 볶음에 사용한다."
+        },
+        {
+          "text": "깊은 팬에 식용유를 두르고 마늘과 생강을 약 20초 볶는다. 소고기를 넣어 겉을 익힌 뒤 한쪽으로 밀고 남은 고춧가루를 기름에 약 1분 볶되 태우지 않는다."
+        },
+        {
+          "text": "대파·리크·양배추·양파·당근을 넣어 3~4분 볶는다. 거른 육수는 처음 계량한 물의 절반에 해당하는 분량을 붓는다. 기본 방식이면 이때 해물과 청경채도 넣는다. 해물 투입을 늦추는 대안을 고르면 육수부터 끓인다."
+        },
+        {
+          "text": "해물을 늦게 넣는 대안: 육수가 먼저 끓으면 해물과 청경채 줄기를 넣고 잎은 나중에 넣는다. 해물이 충분히 익도록 끓인다.",
+          "sourceRank": 2,
+          "evidenceNote": "창작자 영상 설명 2인, 채소와 고춧가루 볶은 뒤 물을 붓고 국물이 먼저 끓으면 해산물 투입. 청경채 잎은 나중에 넣음.",
+          "optional": true
+        },
+        {
+          "text": "기본 방식은 뚜껑을 덮어 7~8분 끓인다. 홍합과 조개가 열리고 오징어와 새우가 속까지 충분히 익으면 액젓·소금·남겨 둔 고춧가루 양념으로 간을 맞춘다. 입이 열리지 않는 조개는 버린다."
+        },
+        {
+          "text": "별도 냄비에 넉넉한 물을 끓여 중화면을 포장 안내에 따라 5~8분 삶고 찬물에 가볍게 헹군 뒤 물기를 뺀다."
+        },
+        {
+          "text": "면을 그릇에 나누어 담고 뜨겁게 데운 국물과 건더기를 올려 바로 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고춧가루 일부는 볶고 일부는 참기름에 개어 마지막에 넣으면 매운 향이 층층이 난다."
+        },
+        {
+          "text": "해물은 국물이 끓은 뒤 넣는 방식을 선택할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "창작자 영상 설명 2인, 채소와 고춧가루 볶은 뒤 물을 붓고 국물이 먼저 끓으면 해산물 투입. 청경채 잎은 나중에 넣음.",
+          "optional": true
+        },
+        {
+          "text": "건표고를 육수에 추가하면 다른 감칠맛을 낼 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "창작자 영상 설명 재료와 장 구분: 육수 만들기 00:46부터, 마른 표고 8개·면500g. 기본 생멸치 아닌 건멸치 육수에 표고 추가 선택, 비율을 면454g에 맞추어 약7개로 환산.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
