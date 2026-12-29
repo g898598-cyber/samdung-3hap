@@ -30857,5 +30857,389 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "godeungeo-kimchi-jjigae": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "익은 김치와 고등어 통조림으로 끓이는 칼칼한 찌개",
+    "rankingMethod": "조회수는 12월 29일 공개 검색 색인 및 창작자 본인의 영상 연계 페이지에 나타난 관측값. 집계 시점 상이, 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "MuJFwXGA_XM",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Kimchi and Mackerel Camping Stew (김치찌개)",
+        "views": 457152,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.maangchi.com/recipe/kimchi-camping-stew",
+        "videoUrl": "https://www.youtube.com/watch?v=MuJFwXGA_XM",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/kimchi-camping-stew",
+        "primaryRecipeEvidence": "작성자 직접 공개한 영상 연계 정량 레시피 4인: 익은 김치 1.25컵, 양파 1개, 감자 1개, 마늘 2쪽, 고추장 2~3T, 청고추 1, 물 1컵, 고등어캔 1. 채소와 고추장 먼저 섞고 고등어 및 물 첨가, 뚜껑 덮고 중강불 15분 후 중약불 15분. 5일 전 색인 조회 457,152.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "5hg_fSc1cJU",
+        "author": "빅마마 이혜정",
+        "creatorId": "빅마마 이혜정",
+        "title": "[고등어 통조림 김치찌개] 고등어 통조림은 김치찌개가 국룰!",
+        "views": 186178,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=5hg_fSc1cJU",
+        "videoUrl": "https://www.youtube.com/watch?v=5hg_fSc1cJU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=5hg_fSc1cJU",
+        "primaryRecipeEvidence": "원작 설명, 지난주 색인 186,178회: 김치 볶고 물/액젓/육수코인으로 끓이며 고등어 통조림은 국물을 제외해 넣음. 두부와 고추·대파 및 팽이로 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "S3U1kv--J9w",
+        "author": "Soon Cook TV",
+        "creatorId": "Soon Cook TV",
+        "title": "고등어 통조림 김치찌개 맛있게 만들기",
+        "views": 24008,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=S3U1kv--J9w",
+        "videoUrl": "https://www.youtube.com/watch?v=S3U1kv--J9w",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=S3U1kv--J9w",
+        "primaryRecipeEvidence": "오늘 색인 24,008회, 원작 설명: 캔1, 김치200g, 양파1, 대파1, 마늘1T, 고춧가루1T, 된장0.5T, 맛술2T, 후추, 물300ml, 김치국물100ml. 된장으로 비린 향 보완. 캔 국물 활용은 TOP1과 중복.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "35~40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mackerel",
+            "name": "고등어 통조림",
+            "quantity": 0.5,
+            "unit": "캔",
+            "usage": "기본은 국물 포함, 국물 제외 선택 가능"
+          },
+          {
+            "id": "kimchi",
+            "name": "익은 배추김치",
+            "quantity": 0.625,
+            "unit": "컵",
+            "usage": "한입 크기"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "chili",
+            "name": "청고추",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 120,
+            "unit": "ml",
+            "usage": "통조림 국물 제외시 그만큼 물 추가"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "간 보고 최대 1.5큰술까지"
+          },
+          {
+            "id": "doenjang",
+            "name": "된장",
+            "quantity": 0.25,
+            "unit": "큰술",
+            "usage": "선택, 고추장 일부 대신",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "순쿡 원작은 캔 1개당 된장 반 큰술로 비린 향을 줄임. 반 캔 기준 1/4큰술 환산."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "김치와 양파를 먹기 좋게 썰고, 감자는 껍질을 벗겨 한입 크기로 썬다. 마늘을 다지고 고추를 썬다."
+        },
+        {
+          "text": "냄비에 채소와 고추장을 넣고 고르게 섞는다."
+        },
+        {
+          "text": "통조림 국물 향이 부담스럽다면 고등어 살만 건져 준비하고 덜어낸 국물과 같은 양의 물을 추가한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "빅마마 원작 설명에서 고등어 통조림 국물 제외. 앱의 기존 살만 쓰는 방식에 맞춘 선택 대체."
+        },
+        {
+          "text": "비린 향이 걱정될 때는 고추장 일부 대신 된장을 풀어 넣는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "순쿡 원작은 캔 1개당 된장 반 큰술로 비린 향을 줄임. 반 캔 기준 1/4큰술 환산."
+        },
+        {
+          "text": "준비한 고등어와 물을 냄비에 넣는다. 기본 방식이면 통조림 국물도 함께 넣는다."
+        },
+        {
+          "text": "뚜껑을 닫고 중강불로 15분 끓인다. 살이 부서지지 않도록 조심스럽게 저은 후 중약불에서 15분 더 익힌다. 감자가 속까지 부드러워지고 국물이 고르게 뜨거워지면 완성."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "김치·채소·고추장을 먼저 섞어 양념이 골고루 퍼지도록 하고 중강불에서 중약불로 줄인다."
+        },
+        {
+          "text": "통조림 국물 향이 강하면 살만 넣고 물로 국물 양을 보완한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "빅마마 원작 설명에서 고등어 통조림 국물 제외. 앱의 기존 살만 쓰는 방식에 맞춘 선택 대체."
+        },
+        {
+          "text": "된장을 고추장 일부 대신 사용하면 비린 향을 줄일 수 있다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "순쿡 원작은 캔 1개당 된장 반 큰술로 비린 향을 줄임. 반 캔 기준 1/4큰술 환산."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ugeoji-guk": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "우거지 넣어 구수한 우거지국",
+    "rankingMethod": "2026-12-29 공개 검색에서 확인 가능한 소고기·배추 우거지·된장국 단일 요리 원본 중 정량과 제조법 또는 명시적 비법이 있는 원작 조회수 비교. 집계·색인 차이 존재, 전수 순위/실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "nGAtSLQPMC8",
+        "author": "Mom's Taste",
+        "creatorId": "Mom's Taste",
+        "title": "따끈하고 시원한 소고기 우거지국 맛있게 끓여드세요!",
+        "views": 231295,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=nGAtSLQPMC8",
+        "videoUrl": "https://www.youtube.com/watch?v=nGAtSLQPMC8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=nGAtSLQPMC8",
+        "primaryRecipeEvidence": "원본 설명: 소고기등심600g, 배추 우거지370g, 콩나물200g, 대파2, 고추4, 물1.7L, 다시마1장; 된장2T, 고추장1T, 마늘2T, 멸치가루2T, 청주3T, 참치액3T. 1:54 고기 끓임, 2:44 우거지 손질, 3:42 우거지 양념, 5:01 부재료, 5:39 우거지 끓임. 원작 인분 미기재로 육수·고기 양을 기준으로 6인 추정, 앱 2인분은 1/3 환산. 시간·불세기는 앱의 가정용 조리 지침.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Qlc_pdjoCv0",
+        "author": "요미쿡 Yummy Cook",
+        "creatorId": "요미쿡 Yummy Cook",
+        "title": "소고기 우거지 된장국 맛있게 만드는 법 l 국물에 밥 말아 먹으면 너무너무 맛있는 된장국!! l Yomi Cook's 'Sogogi Ugeoji Doenjangguk' recipe",
+        "views": 152081,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qlc_pdjoCv0",
+        "videoUrl": "https://www.youtube.com/watch?v=Qlc_pdjoCv0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Qlc_pdjoCv0",
+        "primaryRecipeEvidence": "원작 설명: 설도400g, 배추 우거지700g, 대파80g, 청양40g, 된장3스푼, 고춧가루1.5스푼, 다진마늘1스푼, 까나리액젓2스푼, 미원0.5t, 다시다1t. 우거지 밑간 후 고기 함께 끓이고 마지막 대파·청양고추·까나리액젓 중불10분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "sSpXl2GMbOI",
+        "author": "구랑자랑 GU&JA",
+        "creatorId": "구랑자랑 GU&JA",
+        "title": "소고기우거지된장국 - 김장철 푸짐하고 시원 든든하게 끓여보세요 l 구랑자랑 GU&JA 우리집 국",
+        "views": 4927,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/sSpXl2GMbOI",
+        "videoUrl": "https://www.youtube.com/watch?v=sSpXl2GMbOI",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/sSpXl2GMbOI",
+        "primaryRecipeEvidence": "2026-12-29 집계 공개 페이지. 원본 설명: 치마양지1.2kg, 우거지2.4kg, 물6L, 멸치가루1T, 된장250g, 마늘100g, 국간장45ml, 고춧가루30g, 대파210g, 소금 적당량; 들깨가루와 다진 청양고추 곁들임.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "40~50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "소고기 국거리",
+            "quantity": 200,
+            "unit": "g",
+            "usage": "원작 등심, 국거리용으로 준비"
+          },
+          {
+            "id": "outercabbage",
+            "name": "삶은 배추 우거지",
+            "quantity": 123.3,
+            "unit": "g"
+          },
+          {
+            "id": "sprouts",
+            "name": "콩나물",
+            "quantity": 66.7,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 0.67,
+            "unit": "대"
+          },
+          {
+            "id": "pepper",
+            "name": "고추",
+            "quantity": 1.33,
+            "unit": "개",
+            "usage": "매운맛에 따라 조절"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 567,
+            "unit": "ml"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 0.33,
+            "unit": "장"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "paste",
+            "name": "된장",
+            "quantity": 0.67,
+            "unit": "큰술"
+          },
+          {
+            "id": "chilipaste",
+            "name": "고추장",
+            "quantity": 0.33,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.67,
+            "unit": "큰술"
+          },
+          {
+            "id": "anchovypowder",
+            "name": "멸치가루",
+            "quantity": 0.67,
+            "unit": "큰술"
+          },
+          {
+            "id": "ricewine",
+            "name": "청주",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "tunasauce",
+            "name": "참치액",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "조금씩 넣어 간 맞춤"
+          },
+          {
+            "id": "fishsauce",
+            "name": "까나리액젓",
+            "quantity": 0.67,
+            "unit": "큰술",
+            "usage": "참치액 대체, 간을 보며 조절",
+            "sourceRank": 2,
+            "evidenceNote": "요미쿡 원본: 까나리액젓을 마지막 단계에 넣음.",
+            "optional": true
+          },
+          {
+            "id": "perillapowder",
+            "name": "들깨가루",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "완성 후 곁들이기",
+            "sourceRank": 3,
+            "evidenceNote": "구랑자랑 원본: 들깨가루·다진 청양고추 곁들임, 양은 기존 앱 기준.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "삶은 배추 우거지를 헹궈 먹기 좋게 자른다. 콩나물을 씻고 대파와 고추를 썬다. 소고기 겉의 물기를 닦는다."
+        },
+        {
+          "text": "냄비에 물과 소고기, 다시마를 넣고 끓인다. 거품을 걷어내고 다시마는 오래 끓이지 말고 건진다. 국거리 고기가 익고 부드러워질 때까지 중약불에서 15~20분 정도 끓인다."
+        },
+        {
+          "text": "우거지에 된장·고추장·다진 마늘·멸치가루를 섞는다."
+        },
+        {
+          "text": "고기 국물에 양념한 우거지와 청주를 넣고 중불에서 10분 정도 끓인다. 우거지가 질기면 조금 더 끓인다."
+        },
+        {
+          "text": "콩나물과 대파, 고추를 넣고 완전히 익도록 중불에서 5~7분 끓인다. 기본은 참치액을 조금씩 넣어 간을 맞춘다."
+        },
+        {
+          "text": "까나리액젓을 쓰려면 참치액은 넣지 않고 마지막에 조금씩 간을 맞춘다.",
+          "sourceRank": 2,
+          "evidenceNote": "요미쿡 원본: 까나리액젓을 마지막 단계에 넣음.",
+          "optional": true
+        },
+        {
+          "text": "선택: 그릇에 담은 뒤 들깨가루를 취향껏 곁들인다.",
+          "sourceRank": 3,
+          "evidenceNote": "구랑자랑 원본: 들깨가루·다진 청양고추 곁들임, 양은 기존 앱 기준.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고기 육수를 먼저 우린 다음 우거지에 된장과 고추장을 버무려 넣어 구수한 국물을 만든다."
+        },
+        {
+          "text": "마지막 간을 까나리액젓으로 맞추면 참치액 대신 다른 감칠맛을 즐길 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "요미쿡 원본: 까나리액젓을 마지막 단계에 넣음.",
+          "optional": true
+        },
+        {
+          "text": "들깨가루를 그릇에 따로 곁들여 고소한 맛을 취향껏 더한다.",
+          "sourceRank": 3,
+          "evidenceNote": "구랑자랑 원본: 들깨가루·다진 청양고추 곁들임, 양은 기존 앱 기준.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

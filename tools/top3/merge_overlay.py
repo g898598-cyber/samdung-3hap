@@ -23,6 +23,8 @@ DISPLAY_AUTHOR_BY_RECIPE = {
 }
 DISPLAY_AUTHOR_BY_RECIPE.update({'hwangtae-jjigae': {'Soon Cook TV': '순쿡', '쩡이의냠냠로그': '쩡이'}, 'eomuk-jjigae': {'뚝딱Tooktak': '뚝딱', '양장금주부': '양장금'}, 'kimchi-sundubu-jjigae': {'Korean Bapsang': '코리안밥상', 'Aaron and Claire': 'Aaron & Claire'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'godeungeo-kimchi-jjigae': {'빅마마 이혜정':'빅마마','Soon Cook TV':'순쿡'}, 'ugeoji-guk': {'요미쿡 Yummy Cook':'요미쿡','구랑자랑 GU&JA':'구랑자랑'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
