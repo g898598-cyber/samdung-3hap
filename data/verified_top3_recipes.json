@@ -36590,5 +36590,2835 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yang-gocchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "신장식 큐민·고추 양고기 꼬치, 간장과 양파에 재운 뒤 구움",
+    "rankingMethod": "확인 가능한 동일 요리·조리법의 원작 3채널 중 관측 조회수 순. 공개 검색 색인의 관측 시점은 서로 다르며 전체 유튜브 순위를 뜻하지 않는다. 실제 원본 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "a1xOAALHQZ0",
+        "author": "Andy Cooks",
+        "creatorId": "Andy Cooks",
+        "title": "Xinjiang lamb skewers #shorts",
+        "views": 430032,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=a1xOAALHQZ0",
+        "videoUrl": "https://www.youtube.com/watch?v=a1xOAALHQZ0",
+        "recipeEvidenceUrl": "https://www.andy-cooks.com/blogs/recipes/xinjiang-lamb-skewers",
+        "primaryRecipeEvidence": "앤디 공식 4인 재료와 방법: 양고기 1kg, 양파 1개, 간장 3T, 참기름 1t, 옥수수전분 2T. 참깨 2T, 고추 1.5t, 펜넬 1t, 소금 1T, MSG 0.5t, 설탕 1t, 큐민 1T. 냉장 2~24시간; 양념 별도 볶아 찧고 양고기를 꼬치로 중강불에서 뒤집어 8~10분 구움. 2인분 반량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "_2sx09DUiJ0",
+        "author": "曼食慢语 Amanda Tastes",
+        "creatorId": "曼食慢语 Amanda Tastes",
+        "title": "[Eng Sub]羊肉串 Chinese Lamb Skewers BBQ Recipe",
+        "views": 234192,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=_2sx09DUiJ0",
+        "videoUrl": "https://www.youtube.com/watch?v=_2sx09DUiJ0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=_2sx09DUiJ0",
+        "primaryRecipeEvidence": "원본 설명은 220~240도 오븐 그릴로 15~18분, 중간 한 번 뒤집는 대체 가정 조리법을 제시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "eh6w-HSQfS8",
+        "author": "Souped Up Recipes",
+        "creatorId": "Souped Up Recipes",
+        "title": "Barbecue Lamb Skewers Recipe",
+        "views": 169543,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=eh6w-HSQfS8",
+        "videoUrl": "https://www.youtube.com/watch?v=eh6w-HSQfS8",
+        "recipeEvidenceUrl": "https://curatedkitchenware.com/en-de/blogs/soupeduprecipes/xinjiang-style-bbq-lamb-skewers",
+        "primaryRecipeEvidence": "원작자 공식 레시피에서 산초 열매와 흰후추를 큐민·펜넬과 함께 팬에서 3~5분 볶아 빻아 쓰는 향신료 조합. 원 레시피 907g에 각각 2t, 1t; 500g은 각 1t, 1/2t로 근사 조정.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "lamb",
+            "name": "양고기 어깨살(지방 포함)",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "skewer",
+            "name": "꼬치",
+            "quantity": 8,
+            "unit": "개",
+            "usage": "실제 크기에 맞춰 개수 조절"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "starch",
+            "name": "옥수수전분",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "참깨",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루 플레이크",
+            "quantity": 0.75,
+            "unit": "작은술"
+          },
+          {
+            "id": "fennel",
+            "name": "펜넬씨",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1.5,
+            "unit": "작은술",
+            "usage": "최대량; 양념을 조금씩 뿌려 간 조절"
+          },
+          {
+            "id": "msg",
+            "name": "MSG",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "optional": true
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "cumin",
+            "name": "큐민가루",
+            "quantity": 1.5,
+            "unit": "작은술",
+            "usage": "원작 가루. 산초 선택 시 큐민씨 같은 양으로 대체"
+          },
+          {
+            "id": "sichuan",
+            "name": "산초(화자오) 열매",
+            "quantity": 1,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원작자 공식 레시피에서 산초 열매와 흰후추를 큐민·펜넬과 함께 팬에서 3~5분 볶아 빻아 쓰는 향신료 조합. 원 레시피 907g에 각각 2t, 1t; 500g은 각 1t, 1/2t로 근사 조정.",
+            "optional": true
+          },
+          {
+            "id": "whitepepper",
+            "name": "흰후추 열매",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원작자 공식 레시피에서 산초 열매와 흰후추를 큐민·펜넬과 함께 팬에서 3~5분 볶아 빻아 쓰는 향신료 조합. 원 레시피 907g에 각각 2t, 1t; 500g은 각 1t, 1/2t로 근사 조정.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양고기를 약 2cm 크기로 고르게 썰어 채 썬 양파, 간장, 참기름, 옥수수전분과 버무린다. 덮어서 냉장고에서 최소 2시간 재운다."
+        },
+        {
+          "text": "먼저 기본 향신료 또는 다음의 산초·흰후추 선택 조합 중 하나를 정한다. 기본으로 만들 때는 참깨·고추·펜넬씨를 따로 약불에 향이 나도록 볶아 빻고 큐민가루를 섞는다."
+        },
+        {
+          "text": "선택 조합은 큐민가루 대신 같은 양의 큐민씨를 사용한다. 큐민씨·펜넬씨·산초·흰후추를 약불에서 향이 올라올 때까지 볶아 빻고 따로 약하게 볶은 참깨·고추를 합친다. 기본 향신료를 중복해서 만들지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작자 공식 레시피에서 산초 열매와 흰후추를 큐민·펜넬과 함께 팬에서 3~5분 볶아 빻아 쓰는 향신료 조합. 원 레시피 907g에 각각 2t, 1t; 500g은 각 1t, 1/2t로 근사 조정.",
+          "optional": true
+        },
+        {
+          "text": "볶은 향신료에 설탕·소금·선택 MSG를 섞는다. 소금량을 한 번에 모두 뿌리지 않는다. 나무꼬치는 물에 30분가량 담근다. 고기에 붙은 양파는 털어내고 지방과 살코기를 고루 꿴 뒤 향신료 일부를 뿌린다."
+        },
+        {
+          "text": "그릴 또는 오븐 중 한 가지만 선택한다. 그릴 조리 시에만 야외 그릴이나 환기가 충분한 실내 그릴팬을 중강불로 달군다. 꼬치를 8~10분 정도 수시로 돌려 굽고 남은 양념을 취향에 맞게 조금씩 사용한다. 가장 두꺼운 고기의 중심온도가 63℃ 이상에 도달하면 3분 쉬게 한다. 어린이에게는 중심까지 완전히 익힌다."
+        },
+        {
+          "text": "오븐 그릴을 선택했다면 위의 그릴 굽기는 생략한다. 220~240℃로 예열하고 15~18분 정도 굽되 중간에 한 번 뒤집고 중심온도를 확인한다. 63℃ 이상에 도달한 뒤 3분 쉬게 하고 어린이는 중심까지 완전히 익혀 준다. 내열 금속 꼬치를 쓰고 기기 사용설명에 맞춘다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명은 220~240도 오븐 그릴로 15~18분, 중간 한 번 뒤집는 대체 가정 조리법을 제시.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양고기를 양파와 간장에 냉장 숙성시키고 지방을 적절히 섞어 꼬치에 꿴다."
+        },
+        {
+          "text": "오븐 그릴에도 같은 꼬치를 구울 수 있어 실내 조리에 편리하다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명은 220~240도 오븐 그릴로 15~18분, 중간 한 번 뒤집는 대체 가정 조리법을 제시.",
+          "optional": true
+        },
+        {
+          "text": "산초와 흰후추를 선택해 큐민씨·펜넬과 함께 볶아 빻으면 향이 더 복합적이다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작자 공식 레시피에서 산초 열매와 흰후추를 큐민·펜넬과 함께 팬에서 3~5분 볶아 빻아 쓰는 향신료 조합. 원 레시피 907g에 각각 2t, 1t; 500g은 각 1t, 1/2t로 근사 조정.",
+          "optional": true
+        }
+      ],
+      "handling": "냉장 재우기 최소 2시간을 포함한 시간입니다. 생고기와 닿은 양파·양념은 버리세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "hui-guorou": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "통삼겹을 삶은 뒤 얇게 썰어 마늘종·두반장으로 다시 볶는 쓰촨 회과육",
+    "rankingMethod": "확인 가능한 동일 요리·조리법의 원작 3채널 중 관측 조회수 순. 공개 검색 색인의 관측 시점은 서로 다르며 전체 유튜브 순위를 뜻하지 않는다. 실제 원본 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "h7AMQxbglNs",
+        "author": "Souped Up Recipes",
+        "creatorId": "Souped Up Recipes",
+        "title": "Twice Cooked Pork Recipe (Hui Guo Rou / 回锅肉)",
+        "views": 169733,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=h7AMQxbglNs",
+        "videoUrl": "https://www.youtube.com/watch?v=h7AMQxbglNs",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=h7AMQxbglNs",
+        "primaryRecipeEvidence": "원작 공개 설명: 삼겹 1lb, 삶기에 생강 3편, 대파 조각 2, 산초 1T, 소흥주 2T, 노추 0.5T. 볶는 향신채: 마늘 3쪽, 생강 2T, 리크 5oz, 풋고추 3개+홍고추 1개. 소흥주와 삶은 육수 각각 1.5T, 설탕 1t, 첨면장 1t, 두반장 1.5T. 약불 20분 삶고 냉장 식힌 뒤 얇게 썰어 기름이 나올 때까지 볶음, 양념 후 채소 강불 2분. 마늘종은 기존 앱의 같은 계열 채소 대체.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "EJIojMLLs2g",
+        "author": "Chinese Cooking Demystified",
+        "creatorId": "Chinese Cooking Demystified",
+        "title": "Twice Cooked Pork, Sichuan Huiguorou Recipe (回锅肉)",
+        "views": 158684,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=EJIojMLLs2g",
+        "videoUrl": "https://www.youtube.com/watch?v=EJIojMLLs2g",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=EJIojMLLs2g",
+        "primaryRecipeEvidence": "원본 공개 설명에서 껍질 붙은 돼지고기를 더 추천하며 삼겹살도 가능하다고 명시. 기존 삼겹살 구입 시 껍질 붙은 부위 선택 가능.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "QF1FoYAeVec",
+        "author": "Yi's Sichuan Kitchen",
+        "creatorId": "Yi's Sichuan Kitchen",
+        "title": "Best Pork Belly Recipe - Twice Cooked Pork (Hui Guo Rou)",
+        "views": 6414,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=QF1FoYAeVec",
+        "videoUrl": "https://www.youtube.com/watch?v=QF1FoYAeVec",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=QF1FoYAeVec",
+        "primaryRecipeEvidence": "원본 설명에 두반장을 기름 속에 볶아 붉은 기름이 나오게 하고 첨면장과 씻어 물기 뺀 발효 검은콩 두치 2t를 넣음. 기본에 없는 두치만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "통삼겹살",
+            "quantity": 454,
+            "unit": "g",
+            "usage": "구매 시 껍질 붙은 삼겹도 선택 가능"
+          },
+          {
+            "id": "scapes",
+            "name": "마늘종",
+            "quantity": 142,
+            "unit": "g",
+            "usage": "리크 대체; 질기면 가늘게 갈라 준비"
+          },
+          {
+            "id": "gingerboil",
+            "name": "생강(삶을 때)",
+            "quantity": 3,
+            "unit": "편"
+          },
+          {
+            "id": "leek",
+            "name": "대파(삶을 때)",
+            "quantity": 2,
+            "unit": "조각"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 3,
+            "unit": "쪽"
+          },
+          {
+            "id": "gingerstir",
+            "name": "채 썬 생강",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "chilies",
+            "name": "풋고추",
+            "quantity": 3,
+            "unit": "개"
+          },
+          {
+            "id": "redchili",
+            "name": "홍고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "삶는 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "고기가 잠길 만큼"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "peppercorn",
+            "name": "산초 열매",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "wineboil",
+            "name": "소흥주(삶을 때)",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "darksoy",
+            "name": "노추 간장",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "조금"
+          },
+          {
+            "id": "winestir",
+            "name": "소흥주(볶을 때)",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "broth",
+            "name": "돼지고기 삶은 육수",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "usage": "삶을 때 만든 육수를 덜어 사용"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "tian",
+            "name": "첨면장(중국식 달콤한 밀장)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "douban",
+            "name": "두반장",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "douchi",
+            "name": "두치(발효 검은콩)",
+            "quantity": 2,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원본 설명에 두반장을 기름 속에 볶아 붉은 기름이 나오게 하고 첨면장과 씻어 물기 뺀 발효 검은콩 두치 2t를 넣음. 기본에 없는 두치만 선택.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "삼겹살을 준비할 때 껍질 붙은 부위도 선택할 수 있다. 별도의 부위를 더 넣는 것은 아니다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 공개 설명에서 껍질 붙은 돼지고기를 더 추천하며 삼겹살도 가능하다고 명시. 기존 삼겹살 구입 시 껍질 붙은 부위 선택 가능.",
+          "optional": true
+        },
+        {
+          "text": "냄비에 물을 넉넉히 붓고 끓인다. 삶기용 생강·대파·산초·소흥주·노추와 통삼겹을 넣는다. 약불에서 20분부터 익기를 확인한다. 중심온도 63℃ 이상에 도달한 뒤 3분 이상 쉬게 하고, 젓가락이 무리 없이 들어갈 때까지 필요하면 더 삶는다."
+        },
+        {
+          "text": "삶은 육수를 볶기용 분량만 덜고 고기를 꺼내 식혀 냉장고에 잠시 넣는다. 표면을 닦아 물기를 제거하고 2~3mm 두께로 얇게 썬다. 마늘종은 짧게, 두꺼운 것은 가늘게 가르고 마늘·생강·고추를 썬다."
+        },
+        {
+          "text": "팬에 기름을 조금 두르고 중불에서 고기를 겹치지 않게 펼쳐 볶는다. 몇 차례 뒤집으며 약 3분, 기름이 나오고 고기 가장자리가 말리며 노릇해지면 과한 기름을 덜어 낸다."
+        },
+        {
+          "text": "두반장과 첨면장, 볶기용 소흥주·육수, 설탕을 넣어 중불에서 골고루 볶는다."
+        },
+        {
+          "text": "두치를 선택했다면 미리 헹궈 물기를 빼고 양념을 볶을 때 함께 넣는다. 두치는 짜므로 추가 소금 없이 간을 확인한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명에 두반장을 기름 속에 볶아 붉은 기름이 나오게 하고 첨면장과 씻어 물기 뺀 발효 검은콩 두치 2t를 넣음. 기본에 없는 두치만 선택.",
+          "optional": true
+        },
+        {
+          "text": "마늘·생강·고추·마늘종을 넣고 불을 높여 2분 정도 볶는다. 마늘종이 부드러워지되 아삭함이 남고 고기가 충분히 뜨거워지면 마무리한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "삶은 고기를 식힌 뒤 얇게 썰면 모양이 흐트러지지 않고 튀는 물기도 줄어든다."
+        },
+        {
+          "text": "취향에 따라 껍질 붙은 삼겹으로 만들 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 공개 설명에서 껍질 붙은 돼지고기를 더 추천하며 삼겹살도 가능하다고 명시. 기존 삼겹살 구입 시 껍질 붙은 부위 선택 가능.",
+          "optional": true
+        },
+        {
+          "text": "두치를 선택하면 발효콩 특유의 감칠맛을 더할 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명에 두반장을 기름 속에 볶아 붉은 기름이 나오게 하고 첨면장과 씻어 물기 뺀 발효 검은콩 두치 2t를 넣음. 기본에 없는 두치만 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "어린이 등 알코올을 피해야 하면 소흥주 대신 무알코올 대체품을 사용하세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "xiaolongbao": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "수제 밀가루 피에 다진 돼지고기와 차가운 육수 젤을 넣어 빚고 찌는 샤오롱바오",
+    "rankingMethod": "확인 가능한 동일 요리·조리법의 원작 3채널 중 관측 조회수 순. 공개 검색 색인의 관측 시점은 서로 다르며 전체 유튜브 순위를 뜻하지 않는다. 실제 원본 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "MpRxnCqUAFM",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "Easy Authentic Soup Dumplings (Xiaolongbao)",
+        "views": 3594885,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=MpRxnCqUAFM",
+        "videoUrl": "https://www.youtube.com/watch?v=MpRxnCqUAFM",
+        "recipeEvidenceUrl": "https://www.joshuaweissman.com/recipes/best-authentic-soup-dumpling-recipe",
+        "primaryRecipeEvidence": "원본 영상 공개 설명의 수치를 공식 사이트 조리 순서와 교차 확인. 반죽 중력분 170g, 뜨거운 물 50ml, 실온 물 40ml; 돼지다짐육 450g/간장 2T/소흥주 1.5T/소금·설탕 0.5t씩/대파 3대/참기름 0.5t/육수젤 235g. 돼지 육수는 껍질 3/4lb, 뼈 1.5lb, 목전지 1/2lb, 물 5컵, 대파와 생강; 공식 방법은 2~3시간 졸여 2~3컵, 최소 4시간 냉장. 원본의 3/4lb와 g 환산 불일치: 3/4lb=340g 기준 사용. 공식 사이트 고기 수치와 영상 차이는 원본 영상 450g 기준 채택. 원본 실제 수율 20~25개를 앱 3인으로 구성.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "3UDrbZDXRLg",
+        "author": "Nick's Kitchen",
+        "creatorId": "Nick's Kitchen",
+        "title": "Make Soup Dumplings Like A Chinese Restaurant",
+        "views": 3000000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://subsrank.com/video/3UDrbZDXRLg",
+        "videoUrl": "https://www.youtube.com/watch?v=3UDrbZDXRLg",
+        "recipeEvidenceUrl": "https://nickskitchen.com/pork-soup-dumplings/",
+        "primaryRecipeEvidence": "동일 원작자 공식 레시피 360~470ml 무염육수에 젤라틴 14g, 소금 1.5g, 4~6시간 냉장. 235g 젤이 필요한 이 앱 기준 약 235ml 무염육수와 젤라틴 7g, 소금 0.75g으로 반량(범위 상단 기준) 조정. 양은 원작 비율의 응용이며 원래 육수 대신 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "aVsgO5h_xhk",
+        "author": "Souped Up Recipes",
+        "creatorId": "Souped Up Recipes",
+        "title": "BETTER THAN TAKEOUT - Soup Dumplings Recipe (Xiao Long Bao)",
+        "views": 626418,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=aVsgO5h_xhk",
+        "videoUrl": "https://www.youtube.com/watch?v=aVsgO5h_xhk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=aVsgO5h_xhk",
+        "primaryRecipeEvidence": "원작 영상 공개 설명은 반죽을 덮어 30분 쉬고 다시 5~10분 치댄 뒤 30분 더 쉬는 두 번 휴지 방식을 제시. 기본 45분 단일 휴지의 선택 대체.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "540분",
+      "difficulty": "어려움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 170,
+            "unit": "g"
+          },
+          {
+            "id": "hotwater",
+            "name": "뜨거운 물(반죽)",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "id": "coolwater",
+            "name": "실온 물(반죽)",
+            "quantity": 40,
+            "unit": "ml"
+          },
+          {
+            "id": "pork",
+            "name": "돼지고기 다짐육(지방 포함)",
+            "quantity": 450,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파(소)",
+            "quantity": 3,
+            "unit": "대"
+          },
+          {
+            "id": "porkskin",
+            "name": "돼지껍질(기본 육수용)",
+            "quantity": 170,
+            "unit": "g",
+            "usage": "간편 육수 선택 시 제외"
+          },
+          {
+            "id": "porkbones",
+            "name": "돼지 목뼈(기본 육수용)",
+            "quantity": 340,
+            "unit": "g",
+            "usage": "간편 육수 선택 시 제외"
+          },
+          {
+            "id": "porkbutt",
+            "name": "돼지 목전지(기본 육수용)",
+            "quantity": 113,
+            "unit": "g",
+            "usage": "간편 육수 선택 시 제외"
+          },
+          {
+            "id": "brothwater",
+            "name": "물(기본 육수용)",
+            "quantity": 550,
+            "unit": "ml",
+            "usage": "간편 육수 선택 시 제외"
+          },
+          {
+            "id": "brothscallion",
+            "name": "대파(기본 육수용)",
+            "quantity": 1,
+            "unit": "대",
+            "usage": "간편 육수 선택 시 제외"
+          },
+          {
+            "id": "brothginger",
+            "name": "생강(기본 육수용)",
+            "quantity": 0.5,
+            "unit": "조각",
+            "usage": "손가락 마디 크기 기준; 간편 육수 선택 시 제외"
+          },
+          {
+            "id": "stock",
+            "name": "무염 시판 닭육수(간편 육수용)",
+            "quantity": 235,
+            "unit": "ml",
+            "sourceRank": 2,
+            "evidenceNote": "동일 원작자 공식 레시피 360~470ml 무염육수에 젤라틴 14g, 소금 1.5g, 4~6시간 냉장. 235g 젤이 필요한 이 앱 기준 약 235ml 무염육수와 젤라틴 7g, 소금 0.75g으로 반량(범위 상단 기준) 조정. 양은 원작 비율의 응용이며 원래 육수 대신 사용.",
+            "optional": true,
+            "usage": "기본 육수 재료 대신"
+          },
+          {
+            "id": "gelatin",
+            "name": "무향 젤라틴(간편 육수용)",
+            "quantity": 7,
+            "unit": "g",
+            "sourceRank": 2,
+            "evidenceNote": "동일 원작자 공식 레시피 360~470ml 무염육수에 젤라틴 14g, 소금 1.5g, 4~6시간 냉장. 235g 젤이 필요한 이 앱 기준 약 235ml 무염육수와 젤라틴 7g, 소금 0.75g으로 반량(범위 상단 기준) 조정. 양은 원작 비율의 응용이며 원래 육수 대신 사용.",
+            "optional": true,
+            "usage": "무염 닭육수 선택 시에만"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "wine",
+            "name": "소흥주",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper",
+            "name": "흰후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금(소)",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "shortcut_salt",
+            "name": "소금(간편 육수용)",
+            "quantity": 0.75,
+            "unit": "g",
+            "optional": true,
+            "usage": "무염 닭육수 선택 시에만"
+          },
+          {
+            "id": "brothsalt",
+            "name": "소금(육수)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기본 육수 간을 보고 조금",
+            "usage": "기본 육수 선택 시"
+          },
+          {
+            "id": "oil",
+            "name": "식용유(기본 육수용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "조금",
+            "usage": "기본 육수의 고기·파 굽기"
+          },
+          {
+            "id": "crisp",
+            "name": "라오간마 등 고추기름",
+            "quantity": 2,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "vinegar",
+            "name": "중국 흑식초",
+            "quantity": 88,
+            "unit": "g"
+          },
+          {
+            "id": "dipginger",
+            "name": "채 썬 생강(찍는 소스)",
+            "quantity": 1,
+            "unit": "조각"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "먼저 기본 돼지 육수 또는 간편 육수 중 한 가지만 선택한다. 기본 육수용 재료와 간편 육수 재료는 섞지 않는다."
+        },
+        {
+          "text": "기본 육수: 식용유에 육수용 대파를 살짝 굽고 돼지 목전지도 겉면을 노릇하게 굽는다. 냄비에 돼지 목뼈·껍질·구운 고기와 대파·생강·물을 넣는다. 작은 냄비를 사용하며 필요시 물을 조금 더 부어 건더기를 담근다. 끓으면 거품을 걷고 약불에서 2~3시간 졸인다. 다짐육의 절반 정도 무게에 해당하는 육수 젤을 확보하도록 증발량을 조절한다. 건더기를 걸러 소금으로 약하게 간하고 얕은 용기에 나눠 빠르게 식혀 냉장 4시간 이상 굳힌다. 위에 굳은 기름을 걷고 젤을 작은 조각으로 썬다."
+        },
+        {
+          "text": "간편 육수 선택 시: 무염 닭육수를 미지근하게 데워 젤라틴과 간편 육수용 소금을 녹이고 얕은 용기에 담는다. 빠르게 식혀 냉장고에서 4~6시간 단단하게 굳힌 뒤 잘게 썬다. 기본 육수 만드는 단계는 건너뛴다.",
+          "sourceRank": 2,
+          "evidenceNote": "동일 원작자 공식 레시피 360~470ml 무염육수에 젤라틴 14g, 소금 1.5g, 4~6시간 냉장. 235g 젤이 필요한 이 앱 기준 약 235ml 무염육수와 젤라틴 7g, 소금 0.75g으로 반량(범위 상단 기준) 조정. 양은 원작 비율의 응용이며 원래 육수 대신 사용.",
+          "optional": true
+        },
+        {
+          "text": "밀가루에 뜨거운 물부터 조금씩 넣어 섞고 이어 실온 물을 섞는다. 반죽을 손으로 5~8분 치댄다. 기본 45분 단일 휴지와 다음의 두 번 휴지 중 하나를 선택한다. 기본을 택했다면 반죽을 덮어 실온에서 45분 휴지한다."
+        },
+        {
+          "text": "두 번 휴지시키는 방식을 택했다면 첫 반죽 후 덮어서 30분 쉬고 5~10분 다시 치댄 뒤 30분 더 덮어 둔다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작 영상 공개 설명은 반죽을 덮어 30분 쉬고 다시 5~10분 치댄 뒤 30분 더 쉬는 두 번 휴지 방식을 제시. 기본 45분 단일 휴지의 선택 대체.",
+          "optional": true
+        },
+        {
+          "text": "다짐육에 소용 대파를 곱게 썰어 넣고 간장·소흥주·설탕·소금·흰후추·참기름을 곱게 섞어 끈기가 생기도록 치댄다. 차갑게 굳힌 육수 젤은 다짐육의 약 절반 무게만 덜어 넣어 부드럽게 섞고 나머지는 따로 냉장한다."
+        },
+        {
+          "text": "반죽을 균일한 작은 덩어리로 떼어 밀대로 둥글게 민다. 피가 마르지 않게 나머지 반죽은 덮는다. 차가운 소를 넘치지 않도록 담고 가장자리에 주름을 잡아 윗부분 틈을 꼼꼼히 막는다. 여분 소가 있으면 별도로 익힌다."
+        },
+        {
+          "text": "물이 끓는 냄비 위에 종이호일을 깐 찜기를 올리고 만두를 서로 떨어뜨려 중약불로 약 8분 찐다. 다짐육 중심온도가 71℃ 이상에 이를 때까지 필요하면 더 찐다."
+        },
+        {
+          "text": "흑식초와 채 썬 생강을 섞고 기호에 따라 고추기름을 더한다. 만두는 찜기에서 꺼내 잠시 식혀 숟가락 위에서 작은 구멍을 내고 육즙의 온도를 확인한 뒤 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "육수를 단단하게 굳혀 차가운 소에 섞고 만두피 끝을 완전히 봉한다. 뜨거운 육즙에 주의한다."
+        },
+        {
+          "text": "육수를 오래 끓이기 어렵다면 무염 육수와 젤라틴으로 만든 간편 육수 젤을 선택한다.",
+          "sourceRank": 2,
+          "evidenceNote": "동일 원작자 공식 레시피 360~470ml 무염육수에 젤라틴 14g, 소금 1.5g, 4~6시간 냉장. 235g 젤이 필요한 이 앱 기준 약 235ml 무염육수와 젤라틴 7g, 소금 0.75g으로 반량(범위 상단 기준) 조정. 양은 원작 비율의 응용이며 원래 육수 대신 사용.",
+          "optional": true
+        },
+        {
+          "text": "반죽 휴지 시간을 두 번으로 나누어 다시 치대는 방법도 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작 영상 공개 설명은 반죽을 덮어 30분 쉬고 다시 5~10분 치댄 뒤 30분 더 쉬는 두 번 휴지 방식을 제시. 기본 45분 단일 휴지의 선택 대체.",
+          "optional": true
+        }
+      ],
+      "handling": "기본 돼지 육수 끓이기와 냉장 굳히기까지 포함한 시간입니다. 기본 육수 또는 간편 육수 중 한 가지만 선택하세요. 어린이 등 알코올을 피해야 하면 소흥주 대신 무알코올 대체품을 사용하세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "egg-fried-rice": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "중국식 간장 달걀 볶음밥, 채소 추가",
+    "rankingMethod": "2026-12-30 확인한 동일 메뉴의 원작·정량 근거가 함께 확인된 후보 조회수 기준이며 전체 유튜브 순위 아님. 색인 및 통계 페이지의 집계 시점은 서로 다름. 실제 영상 재생 미확인. 소시지 필수 및 고기 볶음밥 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "qH__o17xHls",
+        "author": "Seonkyoung Longest",
+        "creatorId": "Seonkyoung Longest",
+        "title": "5 Minutes EASY Egg Fried Rice",
+        "views": 13579446,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qH__o17xHls",
+        "videoUrl": "https://www.youtube.com/watch?v=qH__o17xHls",
+        "recipeEvidenceUrl": "https://seonkyounglongest.com/easy-egg-fried-rice/",
+        "primaryRecipeEvidence": "저자 공식 4컵 찬 재스민밥, 달걀4, 식용유3T, 간장2T, 쪽파4대, 소금 한 꼬집. 달걀이 3/4쯤 익을 때 밥과 나머지 기름을 넣고 팬 가장자리로 간장을 넣은 뒤 불 끄고 파. 저자가 최대 4인분이라고 명시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "GfyJS-flQQo",
+        "author": "Spice Eats",
+        "creatorId": "Spice Eats",
+        "title": "SIMPLE EGG FRIED RICE AT HOME | EGG FRIED RICE CHINESE STYLE | EGG FRIED RICE",
+        "views": 5775123,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=GfyJS-flQQo",
+        "videoUrl": "https://www.youtube.com/watch?v=GfyJS-flQQo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=GfyJS-flQQo",
+        "primaryRecipeEvidence": "원본 영상 설명: 파 흰 부분을 기름에 볶다가 잘게 썬 마늘을 볶고 나서 당근·콩류를 볶는 순서. 250~300g 밥에 마늘5~6쪽; 통합은 마늘3쪽으로 절제해 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "tn0YTv4S9vI",
+        "author": "Made With Lau",
+        "creatorId": "Made With Lau",
+        "title": "Fried Rice: A Chinese Chef’s Masterclass! (蛋炒飯)",
+        "views": 3617324,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=tn0YTv4S9vI",
+        "videoUrl": "https://www.youtube.com/watch?v=tn0YTv4S9vI",
+        "recipeEvidenceUrl": "https://www.madewithlau.com/recipes/egg-fried-rice",
+        "primaryRecipeEvidence": "저자 공식: 4인 채소(당근2oz, 냉동 옥수수·완두4oz)에 물 1/3컵을 섞어 전자레인지 2분 후 물기를 완전히 제거. 냉장밥은 전자레인지로 데워 덩어리 풀기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "찬밥(재스민쌀 또는 일반 밥)",
+            "quantity": 2,
+            "unit": "컵",
+            "usage": "익힌 밥, 240ml 계량컵 기준"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 2,
+            "unit": "대"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "peas",
+            "name": "냉동 완두콩",
+            "quantity": 55,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 3,
+            "unit": "쪽",
+            "optional": true
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 40,
+            "unit": "ml",
+            "usage": "채소 익힘용, 익힌 뒤 버림",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "usage": "간을 보고 생략 가능"
+          },
+          {
+            "id": "pepper",
+            "name": "흰후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "밥은 조리 뒤 신속히 식혀 냉장 보관한 것만 쓰고 덩어리를 풀어 둔다. 쪽파 흰 부분과 초록 부분을 나누고 당근은 잘게 썬다. 달걀은 소금 약간을 넣어 풀어 둔다."
+        },
+        {
+          "text": "전자레인지 방법을 선택하면 전용 용기에 물과 당근, 완두콩을 담아 약 2분 돌려 익은 상태를 확인하고 체에 밭쳐 물기를 빼준다.",
+          "sourceRank": 3,
+          "evidenceNote": "저자 공식: 4인 채소(당근2oz, 냉동 옥수수·완두4oz)에 물 1/3컵을 섞어 전자레인지 2분 후 물기를 완전히 제거. 냉장밥은 전자레인지로 데워 덩어리 풀기.",
+          "optional": true
+        },
+        {
+          "text": "전자레인지로 익히지 않았다면 팬에 식용유 일부를 두르고 채소를 먼저 볶아 익힌다. 익힌 채소는 덜어 둔다."
+        },
+        {
+          "text": "향을 더하고 싶으면 팬에 식용유 일부를 둘러 쪽파 흰 부분과 다진 마늘을 볶아 향을 낸 뒤 익힌 채소와 섞고 잠시 덜어 둔다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 설명: 파 흰 부분을 기름에 볶다가 잘게 썬 마늘을 볶고 나서 당근·콩류를 볶는 순서. 250~300g 밥에 마늘5~6쪽; 통합은 마늘3쪽으로 절제해 선택.",
+          "optional": true
+        },
+        {
+          "text": "팬을 중강불로 데워 남은 기름 일부를 두르고 파마늘 향내기 단계를 생략했다면 쪽파 흰 부분을 먼저 살짝 볶고, 달걀을 저어 몽글몽글해지게 익힌다. 대략 3/4 익으면 밥과 남은 기름을 넣어 주걱으로 뭉친 밥을 부수며 볶는다. 인분을 늘릴 때는 나누어 볶는다."
+        },
+        {
+          "text": "팬 가장자리에 간장을 둘러 바로 밥과 섞고 채소를 합쳐 2~3분 볶는다. 밥 전체가 김이 날 정도로 뜨겁고 달걀이 완전히 익어야 한다. 필요하면 소금과 후추를 넣어 간한다."
+        },
+        {
+          "text": "불을 끄고 남은 쪽파 초록 부분을 섞어 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "달걀이 대부분 굳을 때 밥을 합치고 팬 가장자리로 간장을 넣어 풍미를 낸다."
+        },
+        {
+          "text": "파 흰 부분과 마늘을 미리 볶아 향을 낸다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 설명: 파 흰 부분을 기름에 볶다가 잘게 썬 마늘을 볶고 나서 당근·콩류를 볶는 순서. 250~300g 밥에 마늘5~6쪽; 통합은 마늘3쪽으로 절제해 선택.",
+          "optional": true
+        },
+        {
+          "text": "채소에 물을 조금 넣어 전자레인지로 익힌 뒤 물기를 완전히 제거한다.",
+          "sourceRank": 3,
+          "evidenceNote": "저자 공식: 4인 채소(당근2oz, 냉동 옥수수·완두4oz)에 물 1/3컵을 섞어 전자레인지 2분 후 물기를 완전히 제거. 냉장밥은 전자레인지로 데워 덩어리 풀기.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "okonomiyaki": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "오사카식 돼지고기·양배추 섞어 부치는 오코노미야키",
+    "rankingMethod": "2026-12-30 확인한 동일 메뉴의 원작·정량 근거가 함께 확인된 후보 조회수 기준이며 전체 유튜브 순위 아님. 색인 및 통계 페이지의 집계 시점은 서로 다름. 실제 영상 재생 미확인. 히로시마 면층형, 밀가루 없는 단순 양배추전, 두부·해산물 메인형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "w1_pZcetqCs",
+        "author": "Koh Kentetsu Kitchen【料理研究家コウケンテツ公式チャンネル】",
+        "creatorId": "Koh Kentetsu Kitchen【料理研究家コウケンテツ公式チャンネル】",
+        "title": "【400万回再生人気レシピ】粉もんじゃない！○○もんだった！素材3つでカリふわなお好み焼きの作り方",
+        "views": 4114555,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/channel/ja/UC3p5OTQsMEnmZktWUkw_Y0A/videos",
+        "videoUrl": "https://www.youtube.com/watch?v=w1_pZcetqCs",
+        "recipeEvidenceUrl": "https://tuberecipe.com/en/recipe/3786/detail",
+        "primaryRecipeEvidence": "원본 2장분 양배추250g, 삼겹200g, 박력분100g, 다시150ml, 달걀2개, 소금·간장 약간 및 토핑. 연결된 조리 기록: 박력분을 두 번에 나눠 풀고 팬에 돼지고기를 먼저 깐 다음 약불, 양배추·달걀·반죽을 가볍게 섞어 얹고 약중불 약8분, 뒤집기 직전 남은 반죽을 얇게 펴고 뒤집어 약8분; 뚜껑·압착 없이 굽기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "r6Mv2Qo6EZQ",
+        "author": "上沼恵美子ちゃんねる",
+        "creatorId": "上沼恵美子ちゃんねる",
+        "title": "上沼恵美子直伝！絶品お好み焼きの作り方",
+        "views": 3713712,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/channel/ja/UCxuuuG_hArKRyRWQaBhznPA/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=r6Mv2Qo6EZQ",
+        "recipeEvidenceUrl": "https://yutura.net/channel/51441/popular/r6Mv2Qo6EZQ/",
+        "primaryRecipeEvidence": "원본 설명에 텐카스(튀김 부스러기) 1큰술/1장과 생강절임을 달걀·양배추에 가볍게 섞기. 기존 기본 반죽에는 없는 튀김 부스러기만 특별 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Y33iFBt1_PA",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How To Make Okonomiyaki (Recipe) お好み焼きの作り方（レシピ）",
+        "views": 1886956,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Y33iFBt1_PA",
+        "videoUrl": "https://www.youtube.com/watch?v=Y33iFBt1_PA",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/okonomiyaki/",
+        "primaryRecipeEvidence": "Just One Cookbook 저자 공식 연결 레시피의 대체 소스는 설탕3T, 굴소스4T, 케첩8T, 우스터소스7T. 통합에서는 비율 그대로 1/4 배량, 구입 소스 대신 선택. 사이트 개정판의 저자 비법.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30~40분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "pork",
+            "name": "얇게 썬 삼겹살",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "flour",
+            "name": "박력분",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "dashi",
+            "name": "가다랑어 육수",
+            "quantity": 150,
+            "unit": "ml"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "tenkasu",
+            "name": "튀김 부스러기(텐카스)",
+            "quantity": 2,
+            "unit": "큰술",
+            "sourceRank": 2,
+            "evidenceNote": "원본 설명에 텐카스(튀김 부스러기) 1큰술/1장과 생강절임을 달걀·양배추에 가볍게 섞기. 기존 기본 반죽에는 없는 튀김 부스러기만 특별 선택.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "필요할 때 약간"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "oko",
+            "name": "오코노미야키 소스",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량",
+            "usage": "기본: 아래 홈메이드 소스 선택 시 생략"
+          },
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          },
+          {
+            "id": "mustard",
+            "name": "연겨자",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          },
+          {
+            "id": "bonito",
+            "name": "가쓰오부시",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          },
+          {
+            "id": "aonori",
+            "name": "아오노리(파래가루)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          },
+          {
+            "id": "ginger",
+            "name": "홍생강절임",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량",
+            "optional": true
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.75,
+            "unit": "큰술",
+            "usage": "수제 소스 선택 때만",
+            "optional": true
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "수제 소스 선택 때만",
+            "optional": true
+          },
+          {
+            "id": "ketchup",
+            "name": "케첩",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "수제 소스 선택 때만",
+            "optional": true
+          },
+          {
+            "id": "worcester",
+            "name": "우스터소스",
+            "quantity": 1.75,
+            "unit": "큰술",
+            "usage": "수제 소스 선택 때만",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "박력분의 절반을 육수에 풀고 나머지 가루를 더해 섞는다. 소금과 간장 약간을 넣고 양배추를 준비하는 동안 반죽을 둔다."
+        },
+        {
+          "text": "양배추 줄기는 잘게, 잎은 사방 약 1cm 크기로 썰어 씻고 물기를 충분히 뺀다. 삼겹살도 먹기 편한 길이로 자른다."
+        },
+        {
+          "text": "인분 수에 맞게 한 장 분량씩 나누어 굽는다. 차가운 팬에 삼겹살을 둥글게 놓고 약불로 가열해 기름이 배어 나오게 한다. 필요할 때만 식용유를 조금 쓴다."
+        },
+        {
+          "text": "반죽을 섞기 전에 텐카스를 넣을지 선택한다. 넣는 경우 양배추와 함께 섞어 고소함을 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명에 텐카스(튀김 부스러기) 1큰술/1장과 생강절임을 달걀·양배추에 가볍게 섞기. 기존 기본 반죽에는 없는 튀김 부스러기만 특별 선택.",
+          "optional": true
+        },
+        {
+          "text": "한 장에 쓸 밀가루 반죽 중 일부와 양배추, 달걀을 가볍게 섞고 뒤집기 직전 사용할 나머지 반죽은 따로 남긴다."
+        },
+        {
+          "text": "섞은 양배추 반죽을 고기 위에 올려 가운데를 약간 낮추고 중약불에서 약 8분 굽는다. 눌러 펴거나 뚜껑을 덮지 않는다. 뒤집기 전에 남겨둔 반죽을 표면에 얇게 펴고 큰 뒤집개로 조심히 뒤집어 약 8분 더 굽는다. 삼겹살과 달걀 반죽 중심이 모두 익고 바깥이 노릇할 때까지 필요시 약불로 더 익힌다."
+        },
+        {
+          "text": "시판 소스 또는 수제 소스 중 하나를 고른다. 수제 소스로 정했다면 설탕, 굴소스, 케첩, 우스터소스를 섞어 설탕을 녹이고 기호에 맞는 양만 바른다.",
+          "sourceRank": 3,
+          "evidenceNote": "Just One Cookbook 저자 공식 연결 레시피의 대체 소스는 설탕3T, 굴소스4T, 케첩8T, 우스터소스7T. 통합에서는 비율 그대로 1/4 배량, 구입 소스 대신 선택. 사이트 개정판의 저자 비법.",
+          "optional": true
+        },
+        {
+          "text": "오코노미야키 소스(선택한 하나)와 마요네즈를 바르고, 원하면 연겨자를 조금 곁들인다. 가쓰오부시, 파래가루, 홍생강을 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "삼겹살을 먼저 익혀 나온 고기 기름에 양배추 반죽을 굽고 뒤집기 전 남은 반죽을 얇게 펴준다."
+        },
+        {
+          "text": "텐카스를 섞어 고소한 식감과 맛을 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명에 텐카스(튀김 부스러기) 1큰술/1장과 생강절임을 달걀·양배추에 가볍게 섞기. 기존 기본 반죽에는 없는 튀김 부스러기만 특별 선택.",
+          "optional": true
+        },
+        {
+          "text": "오코노미야키 소스가 없으면 설탕·굴소스·케첩·우스터소스를 섞어 대체한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Just One Cookbook 저자 공식 연결 레시피의 대체 소스는 설탕3T, 굴소스4T, 케첩8T, 우스터소스7T. 통합에서는 비율 그대로 1/4 배량, 구입 소스 대신 선택. 사이트 개정판의 저자 비법.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "sukiyaki": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "관동식 미리 만든 간장·미림 양념 소고기 전골",
+    "rankingMethod": "2026-12-30 확인한 동일 메뉴의 원작·정량 근거가 함께 확인된 후보 조회수 기준이며 전체 유튜브 순위 아님. 색인 및 통계 페이지의 집계 시점은 서로 다름. 실제 영상 재생 미확인. 수제 두부 만들기 중심, 정량 불충분, 간사이 직접간, 덮밥형 및 재편집/정식 제목 불확실한 후보 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "aVWPH0C_17c",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "How to Make Kanto-style Sukiyaki (Japanese Beef and Vegetable Hotpot Recipe) | Cooking with Dog",
+        "views": 1803653,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=aVWPH0C_17c",
+        "videoUrl": "https://www.youtube.com/watch?v=aVWPH0C_17c",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/sukiyaki/",
+        "primaryRecipeEvidence": "원본 2인분 소고기300g, 배추1잎, 대파1, 쑥갓50g, 표고4, 팽이100g, 구운두부100g, 실곤약100g, 청주100ml 미림50ml 간장50ml 설탕2T. 양념 먼저 끓여 고기를 구운 뒤 양념 일부, 배추·두부·곤약, 팽이·쑥갓·파를 넣고 추가 양념을 간 보며 넣어 뚜껑 덮고 익힘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "JMTJXarcCLc",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How To Make Sukiyaki (Recipe) すき焼きの作り方 （レシピ）",
+        "views": 980761,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=JMTJXarcCLc",
+        "videoUrl": "https://www.youtube.com/watch?v=JMTJXarcCLc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=JMTJXarcCLc",
+        "primaryRecipeEvidence": "Just One Cookbook 원본 2015 설명에 양념 희석용 다시(또는 물) 1컵, 4인분 기준. 2인 약120ml를 필요 시 나누어 사용. 저자 최신 사이트도 다시마 육수로 농도 조절 안내.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "bEN78QXlU6g",
+        "author": "TabiEats",
+        "creatorId": "TabiEats",
+        "title": "How to Make Sukiyaki (Japanese Beef Hot Pot) RECIPE",
+        "views": 299089,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=bEN78QXlU6g",
+        "videoUrl": "https://www.youtube.com/watch?v=bEN78QXlU6g",
+        "recipeEvidenceUrl": "https://filmot.com/sidebyside/bEN78QXlU6g/ja/auto.en/Japanese/English%2B%28auto-generated%29/How%2Bto%2BMake%2BSukiyaki%2B%28Japanese%2BBeef%2BHot%2BPot%29%2BRECIPE",
+        "primaryRecipeEvidence": "TabiEats 영상 자막: 소기름 두른 팬에서 대파를 갈색이 나도록 먼저 굽고 덜어낸 후 고기와 양념을 넣으며 마지막에 다른 재료와 함께 조리. 원본 조리 설명에서 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "얇게 썬 소고기 등심",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "cabbage",
+            "name": "배추",
+            "quantity": 1,
+            "unit": "장",
+            "usage": "큰 잎 기준"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "greens",
+            "name": "쑥갓",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "enoki",
+            "name": "팽이버섯",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "tofu",
+            "name": "구운 단단한 두부",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "noodle",
+            "name": "실곤약",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개",
+            "usage": "기본 완숙, 곁들임 선택",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sake",
+            "name": "청주",
+            "quantity": 100,
+            "unit": "ml"
+          },
+          {
+            "id": "mirin",
+            "name": "미림",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "dashi",
+            "name": "다시마 육수 또는 물",
+            "quantity": 120,
+            "unit": "ml",
+            "usage": "양념 진할 때 희석용, 조금씩",
+            "sourceRank": 2,
+            "evidenceNote": "Just One Cookbook 원본 2015 설명에 양념 희석용 다시(또는 물) 1컵, 4인분 기준. 2인 약120ml를 필요 시 나누어 사용. 저자 최신 사이트도 다시마 육수로 농도 조절 안내.",
+            "optional": true
+          },
+          {
+            "id": "fat",
+            "name": "소기름 또는 식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "usage": "팬 코팅과 대파 향내기 용도"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "청주·미림·간장·설탕을 작은 냄비에 넣고 중불에서 저어 설탕을 녹인다. 끓으면 약불에서 잠시 끓여 준비한다. 술이 완전히 제거된다고 보장할 수 없으므로 어린이 등 알코올을 피해야 할 경우 무알코올 청주·미림 대체품을 사용한다."
+        },
+        {
+          "text": "배추 줄기는 어슷하게 얇게 썰고 잎은 큼직하게 자른다. 대파는 어슷썰고 쑥갓·팽이·표고를 손질한다. 두부를 알맞게 자르고 실곤약은 포장 안내에 맞게 데쳐 물기를 뺀다."
+        },
+        {
+          "text": "파향을 내려면 전골팬에 기름을 약간 두르고 대파 흰 부분을 중불에서 노릇하게 굽고 잠시 덜어 둔다. 이 방법을 쓰지 않으면 대파는 채소와 같이 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "TabiEats 영상 자막: 소기름 두른 팬에서 대파를 갈색이 나도록 먼저 굽고 덜어낸 후 고기와 양념을 넣으며 마지막에 다른 재료와 함께 조리. 원본 조리 설명에서 확인.",
+          "optional": true
+        },
+        {
+          "text": "같은 팬을 중강불로 달구고 소고기를 펼쳐 겉면에 색이 나게 굽는다. 양념을 일부 부어 고기에 배게 하고 배추·두부·실곤약과 표고를 넣는다."
+        },
+        {
+          "text": "팽이와 쑥갓, 대파도 넣고 양념을 조금씩 더한다. 중불에서 뚜껑을 덮어 끓이면서 버섯과 소고기가 완전히 익는지 확인한다. 팽이버섯은 덜 익은 채 먹지 않는다."
+        },
+        {
+          "text": "중간에 양념이 짜거나 졸아들면 다시마 육수 또는 물을 조금씩 넣고 농도를 맞춘다.",
+          "sourceRank": 2,
+          "evidenceNote": "Just One Cookbook 원본 2015 설명에 양념 희석용 다시(또는 물) 1컵, 4인분 기준. 2인 약120ml를 필요 시 나누어 사용. 저자 최신 사이트도 다시마 육수로 농도 조절 안내.",
+          "optional": true
+        },
+        {
+          "text": "고기와 채소를 건져 먹는다. 달걀을 곁들일 때는 완숙으로 익혀 준비한다. 어린이·임산부·고령자 등에게 날달걀을 제공하지 않는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양념을 미리 끓여 만든 뒤 고기를 앞뒤로 굽고 양념을 필요한 만큼씩 나누어 넣는다."
+        },
+        {
+          "text": "양념이 진하면 다시마 육수나 물로 희석해 농도를 맞춘다.",
+          "sourceRank": 2,
+          "evidenceNote": "Just One Cookbook 원본 2015 설명에 양념 희석용 다시(또는 물) 1컵, 4인분 기준. 2인 약120ml를 필요 시 나누어 사용. 저자 최신 사이트도 다시마 육수로 농도 조절 안내.",
+          "optional": true
+        },
+        {
+          "text": "고기 넣기 전에 대파를 노릇하게 구워 향을 내고 잠시 덜어 둔다.",
+          "sourceRank": 3,
+          "evidenceNote": "TabiEats 영상 자막: 소기름 두른 팬에서 대파를 갈색이 나도록 먼저 굽고 덜어낸 후 고기와 양념을 넣으며 마지막에 다른 재료와 함께 조리. 원본 조리 설명에서 확인.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "shoyu-ramen": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "생라멘면, 맑은 닭육수와 간장 타레, 달걀 및 닭고기 고명을 올리는 쇼유라멘",
+    "rankingMethod": "2026-12-30 확인한 맑은 닭육수 쇼유라멘 후보 3인, 조회수 색인 시점 비교. 돼지뼈·돼지 중심 육수, 돈코츠, 시오, 미소 및 다품목 영상 제외. TOP1 즉석 닭육수 사용 방식 기반으로 기존 닭육수와 닭다리살을 유지한 가정용 구성.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "r3_tcQiyGG8",
+        "author": "Way of Ramen",
+        "creatorId": "Way of Ramen",
+        "title": "Cheap, Quick and Easy Shoyu Ramen Recipe",
+        "views": 5231274,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=r3_tcQiyGG8",
+        "videoUrl": "https://www.youtube.com/watch?v=r3_tcQiyGG8",
+        "recipeEvidenceUrl": "https://lilys.ai/ko/notes/1071251",
+        "primaryRecipeEvidence": "Way of Ramen 1인: 물300ml, 간장1큰술, 닭육수 분말1작은술, 생강 약간, 라드1작은술, 별도 달걀 양념 간장1큰술·사케1큰술·설탕1작은술. 원작 00:27 달걀 삶고 01:10 달걀을 타레에 4~5분 굴려 맛 입힘, 02:04 그릇에 쇼유·분말육수·대파·생강·라드, 뜨거운 물로 풀고 완전히 물기 뺀 면을 넣음. 라드 대신 닭기름도 언급.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "DC101DeDMEQ",
+        "author": "Marion's Kitchen",
+        "creatorId": "Marion's Kitchen",
+        "title": "How To Make Shoyu Ramen At Home - Marion's Kitchen",
+        "views": 1396263,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=DC101DeDMEQ",
+        "videoUrl": "https://www.youtube.com/watch?v=DC101DeDMEQ",
+        "recipeEvidenceUrl": "https://www.marionskitchen.com/shoyu-ramen/",
+        "primaryRecipeEvidence": "Marion’s Kitchen 공식 6인 국물: 다시마 두 조각, 건표고6개를 넣어 육수를 끓이고 표고를 건져서 썰어 올림. 닭 육수+tare와 면, 차슈 또는 선택 단백질·달걀·파. 이미 만든 닭육수를 사용하므로 표고 우림은 짧은 가정용 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "YPgehlk3JkQ",
+        "author": "Ethan Chlebowski",
+        "creatorId": "Ethan Chlebowski",
+        "title": "Why homemade Ramen is the perfect make ahead weeknight meal.",
+        "views": 890130,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=YPgehlk3JkQ",
+        "videoUrl": "https://www.youtube.com/watch?v=YPgehlk3JkQ",
+        "recipeEvidenceUrl": "https://www.cookwell.com/recipe/chicken-shoyu-ramen",
+        "primaryRecipeEvidence": "Ethan 1그릇 완성: 무염 닭육수350g, 쇼유 타레30g, 파마늘 닭기름10g, 면140g, 닭다리 차슈·달걀·대파·절인 양파. 공식 레시피에서 닭기름에 대파와 마늘을 향내고 그릇을 예열하는 단계를 명시. 기존 TOP1 향미유를 대파마늘 닭기름으로 대체하는 응용, 절인 양파 기호량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "35~40분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodle",
+            "name": "생라멘면",
+            "quantity": 2,
+            "unit": "인분"
+          },
+          {
+            "id": "broth",
+            "name": "무염 닭육수",
+            "quantity": 600,
+            "unit": "ml",
+            "usage": "기본 국물"
+          },
+          {
+            "id": "chicken",
+            "name": "닭다리살",
+            "quantity": 200,
+            "unit": "g",
+            "usage": "앱 기존 고명 유지"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "sprout",
+            "name": "숙주",
+            "quantity": 100,
+            "unit": "g",
+            "usage": "앱 기존 고명 유지"
+          },
+          {
+            "id": "nori",
+            "name": "구운 김",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          },
+          {
+            "id": "shiitake",
+            "name": "건표고",
+            "quantity": 2,
+            "unit": "개",
+            "sourceRank": 2,
+            "evidenceNote": "Marion 공식 6인 건표고6개, 육수에서 건져 썰어 고명. 2인 환산, 짧은 우림은 준비된 닭육수에 맞춘 응용.",
+            "optional": true
+          },
+          {
+            "id": "kombu",
+            "name": "다시마",
+            "quantity": null,
+            "unit": "",
+            "amountText": "작은 조각",
+            "sourceRank": 2,
+            "evidenceNote": "Marion 공식 닭육수에 다시마와 건표고 함께 사용. 준비된 육수용 소량 응용.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soybroth",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "국물용"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": null,
+            "unit": "",
+            "usage": "국물용",
+            "amountText": "약간"
+          },
+          {
+            "id": "fat",
+            "name": "라드 또는 닭기름",
+            "quantity": 2,
+            "unit": "작은술",
+            "usage": "국물용"
+          },
+          {
+            "id": "soyegg",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "달걀 양념용"
+          },
+          {
+            "id": "sakeegg",
+            "name": "청주",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "달걀 양념용"
+          },
+          {
+            "id": "sugaregg",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "작은술",
+            "usage": "달걀 양념용"
+          },
+          {
+            "id": "soychicken",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "닭고기 고명용"
+          },
+          {
+            "id": "mirinchicken",
+            "name": "미림",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "닭고기 고명용"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": null,
+            "unit": "",
+            "usage": "향미유용",
+            "amountText": "기호량",
+            "sourceRank": 3,
+            "evidenceNote": "Ethan 공식 닭기름에 파 흰 부분과 마늘을 볶아 향미유 생성. 기존 라드 또는 닭기름에 향만 더하는 소량 응용.",
+            "optional": true
+          },
+          {
+            "id": "pickled",
+            "name": "양파절임",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량",
+            "sourceRank": 3,
+            "evidenceNote": "Ethan 닭고기 고명에 절인 양파를 곁들임.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "건표고와 다시마를 선택했다면 닭육수에 넣고 다시마는 끓기 직전에 건진다. 표고가 충분히 부드러워질 때까지 약불로 10~15분 우려낸 뒤 건져 얇게 썰어 둔다. 육수는 준비된 무염 닭육수 기준의 단축 방식이다.",
+          "sourceRank": 2,
+          "evidenceNote": "Marion 공식 닭육수 다시마·건표고 사용 및 건진 표고 고명, 기존 미리 만든 육수에 맞춘 시간 조정.",
+          "optional": true
+        },
+        {
+          "text": "달걀을 속까지 익도록 9~12분 삶아 찬물에 식혀 껍질을 벗긴다. 작은 냄비에서 달걀 양념용 간장·청주·설탕을 약불로 끓여 설탕을 녹이고, 달걀을 넣어 굴리며 4~5분 골고루 맛을 입힌다."
+        },
+        {
+          "text": "닭다리살은 고명용 간장과 미림으로 밑간한다. 팬에 중불로 앞뒤를 구워 중심 75°C 이상 충분히 익힌 뒤 먹기 좋게 썬다. 숙주도 끓는 물에 데쳐 충분히 익히고 대파를 송송 썬다."
+        },
+        {
+          "text": "향을 더하고 싶으면 닭기름을 선택하고 대파 흰 부분 일부와 마늘을 약불에서 노릇해지지 않게 볶아 향을 낸 뒤 건더기를 건진다. 이 기름을 기본 라드 대신 사용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Ethan 공식 향미유: 닭기름에 대파 흰 부분과 마늘을 볶음. 기존 국물용 기름의 대체.",
+          "optional": true
+        },
+        {
+          "text": "닭육수를 따로 데우고 그릇에 국물용 간장, 다진 생강, 라드 또는 선택한 향미유, 대파를 담는다. 뜨거운 닭육수를 부어 풀어 맛을 보고 짜면 육수 또는 물로 조절한다."
+        },
+        {
+          "text": "면은 별도 냄비에서 포장 안내에 맞춰 삶고 체에 밭쳐 물기를 잘 빼 바로 국물에 넣는다."
+        },
+        {
+          "text": "구운 닭다리살과 데친 숙주, 달걀, 김, 대파를 보기 좋게 담는다. 건표고를 선택했다면 우려낸 표고를 함께 올린다."
+        },
+        {
+          "text": "원하는 경우 양파절임을 조금 곁들여 상큼한 맛을 더한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Ethan 공식 라멘 완성 시 pickled onions 고명.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "달걀을 양념에서 굴려 짧은 시간에 색과 맛을 입힌다. 면은 따로 삶고 물기를 충분히 빼야 닭육수가 싱거워지지 않는다."
+        },
+        {
+          "text": "건표고와 다시마를 닭육수에 우린 뒤 표고를 고명으로 활용한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Marion 공식 육수 및 표고 고명 방식.",
+          "optional": true
+        },
+        {
+          "text": "파마늘 향을 낸 닭기름을 라드 대신 사용하거나 양파절임을 고명으로 곁들인다.",
+          "sourceRank": 3,
+          "evidenceNote": "Ethan 공식 파마늘 닭기름 및 양파절임.",
+          "optional": true
+        }
+      ],
+      "handling": "알코올을 피해야 하는 어린이 등은 청주·미림 대신 무알코올 대체품을 쓰세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tendon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "새우와 채소를 바삭하게 튀겨 간장 덮밥 소스를 곁들인 일식 텐동",
+    "rankingMethod": "2026-12-30 확인 후보 중 원작 새우·채소 튀김 덮밥/새우 텐동의 개별 튀김 방식만 비교. 조회수는 영상 색인 시점, 유튜브 전체 순위 아님. 튀김옷 대체 방식은 비법으로만 참고. 가키아게(잘게 썬 재료를 한 덩어리로 튀김), 에비동 계란 졸임, 식당 먹방 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "qeKX-N1nKiM",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "How to Make Tendon (Japanese Seafood and Vegetable Tempura Rice Bowl Recipe) | Cooking with Dog",
+        "views": 553174,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qeKX-N1nKiM",
+        "videoUrl": "https://www.youtube.com/watch?v=qeKX-N1nKiM",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/easy-tendon/",
+        "primaryRecipeEvidence": "원본 2인: 새우4, 오징어2조각, 고구마와 단호박 각2조각, 가지 작은1개, 아스파라거스1대, 잎새버섯2조각; 다시100ml·간장2큰술·미림2큰술·설탕1큰술; 찬물3큰술·튀김가루3큰술; 청주1큰술·소금. 공식 레시피 채소 170°C, 새우와 오징어 180°C, 밥에 소스·튀김·소스 순.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "F6Q6P7vAI94",
+        "author": "CHEF'S LABO | Cook at home like a PRO",
+        "creatorId": "CHEF'S LABO | Cook at home like a PRO",
+        "title": "Tendon Japanese recipe / Tempura rice bowl / グルテンフリー 天丼",
+        "views": 233811,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=F6Q6P7vAI94",
+        "videoUrl": "https://www.youtube.com/watch?v=F6Q6P7vAI94",
+        "recipeEvidenceUrl": "https://www.chefslabo.com/post/tendon-tempura-rice-bowl-%E5%A4%A9%E4%B8%BC",
+        "primaryRecipeEvidence": "셰프라보 원본 2인: 새우6~8, 쌀가루125g·다시마 다시250ml·달걀1개, 175~180°C 튀겨 새우 위에 숟가락으로 반죽을 조금씩 더함(12:12 이후). 쌀가루 반죽은 기본과 다른 선택이므로 별도 선택 대신 튀김 중 반죽 더하는 기법만 적용 가능.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "TB8YbrLSv7A",
+        "author": "Japanese Cooking 101",
+        "creatorId": "Japanese Cooking 101",
+        "title": "Tempura Donburi (Tendon) Recipe - Japanese Cooking 101",
+        "views": 14176,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=TB8YbrLSv7A",
+        "videoUrl": "https://www.youtube.com/watch?v=TB8YbrLSv7A",
+        "recipeEvidenceUrl": "https://japanesecooking101.com/tempura-donburi-recipe/",
+        "primaryRecipeEvidence": "Japanese Cooking 101 공식 원본: 새우2·연근·단호박·가지·표고·깻잎, 간장60ml·사케/미림 각60ml·물180ml·설탕1작은술·가쓰오부시. 튀김을 밥에 올릴 때 소스에 담그기도 하는 방식; 바삭함 우선 기본 유지, 소스 맛을 진하게 하는 경우에만 먹기 직전 살짝 찍는 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30~35분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "밥",
+            "quantity": 2,
+            "unit": "공기"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우",
+            "quantity": 4,
+            "unit": "마리"
+          },
+          {
+            "id": "squid",
+            "name": "오징어",
+            "quantity": 2,
+            "unit": "조각",
+            "usage": "손질한 한입 크기"
+          },
+          {
+            "id": "sweetpotato",
+            "name": "고구마",
+            "quantity": 2,
+            "unit": "조각",
+            "usage": "약 8mm 두께"
+          },
+          {
+            "id": "pumpkin",
+            "name": "단호박",
+            "quantity": 2,
+            "unit": "조각",
+            "usage": "얇게 썬 것"
+          },
+          {
+            "id": "eggplant",
+            "name": "작은 가지",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "asparagus",
+            "name": "아스파라거스",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "maitake",
+            "name": "잎새버섯",
+            "quantity": 2,
+            "unit": "조각"
+          },
+          {
+            "id": "flour",
+            "name": "튀김가루",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "반죽용"
+          },
+          {
+            "id": "coldwater",
+            "name": "찬물",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "반죽용"
+          },
+          {
+            "id": "dust",
+            "name": "튀김가루",
+            "quantity": null,
+            "unit": "",
+            "usage": "밑가루용",
+            "amountText": "묻힐 만큼"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "냄비에 자작하게"
+          },
+          {
+            "id": "sake",
+            "name": "청주",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "해물 밑간"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "dashi",
+            "name": "가쓰오부시 또는 다시마 육수",
+            "quantity": 100,
+            "unit": "ml"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "미림",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "육수와 미림을 냄비에 넣어 끓이다가 간장과 설탕을 더하고 약불에서 2~3분 조려 따뜻한 소스를 만든다."
+        },
+        {
+          "text": "새우 껍질과 내장을 제거하고 꼬리 끝을 정리한다. 새우 배에 얕은 칼집을 내어 펴고 오징어와 함께 물기를 키친타월로 꼼꼼히 제거한다. 청주·소금을 가볍게 뿌린 후 남은 수분을 다시 닦는다."
+        },
+        {
+          "text": "고구마와 단호박을 얇게 썰고 가지는 세로로 나눠 칼집을 내어 부채처럼 펼친다. 아스파라거스와 버섯은 한입 크기로 손질하고 모두 물기를 제거한다."
+        },
+        {
+          "text": "찬물과 튀김가루를 젓가락으로 가볍게 섞고 재료 표면에는 밑가루를 얇게 묻힌다. 반죽이 부족하면 같은 비율로 조금 더 섞는다."
+        },
+        {
+          "text": "깊은 냄비에 높이의 절반 미만으로 기름을 넣고 170°C까지 올린다. 채소부터 반죽을 묻혀 소량씩 튀기고 고구마와 단호박은 속까지 익으면 꺼내 기름을 뺀다."
+        },
+        {
+          "text": "기름을 180°C 전후로 올려 새우와 오징어에 반죽을 입혀 튀기기 시작한다. 아래 선택 기법을 사용하려면 새우가 기름에 있는 동안 진행한다."
+        },
+        {
+          "text": "새우 표면에 바삭한 결을 더하고 싶을 때는 튀기는 중에 긴 손잡이 숟가락으로 안전하게 반죽을 조금만 낮은 위치에서 새우 위에 더한다. 기름이 튈 수 있어 성인만 한다.",
+          "sourceRank": 2,
+          "evidenceNote": "CHEF’S LABO 12:12 이후 튀김 순서의 새우에 반죽을 숟가락으로 더함.",
+          "optional": true
+        },
+        {
+          "text": "해물이 투명하지 않고 속까지 완전히 익었는지 확인한 다음 건져 기름을 뺀다."
+        },
+        {
+          "text": "바삭한 식감을 살리는 기본 방식은 밥에 따뜻한 소스를 조금 넣고 튀김을 올린 뒤 소스를 취향껏 소량 더하는 것이다."
+        },
+        {
+          "text": "소스가 튀김에 조금 더 배게 먹고 싶다면 기본 방식 대신 먹기 직전에 튀김을 소스에 살짝 찍어 밥 위에 얹는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Japanese Cooking 101 공식 레시피는 튀김을 소스에 담가 밥 위에 놓는 방식. 바삭함 우선 기본 대비 선택으로 제시.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "밑가루를 얇게 묻혀 옷을 잘 붙이고 채소와 해물의 튀김 온도를 각각 조절한다."
+        },
+        {
+          "text": "튀김 중 새우 위에 반죽을 조금 더 얹으면 표면에 바삭한 결이 생긴다. 기름 튐에 주의한다.",
+          "sourceRank": 2,
+          "evidenceNote": "CHEF’S LABO의 새우에 반죽 더하는 단계 12:12 이후.",
+          "optional": true
+        },
+        {
+          "text": "소스가 진하게 배는 맛을 원하면 먹기 직전 소스에 튀김을 살짝 찍어 밥 위에 올리는 다른 방식도 가능하다.",
+          "sourceRank": 3,
+          "evidenceNote": "Japanese Cooking 101 공식 방식.",
+          "optional": true
+        }
+      ],
+      "handling": "튀김은 성인이 하고, 오징어·새우·채소 표면의 물기를 제거하세요. 어린이 등 알코올을 피해야 하는 경우 청주·미림은 무알코올 대체품을 사용하세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "katsudon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "돼지 등심을 빵가루 입혀 튀긴 후 양파 간장 국물과 달걀로 졸이는 카츠동",
+    "rankingMethod": "2026-12-30 확인한 돼지 등심 돈가스·달걀 양파 간장 덮밥 원조 3명, 색인/통계 페이지 표시 시점 조회수 순. 닭고기·비튀김·소스 카츠동·오픈형 계란분리·리메이크 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "klFyrnrUSck",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "How to Make Katsudon (Pork Tonkatsu Rice Bowl Recipe) | Cooking with Dog",
+        "views": 2149304,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=klFyrnrUSck",
+        "videoUrl": "https://www.youtube.com/watch?v=klFyrnrUSck",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/katsudon/",
+        "primaryRecipeEvidence": "원작 1인: 등심 120g(1cm), 소금·후추·밀가루, 달걀 1/4개와 물, 생빵가루, 170°C 튀김; 물50ml, 다시 분말 1/5작은술, 간장1큰술, 미림1큰술, 설탕1작은술, 양파70g, 달걀1개, 밥200g, 미쓰바. 원작 안내에 따라 두 면 2~3분씩 튀기고 양파 국물에 졸여 달걀 덮어 익힘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ijSp9FrP8m0",
+        "author": "Party Kitchen - パーティーキッチン",
+        "creatorId": "Party Kitchen - パーティーキッチン",
+        "title": "How to make Katsudon(Tonkatsu Rice Bowl / Pork Cutlet On Rice)",
+        "views": 1474996,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://yutura.net/channel/13512/popular/ijSp9FrP8m0/",
+        "videoUrl": "https://www.youtube.com/watch?v=ijSp9FrP8m0",
+        "recipeEvidenceUrl": "https://yutura.net/channel/13512/popular/ijSp9FrP8m0/",
+        "primaryRecipeEvidence": "원본 영상 설명 재게시: 등심의 힘줄 절개 및 두드리기, 밀가루 얇게, 빵가루를 손으로 꾹 눌러 붙이는 것, 기름에 충분히 잠기게 160~170°C 약5분 튀김, 달걀 과혼합 방지. TOP1의 빵가루 손모양 잡기에 이어 손으로 밀착시키는 점만 보완 가능하나 이미 중복이므로 별도 태그는 생략.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "voE-MBJqBVk",
+        "author": "Adam Liaw",
+        "creatorId": "Adam Liaw",
+        "title": "How to Make Katsudon | カツ丼 | Japanese Pork Cutlet Rice Bowl",
+        "views": 556238,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://digitalcreators.jp/en/channel/en/UC9TM3Lrth8MQjHrttZJZiEw/popular-videos/",
+        "videoUrl": "https://www.youtube.com/watch?v=voE-MBJqBVk",
+        "recipeEvidenceUrl": "https://staging.adamliaw.com/recipe/how-to-make-katsudon",
+        "primaryRecipeEvidence": "원작 2인: 물1.5컵+액젓1.5작은술을 다시 육수 대용으로 사용. 물과 액젓으로 만든 간단 다시는 일반 다시 분말을 생략하는 대안. 밥과 비슷한 너비의 팬에서 한 그릇씩 조리, 일본 칠미 고추로 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "돼지 등심",
+            "quantity": 240,
+            "unit": "g",
+            "usage": "1cm 두께"
+          },
+          {
+            "id": "rice",
+            "name": "따뜻한 밥",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 140,
+            "unit": "g"
+          },
+          {
+            "id": "eggcoat",
+            "name": "달걀",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "튀김옷용"
+          },
+          {
+            "id": "eggfinish",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개",
+            "usage": "덮밥용"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "묻힐 만큼"
+          },
+          {
+            "id": "panko",
+            "name": "생빵가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "묻힐 만큼"
+          },
+          {
+            "id": "oil",
+            "name": "튀김용 식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "냄비에 고기가 잠길 만큼"
+          },
+          {
+            "id": "watercoat",
+            "name": "물",
+            "quantity": null,
+            "unit": "",
+            "usage": "튀김옷용",
+            "amountText": "약간"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "mitsuba",
+            "name": "미쓰바 또는 쪽파",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 100,
+            "unit": "ml",
+            "usage": "국물용"
+          },
+          {
+            "id": "dashi",
+            "name": "다시 육수 분말",
+            "quantity": 0.4,
+            "unit": "작은술",
+            "usage": "기본 방식"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "미림",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 0.4,
+            "unit": "작은술",
+            "usage": "다시 분말 대신 선택",
+            "sourceRank": 3,
+            "evidenceNote": "Adam Liaw의 물 1.5컵에 액젓 1.5작은술 비율을 물100ml로 환산(호주식 250ml컵 기준).",
+            "optional": true
+          },
+          {
+            "id": "shichimi",
+            "name": "시치미(일본 고춧가루 양념)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호량",
+            "sourceRank": 3,
+            "evidenceNote": "원작 완성 단계에 시치미를 뿌림.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파를 얇게 썰고 미쓰바 또는 쪽파를 썬다. 등심 힘줄에 얕게 칼집을 넣고 두드린 다음 소금과 후추로 가볍게 간한다."
+        },
+        {
+          "text": "튀김옷용 달걀에 물 약간을 섞는다. 고기에 밀가루를 얇게 뿌려 여분은 털고 달걀물, 생빵가루 순으로 입힌다. 빵가루가 떨어지지 않게 손으로 살짝 눌러 모양을 정돈한다."
+        },
+        {
+          "text": "깊은 냄비에 높이 절반 미만의 170°C 기름을 준비하고 고기를 한 장씩 넣고 한 면씩 2~3분 노릇하게 익힌다. 내부까지 익은 것을 확인하고(중심 75°C 이상 권장) 체에 밭쳐 기름을 뺀 뒤 먹기 좋게 자른다."
+        },
+        {
+          "text": "국물에 쓸 물에 다시 육수 분말 대신 멸치액젓을 넣어 간편 다시를 만들 수도 있다. 산출된 분량의 액젓을 조금씩 넣어 간한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Adam Liaw의 간편 다시는 물과 액젓 비율 사용. 앱용은 물100ml에 비례 환산.",
+          "optional": true
+        },
+        {
+          "text": "기본 방식은 물에 다시 분말을 섞는다. 앞서 액젓 다시를 골랐다면 분말은 넣지 않는다. 진간장·미림·설탕·양파를 넣고 3분가량 약불로 끓여 양파가 부드러워지게 한다."
+        },
+        {
+          "text": "한 그릇 분량의 양파 국물 위에 자른 돈가스를 올리고 덮밥용 달걀물을 살짝 풀어 가장자리와 고기 위에 고루 붓는다. 덮어 중강불로 잠깐 익히고 약불로 바꿔 달걀이 완전히 익을 때까지 마저 익힌다. 나머지도 한 그릇씩 한다."
+        },
+        {
+          "text": "따뜻한 밥 위에 돈가스와 양파 달걀을 국물과 함께 얹고 미쓰바 또는 쪽파를 올린다."
+        },
+        {
+          "text": "기호에 따라 마지막에 시치미를 살짝 뿌린다.",
+          "sourceRank": 3,
+          "evidenceNote": "Adam Liaw 원본 마무리 시치미.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "등심 힘줄을 끊고 가볍게 두드린 다음 생빵가루를 눌러 입혀 모양이 휘는 것을 줄인다."
+        },
+        {
+          "text": "국물에 양파를 먼저 익힌 뒤 따뜻한 돈가스와 가볍게 푼 달걀을 얹어 먹기 좋게 한 그릇씩 조리한다."
+        },
+        {
+          "text": "다시 분말이 없으면 물과 액젓 비율의 간편 다시로 대체한다. 시치미는 선택한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Adam Liaw 원작 간편 다시 및 시치미 마무리."
+        }
+      ],
+      "handling": "튀김은 성인이 하고, 고기·달걀은 충분히 익히세요. 알코올을 피해야 하는 경우 미림은 무알코올 대체품을 사용하세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "arancini": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "남은 흰밥 또는 찬 리소토 모차렐라 속을 넣은 주먹밥 튀김",
+    "rankingMethod": "2026-12-30 확인 후보 중 같은 모차렐라 속+빵가루 튀김 유형의 원본 조회수 순. Cooktube 178908 및 Bhavna 155800은 치즈를 밥 반죽에 섞는 방식(치즈 속 확인 부족) 제외. Gennaro와 Not Another Cooking Show 등은 원본 숫자 확인 불충분. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "g9EtbMXvpas",
+        "author": "SAM THE COOKING GUY",
+        "creatorId": "SAM THE COOKING GUY",
+        "title": "The BEST Thing You Can Make With Leftover Rice (It's Not Fried Rice)",
+        "views": 141155,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=g9EtbMXvpas",
+        "videoUrl": "https://www.youtube.com/watch?v=g9EtbMXvpas",
+        "recipeEvidenceUrl": "https://www.thecookingguy.com/recipes/super-simple-arancini",
+        "primaryRecipeEvidence": "원본 검색 색인 오늘, 공식 정량 12알: 찬 흰밥 3컵, 반죽 달걀 1개 및 튀김옷 2개, 파르메산 1/2컵, 버터 1큰술, 버섯가루 1~2작은술, 마늘/양파분말 각 1/2작은술, 소금 1/2작은술, 후추 1/4작은술, 저수분 모차렐라 4oz, 밀가루 1/2컵, 판코 1.5컵. 30분 냉장 후 175~177℃ 약 4분 튀겨 마리나라 곁들임. 버섯분말 재료 목록은 있으나 공식 조리 단계에서 누락되어 반죽에 넣는 것으로 해석. 영상 설명에 0:55 양념, 2:16 냉장, 3:40 튀김이 확인됨. 실제 재생 미확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "j5L3OcjDntQ",
+        "author": "Recipe30",
+        "creatorId": "Recipe30",
+        "title": "Simple Arancini Balls made with mushroom risotto",
+        "views": 107423,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=j5L3OcjDntQ",
+        "videoUrl": "https://www.youtube.com/watch?v=j5L3OcjDntQ",
+        "recipeEvidenceUrl": "https://recipe30.com/simple-arancini.html/",
+        "primaryRecipeEvidence": "Recipe30 원작 연결 정리: 170℃로 예열해 5~6분 튀기는 저온·조금 긴 시간 대안. 튀김 직전 손으로 둥글게 다듬음. 원작은 남은 버섯 리소토 또는 밥에 치즈를 넣는 같은 유형. 조회수 검색 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "cplHnELuibM",
+        "author": "Chochdoch by Swissmilk",
+        "creatorId": "Chochdoch by Swissmilk",
+        "title": "Arancini with Tomato Sauce (No Food Waste) Recipe: Cook with Marie",
+        "views": 55773,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=cplHnELuibM",
+        "videoUrl": "https://www.youtube.com/watch?v=cplHnELuibM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=cplHnELuibM",
+        "primaryRecipeEvidence": "Chochdoch by Swissmilk 원본 설명: 리소토 400g에 다진 파슬리 반 단을 섞는 허브 향 방식. 밥 3컵에 맞춰 소량 사용. 400g 찬 리소토, 150g 모차렐라, 밀가루 2큰술·달걀 1개·빵가루 50g으로 튀김옷, 토마토소스. 조회수 검색 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "60분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "차게 식힌 밥",
+            "quantity": 3,
+            "unit": "컵",
+            "usage": "제대로 냉장한 흰밥 또는 리소토"
+          },
+          {
+            "id": "mozzarella",
+            "name": "저수분 모차렐라",
+            "quantity": 113,
+            "unit": "g",
+            "usage": "한입 크기 정육면체"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 3,
+            "unit": "개",
+            "usage": "전체의 1/3 반죽, 2/3 튀김옷"
+          },
+          {
+            "id": "parmesan",
+            "name": "간 파르메산",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "panko",
+            "name": "빵가루(판코)",
+            "quantity": 1.5,
+            "unit": "컵"
+          },
+          {
+            "id": "parsley",
+            "name": "다진 파슬리",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "선택, 찬밥 반죽에 섞기",
+            "sourceRank": 3,
+            "evidenceNote": "Chochdoch by Swissmilk 원본 설명: 리소토 400g에 다진 파슬리 반 단을 섞는 허브 향 방식. 밥 3컵에 맞춰 소량 사용.",
+            "optional": true
+          },
+          {
+            "id": "oil",
+            "name": "튀김용 식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "냄비 높이 1/2 미만"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "butter",
+            "name": "녹인 버터",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "mushroom",
+            "name": "버섯가루",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 향에 따라 조절",
+            "optional": true
+          },
+          {
+            "id": "garlic",
+            "name": "마늘가루",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "onion",
+            "name": "양파가루",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "간 된 리소토라면 감량"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "marinara",
+            "name": "마리나라 소스",
+            "quantity": null,
+            "unit": "",
+            "amountText": "곁들일 만큼"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "조리 후 신속히 식혀 냉장 보관한 밥(실온에 오래 둔 밥은 사용하지 않음), 달걀 전체의 1/3, 파르메산, 버터, 버섯가루(선택), 마늘·양파가루 및 소금·후추를 한데 섞는다. 리소토는 이미 간이 되어 있으므로 소금을 줄인다."
+        },
+        {
+          "text": "허브 향을 원하면 다진 파슬리를 밥 반죽에 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Chochdoch by Swissmilk 원본 설명: 리소토 400g에 다진 파슬리 반 단을 섞는 허브 향 방식. 밥 3컵에 맞춰 소량 사용.",
+          "optional": true
+        },
+        {
+          "text": "밥을 한입 크기로 나눈 뒤 손바닥으로 편다. 모차렐라를 가운데 넣고 밥으로 치즈가 보이지 않도록 완전히 감싼다. 냉장고에서 30분 식혀 모양을 잡는다."
+        },
+        {
+          "text": "남긴 달걀을 풀어 밀가루, 달걀물, 빵가루 순서로 고루 묻힌다. 빵가루에 살짝 눌러 빈틈을 없앤다."
+        },
+        {
+          "text": "튀기기 전에 기본 175~177℃ 약 4분 또는 아래 170℃ 대안 가운데 한 가지를 고른다. 기본 방식이라면 깊은 냄비 높이 절반 미만의 기름을 175~177℃로 준비한다. 성인이 소량씩 조심히 넣어 약 4분씩 한 번만 튀긴다. 겉이 노릇해지고 중심온도 74℃ 이상인지 확인한다."
+        },
+        {
+          "text": "처음부터 저온 대안을 고른 경우 기본 튀김 대신 170℃에서 약 5~6분 한 번만 튀긴다. 온도와 시간은 크기에 따라 조절하고 속까지 뜨거운지 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Recipe30 원작 연결 정리: 170℃로 예열해 5~6분 튀기는 저온·조금 긴 시간 대안. 튀김 직전 손으로 둥글게 다듬음.",
+          "optional": true
+        },
+        {
+          "text": "채반 위에 꺼내 기름을 빼고 따뜻한 마리나라 소스와 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "치즈를 완전히 둘러싼 뒤 냉장 30분으로 모양을 고정한다."
+        },
+        {
+          "text": "170℃에서 조금 더 천천히 튀기는 대안은 조리 전에 선택한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Recipe30 원작 연결 정리: 170℃로 예열해 5~6분 튀기는 저온·조금 긴 시간 대안. 튀김 직전 손으로 둥글게 다듬음.",
+          "optional": true
+        },
+        {
+          "text": "밥 반죽에 다진 파슬리를 섞어 허브 향을 더하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Chochdoch by Swissmilk 원본 설명: 리소토 400g에 다진 파슬리 반 단을 섞는 허브 향 방식. 밥 3컵에 맞춰 소량 사용.",
+          "optional": true
+        }
+      ],
+      "handling": "남은 밥은 조리 후 1시간 내 신속히 냉장한 것만 사용하고, 24시간 이내에 조리하세요. 튀김은 성인이 합니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "meatball-marinara": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "우유 빵가루 반죽 팬에 구운 미트볼과 토마토소스",
+    "rankingMethod": "동일 팬 브라우닝 후 토마토소스 조림 유형의 확인 후보 조회수를 2026-12-30 비교. TOP1 제작자 공식 페이지의 110만 초과는 하한(정확 수치 아님). Giovanni 1132375는 익히지 않은 고기를 바로 소스에 넣는 방법이라 제외. Vincenzo 오븐 외 팬 조리 가능 명시. 파스타 중심·소스 없는 독립 미트볼 제외. 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ItURXZjQ5kg",
+        "author": "The Cooking Foodie",
+        "creatorId": "The Cooking Foodie",
+        "title": "Meatballs in Tomato Sauce Recipe",
+        "views": 1100000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://thecookingfoodie.com/recipe/meatballs-in-tomato-sauce-recipe/",
+        "videoUrl": "https://www.youtube.com/watch?v=ItURXZjQ5kg",
+        "recipeEvidenceUrl": "https://thecookingfoodie.com/recipe/meatballs-in-tomato-sauce-recipe/",
+        "primaryRecipeEvidence": "공식 자기 레시피 페이지가 원본 유튜브 ID에 직접 연결하며 110만 초과라는 하한 조회수 제시(정확 숫자 아님). 560g 다짐육, 양파 1개·파슬리 3T·마늘2·달걀1·빵가루42g·파프리카 1/2t·소금1t·후추1/2t·파르메산30g. 소스 양파1·마늘3·토마토600g·페이스트3T·물480ml·바질8장·소금1t·후추/파프리카 각1/2t. 우유 2~3T에 빵가루 불리는 선택을 기존 앱 감안 기본으로. 팬에 양면 색 내고 동일 팬 소스, 약불 20~30분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Y3d9Lg8oneU",
+        "author": "Vincenzo's Plate",
+        "creatorId": "Vincenzo's Plate",
+        "title": "How to Make ITALIAN MEATBALLS Like an Italian",
+        "views": 931713,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Y3d9Lg8oneU",
+        "videoUrl": "https://www.youtube.com/watch?v=Y3d9Lg8oneU",
+        "recipeEvidenceUrl": "https://videodb.org/how-to-make-italian-meatballs-like-an-italian/Y3d9Lg8oneU",
+        "primaryRecipeEvidence": "Vincenzo 원본 2021년 영상 전사: 당근·셀러리·양파의 소프리토를 곱게 갈아 반은 고기 반죽, 반은 소스에 사용하여 단맛과 풍미를 더함. 원본 1kg 당 당근 1개, 셀러리 1대. 오븐 및 팬에 얕게 굽는 선택 모두 언급. 조회수는 유튜브 색인 4일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "O5fKyO6zhso",
+        "author": "J. Kenji López-Alt",
+        "creatorId": "J. Kenji López-Alt",
+        "title": "Meatballs",
+        "views": 358801,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=O5fKyO6zhso",
+        "videoUrl": "https://www.youtube.com/watch?v=O5fKyO6zhso",
+        "recipeEvidenceUrl": "https://brightculinary.com/recipes/meatballs-in-tomato-sauce-15a61b/",
+        "primaryRecipeEvidence": "Kenji 원본 연결 시간표 1:30, 무향 분말 젤라틴 약 1큰술/고기 500g을 유제품·빵가루와 섞어 촉촉하게. 가정용 280g 기준 약 1.5작은술로 조정. 두 면 먼저 팬에 갈색을 내고 토마토소스에서 익히는 동일 유형. 조회수 원본 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "ground",
+            "name": "소고기 또는 소·돼지 혼합 다짐육",
+            "quantity": 280,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 1,
+            "unit": "개",
+            "usage": "반죽과 소스에 절반씩"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2.5,
+            "unit": "쪽",
+            "usage": "반죽에 2/5, 소스에 3/5"
+          },
+          {
+            "id": "parsley",
+            "name": "다진 파슬리",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "푼 달걀을 필요한 비율만 사용"
+          },
+          {
+            "id": "breadcrumbs",
+            "name": "빵가루",
+            "quantity": 21,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "parmesan",
+            "name": "파르메산",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 0.25,
+            "unit": "개",
+            "usage": "선택, 소프리토용",
+            "sourceRank": 2,
+            "evidenceNote": "Vincenzo 원본 2021년 영상 전사: 당근·셀러리·양파의 소프리토를 곱게 갈아 반은 고기 반죽, 반은 소스에 사용하여 단맛과 풍미를 더함. 원본 1kg 당 당근 1개, 셀러리 1대.",
+            "optional": true
+          },
+          {
+            "id": "celery",
+            "name": "셀러리",
+            "quantity": 0.25,
+            "unit": "대",
+            "usage": "선택, 소프리토용",
+            "sourceRank": 2,
+            "evidenceNote": "Vincenzo 원본 2021년 영상 전사: 당근·셀러리·양파의 소프리토를 곱게 갈아 반은 고기 반죽, 반은 소스에 사용하여 단맛과 풍미를 더함. 원본 1kg 당 당근 1개, 셀러리 1대.",
+            "optional": true
+          },
+          {
+            "id": "gelatin",
+            "name": "무향 분말 젤라틴",
+            "quantity": 1.5,
+            "unit": "작은술",
+            "usage": "선택, 우유에 충분히 불려 반죽",
+            "sourceRank": 3,
+            "evidenceNote": "Kenji 원본 연결 시간표 1:30, 무향 분말 젤라틴 약 1큰술/고기 500g을 유제품·빵가루와 섞어 촉촉하게. 가정용 280g 기준 약 1.5작은술로 조정.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "tomatoes",
+            "name": "무가당 토마토소스(또는 으깬 토마토홀)",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "paste",
+            "name": "토마토 페이스트",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 240,
+            "unit": "ml",
+            "usage": "소스 농도에 따라 나누어 사용"
+          },
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "팬에 굽기·소스에 나누고 필요시 추가"
+          },
+          {
+            "id": "basil",
+            "name": "바질잎",
+            "quantity": 4,
+            "unit": "장"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "반죽과 소스에 절반씩, 제품 염도에 맞게 조절"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "반죽과 소스에 절반씩"
+          },
+          {
+            "id": "paprika",
+            "name": "파프리카 가루",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "반죽과 소스에 절반씩"
+          },
+          {
+            "id": "chili",
+            "name": "홍고추",
+            "quantity": 0.25,
+            "unit": "개",
+            "usage": "선택, 아이용 생략",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "먼저 소프리토 선택 여부를 정한다. 기본 방식은 양파만 다져 반죽용·소스용으로 절반씩 나눈다."
+        },
+        {
+          "text": "반죽하기 전 소프리토를 선택하면 양파와 당근·셀러리를 함께 곱게 갈아 절반은 고기용, 절반은 소스용으로 둔다. 갈 때 필요하면 준비한 물을 조금 쓴다.",
+          "sourceRank": 2,
+          "evidenceNote": "Vincenzo 원본 2021년 영상 전사: 당근·셀러리·양파의 소프리토를 곱게 갈아 반은 고기 반죽, 반은 소스에 사용하여 단맛과 풍미를 더함. 원본 1kg 당 당근 1개, 셀러리 1대.",
+          "optional": true
+        },
+        {
+          "text": "젤라틴 미사용 기본 방식은 빵가루를 우유에 적셔 둔다. 젤라틴을 선택했다면 빵가루를 넣기 전 찬 우유와 준비한 물 일부에 분말을 충분히 불린 뒤 빵가루와 함께 사용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Kenji 원본 연결 시간표 1:30, 무향 분말 젤라틴 약 1큰술/고기 500g을 유제품·빵가루와 섞어 촉촉하게. 가정용 280g 기준 약 1.5작은술로 조정.",
+          "optional": true
+        },
+        {
+          "text": "다짐육에 양파의 반죽 분량(또는 선택한 소프리토), 불린 빵가루, 풀어 놓은 달걀, 파슬리, 반죽용 마늘·소금·후추·파프리카, 파르메산을 넣어 재료가 막 섞일 정도로만 버무린다."
+        },
+        {
+          "text": "미트볼을 지름 3~4cm가 되도록 균일하게 빚는다. 중불 팬에 준비한 기름 일부를 두르고 양쪽을 약 1분씩 노릇하게 굽고 덜어 놓는다."
+        },
+        {
+          "text": "같은 팬에 남은 기름을 두르고 소스용 양파 또는 소프리토를 중불 4~5분 볶는다. 소스용 마늘과 선택 홍고추를 넣어 2~3분 더 향을 낸다. 토마토소스, 페이스트, 남은 준비 물, 바질, 남은 소금·후추·파프리카를 섞고 끓인다."
+        },
+        {
+          "text": "소스가 끓으면 미트볼을 넣고 약불에서 뚜껑을 덮어 20~30분 조린다. 가끔 팬을 조심스럽게 흔들고 농도가 너무 묽으면 끝에 뚜껑을 열어 조절한다. 고기 중심 74℃ 이상 확인 후 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "빵가루를 우유에 불리고 지나치게 치대지 않아 부드럽게 만든다."
+        },
+        {
+          "text": "양파·당근·셀러리 소프리토를 고기와 소스에 나누면 풍미가 풍부해진다.",
+          "sourceRank": 2,
+          "evidenceNote": "Vincenzo 원본 2021년 영상 전사: 당근·셀러리·양파의 소프리토를 곱게 갈아 반은 고기 반죽, 반은 소스에 사용하여 단맛과 풍미를 더함. 원본 1kg 당 당근 1개, 셀러리 1대.",
+          "optional": true
+        },
+        {
+          "text": "무향 젤라틴은 우유와 함께 충분히 불려 섞는 촉촉한 반죽 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Kenji 원본 연결 시간표 1:30, 무향 분말 젤라틴 약 1큰술/고기 500g을 유제품·빵가루와 섞어 촉촉하게. 가정용 280g 기준 약 1.5작은술로 조정.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "club-sandwich": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "닭가슴살·베이컨·완숙 달걀 3장 식빵의 클래식 클럽샌드위치",
+    "rankingMethod": "2026-12-30 동일 3장 식빵/닭/베이컨/달걀 포함 원본 설명과 조회수 확인 후보 기준. Nicko 93028 및 고기서막 원본은 달걀 속 없음, Your Food Lab 240910은 베이컨 없음, Bruno는 두 장 버전 및 연어/오로라소스, Get Curried 정확 영상 JbtqEyv7e3E은 조회수 미확인 제외. No universal YouTube ranking.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "F0lnN4BDbLw",
+        "author": "Zdenek Pohlreich: The Prague Chef",
+        "creatorId": "Zdenek Pohlreich: The Prague Chef",
+        "title": "Club Sandwich: An Iconic Sandwich That Never Disappoints, Prague Chef's Recipe",
+        "views": 361753,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=F0lnN4BDbLw",
+        "videoUrl": "https://www.youtube.com/watch?v=F0lnN4BDbLw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=F0lnN4BDbLw",
+        "primaryRecipeEvidence": "원본 설명 1인분 식빵3장·닭가슴살100g·베이컨50g·달걀1개·오이 6조각·방울토마토 6조각·마요 3작은술·양상추2장·식용유1큰술·소금후추. 닭을 얇게 편 뒤 양면 굽고 베이컨, 달걀 프라이, 토스트 3층으로 조립. 영상 실제 재생 미확인; 원본 조회수 검색 색인 3일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "qCruHOO4IF0",
+        "author": "Chef Juju",
+        "creatorId": "Chef Juju",
+        "title": "Club Sandwich Poulet Mariné, Bacon & Crème d’Avocat 🥪 | Recette rapide et gourmande !",
+        "views": 24342,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qCruHOO4IF0",
+        "videoUrl": "https://www.youtube.com/watch?v=qCruHOO4IF0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=qCruHOO4IF0",
+        "primaryRecipeEvidence": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드. 동일한 식빵 3장·닭·베이컨·달걀·토마토·양상추 2층 샌드위치. 조회수 검색 색인 어제. 아보카도 크림은 기본 마요와 겹쳐 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mb7vHd78tNw",
+        "author": "Tim - Brot mit Ei",
+        "creatorId": "Tim - Brot mit Ei",
+        "title": "The best sandwich / club sandwich",
+        "views": 13975,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=mb7vHd78tNw",
+        "videoUrl": "https://www.youtube.com/watch?v=mb7vHd78tNw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=mb7vHd78tNw",
+        "primaryRecipeEvidence": "Tim 원본 설명: 1인 3단 닭가슴살 클럽에 건조 토마토 4개와 체더치즈 1장 사용. 신선 토마토 대신 소량 건조 토마토 선택. 원본 1인분 닭, 토스트3, 베이컨4, 달걀1, 치즈, 로메인, 건조 토마토, 직접 만든 굵은 머스터드 마요. 날달걀 마요나 반숙 달걀은 섞지 않음. 검색 색인 2주 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bread",
+            "name": "식빵",
+            "quantity": 6,
+            "unit": "장"
+          },
+          {
+            "id": "chicken",
+            "name": "닭가슴살",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "bacon",
+            "name": "베이컨",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "cucumber",
+            "name": "오이",
+            "quantity": 12,
+            "unit": "조각",
+            "usage": "얇게 썰기"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 12,
+            "unit": "조각",
+            "usage": "건조 토마토 선택 시 생토마토 일부 대체"
+          },
+          {
+            "id": "lettuce",
+            "name": "양상추",
+            "quantity": 4,
+            "unit": "장"
+          },
+          {
+            "id": "drytomato",
+            "name": "건조 토마토",
+            "quantity": 8,
+            "unit": "개",
+            "usage": "선택, 생토마토 일부 대신",
+            "sourceRank": 3,
+            "evidenceNote": "Tim 원본 설명: 1인 3단 닭가슴살 클럽에 건조 토마토 4개와 체더치즈 1장 사용. 신선 토마토 대신 소량 건조 토마토 선택.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "시판 살균 제품"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "닭·베이컨·달걀 조리용"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "oliveoil",
+            "name": "올리브오일",
+            "quantity": 2,
+            "unit": "작은술",
+            "usage": "선택, 닭 밑간용",
+            "sourceRank": 2,
+            "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+            "optional": true
+          },
+          {
+            "id": "mustard",
+            "name": "머스터드",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 닭 밑간용",
+            "sourceRank": 2,
+            "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+            "optional": true
+          },
+          {
+            "id": "paprika",
+            "name": "파프리카 가루",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 닭 밑간용",
+            "sourceRank": 2,
+            "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+            "optional": true
+          },
+          {
+            "id": "oregano",
+            "name": "오레가노",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 닭 밑간용",
+            "sourceRank": 2,
+            "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오이, 토마토를 얇게 썰고 양상추를 씻어 물기를 없앤다. 건조 토마토를 선택할 때는 생토마토 일부를 덜어 둔다."
+        },
+        {
+          "text": "건조 토마토는 기름 또는 수분을 제거하고 잘게 썰어 생토마토 일부 대신 곁들인다.",
+          "sourceRank": 3,
+          "evidenceNote": "Tim 원본 설명: 1인 3단 닭가슴살 클럽에 건조 토마토 4개와 체더치즈 1장 사용. 신선 토마토 대신 소량 건조 토마토 선택.",
+          "optional": true
+        },
+        {
+          "text": "닭가슴살을 얇고 고르게 펼쳐 소금·후추로 밑간한다. 선택한 경우에만 올리브오일, 머스터드, 파프리카 가루, 오레가노, 후추를 섞어 먼저 닭에 발라 둔다.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+          "optional": true
+        },
+        {
+          "text": "팬에서 베이컨을 바삭하게 굽고 접시에 덜어 놓는다. 준비한 기름 일부로 닭의 양면을 중불에서 2~3분씩 익힌 뒤 가장 두꺼운 부분이 74℃ 이상인지 확인한다. 두꺼우면 시간을 더 늘린다."
+        },
+        {
+          "text": "달걀은 남은 기름을 두른 팬에서 앞뒤로 굽고 흰자와 노른자가 모두 단단하게 익었는지 확인한다. 식빵은 팬 또는 토스터에서 양면 노릇하게 구운 뒤 살짝 식힌다."
+        },
+        {
+          "text": "식빵마다 마요네즈를 얇게 바른다. 바닥 빵에 양상추·오이·토마토와 베이컨 일부·달걀을 얹고 가운데 빵을 덮는다. 다시 양상추·오이·토마토·닭·남은 베이컨을 얹은 뒤 마지막 빵을 덮는다."
+        },
+        {
+          "text": "작은 꼬치로 층을 고정해 대각선으로 자른다. 먹기 전에 꼬치는 반드시 제거한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "닭을 얇게 펴서 고르게 익히고 재료의 물기를 제거해 빵의 눅눅함을 줄인다."
+        },
+        {
+          "text": "머스터드·파프리카·오레가노로 닭에 밑간하는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef Juju 원본 설명: 닭고기 1인분에 올리브유 1작은술, 머스터드·파프리카·오레가노 각 1/2작은술, 후추를 넣은 선택 마리네이드.",
+          "optional": true
+        },
+        {
+          "text": "건조 토마토를 생토마토 일부 대신 써 농축된 맛을 더하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Tim 원본 설명: 1인 3단 닭가슴살 클럽에 건조 토마토 4개와 체더치즈 1장 사용. 신선 토마토 대신 소량 건조 토마토 선택.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

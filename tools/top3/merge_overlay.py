@@ -32,6 +32,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'gyeran-jjim': {'간단해요리 Gandan_Yori': 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'aglio-e-olio': {"Vincenzo's Plate": '빈첸초', "Nico's Recipes": '니코'}, 'arrabbiata': {'Chef Stefano Barbato': '스테파노', "Vincenzo's Plate": '빈첸초'}, 'curry-udon': {'Just One Cookbook': '나미', 'JapaneseCooking101': '일본요리101'}, 'ramyeon': {'하루한끼 one meal a day': '하루한끼'}, 'jjajang-ramyeon': {'Making simple Korean food': '자취요리신', 'YAMMoo': '얌무'}, 'jjamppong': {'Chung’s K Food': '청스', 'Mrs. Culinary': '미세스'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'yang-gocchi': {'曼食慢语 Amanda Tastes': '아만다', 'Souped Up Recipes': '맨디'}, 'hui-guorou': {'Chinese Cooking Demystified': 'CCD', "Yi's Sichuan Kitchen": 'Yi'}, 'xiaolongbao': {"Nick's Kitchen": '닉', 'Souped Up Recipes': '맨디'}, 'egg-fried-rice': {'Spice Eats': '스파이스이츠', 'Made With Lau': '라우'}, 'okonomiyaki': {'上沼恵美子ちゃんねる': '에미코', 'Just One Cookbook': '나미'}, 'sukiyaki': {'Just One Cookbook': '나미', 'TabiEats': '타비이츠'}, 'shoyu-ramen': {"Marion's Kitchen": '마리온', 'Ethan Chlebowski': '에단'}, 'tendon': {"CHEF'S LABO | Cook at home like a PRO": '셰프라보', 'Japanese Cooking 101': '쿠킹101'}, 'katsudon': {'Adam Liaw': '애덤'}, 'arancini': {'Chochdoch by Swissmilk': 'Chochdoch', 'Recipe30': '레시피30'}, 'meatball-marinara': {"Vincenzo's Plate": '빈첸초', 'J. Kenji López-Alt': '켄지'}, 'club-sandwich': {'Chef Juju': '주주', 'Tim - Brot mit Ei': '팀'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
