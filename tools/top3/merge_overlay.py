@@ -5,6 +5,9 @@ import argparse, copy, json, pathlib, re, sys
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
 from validate_verified_overlay import validate, MANIFEST
 PREFIX='window.APP_DATA = '
+# Recipe-only attribution display aliases; original source titles and author strings stay intact.
+DISPLAY_AUTHOR = {'추추의 한끼식사': '추추', '추추': '추추', '1분요리 뚝딱이형': '뚝딱', '뚝딱이형': '뚝딱', '은수저': '은수저', '류수영': '어남', '어남선생': '어남', '어남선생 류수영': '어남', '어남선생 류수영 (KBS Entertain)': '어남', '어남선생(류수영) / KBS Entertain': '어남', '요리왕비룡': '비룡', '요리왕비룡 셰프TV': '비룡', '김대석 셰프TV': '김대석', '김진순 점심시간': '김진순', '망치 Maangchi': '망치', 'Maangchi 망치': '망치', 'Maangchi': '망치', '킴서울 Kim seoul': '킴서울', 'Cooking tree 쿠킹트리': '쿠킹트리', '신나는셰프 김선영': '김선영', '라비키친 Rabikitchen': '라비키친', '김진옥요리가좋다': '김진옥', '임성근 임짱TV': '임성근', '여경옥 옥사부TV': '여경옥', '쿡피아 Cookpia': '쿡피아', '오메추 : 오늘의 메뉴를 추천합니다': '오메추', '손맛비법tv': '손맛비법', '맛난메뉴 Delicious menu': '맛난메뉴', '아줌마 Ajumma': '아줌마', '집밥이좋다 Korean food recipe': '집밥이좋다', '윤이련 50년 요리비결': '윤이련', '유귀열 (EBS 최고의 요리비결)': '유귀열', '원영호 셰프 (알토란)': '원영호', '알토란 맛자랑 조민수': '조민수', '착한밥상TV GoodTableTV': '착한밥상', '카페동이 오늘의 밥상': '카페동이', '반디Bandi': '반디', '정이지쿡 요리를 쉽게': '정이지쿡', '최주부 Choi JuBu': '최주부', '한식집 Korean cuisine': '한식집', 'Soon Cook TV (순쿡)': '순쿡', 'Tarika Singh / Get Curried': 'Tarika Singh', 'Chef Jean-Pierre': 'Jean-Pierre', 'Chef Jack Ovens': 'Jack Ovens', "Let's Celebrate TV": "Let's Celebrate", 'Island Vibe Cooking': 'Island Vibe', '여가네 여경래·박은영 셰프': '여경래·박은영'}
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
@@ -25,10 +28,11 @@ def merge(data, overlay, validator=validate):
         time=int(m.group(2) or m.group(1))
         def label(row):
             rank=row.get('sourceRank')
-            return src[rank-1]['author'] if rank in (2,3) else ''
+            return DISPLAY_AUTHOR.get(src[rank-1]['author'], src[rank-1]['author']) if rank in (2,3) else ''
         def prose(row):
             note=label(row)
-            return row['text']+(' ('+note+')' if note else '')
+            text=row['text'].replace('(추추 기본)','(추추)')
+            return text+(' ('+note+')' if note else '')
         groups={}; comb={}
         for group,cardgroup in [('main','ing'),('sauce','sauce')]:
             groups[group]=[]; comb[cardgroup]=[]
