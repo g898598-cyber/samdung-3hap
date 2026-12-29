@@ -24399,5 +24399,1001 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "dongpoyuk": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "입에서 녹는 동파육",
+    "rankingMethod": "2026-12-29 KST 공개 검색 색인 원본 후보 조회수 비교(색인 시점 상이), 동파육 동일 유형 영상 Spice N' Pans 3,023,900 > Chef John/Taste Show 1,296,419 > ieatishootipost 510,388. 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "YGxhoOmeuOQ",
+        "author": "Spice N' Pans",
+        "creatorId": "Spice N' Pans",
+        "title": "Melt In Your Mouth Pork Belly That Makes U Go Mmm! Dong Po Rou 东坡肉 Chinese Braised Pork Belly Recipe",
+        "views": 3023900,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2020-11-27",
+        "sourceUrl": "https://www.youtube.com/watch?v=YGxhoOmeuOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=YGxhoOmeuOQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=YGxhoOmeuOQ",
+        "primaryRecipeEvidence": "오늘 색인 원본 설명. 4~6인 통삼겹 700g, 소흥주2T와 생강 데치기; 대파1, 생강30g, 황설탕50g, 월계수2장, 계피1, 팔각1, 백미주250ml, 소흥주4T, 연간장125ml, 노두유4T, 고기 잠길 물. 기름에 굽지 않고 데친 뒤 저온 조림.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "wXFW8t303DM",
+        "author": "Taste Show / Chef John Zhang",
+        "creatorId": "Chef John Zhang",
+        "title": "How to Make Chinese Braised Pork Belly l 東坡肉",
+        "views": 1296419,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2018-08-28",
+        "sourceUrl": "https://www.youtube.com/watch?v=wXFW8t303DM",
+        "videoUrl": "https://www.youtube.com/watch?v=wXFW8t303DM",
+        "recipeEvidenceUrl": "https://m.tastelife.tv/recipe/braised-pork-belly-dong-po-rou_568.html",
+        "primaryRecipeEvidence": "지난주 색인. 같은 셰프 공식 레시피 3~4단계: 죽망 위 파 생강, 껍질 아래, 약불 90분 조림 후 찜 2시간. 죽망 위 향채 깔기만 비법으로 채용하며 긴 추가 찜은 생략.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mbdqKfbS8dk",
+        "author": "ieatishootipost",
+        "creatorId": "ieatishootipost",
+        "title": "Dong Po Rou (Soy Sauce Pork Belly) Recipe - with Kikkoman",
+        "views": 510388,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2021-03-05",
+        "sourceUrl": "https://www.youtube.com/watch?v=mbdqKfbS8dk",
+        "videoUrl": "https://www.youtube.com/watch?v=mbdqKfbS8dk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=mbdqKfbS8dk",
+        "primaryRecipeEvidence": "지난주 색인 원본 설명 15단계: 조림 국물을 체에 걸러 절반 정도로 감량해 고기에 붓는다. 소스 농도 보며 졸이는 단계만 활용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "110~150분",
+      "difficulty": "어려움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "껍질 붙은 통삼겹살",
+            "quantity": 700,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 45,
+            "unit": "g",
+            "usage": "데침용 1/3, 조림용 2/3로 나누기"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "bokchoy",
+            "name": "청경채",
+            "quantity": 4,
+            "unit": "포기",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "shaoxing",
+            "name": "소흥주(중국 조리용 청주)",
+            "quantity": 90,
+            "unit": "ml",
+            "usage": "데침용 1/3, 조림용 2/3로 나누기"
+          },
+          {
+            "id": "ricewine",
+            "name": "중국 백미주(쌀술)",
+            "quantity": 250,
+            "unit": "ml"
+          },
+          {
+            "id": "soy",
+            "name": "연간장",
+            "quantity": 125,
+            "unit": "ml"
+          },
+          {
+            "id": "darksoy",
+            "name": "노두유",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "sugar",
+            "name": "빙당 또는 황설탕",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "bay",
+            "name": "월계수잎",
+            "quantity": 2,
+            "unit": "장"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계피 스틱",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "anise",
+            "name": "팔각",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 500,
+            "unit": "ml",
+            "usage": "조림용 기본량, 고기가 잠기게 조절; 데침용 물 별도"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "통삼겹살은 냄비에 넣기 적당한 크기로 썬다. 고기와 데침용 생강, 소흥주를 잠길 만큼 찬물에 넣고 끓인다. 10~15분 정도 데쳐 거품을 걷어낸 뒤 건져 물기를 제거한다. 데친 물은 버린다."
+        },
+        {
+          "text": "깊은 냄비 바닥에 식품용 죽망을 놓고 대파와 조림용 생강을 깐다. 고기를 껍질이 아래로 향하게 올린다. 죽망을 쓰면 고기가 바닥에 직접 닿는 것을 줄일 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef John 공식 레시피 3단계: 죽망 위 파·생강, 껍질 아래."
+        },
+        {
+          "text": "조림용 소흥주, 백미주, 연간장, 노두유, 설탕, 월계수잎, 계피, 팔각을 넣는다. 물은 고기가 거의 잠길 때까지 붓는다. 중불로 끓이다가 끓기 시작하면 약불로 줄인다."
+        },
+        {
+          "text": "뚜껑을 덮고 90~120분 약하게 끓인다. 중간에 바닥이 눋지 않는지 확인하고 국물이 부족하면 뜨거운 물을 보충한다. 젓가락이 힘들이지 않고 들어갈 만큼 부드러워질 때까지 익힌다. 시간은 냄비와 고기 크기에 따라 가감한다."
+        },
+        {
+          "text": "익은 고기를 먼저 조심스럽게 건진다. 조림 국물은 체에 걸러 향신료와 뜬 기름을 덜어낸 후 필요한 양만 별도 팬에서 졸인다. 윤기 있게 걸쭉해지면 멈추고 이미 짠 소스는 더 졸이지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "ieatishootipost 원본 설명의 15단계 소스 체에 거르기 및 따로 졸이기. 과도한 농축 제외."
+        },
+        {
+          "text": "청경채를 곁들일 때는 씻고 끓는 물에 짧게 데쳐 건진다. 고기를 그릇에 담고 소스를 적당량 끼얹어 낸다. 조림에 술이 사용되므로 무알코올 조리가 필요한 경우 별도 레시피를 사용한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "기름에 따로 굽지 않고 데친 고기를 약불로 천천히 조리는 것이 기본이다."
+        },
+        {
+          "text": "냄비에 식품용 죽망을 깔고 파와 생강을 놓아 고기 껍질이 바닥에 눌어붙지 않도록 한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Chef John 공식 레시피 죽망과 파·생강 배치."
+        },
+        {
+          "text": "향신료와 기름을 거른 조림 국물을 별도로 졸이면 완성 고기를 오래 다시 가열하지 않아도 된다. 간을 보며 농도를 맞춘다.",
+          "sourceRank": 3,
+          "evidenceNote": "ieatishootipost 원본 설명 15단계."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "padthai": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "새우와 쌀국수 타마린드 팟타이",
+    "rankingMethod": "새우 팟타이 원본 3개 확인 후보 조회수 스냅샷. 1위 YouTube 공개 검색 크롤 3일 전, 2위 BrightCulinary 지난달 집계(830.6K), 3위 ChefChef 지난달 집계. 닭고기 중심 영상 및 같은 크리에이터 중복 제외; 전세계 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "kBBnBF3sOws",
+        "author": "Pailin's Kitchen",
+        "creatorId": "Pailin's Kitchen",
+        "title": "My BEST Authentic Pad Thai Recipe ผัดไทยกุ้งสด - Hot Thai Kitchen",
+        "views": 2264046,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=kBBnBF3sOws",
+        "videoUrl": "https://www.youtube.com/watch?v=kBBnBF3sOws",
+        "recipeEvidenceUrl": "https://hot-thai-kitchen.com/best-pad-thai/",
+        "primaryRecipeEvidence": "원작자 카드 2인: 쌀국수115g, 건새우2큰술, 마늘3쪽, 샬롯1/4컵, 압착두부85g, 단무지3큰술, 기름3큰술, 새우10, 달걀2, 숙주120g, 부추70g, 땅콩1/4컵, 라임1, 팜설탕35g, 물45ml, 타마린드3~4큰술, 피시소스2큰술.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "l1GnRockuQw",
+        "author": "Brian Lagerstrom",
+        "creatorId": "Brian Lagerstrom",
+        "title": "Authentic-ish Pad Thai at Home",
+        "views": 830600,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://brightculinary.com/recipes/pad-thai-dcbed3/",
+        "videoUrl": "https://www.youtube.com/watch?v=l1GnRockuQw",
+        "recipeEvidenceUrl": "https://brianlagerstrom.com/recipes/pad-thai/",
+        "primaryRecipeEvidence": "달걀 별도 볶아서 새우 접시에 빼두고 면을 볶은 후 재투입. 원본 설명 및 스크립트 7:03 지원.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "oPXfLnb8pFo",
+        "author": "Marion Grasby",
+        "creatorId": "Marion Grasby",
+        "title": "Street Food-Style Pad Thai",
+        "views": 350009,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.chefchef.app/en/recipe/Pad-Thai-oPXfLnb8pFo",
+        "videoUrl": "https://www.youtube.com/watch?v=oPXfLnb8pFo",
+        "recipeEvidenceUrl": "https://www.marionskitchen.com/street-food-style-pad-thai/",
+        "primaryRecipeEvidence": "원작자 카드의 embedded ID 일치. 두꺼운 쌀국수 사용 시 불린 뒤 끓는 물에 약 2분 짧게 데쳐 볶는 선택지. 제목은 공식 레시피 카드 제목이며 유튜브 표시 원본 제목은 직접 미확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "70~80분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice-noodle",
+            "name": "팟타이용 건쌀국수",
+            "quantity": 115,
+            "unit": "g"
+          },
+          {
+            "id": "shrimp",
+            "name": "중간 크기 새우",
+            "quantity": 10,
+            "unit": "마리"
+          },
+          {
+            "id": "dried-shrimp",
+            "name": "건새우",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 3,
+            "unit": "쪽"
+          },
+          {
+            "id": "shallot",
+            "name": "다진 샬롯",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "tofu",
+            "name": "단단한 압착 두부",
+            "quantity": 85,
+            "unit": "g"
+          },
+          {
+            "id": "pickled-radish",
+            "name": "태국식 달콤한 절임 무",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "없으면 잘게 썬 단무지 또는 생략"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "bean-sprout",
+            "name": "숙주",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": 70,
+            "unit": "g"
+          },
+          {
+            "id": "peanut",
+            "name": "볶은 땅콩",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "lime",
+            "name": "라임",
+            "quantity": 1,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "palm-sugar",
+            "name": "팜설탕",
+            "quantity": 35,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 45,
+            "unit": "ml"
+          },
+          {
+            "id": "tamarind",
+            "name": "태국식 타마린드 페이스트",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "표시량부터 넣고, 덜 시면 그 양의 최대 1/3 추가"
+          },
+          {
+            "id": "fish-sauce",
+            "name": "피시소스",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "건고추가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "취향껏",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "건쌀국수는 실온 물에 약 1시간 담가 중심까지 잘 휘어지면 건져 물기를 뺀다. 두부는 깍둑썰고, 건새우와 샬롯·마늘·절임 무는 잘게 썬다. 부추는 5cm 길이로 자른다."
+        },
+        {
+          "text": "두꺼운 쌀국수라서 불린 후에도 질기다면 끓는 물에 약 2분 데쳐 바로 건지고 볶는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Marion 공식 카드의 두꺼운 면 대안",
+          "optional": true
+        },
+        {
+          "text": "작은 냄비에 팜설탕을 중불에서 녹여 갈색이 돌면 물을 조심스럽게 넣어 더 타지 않게 한다. 타마린드와 피시소스를 섞고 불을 끈 뒤 굳은 설탕까지 녹인다."
+        },
+        {
+          "text": "웍을 센불에 달군 뒤 식용유 일부를 두르고 손질한 새우를 양면 노릇하게 굽는다. 살이 불투명해지고 완전히 익으면 따로 건진다."
+        },
+        {
+          "text": "같은 웍에 달걀을 따로 부쳐 접시에 빼 두면 면을 볶는 중 달걀이 부서지거나 면이 퍼지는 것을 줄일 수 있다. 이 방법을 선택하면 뒤 단계에서 달걀을 새로 넣지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Brian 공식 레시피와 7:03 설명",
+          "optional": true
+        },
+        {
+          "text": "중불에서 남은 기름 일부와 준비한 두부·샬롯·마늘·건새우·절임 무·고추가루를 볶아 향을 낸다. 불린 쌀국수와 소스를 붓고 잘 버무리다가 면이 소스를 흡수하도록 익힌다. 면이 질기면 물을 조금 보태어 익힌다."
+        },
+        {
+          "text": "면을 한쪽으로 밀어 남은 기름을 조금 넣고 달걀을 깨뜨려 익힌 뒤 면을 덮어 20~30초 두고 섞는다. 미리 달걀을 익힌 방법이라면 그 달걀만 넣는다."
+        },
+        {
+          "text": "숙주, 부추, 볶은 땅콩 일부와 새우를 합쳐 짧게 볶고 불을 끈다. 접시에 담고 남은 땅콩과 라임을 곁들인다. 3인 이상은 웍이 붐비지 않도록 2인분 정도씩 나누어 볶는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "팜설탕을 녹여 갈색이 되면 물을 넣고 타마린드·피시소스를 섞어 단맛과 신맛이 살아 있는 소스를 만든다."
+        },
+        {
+          "text": "달걀을 별도로 익혀 두었다가 면 볶기가 끝날 무렵 합치면 초보자도 면의 익힘을 조절하기 편하다.",
+          "sourceRank": 2,
+          "evidenceNote": "Brian Lagerstrom 달걀 별도 조리",
+          "optional": true
+        },
+        {
+          "text": "두꺼운 면은 불린 뒤 2분가량 데쳤다가 볶아 질긴 중심을 없앤다. 얇고 잘 불린 면은 데치지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Marion Grasby 공식 카드",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tomyum-kung": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "새콤 얼큰 똠얌꿍",
+    "rankingMethod": "2026-12-29 공개 검색의 원본 YouTube 색인 조회수 비교. 전체 플랫폼 전수 순위 아님; actual playback 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "hXaaZiMgvgI",
+        "author": "Pailin's Kitchen",
+        "creatorId": "Pailin's Kitchen",
+        "title": "Tom Yum Goong Recipe ต้มยำกุ้ง - Hot Thai Kitchen!",
+        "views": 3376766,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2013-06-05",
+        "sourceUrl": "https://www.youtube.com/watch?v=hXaaZiMgvgI",
+        "videoUrl": "https://www.youtube.com/watch?v=hXaaZiMgvgI",
+        "recipeEvidenceUrl": "https://hot-thai-kitchen.com/tom-yum-goong/",
+        "primaryRecipeEvidence": "원작자 공식 게시물은 3백만 조회 OG 명시 및 2025 개정 레시피 4인분: 새우 12~15, 육수960ml, 레몬그라스2, 잎6, 갈랑갈8조각, 버섯7oz, 남프릭파오 1/4컵, 피시소스3T, 라임즙 1/2컵, 설탕1t. 새우 껍질/머리 볶은 뒤 육수. 색인 어제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "lCmAvdvRC3U",
+        "author": "Mark Wiens",
+        "creatorId": "Mark Wiens",
+        "title": "Authentic Tom Yum Soup Recipe | Thai Recipes by Mark Wiens (มาร์ค วีนส์)",
+        "views": 640532,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2014-08-14",
+        "sourceUrl": "https://www.youtube.com/watch?v=lCmAvdvRC3U",
+        "videoUrl": "https://www.youtube.com/watch?v=lCmAvdvRC3U",
+        "recipeEvidenceUrl": "https://www.eatingthaifood.com/tom-yum-soup-recipe/",
+        "primaryRecipeEvidence": "공식 레시피 및 영상 설명의 통마늘 5쪽/2L, 마늘 추가, 맑은 형태 유지. 색인 어제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "4IMv6bpwXss",
+        "author": "CiCi Li, Asian Home Cooking",
+        "creatorId": "CiCi Li, Asian Home Cooking",
+        "title": "Thai Hot and Sour Soup w/ Shrimp (Tom Yum Goong Recipe)—Authentic Taste at Home!",
+        "views": 11151,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2021-11-05",
+        "sourceUrl": "https://www.youtube.com/watch?v=4IMv6bpwXss",
+        "videoUrl": "https://www.youtube.com/watch?v=4IMv6bpwXss",
+        "recipeEvidenceUrl": "https://cicili.tv/tom-yum-goong-recipe/",
+        "primaryRecipeEvidence": "2인분 원본, 새우 머리 육수를 면포로 거름. 잔껍질 걸러내기 선택. 조회수 색인 2개월 전으로 최신치 보장 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30~40분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "shrimp",
+            "name": "머리·껍질 있는 새우",
+            "quantity": 7,
+            "unit": "마리"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 510,
+            "unit": "ml"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "lemongrass",
+            "name": "레몬그라스",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "limeleaf",
+            "name": "마크룻 라임 잎",
+            "quantity": 3,
+            "unit": "장"
+          },
+          {
+            "id": "galangal",
+            "name": "갈랑갈",
+            "quantity": 4,
+            "unit": "조각"
+          },
+          {
+            "id": "chili",
+            "name": "태국 고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "mushroom",
+            "name": "느타리버섯",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "통마늘",
+            "quantity": 1,
+            "unit": "쪽",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Mark 원작 물2L당 통마늘5쪽에서 480ml 환산"
+          },
+          {
+            "id": "cilantro",
+            "name": "고수",
+            "quantity": 0.5,
+            "unit": "줌",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "prikpao",
+            "name": "남프릭파오(태국 볶은 고추 페이스트)",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "fishsauce",
+            "name": "피시소스",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "limejuice",
+            "name": "라임즙",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "새우 머리와 껍질을 떼어 육수용으로 남기고 내장을 제거한다. 냄비에 식용유를 두르고 머리와 껍질을 중강불에서 붉어질 때까지 눌러 볶는다. 물을 붓고 바닥의 갈색 풍미를 긁어 5분 끓인다."
+        },
+        {
+          "text": "머리와 껍질을 건져 육수를 면포에 한 번 걸러 잔껍질을 제거한다. 육수량이 너무 줄면 표시된 물 분량을 참고해 소량 보충한다.",
+          "sourceRank": 3,
+          "evidenceNote": "CiCi Li 공식 조리법에서 새우 머리 육수를 면포로 거름."
+        },
+        {
+          "text": "레몬그라스 밑동을 두드리고 갈랑갈은 얇게 썬다. 라임 잎은 가운데 잎맥을 떼고 찢는다. 고추와 버섯, 향채를 육수에 넣고 5분 끓인다. 향채는 씹어 먹지 않는다."
+        },
+        {
+          "text": "마늘 향을 더하고 싶으면 향채와 함께 통마늘을 넣고 끓인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mark Wiens 원작은 육수 향채와 통마늘 함께 끓임, TOP1에는 마늘 없음."
+        },
+        {
+          "text": "국물 조금에 남프릭파오를 풀어 냄비에 넣고 피시소스로 간한다. 새우를 넣고 끓여 약 30~50초 뒤 불을 끄고 잔열에 익힌다. 새우가 전체적으로 불투명해지고 속까지 익지 않았다면 약불로 추가 가열한다."
+        },
+        {
+          "text": "불을 끈 상태에서 라임즙을 넣고 맛본다. 지나치게 시면 설탕을 조금씩 넣어 균형을 맞춘다. 고수를 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "남프릭파오를 뜨거운 육수에 먼저 풀면 뭉치지 않는다. 즉석 똠얌 페이스트와 구별한다."
+        },
+        {
+          "text": "향채를 끓일 때 통마늘도 넣으면 다른 향이 더해진다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mark 원작 향채+마늘"
+        },
+        {
+          "text": "새우 머리 육수를 면포에 걸러 껍질 조각을 없앤다.",
+          "sourceRank": 3,
+          "evidenceNote": "CiCi Li 원작 면포 여과"
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pho": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "베트남 국민 쌀국수 (맑은 소고기 육수)",
+    "rankingMethod": "2026-12-29 공개 검색의 원본 YouTube 색인 조회수 비교. 전체 플랫폼 전수 순위 아님; actual playback 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "5bIjDYEs6Qc",
+        "author": "Helen's Recipes (Vietnamese Food)",
+        "creatorId": "Helen's Recipes (Vietnamese Food)",
+        "title": "PHO BO - Vietnamese Beef Noodle Soup Recipe | Helen's Recipes",
+        "views": 4979881,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2012-06-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=5bIjDYEs6Qc",
+        "videoUrl": "https://www.youtube.com/watch?v=5bIjDYEs6Qc",
+        "recipeEvidenceUrl": "https://helenrecipes.com/recipe-39-pho/",
+        "primaryRecipeEvidence": "영상 설명 8인분, 원작자 공식 글 8~12인분 5L 물, 뼈1~3kg, 소고기500g, 양파 육수/향/고명 각1, 생강2덩이, 팔각3, 계피2, 흑카다멈2~3, 건면1kg, 얇은 고기300g, 파4, 숙주500g. 원본 면 5~15분 불리기·10~20초 데침, 뼈 초벌5~10분. 색인 어제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Ora5d3OFPhA",
+        "author": "Quang Tran",
+        "creatorId": "Quang Tran",
+        "title": "Small Batch Vietnamese Beef Pho Recipe",
+        "views": 222538,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2021-09-01",
+        "sourceUrl": "https://www.youtube.com/watch?v=Ora5d3OFPhA",
+        "videoUrl": "https://www.youtube.com/watch?v=Ora5d3OFPhA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Ora5d3OFPhA",
+        "primaryRecipeEvidence": "원작 설명 7L 육수, 4~5시간 익힌 뒤 말린 오렌지껍질 및 향신료를 넣고 불 끈 상태 15분 우림. 오렌지껍질 소량만 선택 추가. 색인 5일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "bGMIsiKnTz4",
+        "author": "Seonkyoung Longest",
+        "creatorId": "Seonkyoung Longest",
+        "title": "Pho Bo (Vietnamese Beef Noodle Soup Recipe)",
+        "views": 121979,
+        "checkedAt": "2026-12-29",
+        "publishedAt": "2012-08-12",
+        "sourceUrl": "https://www.youtube.com/watch?v=bGMIsiKnTz4",
+        "videoUrl": "https://www.youtube.com/watch?v=bGMIsiKnTz4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=bGMIsiKnTz4",
+        "primaryRecipeEvidence": "원본 설명 4인분, 고수 줄기 4인치 길이 한 줌을 향신료 주머니에 담아 육수에 넣음. 고수 줄기만 선택 추가. 색인 2일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "150~180분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bones",
+            "name": "소 사골·도가니뼈",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "beef",
+            "name": "소고기 사태 또는 양지",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "thinbeef",
+            "name": "얇게 썬 소고기",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 1250,
+            "unit": "ml"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.75,
+            "unit": "개"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 0.5,
+            "unit": "덩이"
+          },
+          {
+            "id": "noodles",
+            "name": "납작한 쌀국수 건면",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "sprouts",
+            "name": "숙주",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "herbs",
+            "name": "타이바질 또는 고수",
+            "quantity": 1,
+            "unit": "줌",
+            "optional": true
+          },
+          {
+            "id": "cilantrostems",
+            "name": "고수 줄기",
+            "quantity": 0.5,
+            "unit": "줌",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Seonkyoung 원작 4인분 한 줌을 반으로 환산"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.75,
+            "unit": "작은술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.75,
+            "unit": "작은술"
+          },
+          {
+            "id": "star",
+            "name": "팔각",
+            "quantity": 0.75,
+            "unit": "개"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계피 스틱",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "cardamom",
+            "name": "흑카다멈",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "lime",
+            "name": "라임",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "orange",
+            "name": "말린 오렌지 껍질",
+            "quantity": 1,
+            "unit": "조각",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Quang 원작은 정량 미표기, 2인분 작은 조각 1개 가정 편집"
+          },
+          {
+            "id": "fishsauce",
+            "name": "피시소스",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "찬물에 소뼈를 담고 끓여 5~10분 초벌한다. 첫 물은 버리고 뼈와 냄비를 깨끗이 헹군다."
+        },
+        {
+          "text": "깨끗한 냄비에 뼈, 사태, 물, 양파의 1/3, 소금과 설탕을 넣어 끓인다. 기포가 올라오면 중약불로 낮추고 거품을 건져내며 뚜껑 없이 2시간 끓인다. 물은 증발하면 보충한다."
+        },
+        {
+          "text": "양파의 1/3과 생강은 팬에서 그을리고 검게 탄 부분을 제거한다. 팔각·계피·흑카다멈은 볶아 향을 내고 구운 향채와 향신료를 육수에 넣는다."
+        },
+        {
+          "text": "고수 줄기가 있다면 향신료 주머니에 함께 담는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Seonkyoung 원작 고수 줄기를 주머니에 넣어 끓임",
+          "optional": true
+        },
+        {
+          "text": "사태가 부드러워지면 건져 찬물에 5분 담갔다 물기를 닦아 얇게 썬다. 양파와 향신료를 건져 맑은 국물을 유지한다. 짠맛은 피시소스나 소금으로 조금씩 맞춘다."
+        },
+        {
+          "text": "선택으로 말린 오렌지 껍질 작은 조각을 넣고 불을 끈 채 15분 우린 뒤 건진다. 오래 끓이지 않고 향이 충분하면 즉시 제거한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Quang 원작 설명 마지막 15분 오렌지 껍질과 향신료 우림"
+        },
+        {
+          "text": "쌀국수는 제품 설명에 맞게 불리고 익힌다. 숙주는 뜨거운 물에 데친 뒤 물기를 뺀다. 남은 양파를 얇게 썰어 찬물에 담가 매운맛을 뺀다."
+        },
+        {
+          "text": "생고기 얇은 슬라이스는 별도로 끓는 육수에 넣어 충분히 익혀 건진다. 면에 사태·얇은 고기·숙주·양파·파를 올리고 뜨거운 육수를 붓는다. 라임과 타이바질 또는 고수를 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "뼈 초벌 물을 버리고 약한 불에 뚜껑 없이 끓이면 국물이 탁해지는 것을 줄인다."
+        },
+        {
+          "text": "말린 오렌지 껍질은 선택해서 마지막에 짧게 우린다.",
+          "sourceRank": 2,
+          "evidenceNote": "Quang 원작 마무리 15분 우림"
+        },
+        {
+          "text": "고수 잎은 고명으로, 줄기는 향신료 주머니에 넣어 육수 향을 내고 건진다.",
+          "sourceRank": 3,
+          "evidenceNote": "Seonkyoung 원작 고수 줄기 주머니"
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "lemon-tart": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "상큼 달콤 레몬 타르트",
+    "rankingMethod": "2026-12-29 검색으로 관찰한 동일 미니 타르트 및 레몬 커드 조리 유형의 원본 색인 조회수 스냅샷 비교. 전체 플랫폼 순위 아님. Belén의 머랭 장식은 별도 변형이라 배제. 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "1ZGKAQahtpY",
+        "author": "A Baking Journey",
+        "creatorId": "A Baking Journey",
+        "title": "Lemon Curd Tartlets",
+        "views": 252453,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=1ZGKAQahtpY",
+        "videoUrl": "https://www.youtube.com/watch?v=1ZGKAQahtpY",
+        "recipeEvidenceUrl": "https://www.abakingjourney.com/lemon-curd-tartlets/",
+        "primaryRecipeEvidence": "원작 18개(일반 머핀틀), 노른자4, 설탕100g, 레몬즙125ml, 무염버터75g, 레몬제스트1개 분량. 시판 타르트지 사용 명시 허용. 약불 커드 82℃ 완성·2~3시간 냉장. 검색 원본 색인 당일.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ikaee_45ngs",
+        "author": "El Rincón de Belén",
+        "creatorId": "El Rincón de Belén",
+        "title": "MINI LEMON TART 🍋 / HARD ITALIAN MERINGUE / El Rincón de Belén",
+        "views": 158977,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=ikaee_45ngs",
+        "videoUrl": "https://www.youtube.com/watch?v=ikaee_45ngs",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ikaee_45ngs",
+        "primaryRecipeEvidence": "원본 설명란 10cm 7~8개 타르트지에 아몬드가루35g/밀가루240g, 커드180g 설탕, 레몬즙100ml, 달걀3, 버터50g. 머랭 장식은 변형으로 제외; 아몬드가루 타르트지 선택만 적용. 검색 원본 색인 1일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "C_QQ7BxsJRI",
+        "author": "Cooking tree 쿠킹트리",
+        "creatorId": "Cooking tree 쿠킹트리",
+        "title": "미니 레몬 타르트 만들기:How to make Mini lemon tart:ミニレモンタルト -Cooking tree 쿠킹트리",
+        "views": 125380,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=C_QQ7BxsJRI",
+        "videoUrl": "https://www.youtube.com/watch?v=C_QQ7BxsJRI",
+        "recipeEvidenceUrl": "https://en.cooking-tree.com/how-to-make-mini-lemon-tart/amp/",
+        "primaryRecipeEvidence": "원본 설명과 창작자 글 동일 재료: 타르트지 박력분200g 버터80g 등, 커드 노른자2, 설탕50~60g, 레몬즙40g, 버터30g. 노른자를 풀어 체로 거른 후 조리. 검색 원본 색인 2개월 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "25~35분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "shell",
+            "name": "미니 타르트지",
+            "quantity": 4,
+            "unit": "개",
+            "usage": "일반 머핀틀 크기, 완전히 구워진 시판 타르트지 기준"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 1,
+            "unit": "개",
+            "usage": "표시된 레몬 수대로 즙을 짜고, 겉껍질 일부(약 1/5)를 갈아 사용"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀 노른자",
+            "quantity": 16,
+            "unit": "g",
+            "usage": "풀어서 표시된 무게만큼 계량"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 16.7,
+            "unit": "g",
+            "usage": "실온"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 22.2,
+            "unit": "g"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "완전히 구워진 시판 미니 타르트지를 준비한다. 생 타르트지는 제품 포장의 크기별 굽기 안내를 따라 속까지 구운 후 완전히 식힌다."
+        },
+        {
+          "text": "고소한 맛을 원하면 아몬드가루가 들어간 타르트지를 선택해도 좋다. 견과류 알레르기가 있다면 피한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명의 아몬드가루가 들어간 쇼트크러스트",
+          "optional": true
+        },
+        {
+          "text": "깨끗이 씻은 레몬의 노란 겉껍질을 조금 갈고, 즙을 짜 필요한 양을 계량한다. 노른자의 무게를 잰다."
+        },
+        {
+          "text": "매끈한 크림을 원하면 노른자를 가볍게 풀어서 체로 먼저 거른다.",
+          "sourceRank": 3,
+          "evidenceNote": "창작자 레시피에서 노른자 먼저 체에 거르기",
+          "optional": true
+        },
+        {
+          "text": "작은 냄비에 레몬즙과 노른자, 설탕을 섞어 아주 약한 불에 올린다. 계속 저어 농도가 조금 걸쭉해질 때까지 약 3~5분 익힌다."
+        },
+        {
+          "text": "버터를 작게 잘라 조금씩 넣고 매번 녹을 때까지 저은 후 레몬제스트를 넣는다. 계속 저으며 약불에서 5~15분(소량일 때는 더 빠름), 커드가 주걱 뒤에 묻고 흘러내리지 않으며 약 82℃가 될 때 불을 끈다. 끓이지 않는다."
+        },
+        {
+          "text": "따뜻한 커드를 타르트지마다 고르게 채우고 가볍게 톡톡 쳐 기포를 뺀다. 바로 냉장고에 넣어 2~3시간 굳혀 차갑게 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "커드를 따로 약불에서 82℃까지 익히고, 완전히 구워 식힌 미니 타르트지에 채운 뒤 냉장한다."
+        },
+        {
+          "text": "고소한 아몬드가루 타르트지 선택(견과 알레르기 주의).",
+          "sourceRank": 2,
+          "evidenceNote": "원본 쇼트크러스트 재료",
+          "optional": true
+        },
+        {
+          "text": "노른자를 먼저 체로 거르면 커드가 매끈해진다.",
+          "sourceRank": 3,
+          "evidenceNote": "원작자 레시피 4번째 단계",
+          "optional": true
+        }
+      ],
+      "handling": "냉장 굳힘 2~3시간 별도. 레몬 크기에 따라 즙 양이 달라지므로 신맛을 보며 조정합니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
