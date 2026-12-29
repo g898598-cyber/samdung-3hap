@@ -21,6 +21,7 @@ DISPLAY_AUTHOR_BY_RECIPE = {
  'kkongchi-kimchi-jjigae': {'하루한끼 one meal a day': '하루한끼'},
  'ojingeo-jjigae': {'빡치다 빡주부': '빡주부', '민수 밥상minsucook': '민수밥상'},
 }
+DISPLAY_AUTHOR_BY_RECIPE.update({'hwangtae-jjigae': {'Soon Cook TV': '순쿡', '쩡이의냠냠로그': '쩡이'}, 'eomuk-jjigae': {'뚝딱Tooktak': '뚝딱', '양장금주부': '양장금'}, 'kimchi-sundubu-jjigae': {'Korean Bapsang': '코리안밥상', 'Aaron and Claire': 'Aaron & Claire'}})
 
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)

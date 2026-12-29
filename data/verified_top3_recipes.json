@@ -30185,5 +30185,677 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "hwangtae-jjigae": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "황태채를 찢어 넣은 진한 얼큰 황태찌개 (고춧가루·콩나물·무, 두부·달걀 포함)",
+    "rankingMethod": "2026-12-29 공개 검색에서 확인된 동일 얼큰 황태콩나물 계열 고춧가루 붉은 국물 원작 조회수 비교. 집계 시점 차이 존재; 전수 순위 및 실제 재생 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "krO0MOW4mDk",
+        "author": "강쉪",
+        "creatorId": "강쉪",
+        "title": "얼큰한~ 황태콩나물국 끓이는법. 시원합니다.! [강쉪 집밥레시피]",
+        "views": 6854,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=krO0MOW4mDk",
+        "videoUrl": "https://www.youtube.com/watch?v=krO0MOW4mDk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=krO0MOW4mDk",
+        "primaryRecipeEvidence": "원작 공개 설명: 황태70g, 콩나물250g, 무 반주먹, 표고3개, 작은양파 반개, 두부 반모, 달걀2개, 대파 1/3줄기, 다시마 손바닥 크기 1장, 물1.25L; 참기름2T, 고춧가루1.5T, 국간장2T, 멸치액젓2T. 무 2분, 황태·양파·마늘3쪽·고춧가루·간장 2분 볶고 물/다시마/표고밑동 끓인 뒤 5분, 콩나물·두부·표고·액젓 넣고 뚜껑 덮어 5분, 대파와 달걀물 넣고 익힘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "4RcjzML_I1Q",
+        "author": "Soon Cook TV",
+        "creatorId": "Soon Cook TV",
+        "title": "얼큰한 황태 해장국 - 순쿡 레시피",
+        "views": 3655,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=4RcjzML_I1Q",
+        "videoUrl": "https://www.youtube.com/watch?v=4RcjzML_I1Q",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=4RcjzML_I1Q",
+        "primaryRecipeEvidence": "원작 설명: 황태60g, 콩나물 한줌, 무150g, 고춧가루2T, 참기름2T, 국간장2T, 물1L. 황태·무·기름·고춧가루 볶고 첫 물500ml로 끓어오른 후 5분, 나머지 물500ml를 추가. 같은 얼큰 고춧가루 황태·콩나물·무 유형; 달걀/두부는 TOP1 재료 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "tLwV_HZVFDw",
+        "author": "쩡이의냠냠로그",
+        "creatorId": "쩡이의냠냠로그",
+        "title": "황태해장국, 찬바람 불면 생각나는 얼큰한 황태국! 국물 맛 진하게 끓이는 법",
+        "views": 1558,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/tLwV_HZVFDw",
+        "videoUrl": "https://www.youtube.com/watch?v=tLwV_HZVFDw",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/tLwV_HZVFDw",
+        "primaryRecipeEvidence": "2026-12-03 수집 기준 1558회. 원작 설명: 황태채74g·콩나물115g·무214g·두부290g·달걀2개·물1L, 들기름2T·마늘1T·새우젓1T·고춧가루2T·까나리액젓2T·소금0.5T. 들기름에 마늘 향을 낸 다음 무와 새우젓을 함께 1분 볶음. 선택적으로 TOP1 액젓 일부 대신 새우젓 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20~25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pollack",
+            "name": "황태채",
+            "quantity": 35,
+            "unit": "g"
+          },
+          {
+            "id": "sprouts",
+            "name": "콩나물",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "tofu",
+            "name": "두부",
+            "quantity": 0.25,
+            "unit": "모"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 0.16666666666666666,
+            "unit": "대"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 0.5,
+            "unit": "장"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 625,
+            "unit": "ml"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "국간장",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "간이 짜지 않게 일부부터 넣기"
+          },
+          {
+            "id": "fishsauce",
+            "name": "멸치액젓",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "새우젓 선택 시 일부를 줄이고 간 보며 넣기"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1.5,
+            "unit": "쪽"
+          },
+          {
+            "id": "saeujeot",
+            "name": "새우젓",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "optional": true,
+            "usage": "멸치액젓 일부 대신 사용; 간 보고 조절",
+            "sourceRank": 3,
+            "evidenceNote": "쩡이 원본은 무와 새우젓을 함께 볶으며, TOP1 액젓 일부 대신 선택 사용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "황태채는 물에 짧게 헹궈 가시를 찾아 제거하고 물기를 빼서 먹기 좋은 길이로 찢는다. 콩나물은 잘 씻고 무는 얇게 나박 썬다."
+        },
+        {
+          "text": "표고는 밑동을 육수용으로 남기고 갓은 채 썬다. 양파·두부·마늘·대파를 손질하고 달걀은 대파와 함께 풀어 둔다."
+        },
+        {
+          "text": "냄비에 참기름을 두르고 중약불에서 무를 약 2분 볶는다."
+        },
+        {
+          "text": "선택: 무를 볶는 마지막 1분에 멸치액젓 일부 대신 분량의 새우젓을 함께 볶는다.",
+          "sourceRank": 3,
+          "evidenceNote": "쩡이 원작 무와 새우젓 함께 1분 볶기 (1T/1L), 액젓 일부와 대체",
+          "optional": true
+        },
+        {
+          "text": "황태·양파·마늘·고춧가루와 국간장을 일부 넣고 약 2분 더 볶아 향을 낸다. 고춧가루가 타지 않게 중약불을 유지한다."
+        },
+        {
+          "text": "물을 부을 때 다시마와 표고 밑동도 넣는다. 물은 두 번에 나누어 처음 절반만 넣고 끓기 시작하면 중불로 5분 우린 후 나머지 물을 부어 다시 한소끔 끓인다.",
+          "sourceRank": 2,
+          "evidenceNote": "순쿡 원작 물 1L의 500ml+500ml 분할과 5분 추출"
+        },
+        {
+          "text": "다시마와 표고 밑동은 건지고 콩나물·두부·표고와 멸치액젓을 간을 봐가며 넣는다. 뚜껑을 덮고 중약불로 5분 더 끓여 콩나물을 충분히 익힌다."
+        },
+        {
+          "text": "대파와 풀어 둔 달걀을 국물에 고루 둘러 넣고 달걀이 완전히 굳을 때까지 끓여 마무리한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고춧가루·국간장을 황태와 약불에 함께 볶아 구수하고 얼큰한 향을 만든다."
+        },
+        {
+          "text": "육수 물을 두 차례로 나눠 넣고 먼저 적은 물로 황태 국물을 5분 우려내면 진한 맛을 얻는다.",
+          "sourceRank": 2,
+          "evidenceNote": "순쿡 원본의 500ml+500ml 분할 끓임"
+        },
+        {
+          "text": "새우젓을 무와 함께 볶는 얼큰 국물 비법을 활용하고 액젓은 일부 줄여 간을 맞춘다.",
+          "sourceRank": 3,
+          "evidenceNote": "쩡이의냠냠로그 원본 설명 무·새우젓 1분 볶기, 선택 대체",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "eomuk-jjigae": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "매콤한 국물 어묵찌개 — 무와 어묵을 붉고 칼칼하게 끓이는 방식",
+    "rankingMethod": "공개 검색에서 원작 조리 과정 및 조회수 확인한 무+어묵의 매운 붉은 국물 후보 내 순위. 기존 카드에서 꼬치와 사각어묵 모두 허용하므로 꼬치 생략. 맑은 어묵탕과 떡이 동량인 어묵·가래떡탕은 제외. 실시간 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "AWwSox8zDl4",
+        "author": "쿠킹옥 Cooking OK Korean food",
+        "creatorId": "쿠킹옥 Cooking OK Korean food",
+        "title": "찬바람 불땐 무조건 이거 드세요 \"집에 있는 재료로 뚝딱\" 국물이 끝내주는 빨간어묵~ 너무 맛있어서 감탄이 절로 나와요",
+        "views": 251536,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/AWwSox8zDl4",
+        "videoUrl": "https://www.youtube.com/watch?v=AWwSox8zDl4",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/AWwSox8zDl4",
+        "primaryRecipeEvidence": "2026-12-22 집계 251536. 원작 설명 사각어묵10장, 대파10cm, 청양고추2개, 육수1L(시작 물1.2L 무150g 양파1/2 대파1/2 국멸치15마리 다시마10cm). 고춧가루3, 고추장2, 진간장2, 참치액1, 다진마늘1, 올리고당2, 맛술1큰술(밥숟가락). 국물 보충1L, 양념 풀고 어묵 넣어 국물 끼얹으며 중약불5분, 파/고추 1~2분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "7TTQcYp1NX4",
+        "author": "양장금주부",
+        "creatorId": "양장금주부",
+        "title": "휴계소 어묵보다 더 맛있는  빨갛고매운 소주안주 [어묵탕(오뎅탕)]만들기",
+        "views": 133962,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=7TTQcYp1NX4",
+        "videoUrl": "https://www.youtube.com/watch?v=7TTQcYp1NX4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=7TTQcYp1NX4",
+        "primaryRecipeEvidence": "원작 공개 설명 및 검색 색인 133962(지난주). 어묵에 미리 뜨거운 물을 부어 기름 제거, 육수에 넣어 익힌 무는 건져 다시 찌개에 넣는다. 육수는 물1L 무100g 멸치10 양파반개 다시마1장; 육수800ml 양념 고추장2 고춧가루2 간장3 설탕2 물엿1큰술.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "9GPO89yqaMA",
+        "author": "뚝딱Tooktak",
+        "creatorId": "뚝딱Tooktak",
+        "title": "얼큰하고 시원한 ' 빨간어묵, 양념오뎅, 빨간오뎅 ' ( Fish Cake Soup)",
+        "views": 11963,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=9GPO89yqaMA",
+        "videoUrl": "https://www.youtube.com/watch?v=9GPO89yqaMA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=9GPO89yqaMA",
+        "primaryRecipeEvidence": "원작 설명 및 조회11963(2주 전 색인). 물1.5L, 북어머리2, 무200g, 표고버섯대100ml, 다시마10g, 고추씨100ml, 보리새우200ml 등 다시백. 육수 끓이다 다시마10분 후 건지고 무 익으면 다시백 건진다. 새우젓3큰술과 고춧가루4큰술. 표고버섯대 선택 팁만 채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25~30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "fishcake",
+            "name": "사각어묵",
+            "quantity": 5,
+            "unit": "장"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 0.5,
+            "unit": "대"
+          },
+          {
+            "id": "pepper",
+            "name": "청양고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 600,
+            "unit": "ml"
+          },
+          {
+            "id": "anchovy",
+            "name": "국물용 멸치",
+            "quantity": 8,
+            "unit": "마리"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 0.5,
+            "unit": "장"
+          },
+          {
+            "id": "mushroom-stems",
+            "name": "말린 표고버섯대",
+            "quantity": 40,
+            "unit": "ml",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "뚝딱 원작 물1500ml에 표고버섯대100ml를 다시백에 사용. 시작물600ml 기준 0.4배."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "flakes",
+            "name": "고춧가루",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "tuna-sauce",
+            "name": "참치액",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "syrup",
+            "name": "올리고당",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "wine",
+            "name": "맛술",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper-powder",
+            "name": "후추",
+            "quantity": null,
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "무는 도톰한 나박썰기, 양파는 큼직하게 썬다. 대파의 일부는 육수에, 나머지는 송송 썰어 마지막에 넣는다. 어묵은 한입 크기로 자른다."
+        },
+        {
+          "text": "썰어 놓은 어묵에 끓인 물을 살짝 끼얹고 물기는 빼준다. 기름이 지나치게 배어 나오지 않게 하는 방법이다.",
+          "sourceRank": 2,
+          "evidenceNote": "양장금주부 원작 설명에 꼬치에 끓인 물 부어 기름기 제거 명시."
+        },
+        {
+          "text": "선택: 육수를 끓이기 전에 말린 표고버섯대를 다시백에 담아 준비한다. 육수 재료와 함께 우린 뒤 건진다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "뚝딱 원작 설명에 표고버섯대를 다른 육수 재료와 함께 다시백에 넣어 사용 명시."
+        },
+        {
+          "text": "냄비에 계량한 물, 무, 양파, 육수용 대파, 내장을 뺀 멸치와 다시마를 넣는다. 끓기 시작하면 다시마를 건지고 중불에서 10~15분간 더 우린다. 무가 부드러워지면 육수 재료를 건져내되 무는 남겨 둔다."
+        },
+        {
+          "text": "우러난 육수는 사용한 물의 약 5/6 분량으로 맞춘다. 고춧가루, 고추장, 진간장, 참치액, 다진 마늘, 올리고당, 맛술, 후추를 섞은 뒤 절반가량 먼저 풀고 맛을 보면서 나머지를 넣는다."
+        },
+        {
+          "text": "국물이 끓기 시작하면 어묵을 넣고 국물을 끼얹으며 중약불에서 5분 정도 끓인다. 어묵이 부드러워지고 양념이 배면 대파와 청양고추를 넣어 1~2분 더 끓인다."
+        },
+        {
+          "text": "무가 익고 국물이 붉고 진해지면 불을 끈다. 어묵과 장류에서 나온 염분 때문에 짜면 물을 조금 보충한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "시작 물에서 육수를 낸 뒤 증발한 양을 확인해 농도를 맞추고 어묵을 뒤늦게 넣어 중약불로 익힌다."
+        },
+        {
+          "text": "어묵 표면에 뜨거운 물을 끼얹어 기름기를 줄인 뒤 끓이면 국물이 한결 깔끔하다.",
+          "sourceRank": 2,
+          "evidenceNote": "양장금 원작 설명의 뜨거운 물 끼얹기."
+        },
+        {
+          "text": "말린 표고버섯대는 다시백에 넣어 육수를 낸 후 건져내면 풍미를 살릴 수 있다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "뚝딱 원작에 표고버섯대 다시백 사용."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "kimchi-sundubu-jjigae": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-29",
+    "style": "잘 익은 배추김치와 돼지고기, 순두부의 얼큰한 찌개",
+    "rankingMethod": "2026-12-29 확인한 원작자 공식 레시피와 공개 검색 색인 내 조회수 기록을 비교한 동일 요리 후보 순위. 집계 시점 차이 있음. 전체 유튜브 순위나 실제 연속 재생 확인 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "BvZ9m3Bikuw",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Kimchi soft tofu stew (kimchi sundubu-jjigae: 김치순두부찌개)",
+        "views": 4111181,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.maangchi.com/recipe/sundubu-jjigae",
+        "videoUrl": "https://www.youtube.com/watch?v=BvZ9m3Bikuw",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/sundubu-jjigae",
+        "primaryRecipeEvidence": "공식 원작 1~2인분: 큰 멸치8마리, 무5oz, 다시마6×4inch, 물4컵 → 육수2컵, 그 중 1/2컵 사용. 고춧가루2T+참기름1t, 식용유1t, 돼지고기2.5oz(어느 부위도 가능), 양파1/4컵, 마늘1쪽, 대파1, 잘 익은 김치4oz, 소금1t, 설탕1/2t, 순두부1봉, 달걀1. 양파·마늘1분, 돼지고기3분, 김치1분, 육수 넣고 뚜껑 덮어 중불7분, 두부와 매운 양념, 달걀1분. 공식 페이지 오늘 조회수4,111,181회. 유튜브 5일 전 색인 4,110,553회.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "SZr22jsLnCI",
+        "author": "Korean Bapsang",
+        "creatorId": "Korean Bapsang",
+        "title": "Quick, easy, and delicious kimchi soft tofu stew (sundubu jjigae) 순두부 찌개",
+        "views": 455695,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=SZr22jsLnCI",
+        "videoUrl": "https://www.youtube.com/watch?v=SZr22jsLnCI",
+        "recipeEvidenceUrl": "https://www.koreanbapsang.com/kimchi-soondubu-jjigae-soft-tofu-stew-kimchi/",
+        "primaryRecipeEvidence": "2일 전 유튜브 공개 색인455,695회. 원작 2인분: 순두부12oz, 김치1/3컵, 돼지 또는 소고기3oz, 고춧가루1~3t, 마늘2t, 참기름1T, 물 또는 멸치육수1컵, 김치국물2~3T, 새우젓1/2t 또는 소금, 후추 한 꼬집, 파1, 선택 달걀1. 새우젓을 소금 대신 넣는 비법, 처음1/4t부터 간 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "ZhQ5F_cLsaQ",
+        "author": "Aaron and Claire",
+        "creatorId": "Aaron and Claire",
+        "title": "Making Soft Tofu Stew Better Than A Restaurant l Kimchi Sundubu Jjigae",
+        "views": 291598,
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZhQ5F_cLsaQ",
+        "videoUrl": "https://www.youtube.com/watch?v=ZhQ5F_cLsaQ",
+        "recipeEvidenceUrl": "https://aaronandclaire.com/kimchi-sundubu-jjigae-soft-tofu-stew-with-kimchi/",
+        "primaryRecipeEvidence": "지난주 유튜브 색인291,598회. 공식 레시피 카드 4인: 돼지고기200g, 김치200g, 순두부700g, 대파3~4, 마늘3, 식용유2.5T, 소주2T, 쌀뜨물720ml, 달걀2와 별도 양념장. 고기5분 볶고 파·마늘1~2분, 소주2T 후 1분 볶음. 2인 환산 소주1T 선택; 쌀뜨물·별도 양념장은 TOP1과 상충하여 적용 안 함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "45~50분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "soft-tofu",
+            "name": "순두부",
+            "quantity": 1,
+            "unit": "봉"
+          },
+          {
+            "id": "kimchi",
+            "name": "잘 익은 배추김치",
+            "quantity": 113,
+            "unit": "g"
+          },
+          {
+            "id": "pork",
+            "name": "돼지고기 다짐육",
+            "quantity": 71,
+            "unit": "g",
+            "usage": "원작은 작은 조각으로 썬 돼지고기, 어느 부위도 가능"
+          },
+          {
+            "id": "onion",
+            "name": "잘게 썬 양파",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "anchovies",
+            "name": "국물용 멸치",
+            "quantity": 8,
+            "unit": "마리",
+            "usage": "큰 크기, 육수용"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 142,
+            "unit": "g",
+            "usage": "육수용"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 1,
+            "unit": "장",
+            "usage": "약 15×10cm, 육수용"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 960,
+            "unit": "ml",
+            "usage": "육수용, 완성 육수의 1/4부터 찌개에 사용"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gochugaru",
+            "name": "고춧가루",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "참기름과 섞어 매운 양념 만들기"
+          },
+          {
+            "id": "sesame-oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽",
+            "usage": "잘게 다지기"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "간을 보며 사용, 새우젓 선택 시 생략"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salted-shrimp",
+            "name": "새우젓",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "선택, 소금 대신 절반부터 맛보며",
+            "sourceRank": 2,
+            "evidenceNote": "Korean Bapsang 공식 레시피: 새우젓 1/2작은술을 소금 대신 쓰고 처음 1/4작은술부터 간 확인. 저자가 직접 비법으로 설명.",
+            "optional": true
+          },
+          {
+            "id": "soju",
+            "name": "소주",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "선택, 볶은 고기에 넣어 1분 가열; 물로 대체하거나 생략 가능",
+            "sourceRank": 3,
+            "evidenceNote": "Aaron and Claire 공식 4인분 소주 2큰술, 볶은 고기·향채에 넣고 1분 가열. 앱 2인분 환산 1큰술.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "큰 멸치는 머리와 내장을 빼고 무는 얇게 썬다. 다시마·멸치·무·물을 냄비에 넣고 뚜껑을 덮어 중강불에서 10분 정도 가열한다. 약불에서 20분 더 끓인 뒤 체로 건더기를 걸러 육수를 만든다."
+        },
+        {
+          "text": "김치와 양파, 마늘은 잘게 손질하고 대파는 송송 썬다. 작은 그릇에 고춧가루와 참기름을 섞어 매운 양념을 만든다."
+        },
+        {
+          "text": "두꺼운 냄비를 중강불로 예열하고 식용유·양파·마늘을 넣어 1분 볶는다. 다짐육을 주걱으로 풀어 3분 정도 붉은 기가 사라질 때까지 익힌다."
+        },
+        {
+          "text": "소주를 선택했다면 고기를 볶은 뒤 넣고 1분 더 볶는다. 술을 피할 때는 물로 대체하거나 이 단계를 생략한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Aaron and Claire 공식 4인분 소주 2큰술, 볶은 고기·향채에 넣고 1분 가열. 앱 2인분 환산 1큰술.",
+          "optional": true
+        },
+        {
+          "text": "김치를 넣고 1분 함께 볶은 뒤 완성 육수의 1/4을 붓고 뚜껑을 덮어 중불에서 7분 끓인다. 다짐육은 속까지 완전히 익히고 필요하면 남은 육수를 조금씩 보충한다."
+        },
+        {
+          "text": "설탕을 넣어 신맛을 조절한다. 소금이나 다음 단계의 선택 새우젓 중 하나만 사용해 간을 보고, 순두부를 봉지에서 꺼내 큼직하게 뜯어 넣는다."
+        },
+        {
+          "text": "소금 대신 감칠맛을 더하고 싶으면 준비한 새우젓의 절반부터 넣어 맛을 보고 부족할 때 조금씩 조절한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Korean Bapsang 공식 레시피: 새우젓 1/2작은술을 소금 대신 쓰고 처음 1/4작은술부터 간 확인. 저자가 직접 비법으로 설명.",
+          "optional": true
+        },
+        {
+          "text": "고춧가루·참기름 양념을 윗면에 고르게 펴고 끓인다. 가운데 달걀을 깨 넣고 1분 이상 가열해 원하는 익기로 만든 뒤 대파를 뿌린다. 어린이·임산부·고령자는 노른자까지 완전히 익힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "무와 멸치로 감칠맛 나는 육수를 따로 준비해 김치와 돼지고기를 볶은 국물에 더한다. 사용하지 않은 육수는 빠르게 식혀 냉장 또는 냉동한다."
+        },
+        {
+          "text": "고춧가루를 참기름에 미리 개어 마지막 순두부 위에 고르게 펴 준다."
+        },
+        {
+          "text": "소금 대신 새우젓을 조금씩 넣어 감칠맛을 더할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "Korean Bapsang 공식 레시피: 새우젓 1/2작은술을 소금 대신 쓰고 처음 1/4작은술부터 간 확인. 저자가 직접 비법으로 설명.",
+          "optional": true
+        },
+        {
+          "text": "고기를 볶은 뒤 소주를 넣고 1분 더 가열하는 방법을 선택할 수 있다. 술을 피할 때는 물로 대체하거나 생략한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Aaron and Claire 공식 4인분 소주 2큰술, 볶은 고기·향채에 넣고 1분 가열. 앱 2인분 환산 1큰술.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
