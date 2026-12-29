@@ -57,6 +57,14 @@ def main():
         "comboCards": combo,
         "mealPlan": meal,
     }
+    # Curated TOP3 records are applied as a separate post-build script after base data.js.
+    # Actual playback remains independent; only reviewed recipe_ready or fully verified records are accepted.
+    overlay_path = os.path.join(ROOT, "data", "verified_top3_recipes.json")
+    if os.path.isfile(overlay_path):
+        sys.path.insert(0, os.path.join(ROOT, "tools", "top3"))
+        from generate_overlay import generate
+        from pathlib import Path
+        generate(payload, load("data/verified_top3_recipes.json"), Path(ROOT) / "assets/js/top3-data.js")
     # 사진 출처·저작권 고지용 데이터 (앱의 ‘소개 · 사진 출처’ 화면이 읽는다)
     photos = []
     for r in recipes["recipes"]:

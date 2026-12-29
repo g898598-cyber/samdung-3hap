@@ -311,6 +311,10 @@
   }
 
   function qtyText(item, base, servings) {
+    if (item.verifiedQuantity && window.S3CH && window.S3CH.verifiedQty) {
+      const q = window.S3CH.verifiedQty(item, base, servings);
+      return q.num + q.unit;
+    }
     if (item.q == null) return item.u || '약간';
     const v = servings === base ? item.q : item.q * servings / base;
     const out = fmtQty(v, item.u);
@@ -731,8 +735,38 @@
     return '<nav class="pcats" aria-label="카테고리">' + BIG_BTNS.map(one).join('') + '</nav>';
   }
 
+  /* 검증된 메뉴 TOP3가 모두 있을 때에만 노출한다. 부분 조사/검색결과는 기존 표시를 유지한다.
+     원본 URL은 검증된 ID의 watch 주소로 통일하고, 집계 날짜·조회수·검증 출처를 보존한다. */
+  function verifiedTopThree(r) {
+    const raw = r && r.verifiedTop3;
+    if (!Array.isArray(raw) || raw.length !== 3) return null;
+    const review = r.verifiedReview || {};
+    const recipeReady = review.status === 'recipe_ready' && review.releaseBasis === 'content-first-user-approved-2026-12-29';
+    const ids = new Set(), authors = new Set();
+    const rows = raw.map(function (v, i) {
+      if (!v || v.rank !== i + 1 || !/^[A-Za-z0-9_-]{11}$/.test(v.videoId || '') ||
+          typeof v.title !== 'string' || !v.title.trim() || typeof v.author !== 'string' || !v.author.trim() ||
+          !Number.isInteger(v.views) || v.views < 0 || !/^\d{4}-\d{2}-\d{2}(?:T|$)/.test(v.checkedAt || '') ||
+          !Number.isFinite(Date.parse(v.checkedAt)) || !/^https:\/\//i.test(v.sourceUrl || '') || (!recipeReady && !Number.isFinite(Date.parse(v.playbackCheckedAt))) || !/^https:\/\//i.test(v.recipeEvidenceUrl || '')) return null;
+      const author = String(v.creatorId || v.author).trim().replace(/\s+/g, '').toLowerCase();
+      if (ids.has(v.videoId) || authors.has(author) || (i && raw[i - 1] && raw[i - 1].views < v.views)) return null;
+      ids.add(v.videoId); authors.add(author);
+      return { rank: i + 1, videoId: v.videoId, title: v.title, author: v.author, views: v.views,
+        checkedAt: v.checkedAt, sourceUrl: v.sourceUrl, sec: Number.isFinite(v.durationSeconds) && v.durationSeconds > 0 ? v.durationSeconds : null,
+        url: 'https://www.youtube.com/watch?v=' + v.videoId, type: 'yt', embeddable: v.playableInEmbed === true || Number.isFinite(Date.parse(v.playbackCheckedAt)), playbackConfirmed: Number.isFinite(Date.parse(v.playbackCheckedAt)) };
+    });
+    return rows.every(Boolean) ? rows : null;
+  }
+
+  function mainRecipeVideo(r) {
+    const ranked = verifiedTopThree(r);
+    return ranked ? ranked[0] : r.short;
+  }
+
   /* 그 요리의 실제 유튜브 영상 주소 (없으면 채널 검색으로) */
   function ytUrlOf(r) {
+    const ranked = verifiedTopThree(r);
+    if (ranked) return ranked[0].url;
     const V = r.videos || {};
     const order = PERSON_ORDER.concat(REF_ORDER);
     for (let i = 0; i < order.length; i++) {
@@ -1584,7 +1618,21 @@
 
     /* v3 · 원본영상 카드 — 채널·사람 이름 없이 '원본 영상 ①·②·③ + 참고 영상'만.
        링크는 그대로 그 영상으로 간다(기능 유지). */
-    const chCards = PERSON_ORDER.concat(REF_ORDER).map(function (k, i) {
+    const ranked = verifiedTopThree(r);
+    /* TOP1은 상단 메인 영상에서 볼 수 있어 중복하지 않는다. 아래에는 TOP2 · TOP3만. */
+    const rankedCards = ranked ? ranked.slice(1).map(function (v) {
+      const label = '원본 영상 TOP' + v.rank;
+      const time = v.sec ? fmtDur(v.sec) : '';
+      return '<a class="vch__card" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(label + ' ' + v.author + ' 열기') + '">' +
+        '<span class="vch__top">' +
+          '<span class="vch__logo vch__logo--badge" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;background:#C2410C;color:#fff;font-weight:800;font-size:13px;letter-spacing:-.5px">' + v.rank + '</span>' +
+          '<span class="vch__who"><b>' + esc(label) + '</b><i>' + esc(time || '유튜브') + '</i></span>' +
+          '<span class="vch__play">' + I.play + '</span>' +
+        '</span>' +
+        '<span class="vch__title">' + esc(v.author) + ' · 원본 보기</span>' +
+      '</a>';
+    }).join('') : '';
+    const chCards = ranked ? rankedCards : PERSON_ORDER.concat(REF_ORDER).map(function (k, i) {
       const v = (r.videos || {})[k];
       const isRef = k === 'okjubu';
       const isSearch = !v || v.type !== 'video';
@@ -1632,7 +1680,14 @@
        상단 자리에서 음소거 자동재생하고(우하단 '소리'로 소리 켜기), 영상이 없는
        요리는 완성 사진을 단계 자막과 함께 움직인다. */
     function heroMedia(rr, _pv) {
-      const sh = rr.short;
+      const sh = mainRecipeVideo(rr);
+      if (sh && sh.rank === 1 && !sh.embeddable) {
+        return '<div class="hmedia hmedia--pv" data-kind="link">' +
+          (rr.image ? '<img class="hmedia__poster" src="' + esc(rr.image) + '" alt="' + esc(rr.name) + ' 완성 사진" />' : '') +
+          '<span class="hmedia__vg" aria-hidden="true"></span><span class="hmedia__src"><em>TOP1</em></span>' +
+          '<span class="hmedia__go" aria-hidden="true">' + I.play + '</span>' +
+          '<a class="hmedia__hit" href="' + esc(sh.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(rr.name) + ' TOP1 유튜브 원본 보기"></a></div>';
+      }
       if (sh && sh.type !== 'ig' && sh.videoId) {
         const origin = location.protocol.indexOf('http') === 0 ? location.origin : '';
         const qs = 'autoplay=1&mute=1&loop=1&playlist=' + sh.videoId +
@@ -1644,7 +1699,7 @@
             ' allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
           '<span class="hmedia__vg" aria-hidden="true"></span>' +
           (rr.image ? '<img class="hmedia__poster" src="' + esc(rr.image) + '" alt="' + esc(rr.name) + ' 영상" />' : '') +
-          '<span class="hmedia__src"><em>영상</em>' + (sh.sec ? '<i>' + fmtDur(sh.sec) + '</i>' : '') + '</span>' +
+          '<span class="hmedia__src"><em>' + (sh.rank === 1 ? 'TOP1' : '영상') + '</em>' + (sh.sec ? '<i>' + fmtDur(sh.sec) + '</i>' : '') + '</span>' +
           '<span class="hmedia__hint" aria-hidden="true">' + I.play + '눌러서 영상 보기</span>' +
           '<button class="hmedia__snd" type="button" data-act="hero-sound" aria-pressed="false" aria-label="영상 소리 켜기">' +
             '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.6L12 6v12l-4.4-3.5H4z"/><path d="M15.4 9.2a4 4 0 0 1 0 5.6"/></svg><b>소리</b></button>' +
@@ -1671,7 +1726,8 @@
     /* v2.3.0 · 상단 미디어 = 그 요리의 실제 영상.
          · 실제 유튜브 영상이 있으면: 상단에서 바로 음소거 자동재생 (우하단 '소리')
          · 없으면: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다 */
-    const hasHeroVid = !!(r.short && r.short.type !== 'ig' && r.short.videoId);
+    const heroVideo = mainRecipeVideo(r);
+    const hasHeroVid = !!(heroVideo && heroVideo.type !== 'ig' && heroVideo.videoId);
     return '<div class="detail detail--one">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category, true) +
 
@@ -1703,8 +1759,9 @@
 
       /* v1.7.1 · 원본영상: 4명 채널 버튼 카드를 펼쳐서 (중복 얇은 줄 없음) */
       '<section class="dsec dsec--videos" id="secVideos">' +
-        '<div class="dsec__h"><h2>원본영상</h2><span>영상 4개 · 참고 포함</span></div>' +
+        '<div class="dsec__h"><h2>원본영상</h2><span>' + (ranked ? 'TOP2·TOP3 · TOP1은 위에' : '영상 4개 · 참고 포함') + '</span></div>' +
         '<div class="vch">' + chCards + '</div>' +
+        (ranked && ranked.some(function(v){return !v.playbackConfirmed;}) ? '<p class="note-line">원본 링크 확인 · 실제 재생은 추가 검수 중입니다.</p>' : '') +
         '<p class="note-line">카드를 누르면 그 영상의 공식 유튜브로 이동합니다. 영상의 권리는 각 제작자에게 있으며, 이 앱은 각 채널과 제휴 관계가 없습니다.</p>' +
       '</section>' +
 
@@ -2429,6 +2486,9 @@
     return p.v + (p.d ? ' — ' + p.d : '');
   }
   function pointSheetHTML(r) {
+    if (r.verifiedTop3) {
+      return '<ul class="points">'+(r.tipPoints||[]).map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>';
+    }
     if (r.tipsFrom === '바이럴') {
       const points=(r.tipPoints || []);
       return '<ul class="points">'+points.map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>'+
@@ -2467,13 +2527,14 @@
   function openShort(r) {
     if (!shortSheet || !r) return;
     bgmPauseForVideo();
-    const sh = r.short;
+    const sh = mainRecipeVideo(r);
     /* v3 · 영상 제목·채널 이름은 그대로 보여 주지 않는다(저작권·상표권 안전) */
     const isIg = !!(sh && sh.type === 'ig');
     const hasVid = !!(sh && sh.videoId);
-    const title = r.name + ' 짧은 영상';
+    const isTop = !!(sh && sh.rank === 1);
+    const title = r.name + (isTop ? ' TOP1 원본 영상' : ' 짧은 영상');
     $('#shortTitle').textContent = title;
-    $('#shortAuthor').textContent = (isIg ? '인스타그램' : '유튜브') + (sh && sh.sec ? ' · ' + fmtDur(sh.sec) : '');
+    $('#shortAuthor').textContent = (isTop ? sh.author + ' · 유튜브' : (isIg ? '인스타그램' : '유튜브')) + (sh && sh.sec ? ' · ' + fmtDur(sh.sec) : '');
     const open = $('#shortOpen');
     const poster = $('#shortPoster');
     const posterImg = $('#shortPosterImg');
@@ -2517,7 +2578,7 @@
       /* v2.5.0 · 바로 임베드를 띄우면 검은 화면·광고가 먼저 보인다.
          완성 사진을 크게 보여 주고, '릴스 재생'을 누르면 그 자리에서 재생한다. */
       const yurl = sh.url || ('https://www.youtube.com/watch?v=' + sh.videoId);
-      showPoster(yurl, '릴스 재생', sh.videoId);
+      showPoster(yurl, isTop ? (sh.embeddable ? 'TOP1 원본 재생' : '유튜브 원본 보기') : '릴스 재생', isTop && !sh.embeddable ? null : sh.videoId);
       open.href = yurl;
       open.textContent = '유튜브에서 보기';
     } else {
@@ -2749,7 +2810,7 @@
     pvRecipe = r;
     const steps = (r.steps || []).filter(function (st) { return st && st.title; });
     pvSteps = steps.slice(0, 8);
-    const sh = r.short || null;
+    const sh = mainRecipeVideo(r) || null;
     $('#previewTitle').textContent = r.name;
     $('#previewSub').textContent = (pvSteps.length || steps.length || 1) + '단계'
       + (sh && sh.sec ? ' · 짧은 영상 ' + fmtDur(sh.sec) : ' · 약 ' + (r.time || 0)) + (sh && sh.sec ? '' : '분');
@@ -2863,6 +2924,7 @@
     var card = window.S3CH && window.S3CH.model(r, servings);
     var norm = function (name) { return String(name || '').replace(/\s/g, ''); };
     return function (item, sauce) {
+      if (item.verifiedQuantity) return qtyText(item, r.baseServings || 2, servings);
       var match = card && (sauce ? card.sauce : card.ing).find(function (line) {
         return norm(line.n) === norm(item.n);
       });
@@ -2882,7 +2944,7 @@
     var getQty = recipeShopQty(r, servings);
     rows.forEach(function (item) {
       var group = item.sauce ? r.ingredients.sauce : r.ingredients.main;
-      var source = (group || []).find(function (x) { return x.n === item.name; });
+      var source = (group || []).find(function (x) { return x.verifiedQuantity ? item.key === r.id + '|' + x.id : x.n === item.name; });
       if (source) item.qty = getQty(source, item.sauce);
     });
     saveStore();
@@ -2898,8 +2960,12 @@
     let added = 0;
     const getQty = recipeShopQty(r, servings);
     all.forEach(function (o) {
-      const key = r.id + '|' + o.x.n;
-      if (store.shop.some(function (i) { return i.key === key; })) return;
+      const key = r.id + '|' + (o.x.verifiedQuantity ? o.x.id : o.x.n);
+      const existing = store.shop.find(function(i){return i.key === key;}) || (o.x.verifiedQuantity && store.shop.find(function(i){return i.key === r.id + '|' + o.x.n && i.recipeId===r.id && i.sauce===o.sauce;}));
+      if (existing) {
+        if (o.x.verifiedQuantity) { existing.key=key; existing.qty = qtyText(o.x, base, servings); }
+        return;
+      }
       store.shop.push({
         key: key, name: o.x.n, qty: getQty(o.x, o.sauce),
         recipeId: r.id, recipeName: r.name, sauce: o.sauce, done: false
