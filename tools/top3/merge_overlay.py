@@ -27,6 +27,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'godeungeo-kimchi-jjigae': {'빅마마 이혜�
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'dakgomtang': {'성시경 SUNG SI KYUNG':'성시경'}, 'honghap-tang': {"맘스레시피북 Mom's Recipe Book":'맘스레시피북'}, 'yakbap': {'[윤이련]50년 요리비결':'윤이련'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'onigiri': {'kaede cooking':'카에데', 'まるみキッチン【簡単レシピ】':'마루미'}, 'jeonbok-sotbap': {'ENA 이엔에이':'ENA','Maangchi':'망치'}, 'ochazuke': {'Just One Cookbook':'나미','일본엄마 히데코':'히데코'}, 'taco-rice': {'孫六 ShowerTV【Japanese food &okinawa food guide】':'손로쿠','Just One Cookbook':'나미'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

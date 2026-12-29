@@ -30968,7 +30968,7 @@
             "name": "고추장",
             "quantity": 1,
             "unit": "큰술",
-            "usage": "간 보고 최대 1.5큰술까지"
+            "usage": "간을 보며 조금 더 넣어도 됨"
           },
           {
             "id": "doenjang",
@@ -32279,6 +32279,1183 @@
           "optional": true,
           "sourceRank": 3,
           "evidenceNote": "엄마의집밥 설명의 계피물(물1.5L/통계피30g) 사용; 망치의 압력밥솥 방식에서 물을 대체하는 선택 응용."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gondre-bap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "향긋한 곤드레 나물 냄비밥",
+    "rankingMethod": "2026-12-30 공개 조회수 스냅샷 및 원작 설명에서 조리 근거 확인 가능한 동일 요리 후보의 순위. 실시간·전수 순위 아님. 배여사 106,120 후보는 표고밥 제목 확인되나 조리 상세 미확인으로 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "XWF2KlNX1fw",
+        "author": "EBS 최고의 요리비결 (김선영)",
+        "creatorId": "EBS 최고의 요리비결 (김선영)",
+        "title": "[최요비] 1분 레시피ㅣ곤드레밥ㅣ김선영",
+        "views": 119959,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=XWF2KlNX1fw",
+        "videoUrl": "https://www.youtube.com/watch?v=XWF2KlNX1fw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=XWF2KlNX1fw",
+        "primaryRecipeEvidence": "원작 공개 설명: 불린 쌀 2컵, 다시마물 500ml, 불린 곤드레250g, 양조간장·청주·들기름 각1T. 센불5분 중약불10분 약불5분 뜸5분. 달래20g, 홍고추·청양고추 각1개, 양조간장3T, 맛술2T, 깨소금·참기름 각1T. 인분 미기재, 기존 앱 2컵 쌀 기준 2인분으로 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "vf2SEkk1bZo",
+        "author": "햇림",
+        "creatorId": "햇림",
+        "title": "곤드레밥만드는법 양념장만들기도 쉽게~ 냄비밥 곤드레나물밥 [한식]",
+        "views": 104286,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=vf2SEkk1bZo",
+        "videoUrl": "https://www.youtube.com/watch?v=vf2SEkk1bZo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=vf2SEkk1bZo",
+        "primaryRecipeEvidence": "원작 공개 설명: 불린쌀3컵에 불린 건표고버섯 한 줌을 함께 취사. 2컵 앱 기준 소량 곁들이는 옵션으로 재구성.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "uIAfaU-OlQM",
+        "author": "사계절밥상",
+        "creatorId": "사계절밥상",
+        "title": "곤드레밥 만드는법. 양념장에 쓱쓱 비벼먹는 강원도 곤드레 나물밥. Gondeure-namul-bap RECIPE.",
+        "views": 9260,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=uIAfaU-OlQM",
+        "videoUrl": "https://www.youtube.com/watch?v=uIAfaU-OlQM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=uIAfaU-OlQM",
+        "primaryRecipeEvidence": "원작 공개 설명: 쌀3컵 기준 옥수수알 1/2컵을 곤드레와 함께 취사. 앱 기준 1/3컵 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "35분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "불린 쌀",
+            "quantity": 2,
+            "unit": "컵(200ml)"
+          },
+          {
+            "id": "gondre",
+            "name": "삶은 곤드레",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "kelpwater",
+            "name": "다시마 물",
+            "quantity": 500,
+            "unit": "ml"
+          },
+          {
+            "id": "shiitake",
+            "name": "건표고버섯",
+            "quantity": 5,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "햇림 원본: 물에 불린 건표고버섯을 곤드레와 쌀에 더해 함께 밥을 지음. 앱 양은 편집 예시."
+          },
+          {
+            "id": "corn",
+            "name": "옥수수알",
+            "quantity": 0.3333333333333333,
+            "unit": "컵(200ml)",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "사계절밥상 원본: 쌀3컵에 옥수수알 반 컵을 곤드레와 함께 취사. 앱 2컵 기준 1/3컵 환산."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy-base",
+            "name": "양조간장 (나물 밑간)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "ricewine",
+            "name": "청주",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "perilla",
+            "name": "들기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "dallae",
+            "name": "달래",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "redchili",
+            "name": "홍고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "greenchili",
+            "name": "청양고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "soy-sauce",
+            "name": "양조간장 (양념장)",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "깨소금",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "삶아 부드러워진 곤드레의 물기를 꼭 짜고 약 2cm 길이로 썬다. 건곤드레를 쓸 경우 포장 안내대로 충분히 불리고 삶은 뒤 계량한다. 쌀은 씻어 불린 다음 물기를 뺀다."
+        },
+        {
+          "text": "곤드레에 나물 밑간용 양조간장, 청주, 들기름을 넣어 조물조물 무친다."
+        },
+        {
+          "text": "건표고를 곁들이려면 충분히 불려 가늘게 썰고 쌀에 올린다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "햇림 원본: 물에 불린 건표고버섯을 곤드레와 쌀에 더해 함께 밥을 지음. 앱 양은 편집 예시."
+        },
+        {
+          "text": "선택으로 해동한 옥수수알의 물기를 빼고 함께 넣어도 좋다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "사계절밥상 원본: 쌀3컵에 옥수수알 반 컵을 곤드레와 함께 취사. 앱 2컵 기준 1/3컵 환산."
+        },
+        {
+          "text": "냄비에 불린 쌀과 다시마 물, 양념한 곤드레 및 선택 재료를 담고 뚜껑을 덮어 센불 5분, 중약불 10분, 약불 5분 익힌다. 타지 않도록 불세기와 수분을 살핀다."
+        },
+        {
+          "text": "불을 끄고 뚜껑을 덮은 채 5분 뜸 들인다."
+        },
+        {
+          "text": "달래와 고추를 잘게 썰어 양념장용 간장, 맛술, 깨소금, 참기름과 섞는다. 완성된 밥에 양념장을 조금씩 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "곤드레를 미리 무친 후 다시마 물로 밥을 지으면 맛이 고루 배고 들기름 향을 살릴 수 있다."
+        },
+        {
+          "text": "불린 건표고를 밥과 함께 익히는 방법도 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "햇림 원본: 물에 불린 건표고버섯을 곤드레와 쌀에 더해 함께 밥을 지음. 앱 양은 편집 예시."
+        },
+        {
+          "text": "옥수수알을 함께 익혀 톡톡한 식감을 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "사계절밥상 원본: 쌀3컵에 옥수수알 반 컵을 곤드레와 함께 취사. 앱 2컵 기준 1/3컵 환산."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "onigiri": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "참치마요 속을 채운 삼각 오니기리",
+    "rankingMethod": "2026-12-30 확인한 원본 연결 공개 조회수 비교. Niwano는 TubRadar 2026-11-14 조회수, kaede는 5일 전 원본 검색 색인, 마루미는 3개월 전 색인. 검증 후보 순위로 플랫폼 전수 순위 아님. 기존 tuna-jumeokbap에 배치된 일본요리101 영상 제외. 원작 조리법 또는 차별화된 정량 팁 근거 없는 후보 및 중복 팁만 있는 후보 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "gjTIoWFdvXc",
+        "author": "毎日ごはん / Yurie Niwano",
+        "creatorId": "毎日ごはん / Yurie Niwano",
+        "title": "水っぽくない❣️絶品ツナマヨおにぎりを作るコツ",
+        "views": 3998345,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://tubradar.com/channel/UCYFGVa3hJvpVOgG-cDYhIMQ",
+        "videoUrl": "https://www.youtube.com/watch?v=gjTIoWFdvXc",
+        "recipeEvidenceUrl": "https://plaza.rakuten.co.jp/mama20200523/diary/202403300000/",
+        "primaryRecipeEvidence": "TubRadar 해당 채널 같은 제목 영상 링크, 2026-11-14 조회수 3,998,345. 원작자 공식 블로그 6개분 밥6공기, 참치70g×2, 마요5T, 밥 소금 약간. 팬에 통조림 내용물 국물째 넣고 중불 약5분 볶아 수분 제거, 식혀 마요와 섞음. 밥에 소금 고루 섞고 랩을 씌운 밥공기에 넣어 가운데 속을 채운 다음 가볍게 삼각 성형.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ILGgPmOTgfM",
+        "author": "kaede cooking",
+        "creatorId": "kaede cooking",
+        "title": "水っぽくない！ツナマヨおにぎり",
+        "views": 592326,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ILGgPmOTgfM",
+        "videoUrl": "https://www.youtube.com/watch?v=ILGgPmOTgfM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ILGgPmOTgfM",
+        "primaryRecipeEvidence": "원본 영상 설명의 밥320g에 간장1/2T로 밥 양념. 참치캔 한 개 양념에 칠미 고춧가루 선택. 밥480g으로 환산하여 간장3/4T(1개 밥공기 160g은 앱 기준 환산).",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "bHjNR2DdhJY",
+        "author": "まるみキッチン【簡単レシピ】",
+        "creatorId": "まるみキッチン【簡単レシピ】",
+        "title": "The ultimate Japanese-style tuna mayonnaise rice ball",
+        "views": 82488,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=bHjNR2DdhJY",
+        "videoUrl": "https://www.youtube.com/watch?v=bHjNR2DdhJY",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=bHjNR2DdhJY",
+        "primaryRecipeEvidence": "원본 영상 설명: 기름 뺀 참치캔1개에 마요2T·간장1t·혼다시1/2t를 섞는다. 앱의 기본 볶아 식힌 참치에 혼다시만 선택 적용한다. 캔 70g은 앱의 기본 기준.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "따뜻한 밥",
+            "quantity": 480,
+            "unit": "g",
+            "usage": "원작 밥공기 수 기준 환산"
+          },
+          {
+            "id": "tuna",
+            "name": "참치 통조림",
+            "quantity": 70,
+            "unit": "g"
+          },
+          {
+            "id": "nori",
+            "name": "구운 김",
+            "quantity": 3,
+            "unit": "조각",
+            "usage": "기존 오니기리 형태 유지"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": 2.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "ricesalt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "usage": "밥 양념, 간장 선택 시 제외",
+            "amountText": "약간"
+          },
+          {
+            "id": "rice-soy",
+            "name": "간장",
+            "quantity": 0.75,
+            "unit": "큰술",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "원본 영상 설명의 밥320g에 간장1/2T로 밥 양념. 참치캔 한 개 양념에 칠미 고춧가루 선택. 밥480g으로 환산하여 간장3/4T(1개 밥공기 160g은 앱 기준 환산).",
+            "usage": "선택, 소금 대신 밥 양념"
+          },
+          {
+            "id": "shichimi",
+            "name": "칠미 고춧가루",
+            "quantity": null,
+            "unit": "",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "원본 영상 설명의 밥320g에 간장1/2T로 밥 양념. 참치캔 한 개 양념에 칠미 고춧가루 선택. 밥480g으로 환산하여 간장3/4T(1개 밥공기 160g은 앱 기준 환산).",
+            "amountText": "취향껏"
+          },
+          {
+            "id": "hondashi",
+            "name": "혼다시",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "원본 영상 설명: 기름 뺀 참치캔1개에 마요2T·간장1t·혼다시1/2t를 섞는다. 앱의 기본 볶아 식힌 참치에 혼다시만 선택 적용한다. 캔 70g은 앱의 기본 기준.",
+            "usage": "선택, 참치 양념"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "팬에 참치 통조림의 내용물을 국물째 넣고 중불에 약 5분 볶아 물기를 날린다. 퍽퍽해지기 전에 불을 끄고 식힌다."
+        },
+        {
+          "text": "식힌 참치에 마요네즈를 섞는다."
+        },
+        {
+          "text": "선택: 가쓰오부시 풍미를 원하면 참치마요에 혼다시를 섞는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "원본 영상 설명: 기름 뺀 참치캔1개에 마요2T·간장1t·혼다시1/2t를 섞는다. 앱의 기본 볶아 식힌 참치에 혼다시만 선택 적용한다. 캔 70g은 앱의 기본 기준."
+        },
+        {
+          "text": "따뜻한 밥에 소금을 가볍게 뿌려 주걱으로 고루 섞는다. 간장 밥을 선택하면 소금은 생략한다."
+        },
+        {
+          "text": "선택: 밥에는 소금 대신 간장을 섞고, 참치 속에 칠미 고춧가루를 취향에 따라 더한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 영상 설명의 밥320g에 간장1/2T로 밥 양념. 참치캔 한 개 양념에 칠미 고춧가루 선택. 밥480g으로 환산하여 간장3/4T(1개 밥공기 160g은 앱 기준 환산)."
+        },
+        {
+          "text": "밥을 인분 수에 맞게 나눈다. 랩을 씌운 공기에 밥을 넣고 가운데에 홈을 만들어 참치마요를 채운다. 랩으로 감싸 속이 보이지 않게 만든 다음 삼각형으로 가볍게 눌러 모양을 잡는다."
+        },
+        {
+          "text": "구운 김을 감싸 바로 먹는다. 도시락은 신속히 식혀 보냉하고 오래 실온에 두지 않는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "참치의 국물째 볶아 수분을 날리면 고소하고 속이 덜 질척하다."
+        },
+        {
+          "text": "밥의 소금 대신 간장을 섞고 칠미를 넣으면 색다른 풍미가 난다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 영상 설명의 밥320g에 간장1/2T로 밥 양념. 참치캔 한 개 양념에 칠미 고춧가루 선택. 밥480g으로 환산하여 간장3/4T(1개 밥공기 160g은 앱 기준 환산)."
+        },
+        {
+          "text": "참치마요에 혼다시를 살짝 더하면 가쓰오부시 풍미가 난다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "원본 영상 설명: 기름 뺀 참치캔1개에 마요2T·간장1t·혼다시1/2t를 섞는다. 앱의 기본 볶아 식힌 참치에 혼다시만 선택 적용한다. 캔 70g은 앱의 기본 기준."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jeonbok-sotbap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "전복 내장까지 전복솥밥",
+    "rankingMethod": "2026-12-30 열람한 원작 설명·창작자 공식 요리 페이지의 관측 조회수 비교. 검색 색인 시점은 상이. 단일 요리 원작과 확인된 절차 기준, 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "CZb8Y22qywo",
+        "author": "바니얌 baniyum",
+        "creatorId": "바니얌 baniyum",
+        "title": "1kg abalone pot rice with abalone porridge that is 3 times more concentrated",
+        "views": 563156,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=CZb8Y22qywo",
+        "videoUrl": "https://www.youtube.com/watch?v=CZb8Y22qywo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=CZb8Y22qywo",
+        "primaryRecipeEvidence": "원본 검색색인 설명: 4인 전복1kg 쌀450g 밥물400ml + 다시마1장, 볶음 버터15g 마늘1T 맛술2T 알룰로스2T 소금 후추, 내장 맛술2T 간장2T 참치액2T, 부추80g 참기름3~4T 깨1T. 원작 양념장 간장3T 가자미액젓3T 대게백간장3T(생략가능) 파30g 알룰로스3T 고춧가루2T 참기름2T 깨1T 물50ml. 2인 1/2 환산. 밥물 중불2분 중약불15분 뜸10분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Golojl1CGmM",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Abalone pot rice",
+        "views": 68456,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.maangchi.com/recipe/abalone-sotbap",
+        "videoUrl": "https://www.youtube.com/watch?v=Golojl1CGmM",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/abalone-sotbap",
+        "primaryRecipeEvidence": "망치 본인 레시피 2인 건미역10g을 30분 불리고 물기 짜 잘게 썰어 밥에 넣어 볶음. 기본 양념 일부로 무치는 선택 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "dibXZYa5zW8",
+        "author": "ENA 이엔에이",
+        "creatorId": "ENA 이엔에이",
+        "title": "제주도 보다 맛있다! 집밥천재의 시그니처 ‘전복 솥밥’ [#집밥천재 밥친구] 1회",
+        "views": 16253,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=dibXZYa5zW8",
+        "videoUrl": "https://www.youtube.com/watch?v=dibXZYa5zW8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=dibXZYa5zW8",
+        "primaryRecipeEvidence": "ENA 공식 영상 설명: 전복 껍데기 부분만 끓는 물에 5~10초 대면 살과 껍데기 분리 편리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "55분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "abalone",
+            "name": "전복(껍데기 포함)",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "rice",
+            "name": "쌀",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물(밥물)",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 0.5,
+            "unit": "장"
+          },
+          {
+            "id": "butter",
+            "name": "버터",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "winefry",
+            "name": "맛술(전복 볶기)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "allulosefry",
+            "name": "알룰로스(볶기)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "winegut",
+            "name": "맛술(내장용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "soygut",
+            "name": "간장(내장용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "tunagut",
+            "name": "참치액(내장용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoilcook",
+            "name": "참기름(내장 볶기)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "솥 바닥에 얇게 두를 정도"
+          },
+          {
+            "id": "chive",
+            "name": "부추",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "id": "sesameoilfinish",
+            "name": "참기름(마무리)",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "usage": "취향에 맞게 조금 더"
+          },
+          {
+            "id": "sesamefinish",
+            "name": "통깨(마무리)",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "miyeok",
+            "name": "건미역",
+            "quantity": 10,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "망치 본인 레시피 2인 건미역10g을 30분 불리고 물기 짜 잘게 썰어 밥에 넣어 볶음. 기본 양념 일부로 무치는 선택 응용."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "fishsauce",
+            "name": "가자미액젓",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "usage": "일반 액젓 대체 가능"
+          },
+          {
+            "id": "crabsoy",
+            "name": "대게백간장",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "allulose",
+            "name": "알룰로스",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "flakes",
+            "name": "고춧가루",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "saucewater",
+            "name": "물(양념장)",
+            "quantity": 25,
+            "unit": "ml"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쌀은 씻어 불린 다음 체에 밭쳐 물기를 뺀다. 다시마는 표시된 밥물에 담가 우린다. 부추와 대파를 썬다."
+        },
+        {
+          "text": "전복 껍데기를 끓는 물에 5~10초만 대어 살을 떼기 쉽게 할 수 있다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "ENA 공식 영상 설명: 전복 껍데기 부분만 끓는 물에 5~10초 대면 살과 껍데기 분리 편리."
+        },
+        {
+          "text": "전복 껍데기와 살을 솔로 잘 닦고 숟가락으로 분리한다. 입과 이빨, 모래가 든 부분을 제거한다. 내장은 식용 가능 여부가 확인된 신선한 것만 사용하고 불확실하면 생략한다. 고명용 전복에 칼집을 내고 나머지는 얇게 썬다."
+        },
+        {
+          "text": "팬에 버터, 다진 마늘을 넣어 볶다가 전복살과 볶음용 맛술·알룰로스·소금 약간·후추를 넣는다. 중불에 반투명한 살이 불투명해질 정도로 충분히 익히고 물기가 줄면 덜어 덮어 둔다."
+        },
+        {
+          "text": "식용이 확인된 내장은 내장용 맛술·간장·참치액을 넣고 곱게 간다. 솥에 참기름을 두르고 내장 양념을 익혀 볶는다. 내장을 생략하는 경우 내장용 양념도 생략하고 솥에 참기름만 두른다."
+        },
+        {
+          "text": "건미역은 불려 물기를 꼭 짜고 잘게 썰어 쌀을 볶는 과정에 넣어도 된다. 내장을 쓰는 경우 내장용 간장 일부로 먼저 간하고 추가 간장은 넣지 않는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "망치 본인 레시피 2인 건미역10g을 30분 불리고 물기 짜 잘게 썰어 밥에 넣어 볶음. 기본 양념 일부로 무치는 선택 응용."
+        },
+        {
+          "text": "불린 쌀을 솥에 넣어 저으며 볶은 뒤 다시마물을 붓고 중불에서 약 2분 끓인다. 다시마를 올리고 뚜껑을 덮어 중약불 15분 익힌다. 밥이 덜 익었으면 5분 더 익혀 확인한다."
+        },
+        {
+          "text": "양념장 재료는 별도 그릇에 넣어 고루 섞는다. 제품마다 짠맛이 다르니 먹을 때 소량씩 넣는다."
+        },
+        {
+          "text": "다시마를 꺼내고 밥을 부드럽게 섞어 익힌 전복과 부추를 올린다. 불을 끄고 뚜껑을 덮어 10분 뜸을 들인 뒤 마무리 참기름과 통깨를 뿌린다. 양념장은 따로 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "내장 양념을 쌀에 입혀 볶고 다시마물로 밥을 지어 감칠맛을 더한다."
+        },
+        {
+          "text": "불린 미역을 잘게 썰어 내장과 함께 볶아 바다 향을 더할 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "망치 본인 레시피 2인 건미역10g을 30분 불리고 물기 짜 잘게 썰어 밥에 넣어 볶음. 기본 양념 일부로 무치는 선택 응용."
+        },
+        {
+          "text": "껍데기 부분만 뜨거운 물에 잠깐 대어 살 분리를 수월하게 한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "ENA 공식 영상 설명: 전복 껍데기 부분만 끓는 물에 5~10초 대면 살과 껍데기 분리 편리."
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ochazuke": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "따뜻한 녹차 밥과 연어 고명",
+    "rankingMethod": "2026-12-30 확인 가능한 동일 음식의 독립 원본 영상 공개 검색 조회수 비교. 전수 순위 및 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "WmR88M0mpuE",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "Ochazuke Recipe (Salmon Ikura Chazuke and Umeboshi Shirasu Takana Chazuke) | Cooking with Dog",
+        "views": 557981,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=WmR88M0mpuE",
+        "videoUrl": "https://www.youtube.com/watch?v=WmR88M0mpuE",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/ochazuke/",
+        "primaryRecipeEvidence": "공식 원작 1인 연어 50g, 연어알 1T, 밥80g, 미쓰바1T, 김·볶은깨·소금·와사비, 호지차. 청주 처리·중불 양면 굽기, 기름 제거, 살 발라 부수기, 깨 다시 볶고 으깨기, 따뜻한 다관에 차 1분 미만 우리기. 녹차 대체 명시. 차 물량은 미기재로 앱 시작량 180ml.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "VEodY9THtmw",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make Ochazuke (Recipe) お茶漬けの作り方（レシピ）",
+        "views": 188913,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=VEodY9THtmw",
+        "videoUrl": "https://www.youtube.com/watch?v=VEodY9THtmw",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/ochazuke/",
+        "primaryRecipeEvidence": "Just One Cookbook 원작의 오븐 방식: 218℃에서 20~25분 완전히 굽고 살만 바름.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "rHYnpbGKtEc",
+        "author": "일본엄마 히데코",
+        "creatorId": "일본엄마 히데코",
+        "title": "5분이면 끝, 속이 편해지는 한 그릇 | 히데코 레시피 (오차즈케)",
+        "views": 41503,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/rHYnpbGKtEc",
+        "videoUrl": "https://www.youtube.com/watch?v=rHYnpbGKtEc",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/rHYnpbGKtEc",
+        "primaryRecipeEvidence": "일본엄마 히데코 원작 설명: 씻은 갓김치 볶음, 들기름, 녹차와 가쓰오다시를 사용. 양은 기호량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 1,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "따뜻한 밥",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "id": "salmon",
+            "name": "소금 간 연어",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "roe",
+            "name": "간장에 절인 연어알",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "nori",
+            "name": "구운 김",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "parsley",
+            "name": "미쓰바(일본 파슬리)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "tea",
+            "name": "호지차(또는 녹차) 티백",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "뜨거운 물",
+            "quantity": 180,
+            "unit": "ml",
+            "usage": "차 우리기용, 원작 양 미기재"
+          },
+          {
+            "id": "mustard",
+            "name": "씻은 갓김치",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "일본엄마 히데코 원작 설명: 씻은 갓김치 볶음, 들기름, 녹차와 가쓰오다시를 사용. 양은 기호량.",
+            "usage": "연어 고명 대체"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sesame",
+            "name": "볶은 깨",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sake",
+            "name": "청주",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "wasabi",
+            "name": "와사비",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          },
+          {
+            "id": "perilla",
+            "name": "들기름",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "일본엄마 히데코 원작 설명: 씻은 갓김치 볶음, 들기름, 녹차와 가쓰오다시를 사용. 양은 기호량.",
+            "usage": "갓김치 선택 볶음용"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "연어 기본 고명은 표면 물기를 닦고 청주를 살짝 뿌렸다 다시 닦는다. 팬이나 오븐 중 한 가지 조리만 골라 속까지 충분히 익혀 가시와 껍데기를 제거하고 살을 부순다. 팬을 선택하면 중불에서 앞뒤를 노릇하게 굽는다. 갓김치 대안을 고르면 연어 조리를 생략한다."
+        },
+        {
+          "text": "팬 대신 오븐을 선택하면 예열한 218℃에서 20~25분 굽되 두께에 따라 완전히 익었는지 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Just One Cookbook 원작의 오븐 방식: 218℃에서 20~25분 완전히 굽고 살만 바름.",
+          "optional": true
+        },
+        {
+          "text": "연어 대신 갓김치를 선택할 때는 미리 씻어 물기를 꼭 짠 김치를 들기름으로 볶아 고명으로 준비한다.",
+          "sourceRank": 3,
+          "evidenceNote": "일본엄마 히데코 원작 설명: 씻은 갓김치 볶음, 들기름, 녹차와 가쓰오다시를 사용. 양은 기호량.",
+          "optional": true
+        },
+        {
+          "text": "깨를 약불에서 살짝 덖어 굵게 빻고, 김을 부순다. 미쓰바를 다진다."
+        },
+        {
+          "text": "다관에 뜨거운 물을 부어 데운 뒤 물을 버린다. 호지차를 제품 안내 온도에 맞는 물에 넣고 1분 미만 우린다. 녹차는 제품 권장 온도와 시간에 맞춘다."
+        },
+        {
+          "text": "밥에 김, 연어살, 미쓰바와 깨를 얹는다. 연어알은 생식용으로 표시된 신선한 제품만 선택하고 냉장 보관하다 먹기 직전에 올린다. 임산부나 면역저하자는 생연어알을 생략한다. 갓김치 대안이면 연어와 연어알 대신 볶은 갓김치를 얹는다. 차를 부은 뒤 간을 보며 소금과 와사비를 더한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "소금 간 연어와 고명이 짜므로 차를 부은 후 간을 보며 소금을 더한다."
+        },
+        {
+          "text": "오븐에 연어를 구워 가시와 껍질을 제거하고 살을 부술 수도 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "Just One Cookbook 원작의 오븐 방식: 218℃에서 20~25분 완전히 굽고 살만 바름.",
+          "optional": true
+        },
+        {
+          "text": "씻은 갓김치를 들기름에 볶아 연어 고명 대신 활용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "일본엄마 히데코 원작 설명: 씻은 갓김치 볶음, 들기름, 녹차와 가쓰오다시를 사용. 양은 기호량.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "taco-rice": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "타코 고기와 상추·치즈, 토마토소스 덮밥",
+    "rankingMethod": "2026-12-30 확인 가능한 동일 음식의 독립 원본 영상 공개 검색 조회수 비교. 전수 순위 및 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "SwQwMkNx6LI",
+        "author": "料理研究家リュウジのバズレシピ",
+        "creatorId": "料理研究家リュウジのバズレシピ",
+        "title": "これが旨すぎてタコライスの概念変わります。生トマトもタコスの素も使わない【至高のタコライス】#shorts",
+        "views": 437636,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=SwQwMkNx6LI",
+        "videoUrl": "https://www.youtube.com/watch?v=SwQwMkNx6LI",
+        "recipeEvidenceUrl": "https://bazurecipe.com/2022/06/03/至高のタコライス/",
+        "primaryRecipeEvidence": "본인 쇼츠 조회수(2023-06-04). 같은 제작자 원형 2022-04-28 본편 IlI79MnITks의 공식 정량/조리법 일치; 본편 조회수 미확인, 합산하지 않음. 소스 2인분, 고기 100g과 밥200g·치즈25g 한 접시로 2배 환산. 소스는 2인 이미 되어 있음. 양파/마늘/토마토캔을 볶아 갈고 고기는 노릇하게 볶아 소스를 곁들임.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "8J7KLye0BDk",
+        "author": "孫六 ShowerTV【Japanese food &okinawa food guide】",
+        "creatorId": "孫六 ShowerTV【Japanese food &okinawa food guide】",
+        "title": "A super delicious, top-notch taco rice! [Cooking time: approx. 6 minutes]",
+        "views": 263039,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=8J7KLye0BDk",
+        "videoUrl": "https://www.youtube.com/watch?v=8J7KLye0BDk",
+        "recipeEvidenceUrl": "https://tuberecipe.com/recipe/8051/detail",
+        "primaryRecipeEvidence": "孫六 원작 200g 고기에 가람마살라 1g. 앱에서 선택적으로 기존 향신료 일부 대신 향을 더함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "qWImxBbFnZs",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make OKINAWA Taco Rice (Recipe) タコライスの作り方 (レシピ)",
+        "views": 87128,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qWImxBbFnZs",
+        "videoUrl": "https://www.youtube.com/watch?v=qWImxBbFnZs",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/taco-rice/",
+        "primaryRecipeEvidence": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "밥",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "meat",
+            "name": "소·돼지 다짐육",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "lettuce",
+            "name": "양상추",
+            "quantity": 2,
+            "unit": "장"
+          },
+          {
+            "id": "cheese",
+            "name": "피자용 치즈",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파(고기용)",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘(고기용)",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "oil",
+            "name": "식용유(고기용)",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "tomato",
+            "name": "홀토마토 통조림",
+            "quantity": 0.5,
+            "unit": "캔",
+            "usage": "기본 소스용"
+          },
+          {
+            "id": "onionsauce",
+            "name": "양파(소스용)",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "garlicsauce",
+            "name": "마늘(소스용)",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "oilsauce",
+            "name": "식용유(소스용)",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "건고추",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "fresh",
+            "name": "생토마토",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "usage": "생살사 대안",
+            "sourceRank": 3,
+            "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택."
+          },
+          {
+            "id": "redonion",
+            "name": "적양파",
+            "quantity": 0.125,
+            "unit": "개",
+            "optional": true,
+            "usage": "생살사 대안",
+            "sourceRank": 3,
+            "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택."
+          },
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "usage": "생살사 대안",
+            "sourceRank": 3,
+            "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택."
+          },
+          {
+            "id": "cilantro",
+            "name": "고수",
+            "quantity": 5,
+            "unit": "줄기",
+            "optional": true,
+            "usage": "생살사 대안",
+            "sourceRank": 3,
+            "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "consommeS",
+            "name": "콘소메(소스용)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "saltS",
+            "name": "소금(소스용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "ketchup",
+            "name": "케첩",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "worcester",
+            "name": "우스터소스",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "consomme",
+            "name": "콘소메(고기용)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "chilipur",
+            "name": "칠리파우더",
+            "quantity": 1.333,
+            "unit": "작은술"
+          },
+          {
+            "id": "oregano",
+            "name": "오레가노",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "cumin",
+            "name": "커민",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "saltpepper",
+            "name": "소금·후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "parsley",
+            "name": "건파슬리",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "garam",
+            "name": "가람마살라",
+            "quantity": 1,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "孫六 원작 200g 고기에 가람마살라 1g. 앱에서 선택적으로 기존 향신료 일부 대신 향을 더함.",
+            "usage": "기존 향신료 일부 대신"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "기본 토마토소스와 선택 생살사 중 하나만 고른다. 기본 소스라면 소스용 양파를 큼직하게 썰고 마늘은 으깬다. 고기용 양파와 마늘을 다지고 양상추는 채 썬다."
+        },
+        {
+          "text": "기본 소스를 선택했다면 식용유에 소스용 양파·마늘과 건고추를 중불에서 볶고 양파가 투명해지면 토마토캔·콘소메·소금을 넣어 으깨며 잠깐 졸인다. 식힌 뒤 믹서로 갈아 놓는다. 생살사 선택 시 이 과정은 생략한다."
+        },
+        {
+          "text": "기본 토마토소스 대신 생살사를 고르면 생토마토와 적양파, 고수를 잘게 썰어 레몬즙으로 버무린다. 두 소스를 모두 만들 필요 없다.",
+          "sourceRank": 3,
+          "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택.",
+          "optional": true
+        },
+        {
+          "text": "팬에 고기용 식용유와 다짐육을 펴서 볶는다. 고기에 노릇한 갈색이 돌면 양파와 마늘을 넣어 볶고 다짐육 내부까지 완전히 익힌다."
+        },
+        {
+          "text": "케첩, 우스터소스, 콘소메를 섞어 볶은 다음 칠리파우더, 오레가노, 커민을 넣어 골고루 섞는다. 가람마살라 대안을 고를 경우 이 향신료들의 일부는 미리 덜어 둔다."
+        },
+        {
+          "text": "가람마살라를 조금 더해 향을 바꾸고 싶으면 기존 향신료 일부 대신 넣어 맛을 조절한다.",
+          "sourceRank": 2,
+          "evidenceNote": "孫六 원작 200g 고기에 가람마살라 1g. 앱에서 선택적으로 기존 향신료 일부 대신 향을 더함.",
+          "optional": true
+        },
+        {
+          "text": "밥 위에 채 썬 양상추, 볶은 고기, 선택한 소스, 치즈와 건파슬리를 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고기를 팬에 넓게 펴 노릇하게 익히고 소스는 별도로 만들어 곁들인다."
+        },
+        {
+          "text": "향신료 일부를 가람마살라로 바꿔 풍미를 달리할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "孫六 원작 200g 고기에 가람마살라 1g. 앱에서 선택적으로 기존 향신료 일부 대신 향을 더함.",
+          "optional": true
+        },
+        {
+          "text": "토마토를 레몬즙, 고수, 적양파와 버무린 생살사로 볶은 토마토소스를 대신할 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "Just One Cookbook 원작 2인 신선한 살사: 토마토 1/2개, 고수 5줄기, 레몬 1/2개, 적양파 1/8개. 토마토소스 대신 신선 살사 선택.",
+          "optional": true
         }
       ],
       "handling": ""
