@@ -47078,5 +47078,1543 @@
       "handling": "원본 소스 한 배치를 4인분으로 표시(원본 인분 미표기). 냉장 밀폐해 2~3일 안에 먹고, 사용한 숟가락이 닿은 남은 소스는 따로 보관하지 않는다. 꿀은 돌 전 아기에게 주지 않는다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tartar-sauce": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "삶은 달걀·오이피클·마요네즈 기반 비가열 타르타르소스",
+    "rankingMethod": "같은 조리 유형 및 원본 배합 근거 확인된 후보의 조회수 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "l23X1oIv7As",
+        "author": "Devina Hermawan",
+        "creatorId": "Devina Hermawan",
+        "title": "Ala Fish & Co. Sweet, Sour, and Savory Tartar Sauce Recipe",
+        "views": 519435,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=l23X1oIv7As",
+        "videoUrl": "https://www.youtube.com/watch?v=l23X1oIv7As",
+        "recipeEvidenceUrl": "https://cookpad.com/id/resep/11170122",
+        "primaryRecipeEvidence": "색인 2일 전. 저자 공식 Cookpad에서 동일 영상 ID 확인. 레몬즙2~3T, 마요4T, 마늘1/3쪽, 양파2t, 완숙 달걀1, 피클2개, 꿀1t, 우스터1/2t, 딜2T, 소금·후추. 재료를 고르게 잘라 마요에 섞고 꿀·우스터·레몬·간을 더함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "jANRVSHjkJo",
+        "author": "KAWAHARA｜Japanese traditional food recipes",
+        "creatorId": "KAWAHARA｜Japanese traditional food recipes",
+        "title": "[Easy 5-minute] How to Make Tartar Sauce | Tartar Sauce Recipe with Plenty of New Onions",
+        "views": 57936,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=jANRVSHjkJo",
+        "videoUrl": "https://www.youtube.com/watch?v=jANRVSHjkJo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=jANRVSHjkJo",
+        "primaryRecipeEvidence": "색인 오늘. 삶은 달걀, 양파, 마요, 식초, 소금·후추·파슬리. 양파 찬물에 담그는 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "SXMujVNF1wQ",
+        "author": "랄라제이 레시피",
+        "creatorId": "랄라제이 레시피",
+        "title": "튀김이 10배 맛있어지는 타르타르소스 만들기👍",
+        "views": 42135,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=SXMujVNF1wQ",
+        "videoUrl": "https://www.youtube.com/watch?v=SXMujVNF1wQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=SXMujVNF1wQ",
+        "primaryRecipeEvidence": "색인 5개월 전 공개 수치. 양파50g, 피클30g, 당근20g, 달걀1, 마요6T, 설탕1T, 식초와 레몬즙1t씩, 소금·후추·파슬리. 당근 옵션. 같은 저자의 Q331dlAmpQM은 중복 저자이고 조회수 미확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mayo",
+            "name": "시판 마요네즈",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "egg",
+            "name": "삶은 달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "pickle",
+            "name": "오이피클",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "다진 양파",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.333,
+            "unit": "쪽"
+          },
+          {
+            "id": "dill",
+            "name": "딜",
+            "quantity": 2,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 2.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "worcester",
+            "name": "우스터소스",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호에 따라"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 20,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "랄라제이 원본에 당근 20g을 넣어 식감과 색을 더함. 선택으로 응용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "달걀은 완숙으로 익혀 식혀 둔다. 피클과 양파, 완숙 달걀을 오돌토돌한 비슷한 크기로 다지고 마늘을 곱게 다져 딜과 준비한다."
+        },
+        {
+          "text": "양파 매운맛을 줄이려면 찬물에 잠깐 담가 둔 뒤 체에 받쳐 물기를 뺀다.",
+          "sourceRank": 2,
+          "evidenceNote": "KAWAHARA 원본 설명에서 양파를 물에 담가 매운맛과 끈적임 제거. 물기는 조리 전 제거.",
+          "optional": true
+        },
+        {
+          "text": "아삭한 식감을 원하면 당근을 아주 작게 다져 선택으로 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "랄라제이 원본에 당근 20g을 넣어 식감과 색을 더함. 선택으로 응용.",
+          "optional": true
+        },
+        {
+          "text": "다진 재료에 마요네즈를 골고루 섞은 뒤 꿀과 우스터소스를 더한다."
+        },
+        {
+          "text": "레몬즙은 조금씩 넣으며 신맛을 맞추고 소금과 후추로 마무리한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양파 매운맛은 찬물에 잠깐 담근 뒤 물기를 빼서 조절한다.",
+          "sourceRank": 2,
+          "evidenceNote": "KAWAHARA 원본 설명에서 양파를 물에 담가 매운맛과 끈적임 제거. 물기는 조리 전 제거.",
+          "optional": true
+        },
+        {
+          "text": "다진 당근을 선택해 아삭한 식감을 더한다.",
+          "sourceRank": 3,
+          "evidenceNote": "랄라제이 원본에 당근 20g을 넣어 식감과 색을 더함. 선택으로 응용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 한 배치를 4인 곁들이는 소스로 가정. 레몬즙 원본 범위의 중간값. 완숙 달걀과 시판 마요 사용하고 바로 냉장해 2일 내 먹는다. 꿀은 돌 전 영아에게 주지 않는다. 우스터소스의 생선 알레르기 표시 확인."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "teriyaki-sauce": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "간장·미림·청주·설탕을 가열해 농축한 일본식 데리야끼 소스",
+    "rankingMethod": "같은 조리 유형 및 원본 배합 근거 확인된 후보의 조회수 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "n88PT1dSVn8",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make TERIYAKI SAUCE (Recipe) 照り焼きのたれの作り方 (レシピ)",
+        "views": 283199,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=n88PT1dSVn8",
+        "videoUrl": "https://www.youtube.com/watch?v=n88PT1dSVn8",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/teriyaki-sauce/",
+        "primaryRecipeEvidence": "색인 어제. 동일 영상 연결 공식 레시피: 청주120ml, 미림120ml, 간장120ml, 설탕4T. 끓인 후 중약불 10~15분 농축, 작은 거품과 농도 확인, 식히면 더 걸쭉.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "phCW6Er6HpQ",
+        "author": "Glen And Friends Cooking",
+        "creatorId": "Glen And Friends Cooking",
+        "title": "4 Ingredient DIY Teriyaki Sauce Recipe - Glen And Friends Cooking",
+        "views": 77104,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=phCW6Er6HpQ",
+        "videoUrl": "https://www.youtube.com/watch?v=phCW6Er6HpQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=phCW6Er6HpQ",
+        "primaryRecipeEvidence": "색인 지난주. 간장·미림·청주 각250mL, 설탕2T, 설탕 녹도록 약불 가열. 선택으로 생강·양파·마늘을 갈아 냄비에 넣은 뒤 걸러내는 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "ihBnjWtWYy8",
+        "author": "Matt Santos",
+        "creatorId": "Matt Santos",
+        "title": "How to Make Authentic Teriyaki Sauce With 4 Ingredients",
+        "views": 44361,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ihBnjWtWYy8",
+        "videoUrl": "https://www.youtube.com/watch?v=ihBnjWtWYy8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ihBnjWtWYy8",
+        "primaryRecipeEvidence": "색인 어제. 간장·미림·청주 각각 반컵, 설탕4T. 중불에서 끓인 뒤 약불로 졸임. 전분물(전분1T 물2T)은 농도 부족할 때만 조금씩 넣는 선택 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "soy",
+            "name": "간장",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "mirin",
+            "name": "미림",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "sake",
+            "name": "청주",
+            "quantity": 60,
+            "unit": "ml"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Glen 원본 설명의 향신 채소를 냄비에서 함께 가열한 후 걸러내는 변형. 원래 앱의 생강·마늘을 이 방식으로 활용."
+          },
+          {
+            "id": "ginger",
+            "name": "갈은 생강",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Glen 원본 설명의 향신 채소를 냄비에서 함께 가열한 후 걸러내는 변형. 원래 앱의 생강·마늘을 이 방식으로 활용."
+          },
+          {
+            "id": "starch",
+            "name": "옥수수전분",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Matt Santos 원본 설명의 전분물(전분1:물2)로 마지막 농도를 조절. 기본 졸이기 대신 농도가 부족할 때만 소량 사용."
+          },
+          {
+            "id": "water",
+            "name": "찬물",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Matt Santos 원본 설명의 전분물(전분1:물2)로 마지막 농도를 조절. 기본 졸이기 대신 농도가 부족할 때만 소량 사용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "작은 냄비에 간장, 미림, 청주, 설탕을 넣고 중불에서 저어 설탕을 녹인다."
+        },
+        {
+          "text": "마늘과 생강 향을 원하면 선택 재료를 넣고 함께 끓인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Glen 원본 설명의 향신 채소를 냄비에서 함께 가열한 후 걸러내는 변형. 원래 앱의 생강·마늘을 이 방식으로 활용.",
+          "optional": true
+        },
+        {
+          "text": "끓기 시작하면 중약불로 낮춰 10~15분 정도 농축한다. 적은 양이나 넓은 냄비는 빨리 졸아드니 농도를 살핀다. 작은 거품이 올라오고 소스가 숟가락에 가볍게 묻으면 불을 줄인다."
+        },
+        {
+          "text": "향채를 넣었다면 체에 걸러 건더기를 제거한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Glen 원본 설명의 향신 채소를 냄비에서 함께 가열한 후 걸러내는 변형. 원래 앱의 생강·마늘을 이 방식으로 활용.",
+          "optional": true
+        },
+        {
+          "text": "농도가 충분하면 전분물은 생략한다. 부족하면 찬물에 전분을 풀어 끓는 소스에 조금씩 넣고 저으며 익혀 원하는 농도에서 멈춘다.",
+          "sourceRank": 3,
+          "evidenceNote": "Matt Santos 원본 설명의 전분물(전분1:물2)로 마지막 농도를 조절. 기본 졸이기 대신 농도가 부족할 때만 소량 사용.",
+          "optional": true
+        },
+        {
+          "text": "식으면 농도가 더 진해지므로 과하게 졸이지 않는다. 익힌 고기·채소에 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "생강과 마늘을 함께 가열한 뒤 걸러내면 건더기 없는 향긋한 소스가 된다.",
+          "sourceRank": 2,
+          "evidenceNote": "Glen 원본 설명의 향신 채소를 냄비에서 함께 가열한 후 걸러내는 변형. 원래 앱의 생강·마늘을 이 방식으로 활용.",
+          "optional": true
+        },
+        {
+          "text": "전분물은 졸인 소스가 너무 묽을 때만 조금씩 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Matt Santos 원본 설명의 전분물(전분1:물2)로 마지막 농도를 조절. 기본 졸이기 대신 농도가 부족할 때만 소량 사용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 반 배치를 4인용 곁들이는 소스로 가정. 선택 향채 및 전분물 양은 가정용 응용. 알코올이 완전히 제거된다고 보장할 수 없으므로 금주가 필요한 사람이나 어린아이에게는 무알코올 조미료 사용. 남은 소스는 빠르게 식혀 냉장하고 2~3일 이내 사용. 생고기와 닿은 양념은 재사용하지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pesto": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "잣과 생바질, 파르메산을 이용한 바질 페스토",
+    "rankingMethod": "동일 유형의 실제 재료·조리 근거 확인 가능한 원본 영상 후보 중 공개 검색 색인 조회수 순서. 전체 유튜브 전수 순위 아님. 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6-dOZezSwwM",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "Pesto - How to Make \"Real\" Fresh Basil Pesto",
+        "views": 2291874,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=6-dOZezSwwM",
+        "videoUrl": "https://www.youtube.com/watch?v=6-dOZezSwwM",
+        "recipeEvidenceUrl": "https://foodwishes.blogspot.com/2017/05/proper-pesto.html",
+        "primaryRecipeEvidence": "원본 조회수 색인 4일 전. 저자 공식 레시피: 마늘4쪽, 소금1/4t, 바질 한 큰 묶음 약4~5oz, 잣3T, 파르메산2oz, 순한 엑스트라버진오일1/2컵. 절구로 갈아 향을 살리는 방식.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "c2BkrkYx3_4",
+        "author": "Gennaro Contaldo",
+        "creatorId": "Gennaro Contaldo",
+        "title": "Traditional Basil Pesto | Gennaro Contaldo",
+        "views": 1601899,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=c2BkrkYx3_4",
+        "videoUrl": "https://www.youtube.com/watch?v=c2BkrkYx3_4",
+        "recipeEvidenceUrl": "https://www.itv.com/thismorning/articles/trio-of-pasta-sauces-gennaro-contaldo-recipes",
+        "primaryRecipeEvidence": "원본 색인 2일 전. 저자의 전통 바질 페스토 재료 마늘, 소금, 바질, 잣, 파르메산, 오일. ITV 저자 레시피에 절구 대신 푸드프로세서 사용법, 마늘과 소금부터 펄스하는 순서. 원본 설명은 바질 씻지 말라고 하나 식품 위생상 따르지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Y2cwkjOb1LE",
+        "author": "Binging with Babish",
+        "creatorId": "Binging with Babish",
+        "title": "Pesto | Basics with Babish",
+        "views": 1175566,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Y2cwkjOb1LE",
+        "videoUrl": "https://www.youtube.com/watch?v=Y2cwkjOb1LE",
+        "recipeEvidenceUrl": "https://brightculinary.com/recipes/basil-pesto-e3e3c1/",
+        "primaryRecipeEvidence": "원본 설명 색인 지난주, 세부 방식은 2:13 근거. 바질이 오래 선명하게 유지되길 원하면 짧게 데친 후 얼음물에 식혀 물기를 빼는 선택. 갈아 섞는 기본은 겹침.",
+        "playbackCheckedAt": null,
+        "sec": 133
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "15~20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "basil",
+            "name": "신선한 바질 잎",
+            "quantity": 65,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "pine",
+            "name": "잣",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "parmesan",
+            "name": "파르메산치즈",
+            "quantity": 28,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "엑스트라버진 올리브유",
+            "quantity": 60,
+            "unit": "ml"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.125,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "바질을 흐르는 물에 씻고 줄기를 떼어 물기를 충분히 제거한다. 치즈를 곱게 간다."
+        },
+        {
+          "text": "초록색을 유지하고 싶다면 바질을 끓는 물에 약 5초만 데쳐 바로 얼음물에 식히고 물기를 꼭 제거한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주, 세부 방식은 2:13 근거. 바질이 오래 선명하게 유지되길 원하면 짧게 데친 후 얼음물에 식혀 물기를 빼는 선택. 갈아 섞는 기본은 겹침.",
+          "optional": true
+        },
+        {
+          "text": "절구 방식과 푸드프로세서 방식 중 하나를 선택한다."
+        },
+        {
+          "text": "절구 방식이면 마늘과 소금을 먼저 고운 반죽처럼 으깬다. 바질을 나누어 넣어 찧고 잣을 더해 함께 부순다."
+        },
+        {
+          "text": "푸드프로세서 방식으로 만들 때는 앞 절구 단계 대신 마늘과 소금을 먼저 짧게 돌리고 바질, 잣, 치즈 순으로 넣어 짧게 간다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 색인 2일 전. 저자의 전통 바질 페스토 재료 마늘, 소금, 바질, 잣, 파르메산, 오일. ITV 저자 레시피에 절구 대신 푸드프로세서 사용법, 마늘과 소금부터 펄스하는 순서. 원본 설명은 바질 씻지 말라고 하나 식품 위생상 따르지 않음.",
+          "optional": true
+        },
+        {
+          "text": "절구에 간 치즈를 더하고 오일을 여러 번 나누어 섞어 걸쭉한 소스로 만든다. 푸드프로세서 방식은 오일을 조금씩 흘려 넣어 섞고 오래 돌리지 않는다."
+        },
+        {
+          "text": "맛을 보고 간을 조절해 빵, 샐러드 또는 불을 끈 파스타에 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "순한 올리브유와 신선한 잎을 쓰고 치즈의 염도에 맞춰 소금을 조절한다."
+        },
+        {
+          "text": "절구 대신 푸드프로세서를 쓰면 마늘과 소금부터 짧게 갈 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 색인 2일 전. 저자의 전통 바질 페스토 재료 마늘, 소금, 바질, 잣, 파르메산, 오일. ITV 저자 레시피에 절구 대신 푸드프로세서 사용법, 마늘과 소금부터 펄스하는 순서. 원본 설명은 바질 씻지 말라고 하나 식품 위생상 따르지 않음.",
+          "optional": true
+        },
+        {
+          "text": "색이 중요하면 바질을 아주 잠깐 데친 후 물기를 제거한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주, 세부 방식은 2:13 근거. 바질이 오래 선명하게 유지되길 원하면 짧게 데친 후 얼음물에 식혀 물기를 빼는 선택. 갈아 섞는 기본은 겹침.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 1배합의 바질 4~5oz 중간값을 사용해 절반을 4인 소량 사용 기준으로 표시. 잣·우유 알레르기에 주의. 만든 즉시 냉장하고 2~3일 내 먹거나 소분 냉동한다. 실온 보관하지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tomato-sauce": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "통조림 토마토와 향채로 끓이는 마리나라 만능 토마토소스",
+    "rankingMethod": "동일 유형의 실제 재료·조리 근거 확인 가능한 원본 영상 후보 중 공개 검색 색인 조회수 순서. 전체 유튜브 전수 순위 아님. 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ULz_aTlyfTg",
+        "author": "Chef Jean-Pierre",
+        "creatorId": "Chef Jean-Pierre",
+        "title": "Marinara Sauce the Easy Way | Chef Jean-Pierre",
+        "views": 1459314,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ULz_aTlyfTg",
+        "videoUrl": "https://www.youtube.com/watch?v=ULz_aTlyfTg",
+        "recipeEvidenceUrl": "https://chefjeanpierre.com/recipes/how-to-make-marinara-sauce/",
+        "primaryRecipeEvidence": "원본 색인 지난주. 공식 레시피: 오일2T, 양파1.5~2컵, 마늘2T, 타임1T, 바질15~20잎, 토마토홀 28oz캔 3~4개, 토마토퓨레10~14oz. 양파 먼저 볶고 마늘 향 나면 토마토와 퓨레, 허브 넣어 낮은 불에 뚜껑 없이 45~90분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "PoDrZCvzqR8",
+        "author": "CookingwithSugarTV",
+        "creatorId": "CookingwithSugarTV",
+        "title": "Delicious Homemade Italian Marinara Sauce - Red Sauce Recipe",
+        "views": 528451,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=PoDrZCvzqR8",
+        "videoUrl": "https://www.youtube.com/watch?v=PoDrZCvzqR8",
+        "recipeEvidenceUrl": "https://www.cookingwithsugar.com/delicious-homemade-italian-marinara-sauce-red-sauce-recipe/",
+        "primaryRecipeEvidence": "원본 색인 오늘. 토마토홀 또는 으깬 토마토, 양파, 마늘, 바질, 올리브오일, 월계수 잎. 월계수는 원본 계량에 2장으로 명시되어 대량 배합 절반에 선택 1장. 원본 물 추가는 기본 소스의 농도 보전을 위해 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "a4fsHkb-5Mw",
+        "author": "Sugar Spun Run",
+        "creatorId": "Sugar Spun Run",
+        "title": "How To Make Homemade Marinara Sauce",
+        "views": 315971,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=a4fsHkb-5Mw",
+        "videoUrl": "https://www.youtube.com/watch?v=a4fsHkb-5Mw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=a4fsHkb-5Mw",
+        "primaryRecipeEvidence": "원본 색인 어제. 토마토 28oz, 양파, 마늘, 오일, 바질과 오레가노 3/4t, 고춧가루 플레이크, 설탕, 소금, 후추. 타임이 있는 TOP1에 오레가노는 선택 풍미로 사용하며 짧은 조리법은 섞지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 106
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "55~100분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "tomatoes",
+            "name": "토마토홀",
+            "quantity": 2,
+            "unit": "캔",
+            "usage": "1캔 약794g"
+          },
+          {
+            "id": "puree",
+            "name": "토마토 퓨레",
+            "quantity": 170,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "다진 양파",
+            "quantity": 1,
+            "unit": "컵"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "olive",
+            "name": "바질 또는 마늘 향 올리브유",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "thyme",
+            "name": "다진 타임",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "basil",
+            "name": "생바질",
+            "quantity": 10,
+            "unit": "잎"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기호에 맞게"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": null,
+            "unit": "",
+            "amountText": "신맛이 강할 때만 조금",
+            "optional": true
+          },
+          {
+            "id": "bay",
+            "name": "월계수 잎",
+            "quantity": 1,
+            "unit": "장",
+            "sourceRank": 2,
+            "evidenceNote": "원본 색인 오늘. 토마토홀 또는 으깬 토마토, 양파, 마늘, 바질, 올리브오일, 월계수 잎. 월계수는 원본 계량에 2장으로 명시되어 대량 배합 절반에 선택 1장. 원본 물 추가는 기본 소스의 농도 보전을 위해 제외.",
+            "optional": true
+          },
+          {
+            "id": "oregano",
+            "name": "말린 오레가노",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "evidenceNote": "원본 색인 어제. 토마토 28oz, 양파, 마늘, 오일, 바질과 오레가노 3/4t, 고춧가루 플레이크, 설탕, 소금, 후추. 타임이 있는 TOP1에 오레가노는 선택 풍미로 사용하며 짧은 조리법은 섞지 않음.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파와 마늘을 다지고 바질과 타임을 손질한다. 토마토홀은 손이나 주걱으로 으깬다."
+        },
+        {
+          "text": "큰 냄비에 올리브유를 두르고 중불로 양파부터 5~10분 볶는다. 양파가 연한 황금색이 되면 마늘을 넣고 향이 날 때까지만 익힌다."
+        },
+        {
+          "text": "토마토와 퓨레, 타임, 바질을 넣고 잘 섞는다."
+        },
+        {
+          "text": "원하면 월계수 잎을 넣어 함께 끓인 후 완성 직전 건져낸다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 색인 오늘. 토마토홀 또는 으깬 토마토, 양파, 마늘, 바질, 올리브오일, 월계수 잎. 월계수는 원본 계량에 2장으로 명시되어 대량 배합 절반에 선택 1장. 원본 물 추가는 기본 소스의 농도 보전을 위해 제외.",
+          "optional": true
+        },
+        {
+          "text": "오레가노 향이 좋다면 선택 분량을 추가한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 색인 어제. 토마토 28oz, 양파, 마늘, 오일, 바질과 오레가노 3/4t, 고춧가루 플레이크, 설탕, 소금, 후추. 타임이 있는 TOP1에 오레가노는 선택 풍미로 사용하며 짧은 조리법은 섞지 않음.",
+          "optional": true
+        },
+        {
+          "text": "끓기 시작하면 약불로 낮추고 뚜껑을 열어 45~90분 천천히 졸인다. 냄비 바닥에 붙지 않도록 가끔 저어 준다."
+        },
+        {
+          "text": "원하는 농도가 되면 소금과 후추로 간하고 신맛이 강할 때만 설탕을 조금 넣는다. 월계수 잎을 넣었다면 건진다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양파는 먼저 부드럽게 볶고 마늘은 뒤에 넣어 타지 않게 한다."
+        },
+        {
+          "text": "월계수 잎을 넣으면 은은한 향을 더할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 색인 오늘. 토마토홀 또는 으깬 토마토, 양파, 마늘, 바질, 올리브오일, 월계수 잎. 월계수는 원본 계량에 2장으로 명시되어 대량 배합 절반에 선택 1장. 원본 물 추가는 기본 소스의 농도 보전을 위해 제외.",
+          "optional": true
+        },
+        {
+          "text": "오레가노를 소량 섞어 허브 향을 더해도 좋다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 색인 어제. 토마토 28oz, 양파, 마늘, 오일, 바질과 오레가노 3/4t, 고춧가루 플레이크, 설탕, 소금, 후추. 타임이 있는 TOP1에 오레가노는 선택 풍미로 사용하며 짧은 조리법은 섞지 않음.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 4캔·양파2컵·퓨레12oz·바질20잎으로 잡아 절반을 8인 소스 기준으로 환산(원본 인분 미표기). 캔은 28oz 약794g. 식힌 뒤 2시간 이내 냉장해 3~4일 안에 먹거나 소분 냉동. 가정용 병조림 상온 보관은 하지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "charcuterie-board": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "숙성햄과 치즈·과일·크래커를 곁들이는 전채 보드",
+    "rankingMethod": "동일한 조리 유형의 원본 영상 및 배합·방법 근거 확인 후보 중 공개 조회수 색인 순위. 전수 순위 아님. 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Jwo0LL6fZVM",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "How to Make a Charcuterie Board - ULTIMATE CHEESE BOARD",
+        "views": 4327699,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Jwo0LL6fZVM",
+        "videoUrl": "https://www.youtube.com/watch?v=Jwo0LL6fZVM",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/charcuterie-board/",
+        "primaryRecipeEvidence": "원본 색인 3일 전. 공식 12인분: 브리8oz, 만체고6oz, 트리플크림8oz, 모차렐라12oz, 체다8oz, 살라미8oz, 프로슈토2oz, 코파2oz, 올리브 각각 1/3컵 2종, 피클1컵, 포도2컵, 딸기2컵, 블루베리1컵, 사과1개, 꿀·과일잼 각각1/4컵, 견과1컵, 초콜릿3oz, 크래커2종 각4oz, 바게트1개. 치즈와 햄부터, 작은 그릇, 과일, 견과, 크래커 순으로 배열. 4인분 1/3 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "2oYRPD5UBPM",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "$30 Charcuterie Board vs $130 Charcuterie Board | But Cheaper",
+        "views": 4161536,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=2oYRPD5UBPM",
+        "videoUrl": "https://www.youtube.com/watch?v=2oYRPD5UBPM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=2oYRPD5UBPM",
+        "primaryRecipeEvidence": "Joshua 원본 설명 4,161,536회, 고가 보드의 재료 대신 저렴한 햄·체다·고다 등을 사용. 기존 프로슈토의 일부 또는 전부를 익힌 슬라이스 햄으로 교체 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Y1mUz8mm6As",
+        "author": "Simply Home Cooked",
+        "creatorId": "Simply Home Cooked",
+        "title": "How to make the ULTIMATE Charcuterie Board",
+        "views": 810020,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Y1mUz8mm6As",
+        "videoUrl": "https://www.youtube.com/watch?v=Y1mUz8mm6As",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Y1mUz8mm6As",
+        "primaryRecipeEvidence": "Simply Home Cooked 원본 설명: 살라미를 4등분 접어 부채처럼 펼친다. 원본 TOP1도 반 또는 세모로 접으므로 중복; 작은 견과·건과일로 끝 빈 공간을 메우는 순서만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 352
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "35~60분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "brie",
+            "name": "브리치즈",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "manchego",
+            "name": "만체고치즈",
+            "quantity": 56.7,
+            "unit": "g"
+          },
+          {
+            "id": "cream",
+            "name": "트리플크림치즈",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "mozzarella",
+            "name": "모차렐라 볼",
+            "quantity": 113.4,
+            "unit": "g"
+          },
+          {
+            "id": "cheddar",
+            "name": "체다치즈",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "salami",
+            "name": "살라미",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "prosciutto",
+            "name": "프로슈토",
+            "quantity": 18.9,
+            "unit": "g",
+            "usage": "익힌 햄으로 교체 가능"
+          },
+          {
+            "id": "coppa",
+            "name": "코파 또는 초리소",
+            "quantity": 18.9,
+            "unit": "g"
+          },
+          {
+            "id": "grape",
+            "name": "포도",
+            "quantity": 160,
+            "unit": "ml"
+          },
+          {
+            "id": "berry",
+            "name": "딸기 또는 무화과",
+            "quantity": 160,
+            "unit": "ml"
+          },
+          {
+            "id": "blueberry",
+            "name": "블루베리",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "apple",
+            "name": "사과 또는 배",
+            "quantity": 0.333,
+            "unit": "개"
+          },
+          {
+            "id": "water_cracker",
+            "name": "담백한 크래커",
+            "quantity": 38,
+            "unit": "g"
+          },
+          {
+            "id": "artisan_cracker",
+            "name": "곡물 크래커",
+            "quantity": 38,
+            "unit": "g"
+          },
+          {
+            "id": "baguette",
+            "name": "바게트",
+            "quantity": 0.333,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "green_olive",
+            "name": "그린올리브",
+            "quantity": 27,
+            "unit": "ml"
+          },
+          {
+            "id": "black_olive",
+            "name": "칼라마타 올리브",
+            "quantity": 27,
+            "unit": "ml"
+          },
+          {
+            "id": "pickle",
+            "name": "오이 피클",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 1.333,
+            "unit": "큰술"
+          },
+          {
+            "id": "jam",
+            "name": "무화과 또는 딸기잼",
+            "quantity": 1.333,
+            "unit": "큰술"
+          },
+          {
+            "id": "nuts",
+            "name": "견과류",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "chocolate",
+            "name": "다크초콜릿",
+            "quantity": 28.35,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "올리브유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "소량"
+          },
+          {
+            "id": "ham",
+            "name": "익힌 슬라이스 햄",
+            "quantity": 18.9,
+            "unit": "g",
+            "usage": "프로슈토 대신 선택",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Joshua 원본 설명 4,161,536회, 고가 보드의 재료 대신 저렴한 햄·체다·고다 등을 사용. 기존 프로슈토의 일부 또는 전부를 익힌 슬라이스 햄으로 교체 선택."
+          },
+          {
+            "id": "driedfruit",
+            "name": "건과일",
+            "quantity": null,
+            "unit": "",
+            "amountText": "빈 공간에 소량",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Simply Home Cooked 원본 설명: 살라미를 4등분 접어 부채처럼 펼친다. 원본 TOP1도 반 또는 세모로 접으므로 중복; 작은 견과·건과일로 끝 빈 공간을 메우는 순서만 선택."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "깨끗한 보드나 큰 접시에 빈 작은 그릇을 놓아 자리부터 정한다. 치즈를 종류별로 먹기 좋게 썬다."
+        },
+        {
+          "text": "절약형을 원하면 프로슈토 대신 같은 양의 익힌 슬라이스 햄을 선택한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Joshua 원본 설명 4,161,536회, 고가 보드의 재료 대신 저렴한 햄·체다·고다 등을 사용. 기존 프로슈토의 일부 또는 전부를 익힌 슬라이스 햄으로 교체 선택.",
+          "optional": true
+        },
+        {
+          "text": "치즈를 보드 여러 곳에 배치하고 살라미와 햄을 접거나 주름을 잡아 사이에 놓는다."
+        },
+        {
+          "text": "올리브와 피클, 꿀과 잼은 각각 작은 그릇에 담아 채운다."
+        },
+        {
+          "text": "포도와 베리류, 사과나 배를 먹기 전에 씻고 물기를 닦는다. 포도는 작은 송이로 나누고 사과나 배는 얇게 썰어 치즈 곁에 둔다."
+        },
+        {
+          "text": "견과와 초콜릿을 배치한다. 바게트는 얇게 썰어 오일을 살짝 바른 뒤 200℃로 예열한 오븐에서 6~8분 정도 구워 식힌다. 크래커와 함께 보드에 놓는다."
+        },
+        {
+          "text": "선택: 작은 건과일과 견과로 마지막 남은 틈만 채운다.",
+          "sourceRank": 3,
+          "evidenceNote": "Simply Home Cooked 원본 설명: 살라미를 4등분 접어 부채처럼 펼친다. 원본 TOP1도 반 또는 세모로 접으므로 중복; 작은 견과·건과일로 끝 빈 공간을 메우는 순서만 선택.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "부드러운 치즈와 단단한 치즈를 섞고 꿀은 브리 옆에 둔다."
+        },
+        {
+          "text": "프로슈토 대신 익힌 햄으로 가격을 조절할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "Joshua 원본 설명 4,161,536회, 고가 보드의 재료 대신 저렴한 햄·체다·고다 등을 사용. 기존 프로슈토의 일부 또는 전부를 익힌 슬라이스 햄으로 교체 선택.",
+          "optional": true
+        },
+        {
+          "text": "작은 건과일은 마지막 틈을 채울 때 활용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Simply Home Cooked 원본 설명: 살라미를 4등분 접어 부채처럼 펼친다. 원본 TOP1도 반 또는 세모로 접으므로 중복; 작은 견과·건과일로 끝 빈 공간을 메우는 순서만 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 12인 전채 분량의 1/3로 표시(컵은 약240ml, oz는 약28.35g). 실제 식사량에 따라 조절. 바로 먹는 햄을 사용하고 차게 보관하였다가 내기 직전 꺼낸다. 실온 총 2시간 이내(더운 환경 1시간). 임신부·면역저하자는 비살균 치즈·가열하지 않은 냉장 숙성햄을 피하고, 어린이에게 포도·견과 통째로 주지 않는다. 꿀은 돌 전 영아에게 금지."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gluhwein": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "레드와인·오렌지와 향신료를 약불로 데우는 성인용 뱅쇼",
+    "rankingMethod": "동일한 조리 유형의 원본 영상 및 배합·방법 근거 확인 후보 중 공개 조회수 색인 순위. 전수 순위 아님. 실제 재생 미확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "2tRb5oCfEQ4",
+        "author": "The Cooking Foodie",
+        "creatorId": "The Cooking Foodie",
+        "title": "Mulled Wine Recipe | How to Make Mulled Wine",
+        "views": 283392,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=2tRb5oCfEQ4",
+        "videoUrl": "https://www.youtube.com/watch?v=2tRb5oCfEQ4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=2tRb5oCfEQ4",
+        "primaryRecipeEvidence": "원본 색인 2일 전. 드라이 레드와인1병(750ml로 가정), 오렌지1개, 시나몬1~2개, 팔각2개, 카다멈1t, 꿀/메이플/설탕1~2T 선택, 브랜디/럼60ml 선택(생략). 설명 방법에 정향은 언급되나 분량 없음; 한 꼬집 선택. 약불 10~15분 끓이지 않도록 데우기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "LjR5E25QFi0",
+        "author": "Jamie Oliver - Drinks",
+        "creatorId": "Donal Skehan",
+        "title": "How to make Mulled Wine | Donal Skehan",
+        "views": 125591,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=LjR5E25QFi0",
+        "videoUrl": "https://www.youtube.com/watch?v=LjR5E25QFi0",
+        "recipeEvidenceUrl": "https://www.jamieoliver.com/inspiration/how-to-make-mulled-wine-donal-skehan/",
+        "primaryRecipeEvidence": "Donal 원본 설명 및 Jamie Oliver 공식 영상 안내: 바닐라빈과 라임·레몬 껍질 사용. TOP1 감귤·향신료 중심 기본에 바닐라 향만 선택, 시럽 먼저 끓이는 별도 공정은 혼합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "wR5FWFr7zco",
+        "author": "Hanbit Cho",
+        "creatorId": "Hanbit Cho",
+        "title": "Amazing Mulled Wine for Christmas | Vin Chaud",
+        "views": 31163,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=wR5FWFr7zco",
+        "videoUrl": "https://www.youtube.com/watch?v=wR5FWFr7zco",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=wR5FWFr7zco",
+        "primaryRecipeEvidence": "Hanbit Cho 원본 설명: 와인 750ml에 물 250ml 선택, 사과·오렌지와 향신료. 물 추가 선택으로 농도를 조절하되, 끓이는 공정은 TOP1의 약한 가열을 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "20~25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "wine",
+            "name": "드라이 레드와인",
+            "quantity": 750,
+            "unit": "ml"
+          },
+          {
+            "id": "orange",
+            "name": "오렌지",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계피스틱",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "anise",
+            "name": "팔각",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "cardamom",
+            "name": "카다멈",
+            "quantity": 1,
+            "unit": "작은술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sweet",
+            "name": "설탕 또는 메이플시럽",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "cloves",
+            "name": "통정향",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라빈",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Donal 원본 설명 및 Jamie Oliver 공식 영상 안내: 바닐라빈과 라임·레몬 껍질 사용. TOP1 감귤·향신료 중심 기본에 바닐라 향만 선택, 시럽 먼저 끓이는 별도 공정은 혼합하지 않음."
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 250,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Hanbit Cho 원본 설명: 와인 750ml에 물 250ml 선택, 사과·오렌지와 향신료. 물 추가 선택으로 농도를 조절하되, 끓이는 공정은 TOP1의 약한 가열을 유지."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오렌지를 깨끗하게 씻어 얇게 썰고, 냄비에 와인과 함께 담는다."
+        },
+        {
+          "text": "계피·팔각·카다멈과 선택한 단맛 재료를 넣고 정향은 향이 너무 강하지 않게 조금만 넣는다."
+        },
+        {
+          "text": "바닐라 향을 원하면 바닐라빈을 갈라 함께 넣는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Donal 원본 설명 및 Jamie Oliver 공식 영상 안내: 바닐라빈과 라임·레몬 껍질 사용. TOP1 감귤·향신료 중심 기본에 바닐라 향만 선택, 시럽 먼저 끓이는 별도 공정은 혼합하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "맛을 조금 연하게 만들고 싶다면 분량의 물을 선택해 더한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Hanbit Cho 원본 설명: 와인 750ml에 물 250ml 선택, 사과·오렌지와 향신료. 물 추가 선택으로 농도를 조절하되, 끓이는 공정은 TOP1의 약한 가열을 유지.",
+          "optional": true
+        },
+        {
+          "text": "중약불에서 김이 올라오면 약불로 낮추고 끓이지 않은 채 10~15분 향을 우린다."
+        },
+        {
+          "text": "향신료와 과일을 체로 걸러 내열 머그에 나누어 담고 조금 식혀 제공한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "와인은 팔팔 끓이지 말고 약불에 천천히 향을 우린다."
+        },
+        {
+          "text": "바닐라빈 소량을 선택하면 향이 부드럽게 더해진다.",
+          "sourceRank": 2,
+          "evidenceNote": "Donal 원본 설명 및 Jamie Oliver 공식 영상 안내: 바닐라빈과 라임·레몬 껍질 사용. TOP1 감귤·향신료 중심 기본에 바닐라 향만 선택, 시럽 먼저 끓이는 별도 공정은 혼합하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "농도를 낮출 때는 물을 선택해 추가한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Hanbit Cho 원본 설명: 와인 750ml에 물 250ml 선택, 사과·오렌지와 향신료. 물 추가 선택으로 농도를 조절하되, 끓이는 공정은 TOP1의 약한 가열을 유지.",
+          "optional": true
+        }
+      ],
+      "handling": "성인용 알코올 음료. 데워도 알코올이 남으므로 어린이·임신 중·운전 전에는 마시지 않는다. 어린이용은 처음부터 와인 없이 포도주스로 별도 조리한다. 브랜디나 럼 같은 추가 증류주는 사용하지 않으며, 뜨거운 상태로 내지 말고 조금 식힌다. 남은 음료는 식혀 냉장하고 2~3일 내 섭취. 원본 한 병을 4잔으로 나누어 표시했으며 선택 단맛은 취향에 따라 조절."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "roast-beef": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "허브와 마늘을 바른 통소고기 오븐 로스트, 팬 육즙 그레이비",
+    "rankingMethod": "동일 요리 및 호환 공정의 확보 후보 공개 조회수 비교; 유튜브 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "WlJwu-QU4YI",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "Easy Roast Beef Recipe with Beef Gravy",
+        "views": 1025126,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=WlJwu-QU4YI",
+        "videoUrl": "https://www.youtube.com/watch?v=WlJwu-QU4YI",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/roast-beef-recipe/comment-page-3/",
+        "primaryRecipeEvidence": "영상 색인 2일 전. 공식 8인 3~4lb 통우둔, 오일3T, 로즈마리1T, 마늘1T, 타임2t, 소금1.5t, 후추1t. 소스 물1/4컵+전분1.5T, 레드와인1/2컵, 육수1.5컵, 양파·마늘가루·소금·후추 각1/4t, 버터2T. 230℃ 15분 이후 낮추는 오븐 방식. 안전 보정으로 165℃ 이상 유지, 꺼내기 전 중심63℃ 이상.",
+        "playbackCheckedAt": null,
+        "sec": 281
+      },
+      {
+        "rank": 2,
+        "videoId": "-8y4ajsiNq8",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "Roast Beef and Pan Gravy for Beginners | Food Wishes",
+        "views": 596783,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=-8y4ajsiNq8",
+        "videoUrl": "https://www.youtube.com/watch?v=-8y4ajsiNq8",
+        "recipeEvidenceUrl": "https://www.allrecipes.com/roast-beef-and-pan-gravy-for-beginners-recipe-8404688",
+        "primaryRecipeEvidence": "색인 지난주. Chef John 6인 우둔3.5lb, 양파, 버섯3컵, 버터와 육수로 팬그레이비; 버섯 익혀 곁들이는 구성만 선택, 원본 낮은 중심온도 미적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mYCV6rwqHkI",
+        "author": "Brian Lagerstrom",
+        "creatorId": "Brian Lagerstrom",
+        "title": "Roast Beef & Yorkshire Pudding Recipe",
+        "views": 133627,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=mYCV6rwqHkI",
+        "videoUrl": "https://www.youtube.com/watch?v=mYCV6rwqHkI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=mYCV6rwqHkI",
+        "primaryRecipeEvidence": "색인 어제. 원본 설명 통설도 로스트, 팬에 물 1컵 부어 드립 타는 것을 예방. 요크셔푸딩은 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "60~100분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "통우둔살(덩어리)",
+            "quantity": 800,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "올리브유",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "rosemary",
+            "name": "생로즈마리 다진 것",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "thyme",
+            "name": "생타임 잎",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "고운 소금",
+            "quantity": 0.75,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "mushroom",
+            "name": "버섯",
+            "quantity": 1,
+            "unit": "컵",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "Chef John 공식 레시피는 버섯을 볶고 고기와 함께 구운 뒤 그레이비와 곁들이는 방식; TOP1 육즙 그레이비를 유지하며 별도 팬에서 익혀 곁들이는 응용."
+          },
+          {
+            "id": "pan_water",
+            "name": "받침팬 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "필요 시 약간",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "Brian 원본 설명은 로스팅 팬에 물을 넣어 육즙이 타지 않게 하는 과정. 양은 팬 크기에 맞춰 조정."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "starchwater",
+            "name": "전분물용 찬물",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "id": "starch",
+            "name": "옥수수전분",
+            "quantity": 0.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "stock",
+            "name": "저염 소고기육수",
+            "quantity": 240,
+            "unit": "ml",
+            "usage": "와인 생략, 육수로 대체한 총량"
+          },
+          {
+            "id": "onion_powder",
+            "name": "양파가루",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic_powder",
+            "name": "마늘가루",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "gravy_salt",
+            "name": "그레이비용 소금",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "gravy_pepper",
+            "name": "그레이비용 후추",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오븐을 230℃로 예열한다. 소고기의 겉물기를 닦고 조리용 실로 형태를 고르게 묶는다. 올리브유와 로즈마리, 마늘, 타임, 소금, 후추를 섞어 고기 겉에 고르게 바른다."
+        },
+        {
+          "text": "받침망 있는 오븐 팬에 고기를 올리고 온도계를 가장 두꺼운 부분에 꽂는다. 육즙이 타기 쉬운 팬이라면 바닥에 물을 조금 부어 둔다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Brian 원본 설명은 로스팅 팬에 물을 넣어 육즙이 타지 않게 하는 과정. 양은 팬 크기에 맞춰 조정."
+        },
+        {
+          "text": "230℃ 오븐에서 15분 구운 뒤 165℃로 낮추고 고기 중심이 63℃ 이상 될 때까지 추가로 굽는다. 고기의 두께와 오븐에 따라 시간이 달라지므로 온도계로 판단한다."
+        },
+        {
+          "text": "고기를 꺼내 깨끗한 접시에 옮겨 호일을 느슨하게 덮고 15분 쉰다."
+        },
+        {
+          "text": "버섯을 곁들이려면 먹기 좋은 크기로 썰어 별도 팬에서 수분이 줄고 완전히 익을 때까지 볶는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Chef John 공식 레시피는 버섯을 볶고 고기와 함께 구운 뒤 그레이비와 곁들이는 방식; TOP1 육즙 그레이비를 유지하며 별도 팬에서 익혀 곁들이는 응용."
+        },
+        {
+          "text": "받침팬에 고인 육즙에 육수와 양파가루, 마늘가루를 넣고 끓인다. 찬물에 푼 전분을 저어 넣고 걸쭉해질 때까지 끓인 뒤 불을 끄고 버터를 섞으며 소금과 후추로 간한다."
+        },
+        {
+          "text": "고기 조리용 실을 제거하고 결 반대 방향으로 얇게 썰어 소스와 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고기는 반드시 중심온도 63℃ 이상에 도달한 뒤 꺼내 최소 3분 이상 쉬게 한다. 이 레시피는 15분 휴지."
+        },
+        {
+          "text": "버섯을 따로 익혀 함께 담으면 그레이비에 풍미를 더한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Chef John 공식 레시피는 버섯을 볶고 고기와 함께 구운 뒤 그레이비와 곁들이는 방식; TOP1 육즙 그레이비를 유지하며 별도 팬에서 익혀 곁들이는 응용."
+        },
+        {
+          "text": "받침팬 육즙이 타지 않게 물을 조금 부어 줄 수 있다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Brian 원본 설명은 로스팅 팬에 물을 넣어 육즙이 타지 않게 하는 과정. 양은 팬 크기에 맞춰 조정."
+        }
+      ],
+      "handling": "원본 8인 3~4lb의 중간량을 반으로 환산(약800g). 원본 와인60ml는 가족용으로 동일량 육수로 대체해 총240ml. USDA https://www.foodsafety.gov/food-safety-charts/meat-poultry-charts 기준 오븐 최소163℃ 및 중심63℃ 이상, 최소3분 휴지로 안전 보정. 원본 120℃ 저온/낮은 중심온도는 따르지 않음. 생고기 도구는 분리, 조리 후 2시간 안에 냉장. 남은 고기는 3~4일 이내 섭취."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "bruschetta": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "토마토와 생바질 올린 바삭한 바게트 전채",
+    "rankingMethod": "동일 요리 및 호환 공정의 확보 후보 공개 조회수 비교; 유튜브 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Q3xg35pcLyo",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "How to Make Italian BRUSCHETTA - Easy Appetizer",
+        "views": 4650664,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Q3xg35pcLyo",
+        "videoUrl": "https://www.youtube.com/watch?v=Q3xg35pcLyo",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/classic-bruschetta-recipe/",
+        "primaryRecipeEvidence": "영상 색인 2일 전. 공식 24개 토스트: 토마토6개(680g), 바질1/3컵, 마늘5쪽, 발사믹1T, 토마토용 오일2T, 소금1/2t, 후추1/4t; 바게트1개, 토스트용 오일3T, 파르메산1/3컵. 200℃ 5분 및 윗불 1~2분; 토마토 수분 제거, 마늘오일 바른 토스트.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Boh0Ox3m0i0",
+        "author": "The Stay At Home Chef",
+        "creatorId": "The Stay At Home Chef",
+        "title": "How to Make Authentic Italian Bruschetta | The Stay At Home Chef",
+        "views": 528126,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Boh0Ox3m0i0",
+        "videoUrl": "https://www.youtube.com/watch?v=Boh0Ox3m0i0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Boh0Ox3m0i0",
+        "primaryRecipeEvidence": "색인 2일 전. 00:25 토마토에 바질·건오레가노·오일·발사믹·소금을 섞음. 마늘 문지른 바게트 구워 토마토 올리기. 오레가노만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 25
+      },
+      {
+        "rank": 3,
+        "videoId": "-o-zLAFbSxM",
+        "author": "Tô Bem na Cozinha",
+        "creatorId": "Tô Bem na Cozinha",
+        "title": "TOMATO AND BASIL BRUSCHETTA - Bruschetta recipe (Episode #30)",
+        "views": 374695,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=-o-zLAFbSxM",
+        "videoUrl": "https://www.youtube.com/watch?v=-o-zLAFbSxM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=-o-zLAFbSxM",
+        "primaryRecipeEvidence": "색인 지난주. 영상 설명 토마토3~4, 바질 한 줌, 소금, 후추, 바게트, 오일, 파르메산, 마늘. 기본과 중복하여 별도 표기 안 함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "35~45분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bread",
+            "name": "바게트",
+            "quantity": 8,
+            "unit": "조각"
+          },
+          {
+            "id": "tomato",
+            "name": "토마토",
+            "quantity": 227,
+            "unit": "g"
+          },
+          {
+            "id": "basil",
+            "name": "생바질 잎",
+            "quantity": 0.111,
+            "unit": "컵"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1.667,
+            "unit": "쪽"
+          },
+          {
+            "id": "parmesan",
+            "name": "간 파르메산 치즈",
+            "quantity": 0.111,
+            "unit": "컵"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil_topping",
+            "name": "엑스트라버진 올리브유(토마토용)",
+            "quantity": 0.667,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil_toast",
+            "name": "올리브유(토스트용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "balsamic",
+            "name": "발사믹식초",
+            "quantity": 0.333,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.167,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.083,
+            "unit": "작은술"
+          },
+          {
+            "id": "oregano",
+            "name": "건오레가노",
+            "quantity": 0.167,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "원본 설명에 건오레가노 1/2t 첨가. 가정용 선택 향신료 적용."
+          },
+          {
+            "id": "glaze",
+            "name": "발사믹 글레이즈",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "토마토 꼭지를 제거하고 작게 깍둑썰기하여 남는 물을 빼고, 바질은 얇게 채 썰어 준비한다."
+        },
+        {
+          "text": "다진 마늘 일부를 토스트용 오일에 섞고 나머지는 토마토에 넣는다. 토마토용 오일, 식초, 소금, 후추, 바질을 섞어 냉장에 두어 맛을 들인다."
+        },
+        {
+          "text": "허브 향을 더 원하면 토마토에 건오레가노를 소량 넣는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 설명에 건오레가노 1/2t 첨가. 가정용 선택 향신료 적용."
+        },
+        {
+          "text": "바게트를 비스듬히 썰고 양면에 마늘오일을 바른 후 윗면에 치즈를 뿌린다."
+        },
+        {
+          "text": "200℃로 예열된 오븐에 넣어 약 5분 굽고, 윗불로 1~2분 가장자리가 노릇해질 때까지 마무리한다. 타지 않도록 지켜본다."
+        },
+        {
+          "text": "토마토의 남은 물기를 한 번 더 빼고 바게트 위에 올린다. 기호에 따라 발사믹 글레이즈를 아주 조금 뿌려 바로 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "토마토 물기를 빼면 바삭하게 구운 바게트가 덜 눅눅해진다."
+        },
+        {
+          "text": "건오레가노를 선택하면 생바질과 다른 허브 향을 더할 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "원본 설명에 건오레가노 1/2t 첨가. 가정용 선택 향신료 적용."
+        },
+        {
+          "text": "토핑과 빵은 따로 두고 먹기 직전에 합친다."
+        }
+      ],
+      "handling": "원본 토스트 24개를 1인 2개 기준 4인 8개로 환산. 토마토 냉장 숙성 30분 기준. 남은 토마토는 즉시 냉장하고 가급적 당일 먹는다. 오븐 사용은 성인이 한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

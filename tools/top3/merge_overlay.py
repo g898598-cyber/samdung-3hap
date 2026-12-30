@@ -44,6 +44,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'financier': {"밍스베이킹 Ming's baking": 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'bibim-guksu-sauce': {'이 남자의 cook': '이남자'}, 'jjajang-sauce': {'EBSCulture (EBS 교양)': '여경옥'}, 'oriental-dressing': {'바티토 BATTITO': '바티토', '써니식탁(럽쿡)': '써니식탁'}, 'caesar-dressing': {'Dishin With Di': 'Di'}, 'balsamic-dressing': {'Rockin Robin Cooks': '로빈', 'robynstable': '로빈스테이블'}, 'yuja-dressing': {'꼬수운라떼 Nutty Latte Diary': '꼬수운라떼'}, 'sesame-dressing': {'ochikeron': '오치케론'}, 'honey-mustard': {'Clarissa Culinary': 'Clarissa'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'tartar-sauce': {'KAWAHARA｜Japanese traditional food recipes': '가와하라', '랄라제이 레시피': '랄라제이'}, 'teriyaki-sauce': {'Glen And Friends Cooking': '글렌', 'Matt Santos': '맷'}, 'pesto': {'Gennaro Contaldo': 'Gennaro', 'Binging with Babish': '바비쉬'}, 'tomato-sauce': {'CookingwithSugarTV': '슈가', 'Sugar Spun Run': '슈가스펀'}, 'charcuterie-board': {'Joshua Weissman': '조슈아'}, 'gluhwein': {'Jamie Oliver - Drinks': 'Donal', 'Hanbit Cho': '한빛'}, 'roast-beef': {'Brian Lagerstrom': '브라이언'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
