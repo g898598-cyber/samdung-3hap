@@ -51956,5 +51956,195 @@
       "handling": "원본 80장 기준 4인 가족 반찬 분량(한 끼 전량 섭취량 아님). 미림 2큰술을 물 30ml로 대체해 총 물 105ml로 사용. 절임 선택 시 대기 시간 별도. 갓 담가 먹거나 깨끗한 밀폐용기에 넣어 즉시 4℃ 이하 냉장하고 수일 내 섭취. 생선·대두·깨 알레르기 및 염분 주의."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "salad-avocado-shrimp": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "팬에 구운 새우와 아보카도, 방울토마토, 잎채소를 레몬 드레싱에 먹는 샐러드",
+    "rankingMethod": "동일 주재료·구운 새우·레몬 드레싱 형태 후보 중 관측 조회수 순서. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "-COz5TVM5xU",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "Tasty Avocado Shrimp Salad Recipe + Simple Cilantro Lemon Dressing",
+        "views": 952265,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=-COz5TVM5xU",
+        "videoUrl": "https://www.youtube.com/watch?v=-COz5TVM5xU",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/shrimp-avocado-salad/",
+        "primaryRecipeEvidence": "2026-12-31 조회 검색 색인 오늘; 원저자 공식 레시피 4인 메인, 새우 1lb·케이준 1t·마늘2쪽·버터2T· 로메인 1통·토마토 1/2lb·적양파 반개·오이 반개·아보카도2개·옥수수1컵, 레몬3T·올리브유3T·고수 반컵·소금1t·후추1/8t. 팬에 한 층 새우 굽기. 앱의 방울토마토를 일반 토마토 동량 대체로 유지한 2인 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Q4kMr0kUPsY",
+        "author": "The Average Kitchen",
+        "creatorId": "The Average Kitchen",
+        "title": "Grilled Shrimp and Avocado Salad | Fresh Shrimp Salad Recipe",
+        "views": 76542,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=Q4kMr0kUPsY",
+        "videoUrl": "https://www.youtube.com/watch?v=Q4kMr0kUPsY",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Q4kMr0kUPsY",
+        "primaryRecipeEvidence": "지난주 원본 색인 조회. 영상 설명: 로메인·적양파·방울토마토·아보카도·구운 새우, 레몬 드레싱. 드레싱을 차게 냉장하는 독특한 팁만 채택, 큐민/스리라차는 케이준과 중복/상충 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Yn-OUC3DCEc",
+        "author": "Olivia | Primavera Kitchen",
+        "creatorId": "Olivia | Primavera Kitchen",
+        "title": "Shrimp Avocado Tomato Salad",
+        "views": 537,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=Yn-OUC3DCEc",
+        "videoUrl": "https://www.youtube.com/watch?v=Yn-OUC3DCEc",
+        "recipeEvidenceUrl": "https://www.primaverakitchen.com/shrimp-avocado-tomato-salad/",
+        "primaryRecipeEvidence": "지난주 원본 색인 조회. 원저자 공식 조리: 올리브유 팬 새우, 로메인·방울토마토·아보카도 등, 레몬·올리브유·디종 드레싱. 적양파 찬물 담가 매운맛 제거 팁(시간은 가정용 안내), 치즈 및 달걀은 유형 차이로 추가하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "shrimp",
+            "name": "새우살",
+            "quantity": 227,
+            "unit": "g"
+          },
+          {
+            "id": "cajun",
+            "name": "케이준 시즈닝",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "lettuce",
+            "name": "로메인",
+            "quantity": 3,
+            "unit": "컵"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 114,
+            "unit": "g"
+          },
+          {
+            "id": "avocado",
+            "name": "아보카도",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "cucumber",
+            "name": "오이",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "적양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "corn",
+            "name": "옥수수알(익힌 것)",
+            "quantity": 0.5,
+            "unit": "컵"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "cilantro",
+            "name": "고수(썬 것)",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.0625,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "새우는 냉장 해동 후 물기를 닦는다. 다진 마늘·케이준 시즈닝과 소금 일부로 새우에 간한다."
+        },
+        {
+          "text": "팬을 중강불로 달구고 버터를 녹여 새우를 한 층으로 놓는다. 한 면 약 2분씩 굽되 속살이 전체적으로 불투명해지고 중심까지 익도록 확인해 꺼낸다."
+        },
+        {
+          "text": "씻은 로메인의 물기를 빼고 먹기 좋게 썬다. 방울토마토는 반으로 가르고 오이와 아보카도는 썰며 적양파는 얇게 채 썬다."
+        },
+        {
+          "text": "적양파 맛을 부드럽게 하려면 차가운 물에 잠시 담갔다 물기를 잘 뺀다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "원저자 공식 레시피: 적양파 매운맛 완화에 찬물 담그기."
+        },
+        {
+          "text": "레몬즙·올리브오일·잘게 썬 고수·남은 소금·후추를 고루 저어 드레싱을 만든다."
+        },
+        {
+          "text": "로메인 위에 새우와 토마토, 오이, 아보카도, 적양파, 익힌 옥수수를 나누어 놓고 먹기 직전 드레싱을 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "새우를 겹치지 않게 펼쳐 구워 수분이 고이지 않도록 한다."
+        },
+        {
+          "text": "적양파가 맵다면 차가운 물에 담가 맛을 순하게 만든다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "원저자 공식 레시피: 적양파 매운맛 완화에 찬물 담그기."
+        }
+      ],
+      "handling": "TOP1 4인 메인 기준을 2인으로 환산하고 일반 토마토 대신 동량의 방울토마토를 사용했다. 고수와 케이준 매운맛은 취향 및 어린이용에 맞게 줄여도 된다. 시즈닝 제품 염도가 다르므로 소금은 맛에 맞게 사용한다. 새우는 중심온도 63℃ 이상 및 속살이 불투명해질 때까지 충분히 가열한다. 생새우를 만진 도구는 세척하고 바로 먹거나 4℃ 이하 냉장, 실온에 오래 두지 않는다. 갑각류·유제품 알레르기 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

@@ -52,6 +52,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'gimjang-kimchi': {"숙이네 레시피Sook's R
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'yangbaechu-kimchi': {'Aaron and Claire': 'Aaron & Claire'}, 'kkaennip-kimchi': {'쿡톡 (빛 & 소금)': '쿡톡', '양장금주부': '양장금'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'salad-avocado-shrimp': {'Olivia | Primavera Kitchen': '올리비아'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
