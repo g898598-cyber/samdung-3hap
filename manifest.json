@@ -1,0 +1,60 @@
+{
+  "name": "삼둥3합",
+  "short_name": "삼둥3합",
+  "description": "집밥 레시피 1,512가지 — 공개 영상으로 만든 비공식 레시피 모음. 1~6인분 자동 계산 · 장보기 · 조리 타이머.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F7F5F1",
+  "theme_color": "#F1592A",
+  "categories": [
+    "food",
+    "lifestyle",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png?v=274",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png?v=274",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-maskable-512.png?v=274",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI 척척요리사",
+      "url": "./index.html#ai"
+    },
+    {
+      "name": "방송채널",
+      "url": "./index.html#channels"
+    },
+    {
+      "name": "공유하기",
+      "url": "./index.html#share"
+    },
+    {
+      "name": "장보기",
+      "url": "./index.html#shop"
+    }
+  ]
+}
