@@ -42,6 +42,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'bagel': {'Preppy Kitchen': 'Preppy', 'Adam Rag
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'financier': {"밍스베이킹 Ming's baking": '밍스'}, 'choux': {'매일맛나 delicious day': '매일맛나', 'Preppy Kitchen': 'Preppy'}, 'pretzel': {'Preppy Kitchen': 'Preppy', 'Chef Billy Parisi': '빌리'}, 'focaccia': {'Claire Saffitz x Dessert Person': '클레어', "Alexandra's Kitchen": '알렉산드라'}, 'ssamjang': {'최주부 Choi JuBu': '최주부'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'bibim-guksu-sauce': {'이 남자의 cook': '이남자'}, 'jjajang-sauce': {'EBSCulture (EBS 교양)': '여경옥'}, 'oriental-dressing': {'바티토 BATTITO': '바티토', '써니식탁(럽쿡)': '써니식탁'}, 'caesar-dressing': {'Dishin With Di': 'Di'}, 'balsamic-dressing': {'Rockin Robin Cooks': '로빈', 'robynstable': '로빈스테이블'}, 'yuja-dressing': {'꼬수운라떼 Nutty Latte Diary': '꼬수운라떼'}, 'sesame-dressing': {'ochikeron': '오치케론'}, 'honey-mustard': {'Clarissa Culinary': 'Clarissa'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

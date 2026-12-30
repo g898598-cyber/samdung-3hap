@@ -45703,5 +45703,1380 @@
       "handling": "원본 소스 전체 분량을 약 6회 소량 사용 기준으로 나누어 표시(실제 밥 양과 간에 따라 다름). 추가 재료는 선택이며 가정용 환산. 남은 소스는 깨끗한 밀폐용기에 냉장하고 2~3일 안에 먹는다. 밥이나 사용한 숟가락이 닿은 소스는 보관하지 않는다. 기존 3주 보관 문구 사용 금지."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "bibim-guksu-sauce": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "소면에 쓰는 비가열 고추장 비빔양념장",
+    "rankingMethod": "조회수와 양념장 별도 배합이 공개된 비가열 후보 내 순위. 전체 유튜브 전수 아님. 다른 레시피에 기록된 영상과 무단 재편집본 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "vgCwvJkGrVQ",
+        "author": "첫째아들",
+        "creatorId": "첫째아들",
+        "title": "비빔국수만 수백번 만들었습니다! 양념장에 00한컵을 꼭 넣어보세요 차원이 다른 양념장이 됩니다~!",
+        "views": 136299,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/vgCwvJkGrVQ",
+        "videoUrl": "https://www.youtube.com/watch?v=vgCwvJkGrVQ",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/vgCwvJkGrVQ",
+        "primaryRecipeEvidence": "공개 설명 색인 2주 전. 2인분 양념 별도 배합: 토마토주스 200g, 고추장 60~70g, 고춧가루15g, 설탕7g, 매실청15g, 진간장30g, 식초30g, 마늘15g. 토마토주스로 농도 조절.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "xKJKedYoVLs",
+        "author": "이 남자의 cook",
+        "creatorId": "이 남자의 cook",
+        "title": "비빔국수를 종결합니다! 🍜매콤, 달콤, 새콤한 양념장에 '이것' 넣어보세요!",
+        "views": 67414,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/xKJKedYoVLs",
+        "videoUrl": "https://www.youtube.com/watch?v=xKJKedYoVLs",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/xKJKedYoVLs",
+        "primaryRecipeEvidence": "공개 설명 2026-12-30 수집 기준: 3인분 고추장·고춧가루·간장·참치액·설탕·물엿·매실액·식초·다진 마늘·대파·갈아만든배150ml·참기름·통깨. 토마토주스 일부 대신 갈아 만든 배 음료를 소량 쓰는 방식만 선택 응용. 무말랭이와 다른 조미료는 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "VzhJkf1CYpU",
+        "author": "잇티",
+        "creatorId": "잇티",
+        "title": "여름철 입맛 살리는 비빔국수 만들기",
+        "views": 32056,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/VzhJkf1CYpU",
+        "videoUrl": "https://www.youtube.com/watch?v=VzhJkf1CYpU",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/VzhJkf1CYpU",
+        "primaryRecipeEvidence": "공개 설명 색인 지난달. 1인분 고춧가루·고추장·설탕·매실청·식초·간장·참기름·마늘을 가열 없이 혼합함. TOP1 공통 재료/방식 중복은 표기하지 않고 배합 그대로 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "tomato_juice",
+            "name": "토마토주스",
+            "quantity": 400,
+            "unit": "g",
+            "usage": "배 음료를 선택했다면 그만큼 줄이기"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 130,
+            "unit": "g"
+          },
+          {
+            "id": "chili_flakes",
+            "name": "고춧가루",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 14,
+            "unit": "g"
+          },
+          {
+            "id": "plum_syrup",
+            "name": "매실청",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "soy_sauce",
+            "name": "진간장",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 30,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pear_drink",
+            "name": "갈아 만든 배 음료",
+            "quantity": 40,
+            "unit": "g",
+            "usage": "토마토주스 일부 대신 선택",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "이 남자의 cook 원본 양념에는 갈아만든 배 음료 150ml(3인분). TOP1 토마토주스 비중을 유지하면서 일부만 대체하는 가정용 응용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "원한다면 토마토주스 일부를 배 음료로 바꾼다. 배 음료만큼 토마토주스 양을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "이 남자의 cook 원본 양념에는 갈아만든 배 음료 150ml(3인분). TOP1 토마토주스 비중을 유지하면서 일부만 대체하는 가정용 응용.",
+          "optional": true
+        },
+        {
+          "text": "큰 볼에 토마토주스와 고추장, 고춧가루를 넣어 덩어리 없이 섞는다."
+        },
+        {
+          "text": "설탕과 매실청, 진간장, 식초, 다진 마늘을 차례로 섞어 단맛과 산미가 고루 퍼지게 한다."
+        },
+        {
+          "text": "삶아 찬물에 헹군 소면의 물기를 충분히 빼고 양념을 조금씩 넣어 간을 맞춘다. 남은 양념은 깨끗하게 나눈다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "토마토주스로 맵고 새콤한 양념의 농도를 맞춘다."
+        },
+        {
+          "text": "선택으로 토마토주스 일부 대신 배 음료를 쓰면 과일 향이 더해진다.",
+          "sourceRank": 2,
+          "evidenceNote": "이 남자의 cook 원본 양념에는 갈아만든 배 음료 150ml(3인분). TOP1 토마토주스 비중을 유지하면서 일부만 대체하는 가정용 응용.",
+          "optional": true
+        },
+        {
+          "text": "면의 물기를 충분히 빼고 양념을 조금씩 넣어 간을 조절한다."
+        }
+      ],
+      "handling": "원본 2인분 배합을 4인분으로 환산했다. 고추장 범위의 중간값을 사용하며 기호에 따라 조절한다. 남은 양념장은 즉시 냉장하여 2~3일 내 먹고 비빈 면에 닿았던 소스는 보관하지 않는다. 기존 냉장 2주 보관 문구는 사용하지 않는다. 단맛이 있는 음료라면 설탕량을 줄여도 된다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jjajang-sauce": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "돼지고기와 채소를 볶은춘장에 볶고 물과 전분으로 완성하는 일반 짜장 소스. 밥이나 면은 별도.",
+    "rankingMethod": "완성 짜장소스에 해당하는 정량 확인 가능한 별도 영상 후보의 공개 조회수 스냅샷 비교. 전수 순위 아님. 만능춘장 중간 베이스형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "q-JL3vebBVc",
+        "author": "채광_eat",
+        "creatorId": "채광_eat",
+        "title": "짜장면 이제 사먹지 말고 만들어보세요",
+        "views": 129978,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=q-JL3vebBVc",
+        "videoUrl": "https://www.youtube.com/watch?v=q-JL3vebBVc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=q-JL3vebBVc",
+        "primaryRecipeEvidence": "5개월 전 검색색인. 원본 설명 돼지고기200g, 양파1개, 양배추 한 줌, 대파1대, 감자1개, 다진마늘·생강, 볶은춘장2T, 간장1T, 청주1T, 설탕1T, 굴소스1T, 감자전분1T, 물1컵. 300g 춘장+기름200g은 사전 볶아두는 대량 옵션. 시판 볶음춘장 가능. 파기름 후 고기 볶고 채소 넣어 볶아 물과 양념 끓인 뒤 전분물(물2:전분1)로 완성하는 일반짜장.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "vuvP4_I2xTQ",
+        "author": "EBSCulture (EBS 교양)",
+        "creatorId": "여경옥 (EBS)",
+        "title": "짜장면은 간짜장에 전분도 들어가는데 왜 간짜장이 더 비쌀까?│최고의 요리비결│알고e즘│#shorts",
+        "views": 51507,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=vuvP4_I2xTQ",
+        "videoUrl": "https://www.youtube.com/watch?v=vuvP4_I2xTQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=vuvP4_I2xTQ",
+        "primaryRecipeEvidence": "4개월 전 검색색인, 정식 EBS 방송 설명. 조리자 여경옥. 재료를 볶고 물과 전분을 넣어 마지막 참기름1t로 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "i9arOFaJ1sU",
+        "author": "내 고양이의자",
+        "creatorId": "내 고양이의자",
+        "title": "춘장 볶아 만든 짜장밥, 당신을 위한 따뜻한 밥 한그릇, 맛있게 드세요",
+        "views": 4206,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=i9arOFaJ1sU",
+        "videoUrl": "https://www.youtube.com/watch?v=i9arOFaJ1sU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=i9arOFaJ1sU",
+        "primaryRecipeEvidence": "4개월 전 검색색인. 원본 3~4인분, 돼지고기200g, 양파1, 감자1, 양배추1개, 동전육수1개, 감자전분1T, 설탕1T, 간장1.5T. 01:19 육수 준비, 02:37 짜장 소스. 춘장량 설명 미표기라 TOP1 기준을 변경하지 않으며 연한 육수 선택만 적용.",
+        "playbackCheckedAt": null,
+        "sec": 79
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "25~35분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "돼지고기 목살 또는 삼겹살",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 2,
+            "unit": "줌"
+          },
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "green_onion",
+            "name": "대파",
+            "quantity": 2,
+            "unit": "대"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": null,
+            "unit": "",
+            "amountText": "취향껏"
+          },
+          {
+            "id": "ginger",
+            "name": "다진 생강",
+            "quantity": null,
+            "unit": "",
+            "amountText": "취향껏"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "볶을 만큼"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "chunjang",
+            "name": "볶은춘장",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "wine",
+            "name": "청주 또는 맛술",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 480,
+            "unit": "ml",
+            "usage": "육수 선택 시 동일량 대체"
+          },
+          {
+            "id": "starch",
+            "name": "감자전분",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "starch_water",
+            "name": "전분물용 찬물",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "stock",
+            "name": "연한 육수",
+            "quantity": 480,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "내 고양이의자 원본 설명 1:19 동전육수1개로 육수 준비. TOP1 물 대신 같은 부피 연한 육수 선택, 조미 중복 금지.",
+            "usage": "물 대신 선택, 조미료 중복 금지"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "EBS 여경옥 원본 설명 6단계에서 마지막 참기름1t 사용. TOP1에 없는 향미 선택; 분량은 가정용 소량 권장."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "돼지고기와 양파·감자·양배추를 한입에 먹기 좋도록 작게 자르고, 대파는 송송 썬다. 감자는 너무 커지지 않도록 한다."
+        },
+        {
+          "text": "볶음용 식용유를 두르고 중약불에 대파와 다진 마늘·생강을 넣어 향을 낸다. 돼지고기를 넣고 겉면이 익을 때까지 볶는다."
+        },
+        {
+          "text": "양파·양배추·감자를 넣고 중강불에서 고루 저어 볶는다. 볶은춘장을 넣고 타지 않게 재료에 고르게 묻힌다."
+        },
+        {
+          "text": "선택: 육수로 만들 경우 물 대신 같은 양의 연한 육수를 사용한다. 육수의 짠맛에 따라 다음 단계 간장과 굴소스를 줄인다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "내 고양이의자 원본 설명 1:19 동전육수1개로 육수 준비. TOP1 물 대신 같은 부피 연한 육수 선택, 조미 중복 금지."
+        },
+        {
+          "text": "선택한 물 또는 육수와 청주·설탕을 더한다. 간장과 굴소스는 간을 확인하며 넣고 고기와 감자가 속까지 완전히 익을 때까지 중불로 끓인다."
+        },
+        {
+          "text": "감자전분과 전분물용 찬물을 미리 섞는다. 소스가 끓으면 불을 약하게 줄이고 전분물을 다시 저어 조금씩 넣으면서 농도를 맞춘다. 한 번 더 끓여 전분을 충분히 익힌다."
+        },
+        {
+          "text": "풍미를 더하고 싶으면 불을 끈 뒤 참기름을 소량 섞는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "EBS 여경옥 원본 설명 6단계에서 마지막 참기름1t 사용. TOP1에 없는 향미 선택; 분량은 가정용 소량 권장."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "채소에 물이 많이 나오지 않게 고기와 채소를 나누어 볶고 볶은춘장을 사용한다."
+        },
+        {
+          "text": "육수는 물을 대체하여 쓰고 짠 조미료를 함께 과하게 넣지 않는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "내 고양이의자 원본 설명 1:19 동전육수1개로 육수 준비. TOP1 물 대신 같은 부피 연한 육수 선택, 조미 중복 금지."
+        },
+        {
+          "text": "불을 끈 뒤 참기름을 소량 넣으면 고소한 향이 남는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "EBS 여경옥 원본 설명 6단계에서 마지막 참기름1t 사용. TOP1에 없는 향미 선택; 분량은 가정용 소량 권장."
+        }
+      ],
+      "handling": "원본 인분 미표기: 200g 고기와 채소 분량을 3인으로 가정, 6인용 2배 환산. 원본 소스용 물 1컵은 240ml 가정. 밥·면은 별도. 돼지고기는 완전히 익히고, 남은 소스는 얕은 용기에 담아 2시간 이내 냉장해 2~3일 안에 먹거나 냉동한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "oriental-dressing": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "생양파·간장·식초·오일을 섞는 오리엔탈 드레싱",
+    "rankingMethod": "같은 유형의 원본 동영상 및 해당 드레싱 조리 근거를 확보한 후보 중 공개 조회수 순서. 전체 유튜브 순위는 아님. 조회수는 검색 색인 및 공개 통계에 표시된 확인값.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ATiHocKApcg",
+        "author": "요리하는아내ㅣ투찬이네",
+        "creatorId": "요리하는아내ㅣ투찬이네",
+        "title": "오리엔탈 드레싱 만드는법 How to make Oriental Dressing recipe",
+        "views": 145334,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ATiHocKApcg",
+        "videoUrl": "https://www.youtube.com/watch?v=ATiHocKApcg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ATiHocKApcg",
+        "primaryRecipeEvidence": "원본 설명 색인 2주 전: 간장3T, 올리고당2T, 식초1T, 올리브유3T, 다진양파3T, 다진마늘1T, 후추. 섞어 샐러드에 사용. 참기름과 통깨 각각 1T 추가 선택. 인분 미표기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "KoxXdIhEvlw",
+        "author": "바티토 BATTITO",
+        "creatorId": "바티토 BATTITO",
+        "title": "매장에서도 쓰는 샐러드 드레싱 3가지",
+        "views": 47101,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/KoxXdIhEvlw",
+        "videoUrl": "https://www.youtube.com/watch?v=KoxXdIhEvlw",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/KoxXdIhEvlw",
+        "primaryRecipeEvidence": "공개 영상 설명 첫 오리엔탈 드레싱에서 간장2T, 사과식초2T, 올리브오일 또는 포도씨유6T, 들깨가루1T, 다진마늘1t를 섞음. 들깨가루 선택 추가는 TOP1의 비율을 유지하며 소량 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "0roNDFjgiVM",
+        "author": "써니식탁(럽쿡)",
+        "creatorId": "써니식탁(럽쿡)",
+        "title": "🥗이 드레싱이면 어떤 풀떼기도 맛있게 먹을 수 있어요🫒 집에 있는 재료로 만드는 평생 써먹을 드레싱!!",
+        "views": 465,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/0roNDFjgiVM",
+        "videoUrl": "https://www.youtube.com/watch?v=0roNDFjgiVM",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/0roNDFjgiVM",
+        "primaryRecipeEvidence": "원본 설명: 샐러드 3~4회분 올리브오일6T, 간장3T, 식초2T, 참기름1T, 꿀 또는 알룰로스2T, 후추. 레몬즙 추가 선택; TOP1 산미 유지 위해 식초 일부 대체로 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "5~10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "올리브유",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "onion",
+            "name": "다진 양파",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "syrup",
+            "name": "올리고당",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "레몬즙을 택하면 일부 대체"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sesame_oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          },
+          {
+            "id": "perilla",
+            "name": "들깨가루",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "sourceRank": 2,
+            "evidenceNote": "공개 영상 설명 첫 오리엔탈 드레싱에서 간장2T, 사과식초2T, 올리브오일 또는 포도씨유6T, 들깨가루1T, 다진마늘1t를 섞음. 들깨가루 선택 추가는 TOP1의 비율을 유지하며 소량 응용.",
+            "optional": true,
+            "usage": "고소한 풍미 추가"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "evidenceNote": "원본 설명: 샐러드 3~4회분 올리브오일6T, 간장3T, 식초2T, 참기름1T, 꿀 또는 알룰로스2T, 후추. 레몬즙 추가 선택; TOP1 산미 유지 위해 식초 일부 대체로 응용.",
+            "optional": true,
+            "usage": "식초 일부 대신"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파와 마늘을 잘게 다진다."
+        },
+        {
+          "text": "레몬 향이 좋다면 식초 일부 대신 같은 양의 레몬즙을 사용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 샐러드 3~4회분 올리브오일6T, 간장3T, 식초2T, 참기름1T, 꿀 또는 알룰로스2T, 후추. 레몬즙 추가 선택; TOP1 산미 유지 위해 식초 일부 대체로 응용.",
+          "optional": true
+        },
+        {
+          "text": "간장, 올리고당, 준비한 식초와 후춧가루를 고루 섞고 올리브유와 다진 채소를 넣어 젓는다."
+        },
+        {
+          "text": "기호에 따라 참기름과 통깨를 넣는다."
+        },
+        {
+          "text": "들깨가루를 선택했다면 이때 소량 섞어 고소한 맛을 더한다. 통깨는 생략해도 좋다.",
+          "sourceRank": 2,
+          "evidenceNote": "공개 영상 설명 첫 오리엔탈 드레싱에서 간장2T, 사과식초2T, 올리브오일 또는 포도씨유6T, 들깨가루1T, 다진마늘1t를 섞음. 들깨가루 선택 추가는 TOP1의 비율을 유지하며 소량 응용.",
+          "optional": true
+        },
+        {
+          "text": "사용 전에 다시 저어 물기 뺀 샐러드에 조금씩 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "생양파를 곱게 다지면 드레싱이 채소에 고르게 묻는다."
+        },
+        {
+          "text": "특히 버섯·고기 샐러드에는 들깨가루를 조금 섞을 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "공개 영상 설명 첫 오리엔탈 드레싱에서 간장2T, 사과식초2T, 올리브오일 또는 포도씨유6T, 들깨가루1T, 다진마늘1t를 섞음. 들깨가루 선택 추가는 TOP1의 비율을 유지하며 소량 응용.",
+          "optional": true
+        },
+        {
+          "text": "식초 일부를 레몬즙으로 바꾸면 향긋해진다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 샐러드 3~4회분 올리브오일6T, 간장3T, 식초2T, 참기름1T, 꿀 또는 알룰로스2T, 후추. 레몬즙 추가 선택; TOP1 산미 유지 위해 식초 일부 대체로 응용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 인분 표기가 없어 한 배합을 샐러드 4회 소량으로 표시. 깨·대두 알레르기 확인. 생마늘·양파가 들어가므로 밀폐 냉장하고 가급적 당일, 남으면 2일 이내 사용."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "caesar-dressing": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "생달걀을 사용하지 않는 마요네즈·파르메산 시저 드레싱",
+    "rankingMethod": "같은 유형의 원본 동영상 및 해당 드레싱 조리 근거를 확보한 후보 중 공개 조회수 순서. 전체 유튜브 순위는 아님. 조회수는 검색 색인 및 공개 통계에 표시된 확인값.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "tkdr4jt1Qvs",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "Easy Homemade Caesar Dressing: No Raw Eggs, Anchovies Optional!",
+        "views": 509575,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=tkdr4jt1Qvs",
+        "videoUrl": "https://www.youtube.com/watch?v=tkdr4jt1Qvs",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/perfect-ceasar-dressing-recipe/",
+        "primaryRecipeEvidence": "원본 설명 색인 2일 전, 공식 레시피와 일치: 마요네즈1/2컵, 디종2t, 우스터2t, 마늘2쪽, 레몬즙3T, 소금·후추 각1/2t, 연한 올리브유1/2컵, 파르메산1/2컵. 양념 섞고 기름 천천히 부으며 저은 뒤 치즈.",
+        "playbackCheckedAt": null,
+        "sec": 12
+      },
+      {
+        "rank": 2,
+        "videoId": "k7EVFW1nCNI",
+        "author": "Dishin With Di",
+        "creatorId": "Dishin With Di",
+        "title": "Caesar Salad Recipe:Caesar Salad Dressing: How To Make: Mom's BEST Easy Homemade:Dishin' With Di #43",
+        "views": 292189,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=k7EVFW1nCNI",
+        "videoUrl": "https://www.youtube.com/watch?v=k7EVFW1nCNI",
+        "recipeEvidenceUrl": "https://dishinwithdi.com/caesar-salad-caesar-dressing/",
+        "primaryRecipeEvidence": "원본 조회 색인 2일 전. 공식 레시피는 마요네즈 기반으로 생달걀을 쓰지 않으며, 완성 드레싱 냉장 30~60분 또는 전날부터 숙성하여 풍미를 살림.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "NKx4qQry5Xk",
+        "author": "CUISINI",
+        "creatorId": "CUISINI",
+        "title": "CAESAR SALAD | Dressing Recipe without Anchovies & Egg 🥗 (simple salad recipes!)",
+        "views": 44464,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=NKx4qQry5Xk",
+        "videoUrl": "https://www.youtube.com/watch?v=NKx4qQry5Xk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=NKx4qQry5Xk",
+        "primaryRecipeEvidence": "원본 설명 색인 지난주. 소스 2인분 마요네즈50g, 플레인요거트50g, 머스터드1t, 레몬즙2t, 마늘1쪽, 후추. TOP1의 마요네즈 일부를 무가당 요거트로 대체하는 방식으로 적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mayo",
+            "name": "시판 마요네즈",
+            "quantity": 4,
+            "unit": "큰술",
+            "usage": "요거트 선택 시 일부 대체"
+          },
+          {
+            "id": "mustard",
+            "name": "디종 머스터드",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "worcester",
+            "name": "우스터소스",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "cheese",
+            "name": "간 파르메산 치즈",
+            "quantity": 4,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "라이트 올리브유",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "yogurt",
+            "name": "무가당 플레인요거트",
+            "quantity": 1,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "evidenceNote": "원본 설명 색인 지난주. 소스 2인분 마요네즈50g, 플레인요거트50g, 머스터드1t, 레몬즙2t, 마늘1쪽, 후추. TOP1의 마요네즈 일부를 무가당 요거트로 대체하는 방식으로 적용.",
+            "optional": true,
+            "usage": "마요네즈 일부 대신"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "마늘과 파르메산 치즈를 곱게 간다."
+        },
+        {
+          "text": "요거트 맛을 원하면 마요네즈 일부를 같은 양의 무가당 요거트로 바꾼다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주. 소스 2인분 마요네즈50g, 플레인요거트50g, 머스터드1t, 레몬즙2t, 마늘1쪽, 후추. TOP1의 마요네즈 일부를 무가당 요거트로 대체하는 방식으로 적용.",
+          "optional": true
+        },
+        {
+          "text": "준비한 마요네즈(요거트 선택 시 함께)에 머스터드, 우스터소스, 마늘, 레몬즙, 소금과 후추를 넣어 섞는다."
+        },
+        {
+          "text": "거품기로 저으면서 라이트 올리브유를 조금씩 흘려 넣어 매끄럽게 섞은 뒤 치즈를 넣는다."
+        },
+        {
+          "text": "시간 여유가 있다면 밀폐해서 냉장 30~60분 두어 맛을 어우러지게 한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 조회 색인 2일 전. 공식 레시피는 마요네즈 기반으로 생달걀을 쓰지 않으며, 완성 드레싱 냉장 30~60분 또는 전날부터 숙성하여 풍미를 살림.",
+          "optional": true
+        },
+        {
+          "text": "먹기 직전 로메인 등 물기 뺀 채소에 조금씩 버무린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "향이 진한 엑스트라버진 대신 라이트 올리브유를 넣으면 시저 특유의 크리미한 맛이 살아난다."
+        },
+        {
+          "text": "미리 만들어 차게 두면 맛이 어우러진다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 조회 색인 2일 전. 공식 레시피는 마요네즈 기반으로 생달걀을 쓰지 않으며, 완성 드레싱 냉장 30~60분 또는 전날부터 숙성하여 풍미를 살림.",
+          "optional": true
+        },
+        {
+          "text": "요거트를 마요네즈 일부 대신 써서 산뜻하게 조절할 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주. 소스 2인분 마요네즈50g, 플레인요거트50g, 머스터드1t, 레몬즙2t, 마늘1쪽, 후추. TOP1의 마요네즈 일부를 무가당 요거트로 대체하는 방식으로 적용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 배합 절반을 샐러드 4회 분량으로 적용. 시판 마요네즈를 사용하고 생달걀은 추가하지 않는다. 우스터소스에는 어류가 들어갈 수 있어 알레르기 성분표 확인. 밀폐 냉장 후 2~3일 이내 사용."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "balsamic-dressing": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "홀그레인 머스터드와 꿀을 넣고 유화한 발사믹 비네그레트",
+    "rankingMethod": "같은 유형의 원본 동영상 및 해당 드레싱 조리 근거를 확보한 후보 중 공개 조회수 순서. 전체 유튜브 순위는 아님. 조회수는 검색 색인 및 공개 통계에 표시된 확인값.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Xv5xbJLw--Q",
+        "author": "Brian Lagerstrom",
+        "creatorId": "Brian Lagerstrom",
+        "title": "Never Buy Salad Dressing Again (Make These Instead)",
+        "views": 725269,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Xv5xbJLw--Q",
+        "videoUrl": "https://www.youtube.com/watch?v=Xv5xbJLw--Q",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Xv5xbJLw--Q",
+        "primaryRecipeEvidence": "원본 설명 색인 오늘. 0:00 머스터드 발사믹 드레싱: 발사믹식초60g, 꿀20g, 홀그레인 머스터드20g, 다져 헹군 샬롯20g, 으깬 마늘2쪽, 후추, 엑스트라버진 올리브유210g. 기름 제외 섞고 교반하며 기름 천천히 넣기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "9x3xBD2VvNo",
+        "author": "Rockin Robin Cooks",
+        "creatorId": "Rockin Robin Cooks",
+        "title": "Homemade Balsamic Vinaigrette by Rockin Robin",
+        "views": 414309,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=9x3xBD2VvNo",
+        "videoUrl": "https://www.youtube.com/watch?v=9x3xBD2VvNo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=9x3xBD2VvNo",
+        "primaryRecipeEvidence": "원본 설명 색인 5일 전. 발사믹 드레싱에 사과식초 1t와 마늘·양파가루를 쓰고 오일을 천천히 첨가. 소량 사과식초를 기존 산 일부 대신 선택. 원문의 발사믹 표기 모호하여 기본 배합은 사용하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "PXkuQjvbMeM",
+        "author": "robynstable",
+        "creatorId": "robynstable",
+        "title": "샐러드 드레싱 4가지 재료만 있으면 됩니다.Easy 4-Ingredient Salad Dressing",
+        "views": 269605,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=PXkuQjvbMeM",
+        "videoUrl": "https://www.youtube.com/watch?v=PXkuQjvbMeM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=PXkuQjvbMeM",
+        "primaryRecipeEvidence": "원본 설명 색인 지난주. 꿀4T, 엑스트라버진 오일6T, 발사믹식초6T, 라임즙1T, 소금1/3T. 머스터드/깨 변형. 라임즙은 기존 산 일부 대체로 응용.",
+        "playbackCheckedAt": null,
+        "sec": 135
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "5~10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "vinegar",
+            "name": "발사믹식초",
+            "quantity": 15,
+            "unit": "g",
+            "usage": "선택 산미 재료를 넣으면 일부 대체"
+          },
+          {
+            "id": "oil",
+            "name": "엑스트라버진 올리브유",
+            "quantity": 52.5,
+            "unit": "g"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "mustard",
+            "name": "홀그레인 머스터드",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "shallot",
+            "name": "샬롯",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 0.5,
+            "unit": "쪽"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pepper",
+            "name": "통후추 간 것",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "apple_vinegar",
+            "name": "사과식초",
+            "quantity": 2.5,
+            "unit": "g",
+            "sourceRank": 2,
+            "evidenceNote": "원본 설명 색인 5일 전. 발사믹 드레싱에 사과식초 1t와 마늘·양파가루를 쓰고 오일을 천천히 첨가. 소량 사과식초를 기존 산 일부 대신 선택. 원문의 발사믹 표기 모호하여 기본 배합은 사용하지 않음.",
+            "optional": true,
+            "usage": "발사믹식초 일부 대신"
+          },
+          {
+            "id": "lime",
+            "name": "라임즙",
+            "quantity": 2.5,
+            "unit": "g",
+            "sourceRank": 3,
+            "evidenceNote": "원본 설명 색인 지난주. 꿀4T, 엑스트라버진 오일6T, 발사믹식초6T, 라임즙1T, 소금1/3T. 머스터드/깨 변형. 라임즙은 기존 산 일부 대체로 응용.",
+            "optional": true,
+            "usage": "발사믹식초 일부 대신"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "샬롯을 아주 곱게 다져 물에 잠깐 헹군 뒤 물기를 제거하고 마늘을 으깬다."
+        },
+        {
+          "text": "상큼한 산미가 좋다면 발사믹식초 일부 대신 사과식초를 선택한다. 라임즙과 둘 중 하나만 사용한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명 색인 5일 전. 발사믹 드레싱에 사과식초 1t와 마늘·양파가루를 쓰고 오일을 천천히 첨가. 소량 사과식초를 기존 산 일부 대신 선택. 원문의 발사믹 표기 모호하여 기본 배합은 사용하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "라임 향을 원하면 사과식초는 넣지 않고 발사믹식초 일부를 라임즙으로 바꾼다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주. 꿀4T, 엑스트라버진 오일6T, 발사믹식초6T, 라임즙1T, 소금1/3T. 머스터드/깨 변형. 라임즙은 기존 산 일부 대체로 응용.",
+          "optional": true
+        },
+        {
+          "text": "발사믹식초와 선택한 산미 재료, 꿀, 머스터드, 샬롯, 마늘, 후추를 골고루 섞는다."
+        },
+        {
+          "text": "거품기로 계속 저으면서 올리브유를 가늘게 흘려 넣어 걸쭉하고 고르게 섞이게 한다."
+        },
+        {
+          "text": "샐러드 위에 바로 뿌리거나 밀폐용기에 담고 먹기 직전 다시 흔들어 사용한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "오일은 한꺼번에 붓지 않고 가늘게 흘려 넣으며 잘 섞는다."
+        },
+        {
+          "text": "사과식초로 산미를 바꿀 때는 발사믹 일부와 교체한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명 색인 5일 전. 발사믹 드레싱에 사과식초 1t와 마늘·양파가루를 쓰고 오일을 천천히 첨가. 소량 사과식초를 기존 산 일부 대신 선택. 원문의 발사믹 표기 모호하여 기본 배합은 사용하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "라임즙을 조금 선택하면 상큼한 향이 더해진다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명 색인 지난주. 꿀4T, 엑스트라버진 오일6T, 발사믹식초6T, 라임즙1T, 소금1/3T. 머스터드/깨 변형. 라임즙은 기존 산 일부 대체로 응용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 배합 1/4을 샐러드 4회 소량 기준 적용. 선택 산미 재료는 둘 중 하나만 사용. 생마늘이 들어가므로 실온 장기간 보관하지 않고 바로 냉장, 2일 이내 먹는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yuja-dressing": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "유자청과 올리브오일을 섞는 비가열 과일 샐러드 드레싱",
+    "rankingMethod": "공개 확인 후보 중 동일 비가열 올리브오일형 유자청 샐러드 소스의 조회수 스냅샷 비교. 전수 순위 아님. 세 영상 모두 원본 설명상 계량 확인.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "npFVLTCwJKw",
+        "author": "간단해요리 Gandanhae_Yori",
+        "creatorId": "간단해요리 Gandanhae_Yori",
+        "title": "한번에 끝! 평생 써먹는 샐러드드레싱 3가지✨️ #샐러드소스만들기 #샐러드드레싱만들기",
+        "views": 16110,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/npFVLTCwJKw",
+        "videoUrl": "https://www.youtube.com/watch?v=npFVLTCwJKw",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/npFVLTCwJKw",
+        "primaryRecipeEvidence": "영상 설명 유자 부분: 올리브오일4T, 유자청2T, 레몬즙2T, 소금·후추 약간. 볼에 재료 넣고 핸드블렌더로 갈거나 흔들어 섞기. 냉장 3일 이내. 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "amyme5J7ddI",
+        "author": "Dalkom baking \"달콤베이킹\" 달콤베이킹",
+        "creatorId": "Dalkom baking \"달콤베이킹\" 달콤베이킹",
+        "title": "새콤달콤 유자청 드레싱 상콤달콤한 망고 쉬림프(새우)샐러드 (ft. 다이어트)",
+        "views": 1569,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=amyme5J7ddI",
+        "videoUrl": "https://www.youtube.com/watch?v=amyme5J7ddI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=amyme5J7ddI",
+        "primaryRecipeEvidence": "원본 설명 유자청1T, 올리브오일2T, 소금·후추 혼합하여 샐러드와 버무림. 레몬즙 없는 간단한 버전으로 기본 방식과 겹쳐 별도 비법 표기 없음. 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "uSrOW11A4Rw",
+        "author": "꼬수운라떼 Nutty Latte Diary",
+        "creatorId": "꼬수운라떼 Nutty Latte Diary",
+        "title": "유자청 활용법! 🍋유자 드레싱, 유자 스프레드로 샐러드, 샌드위치 만들기🍋아이랑 홈브런치 준비👩‍🍳",
+        "views": 1354,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=uSrOW11A4Rw",
+        "videoUrl": "https://www.youtube.com/watch?v=uSrOW11A4Rw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=uSrOW11A4Rw",
+        "primaryRecipeEvidence": "원본 설명 올리브오일·유자청·화이트발사믹 각3T(식초 대체 가능), 소금·후추. 화이트발사믹을 순한 산미의 대체 옵션으로 응용. 색인 2주 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "5분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "yuja",
+            "name": "유자청",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "화이트발사믹으로 대체 가능"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "white_balsamic",
+            "name": "화이트발사믹식초",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "레몬즙 대신 선택",
+            "sourceRank": 3,
+            "evidenceNote": "꼬수운라떼 원본 유자 드레싱은 화이트발사믹 사용(식초 대체 가능). 이를 TOP1 레몬즙의 대체 산미로 응용.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "산미는 레몬즙 또는 화이트발사믹식초 중 한 가지를 선택한다.",
+          "sourceRank": 3,
+          "evidenceNote": "꼬수운라떼 원본 유자 드레싱은 화이트발사믹 사용(식초 대체 가능). 이를 TOP1 레몬즙의 대체 산미로 응용.",
+          "optional": true
+        },
+        {
+          "text": "유자청, 올리브오일과 선택한 산미 재료를 볼에 넣고 소금과 후추를 넣는다."
+        },
+        {
+          "text": "핸드블렌더로 고운 소스가 될 때까지 갈거나 뚜껑 있는 깨끗한 병에 넣고 충분히 흔든다."
+        },
+        {
+          "text": "채소의 물기를 제거하고 먹기 직전에 드레싱을 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "핸드블렌더로 갈면 유자 껍질이 잘게 갈리고 오일과 산미 재료가 고루 섞인다."
+        },
+        {
+          "text": "새콤한 맛을 바꾸고 싶다면 레몬즙 대신 화이트발사믹을 사용한다.",
+          "sourceRank": 3,
+          "evidenceNote": "꼬수운라떼 원본 유자 드레싱은 화이트발사믹 사용(식초 대체 가능). 이를 TOP1 레몬즙의 대체 산미로 응용.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 드레싱 한 배치를 4인 기준으로 표시(원본 인분 표시 없음). 냉장 밀폐해 3일 안에 먹고 쓰기 전에 충분히 흔든다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "sesame-dressing": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "볶아 간 참깨에 마요네즈·간장을 섞는 일본식 참깨 드레싱",
+    "rankingMethod": "확인 후보 중 동일 볶은 참깨·마요네즈형 원본 조회수 비교, 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "rlC2iHHn4wc",
+        "author": "Pailin's Kitchen",
+        "creatorId": "Pailin's Kitchen",
+        "title": "The Dressing to Make You Eat More Salad!",
+        "views": 606677,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=rlC2iHHn4wc",
+        "videoUrl": "https://www.youtube.com/watch?v=rlC2iHHn4wc",
+        "recipeEvidenceUrl": "https://hot-thai-kitchen.com/deep-roasted-sesame-dressing/comment-page-1/",
+        "primaryRecipeEvidence": "원본 링크와 공식 사이트: 180ml 분량 참깨3T, 일본식 마요3T, 중성유3T, 간장1.5T, 쌀식초1T, 미림2t 선택, 꿀 또는 황설탕2~3t, 참기름0.5t, 후추 약간. 마른 팬에 볶아 식힌 후 대강 갈고 나머지 섞음. 원본 설명 색인 어제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "HhoVwbwGa4Q",
+        "author": "ochikeron",
+        "creatorId": "ochikeron",
+        "title": "How to Make Japanese Creamy Sesame Seed Dressing (Recipe) ごまドレッシングの作り方 (レシピ)",
+        "views": 390181,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=HhoVwbwGa4Q",
+        "videoUrl": "https://www.youtube.com/watch?v=HhoVwbwGa4Q",
+        "recipeEvidenceUrl": "https://createeathappy.blogspot.com/2013/08/how-to-make-japanese-creamy-sesame-seed.html",
+        "primaryRecipeEvidence": "2인 원본 마요2T, 간 볶은깨2T, 설탕1T, 식초·간장·참기름 각0.5T. 마요 대신 플레인 무가당 요거트 사용 가능. 색인 오늘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "4QRlu4WrDzE",
+        "author": "Sudachi | Japanese Recipes | Yuto Omura",
+        "creatorId": "Sudachi | Japanese Recipes | Yuto Omura",
+        "title": "10-Minute Japanese Sesame Dressing That Will Make You Crave Salad",
+        "views": 320874,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=4QRlu4WrDzE",
+        "videoUrl": "https://www.youtube.com/watch?v=4QRlu4WrDzE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=4QRlu4WrDzE",
+        "primaryRecipeEvidence": "원본 설명 2인 참깨2T, 일본식 마요2T, 식초·간장·참기름 각1t, 설탕1.5t. 참깨 볶기 00:40, 분쇄 01:26, 혼합 02:24. TOP1 기본 공정과 중복이라 추가 표시 없음. 색인 어제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "sesame",
+            "name": "흰 참깨",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "mayo",
+            "name": "일본식 마요네즈",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "무가당 요거트로 대체 가능"
+          },
+          {
+            "id": "oil",
+            "name": "향이 약한 식용유",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "soy",
+            "name": "간장",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "쌀식초",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 2.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "sesame_oil",
+            "name": "참기름",
+            "quantity": 0.5,
+            "unit": "작은술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "yogurt",
+            "name": "무가당 플레인 요거트",
+            "quantity": 3,
+            "unit": "큰술",
+            "usage": "마요네즈 대신 선택",
+            "sourceRank": 2,
+            "evidenceNote": "ochikeron 원본 공식 설명에서 무가당 플레인 요거트를 마요네즈 대신 사용 가능하다고 제안.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "참깨를 마른 팬에 중불로 볶는다. 타지 않게 저으며 고소한 냄새와 진한 갈색이 나면 바로 접시에 옮겨 식힌다."
+        },
+        {
+          "text": "식힌 참깨를 절구나 분쇄기로 갈되 알갱이가 조금 남을 정도에서 멈춘다."
+        },
+        {
+          "text": "기본 마요네즈 대신 무가당 요거트를 선택할 수 있다. 둘을 다 넣지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "ochikeron 원본 공식 설명에서 무가당 플레인 요거트를 마요네즈 대신 사용 가능하다고 제안.",
+          "optional": true
+        },
+        {
+          "text": "간 참깨에 선택한 마요네즈 또는 요거트와 식용유, 간장, 식초, 꿀, 참기름, 후추를 넣고 잘 섞는다."
+        },
+        {
+          "text": "간을 확인하고 샐러드에 조금씩 얹어 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "볶은 참깨를 팬에서 바로 옮겨 잔열에 타지 않게 한다."
+        },
+        {
+          "text": "덜 묵직한 맛을 원하면 마요네즈 대신 무가당 요거트를 선택한다.",
+          "sourceRank": 2,
+          "evidenceNote": "ochikeron 원본 공식 설명에서 무가당 플레인 요거트를 마요네즈 대신 사용 가능하다고 제안.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 180ml 한 배치의 4인 표시(1인당 원하는 만큼). 원본 선택 미림은 비가열 식품에서 생략. 달걀·참깨·대두·우유 알레르기 확인. 꿀은 돌 전 아기에게 금지. 냉장 밀폐 후 2~3일 내 섭취."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "honey-mustard": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "마요네즈 베이스 비가열 허니머스터드 딥",
+    "rankingMethod": "확인 후보 중 같은 마요네즈·꿀·머스터드형 디핑소스 조회수 스냅샷 비교, 유튜브 전체 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "OodVTArQ0Hg",
+        "author": "BBQ Em Casa - Receitas De Churrasco",
+        "creatorId": "BBQ Em Casa - Receitas De Churrasco",
+        "title": "HONEY MUSTARD SAUCE RECIPE",
+        "views": 407755,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OodVTArQ0Hg",
+        "videoUrl": "https://www.youtube.com/watch?v=OodVTArQ0Hg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OodVTArQ0Hg",
+        "primaryRecipeEvidence": "원본 설명: 마요4T, 머스터드2T, 꿀1T, 사과식초 또는 화이트와인식초2t, 파프리카가루 한 꼬집, 후추 약간. 볼에 매끈하게 혼합. 5분. 색인 오늘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "FAFQMtIXR7k",
+        "author": "Inspired Taste",
+        "creatorId": "Inspired Taste",
+        "title": "Creamy Honey Mustard Sauce Recipe",
+        "views": 339868,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=FAFQMtIXR7k",
+        "videoUrl": "https://www.youtube.com/watch?v=FAFQMtIXR7k",
+        "recipeEvidenceUrl": "https://www.inspiredtaste.net/53807/honey-mustard-sauce/",
+        "primaryRecipeEvidence": "공식 사이트와 원본: 마요·사워크림·꿀·디종·옐로 머스터드 각2T, 레몬즙/식초1T. 사워크림으로 마요 맛을 가볍게 하는 비법만 적용. 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "n5sSR-CK77M",
+        "author": "Clarissa Culinary",
+        "creatorId": "Clarissa Culinary",
+        "title": "HOW TO MAKE HONEY MUSTARD SAUCE",
+        "views": 325621,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=n5sSR-CK77M",
+        "videoUrl": "https://www.youtube.com/watch?v=n5sSR-CK77M",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=n5sSR-CK77M",
+        "primaryRecipeEvidence": "원본 설명 마요1컵, 스파이시 브라운 머스터드1/2컵, 꿀4T, 후추1t, 카이엔0.5t. 머스터드 종류만 대체 선택. 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "5분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": 4,
+            "unit": "큰술",
+            "usage": "절반을 사워크림으로 대체 가능"
+          },
+          {
+            "id": "mustard",
+            "name": "옐로 머스터드",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "브라운 머스터드로 대체 가능"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "사과식초",
+            "quantity": 2,
+            "unit": "작은술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "paprika",
+            "name": "파프리카가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "한 꼬집"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sour_cream",
+            "name": "사워크림",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "마요네즈 절반 대신 선택",
+            "sourceRank": 2,
+            "evidenceNote": "Inspired Taste 원본은 마요네즈와 사워크림 동량을 함께 사용. 기본 마요 절반을 사워크림으로 대체하는 응용.",
+            "optional": true
+          },
+          {
+            "id": "brown_mustard",
+            "name": "스파이시 브라운 머스터드",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "옐로 머스터드 대신 선택",
+            "sourceRank": 3,
+            "evidenceNote": "Clarissa Culinary 원본은 스파이시 브라운 머스터드를 사용. 기본 머스터드 대신 같은 분량을 선택하는 응용이며 매운맛 차이 있음.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "덜 묵직한 크림 맛을 원하면 기본 마요네즈 분량에서 절반을 빼고 같은 분량의 사워크림으로 바꾼다.",
+          "sourceRank": 2,
+          "evidenceNote": "Inspired Taste 원본은 마요네즈와 사워크림 동량을 함께 사용. 기본 마요 절반을 사워크림으로 대체하는 응용.",
+          "optional": true
+        },
+        {
+          "text": "겨자 향이 강한 맛을 원하면 기본 옐로 머스터드 대신 스파이시 브라운 머스터드를 선택한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Clarissa Culinary 원본은 스파이시 브라운 머스터드를 사용. 기본 머스터드 대신 같은 분량을 선택하는 응용이며 매운맛 차이 있음.",
+          "optional": true
+        },
+        {
+          "text": "볼에 선택한 마요 베이스, 머스터드, 꿀과 사과식초를 넣어 덩어리 없이 젓는다."
+        },
+        {
+          "text": "파프리카가루와 후추를 조금 넣고 맛을 확인한다. 샌드위치나 너겟에 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "사워크림을 넣고 싶다면 마요네즈 일부를 대체해 부드러운 산미를 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Inspired Taste 원본은 마요네즈와 사워크림 동량을 함께 사용. 기본 마요 절반을 사워크림으로 대체하는 응용.",
+          "optional": true
+        },
+        {
+          "text": "옐로 머스터드 대신 브라운 머스터드로 향과 매콤함을 바꿀 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "Clarissa Culinary 원본은 스파이시 브라운 머스터드를 사용. 기본 머스터드 대신 같은 분량을 선택하는 응용이며 매운맛 차이 있음.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 소스 한 배치를 4인분으로 표시(원본 인분 미표기). 냉장 밀폐해 2~3일 안에 먹고, 사용한 숟가락이 닿은 남은 소스는 따로 보관하지 않는다. 꿀은 돌 전 아기에게 주지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
