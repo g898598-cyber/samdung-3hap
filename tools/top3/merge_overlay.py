@@ -50,6 +50,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'cheese-fondue': {'Food Wishes': '셰프 존'},
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'gimjang-kimchi': {"숙이네 레시피Sook's Recipe": '숙이네'}, 'oi-sobagi': {'카드셰프 체리': '체리'}, 'oi-kimchi': {'딸을 위한 레시피 Recipes for daughters': '딸을위한레시피'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'yangbaechu-kimchi': {'Aaron and Claire': 'Aaron & Claire'}, 'kkaennip-kimchi': {'쿡톡 (빛 & 소금)': '쿡톡', '양장금주부': '양장금'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

@@ -51573,5 +51573,388 @@
       "handling": "원본 오이 5개를 기존 앱 4인 가족 반찬 배치로 적용한 분량이며 한 끼 전량 섭취량이 아니다. 깨끗한 밀폐 용기에 담아 즉시 4℃ 이하 냉장하고 1~2일 내 먹는다. 생선·새우 알레르기에 주의. 가열한 소금물은 화상에 주의. 통깨 약간을 가정용 1작은술로 환산."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yangbaechu-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "양배추를 잘라 짧게 소금 절임 후 붉은 고춧가루 양념에 버무리는 간단 김치",
+    "rankingMethod": "검색 가능한 동일 유형 독립 원본 공개 조회수 비교, 전체 유튜브 순위 아님. 망치 공식 페이지 오늘 조회수, 나머지 공개 검색 색인 기록. 물김치 및 통배추, 동일 창작자 다른 영상 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "CqY22Y7hVgE",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Emergency kimchi (yangbaechu-kimchi: 양배추김치)",
+        "views": 1911044,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.maangchi.com/recipe/yangbaechu-kimchi",
+        "videoUrl": "https://www.youtube.com/watch?v=CqY22Y7hVgE",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/yangbaechu-kimchi",
+        "primaryRecipeEvidence": "원저자 공식 페이지 오늘 1,911,044회 표시(유튜브 색인 어제 1,911,031회). 일반 양배추 2lb·찬물1컵·코셔소금1/4컵에 10분 절이고 찬물로 두어 번 헹굼. 고춧가루1/3컵·설탕1T·액젓1/4컵·마늘1/4컵·쪽파1/3컵·당근1/4컵 양념. 풀 없이 버무리는 방식.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "87e2f54BX_s",
+        "author": "Cocinando Corea",
+        "creatorId": "Cocinando Corea",
+        "title": "CABBAGE KIMCHI - Easy Cabbage Kimchi Recipe",
+        "views": 380770,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=87e2f54BX_s",
+        "videoUrl": "https://www.youtube.com/watch?v=87e2f54BX_s",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=87e2f54BX_s",
+        "primaryRecipeEvidence": "지난주 원본 색인. 일반 양배추 500g에 소금2T·물300ml 절임 1~2시간, 양파 1/2~1개와 마늘·생강·불린 건고추 등을 갈아 양념. 고춧가루·액젓 사용 대체 버전도 명시. 양파 갈기만 소량 선택, 절임시간·이색 건고추·추가소금은 결합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OcBmIEghBnU",
+        "author": "Aaron and Claire",
+        "creatorId": "Aaron and Claire",
+        "title": "The Easiest SMALL BATCH Kimchi Ever l Green Cabbage Kimchi",
+        "views": 370904,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=OcBmIEghBnU",
+        "videoUrl": "https://www.youtube.com/watch?v=OcBmIEghBnU",
+        "recipeEvidenceUrl": "https://aaronandclaire.com/green-cabbage-kimchi/",
+        "primaryRecipeEvidence": "2개월 전 원본 조회수. 원저자 동일 제목 영상 포함 공식 레시피: 양배추1kg·소금1/2컵·물960mL 30분 절임. 마늘, 생강, 양파, 사과1/2개, 찬밥, 물을 갈아 고춧가루·설탕·액젓과 섞음. 갈아 넣는 사과만 선택; 풀 대체 찬밥은 원본 TOP1의 무풀 방식 유지 위해 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 907,
+            "unit": "g"
+          },
+          {
+            "id": "brinewater",
+            "name": "찬물(절임용)",
+            "quantity": 240,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "코셔소금(굵은소금, 절임용)",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "carrot",
+            "name": "당근(채)",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파(썬 것)",
+            "quantity": 0.333,
+            "unit": "컵"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gochu",
+            "name": "고춧가루",
+            "quantity": 0.333,
+            "unit": "컵"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.25,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Cocinando Corea 영상 설명 원본 양파를 마늘과 함께 갈아 양념으로 사용. 500g 양배추에 1/2~1개 중 기존 TOP1에 소량 응용."
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 0.45,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Aaron and Claire 공식 레시피 1kg 양배추에 사과 1/2개 갈기. 원본 TOP1 분량에 약 0.45개 비례."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양배추 겉잎과 단단한 심은 제거하고 흐르는 물에 씻어 가늘고 한입 크기의 길쭉한 조각으로 썬다."
+        },
+        {
+          "text": "찬물과 절임용 소금을 양배추에 골고루 섞고 10분 절인다. 찬물에 두 번 정도 헹구고 채반에 물기를 뺀다."
+        },
+        {
+          "text": "쪽파는 송송 썰고 당근은 가늘게 채 썬다."
+        },
+        {
+          "text": "양파를 선택할 경우 껍질을 벗기고 잘라 준비한 다진 마늘 일부와 곱게 간다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Cocinando Corea 영상 설명 원본 양파를 마늘과 함께 갈아 양념으로 사용. 500g 양배추에 1/2~1개 중 기존 TOP1에 소량 응용."
+        },
+        {
+          "text": "사과를 선택할 경우 껍질과 씨를 제거하고 곱게 갈아 둔다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "Aaron and Claire 공식 레시피 1kg 양배추에 사과 1/2개 갈기. 원본 TOP1 분량에 약 0.45개 비례."
+        },
+        {
+          "text": "고춧가루, 설탕, 멸치액젓, 남은 다진 마늘을 잘 섞는다. 양파와 함께 간 마늘은 다시 넣지 않는다. 양파나 사과를 선택했으면 준비한 것을 섞고 쪽파와 당근도 넣는다."
+        },
+        {
+          "text": "절여 물기를 뺀 양배추와 양념을 깨끗한 볼에서 골고루 버무린다. 바로 먹거나 깨끗한 밀폐용기에 살짝 눌러 담고 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "풀을 따로 끓이지 않아 간단하다. 절임 후 헹궈 소금기를 제거하고 물기를 충분히 뺀다."
+        },
+        {
+          "text": "양파를 곱게 갈아 양념에 섞으면 감칠맛을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Cocinando Corea 영상 설명 원본 양파를 마늘과 함께 갈아 양념으로 사용. 500g 양배추에 1/2~1개 중 기존 TOP1에 소량 응용."
+        },
+        {
+          "text": "사과를 갈아 넣으면 과일의 자연스러운 단맛을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "Aaron and Claire 공식 레시피 1kg 양배추에 사과 1/2개 갈기. 원본 TOP1 분량에 약 0.45개 비례."
+        }
+      ],
+      "handling": "기준 4인 가족의 저장용 반찬 배치이며 한 끼 전량 섭취량이 아니다. 원본 양배추 2lb 약 907g, 컵 240mL 기준. 절임 소금은 제품 입자와 밀도에 따라 차이가 있으므로 헹군 뒤 맛을 보고 양념 염도를 조절한다. 깨끗한 도구와 용기를 사용하고 즉시 4℃ 이하 냉장 보관, 장시간 실온 방치하지 않는다. 생선 알레르기 및 염분 섭취에 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "kkaennip-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "생깻잎에 붉은 양념을 한 장씩 바르는 즉석 깻잎김치",
+    "rankingMethod": "동일 원본 조리형태 및 계량·방법 근거 확인된 독립 원본 비교, 공개 조회수는 기록 시점별 수치이며 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "fyCYbheKvro",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "반찬가게 인기메뉴 깻잎김치 레시피#shorts #요리 #집밥",
+        "views": 5387000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://tenb.io/trends/keyword/%EA%B9%BB%EC%9E%8E%EC%96%91%EB%85%90%EC%9E%A5",
+        "videoUrl": "https://www.youtube.com/watch?v=fyCYbheKvro",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/WwYqMkwo",
+        "primaryRecipeEvidence": "텐비 3주 전 색인 538.7만 근사값, data-video-id와 Recipio 원본 링크 일치. Recipio HTML 2,727,801 과거 조회. 깻잎80장, 양파1 홍고추2 대파1 당근1 얇게 손질. 간장5T 까나리액젓3T 마늘1T 설탕1.5T 매실액1T 미림2T 물75ml 고춧가루4T 깨1T. 한 장씩 양념을 얹어 말기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Phtn3ukotjw",
+        "author": "쿡톡 (빛 & 소금)",
+        "creatorId": "쿡톡 (빛 & 소금)",
+        "title": "깻잎으로 철들어야 겠어요! #깻잎 #김치 #레시피",
+        "views": 2651227,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/recipes/zJR4QlBl",
+        "videoUrl": "https://www.youtube.com/watch?v=Phtn3ukotjw",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/zJR4QlBl",
+        "primaryRecipeEvidence": "Recipio HTML youtubeVideoViewCount=2651227. 원본 ID 및 채널/제목 일치. 생깻잎 273장, 홍고추 양파 쪽파 당근, 간장 액젓 고춧가루 마늘 올리고당 생강청1T 참기름 깨 혼합, 두 장씩 발라 눌러 담기. 생강청만 추가 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "62fbvISLxas",
+        "author": "양장금주부",
+        "creatorId": "양장금주부",
+        "title": "[깻잎김치 맛있게 담그는법] 찔필요없이 바로먹는 밥한그릇 뚝딱!보장! 간편한 요리",
+        "views": 2434737,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/recipes/WwY1rWwo",
+        "videoUrl": "https://www.youtube.com/watch?v=62fbvISLxas",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/WwY1rWwo",
+        "primaryRecipeEvidence": "Recipio HTML youtubeVideoViewCount=2434737, 원본 ID 및 채널/제목 일치. 깻잎120장, 간장 물 액젓 조청 매실 설탕으로 먼저 절임 후 간장물 회수, 마늘 고춧가루 양파 쪽파 홍고추 통깨를 섞어 발라 담기. 별도 조청을 추가하지 않고 TOP1 양념의 순서만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "leaf",
+            "name": "깻잎",
+            "quantity": 80,
+            "unit": "장"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "pepper",
+            "name": "홍고추",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 1,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 5,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "까나리액젓",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "물(미림 대체 포함)",
+            "quantity": 105,
+            "unit": "ml"
+          },
+          {
+            "id": "gochu",
+            "name": "고춧가루",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "ginger",
+            "name": "생강청",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "쿡톡 원본 연결 레시피: 273장에 생강청 1큰술, 80장 기준 약 1작은술 선택."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "깻잎을 앞뒤로 깨끗하게 씻고 꼭지를 정리한 뒤 채반에 놓아 물기를 뺀다."
+        },
+        {
+          "text": "양파와 당근은 최대한 가늘게 채 썰고 대파·홍고추는 얇게 썬다."
+        },
+        {
+          "text": "부드러운 식감을 원하면 간장과 액젓, 물, 설탕, 매실청을 먼저 섞어 깻잎에 바른 뒤 냉장 상태에서 잠시 두어 숨을 죽이고 흘러나온 간장물을 회수하는 순서를 선택한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "양장금 원본 연결 레시피: 간장 베이스를 먼저 깻잎에 발라 절인 뒤 간장물을 회수하고 고춧가루와 채소를 혼합. TOP1의 배합 유지하고 순서만 선택."
+        },
+        {
+          "text": "간장·액젓·물·설탕·매실청을 섞는다. 앞에서 간장물 회수 방법을 선택했다면 회수한 간장물을 재사용하고 같은 재료를 다시 넣지 않는다. 다진 마늘, 고춧가루, 통깨와 손질한 채소를 섞는다."
+        },
+        {
+          "text": "생강 향을 원할 때 생강청을 넣어 섞어 준다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "쿡톡 원본 연결 레시피: 273장에 생강청 1큰술, 80장 기준 약 1작은술 선택."
+        },
+        {
+          "text": "깻잎 한 장마다 준비한 양념과 채소를 고루 얹고, 원본처럼 가볍게 말거나 기존 앱 방식으로 차곡차곡 포개어 담는다."
+        },
+        {
+          "text": "남은 양념을 위에 고루 얹고 뚜껑을 닫아 바로 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "깻잎의 물기를 충분히 빼야 양념이 싱거워지지 않는다."
+        },
+        {
+          "text": "생강청으로 양념에 은은한 향을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "쿡톡 원본 연결 레시피: 273장에 생강청 1큰술, 80장 기준 약 1작은술 선택."
+        },
+        {
+          "text": "간장 베이스를 먼저 발라 숨을 죽이고 회수한 양념을 다시 쓰면 부드러워진다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "양장금 원본 연결 레시피: 간장 베이스를 먼저 깻잎에 발라 절인 뒤 간장물을 회수하고 고춧가루와 채소를 혼합. TOP1의 배합 유지하고 순서만 선택."
+        }
+      ],
+      "handling": "원본 80장 기준 4인 가족 반찬 분량(한 끼 전량 섭취량 아님). 미림 2큰술을 물 30ml로 대체해 총 물 105ml로 사용. 절임 선택 시 대기 시간 별도. 갓 담가 먹거나 깨끗한 밀폐용기에 넣어 즉시 4℃ 이하 냉장하고 수일 내 섭취. 생선·대두·깨 알레르기 및 염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
