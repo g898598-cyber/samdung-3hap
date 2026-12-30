@@ -39420,5 +39420,2179 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "caesar-salad": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "닭가슴살·베이컨·크루통·로메인·완숙란 드레싱을 곁들인 시저 샐러드",
+    "rankingMethod": "동일 닭·베이컨·크루통·로메인 완성 레시피 원본 3인 확인 후보. Andy Cooks 쇼츠 3MbHnQ5uauU 28049211회는 설명·정확히 동일 조리 근거 미확인(동일 창작자 별도 영상) 제외, 긴 레시피 영상 자체 조회수만. DJ BBQ okZZ6DE2QHQ 279908은 그릴 통닭 요거트치커리 방식으로 제외, Jamie TOdSrm2iv8o 50774 통닭 오븐 방식 제외. 클래식 치킨 없는 _YCJ2Sfdl3U 등 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "-JcyhkNw5Ak",
+        "author": "Chef Michel Dumas et Jean-Pierre Dumas",
+        "creatorId": "Chef Michel Dumas et Jean-Pierre Dumas",
+        "title": "SALADE CÉSAR AU POULET GRILLÉ COSTAUD",
+        "views": 229257,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=-JcyhkNw5Ak",
+        "videoUrl": "https://www.youtube.com/watch?v=-JcyhkNw5Ak",
+        "recipeEvidenceUrl": "https://www.micheldumas.com/salade-cesar-au-poulet/",
+        "primaryRecipeEvidence": "공식 사이트 4인분(동일 영상 제목), 닭가슴살3, 로메인2, 베이컨8~10장, 브리오슈4~5컵, 작은 레몬1, 오일30ml, 파르메산100g. 드레싱 삶은 달걀2개, 앤초비3, 케이퍼15ml, 디종22ml, 마늘1, 레몬즙15ml, 식초5ml, 오일125~180ml, 파르메산25g. 오븐 베이컨 지방에 크루통, 닭 얇게 썰어 굽기, 완숙란 블렌딩. 사이트는 영상보다 분량을 명확히 수정한 공식 버전. 조회수 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "3RsaoeR35sQ",
+        "author": "Andy Cooks",
+        "creatorId": "Andy Cooks",
+        "title": "The Supreme Chicken Caesar Salad with bacon in water trick",
+        "views": 191588,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=3RsaoeR35sQ",
+        "videoUrl": "https://www.youtube.com/watch?v=3RsaoeR35sQ",
+        "recipeEvidenceUrl": "https://www.andy-cooks.com/blogs/recipes/caesar-salad",
+        "primaryRecipeEvidence": "Andy Cooks 원본: 베이컨을 찬물에 잠길 만큼 넣어 중불로 시작해 수분을 증발시키고 자기 지방에 앞뒤를 바삭하게 굽는 대안. 기본 오븐 베이컨 대신 선택. 조회수 오늘 색인. 날달걀 드레싱/반숙·낮은 중심 온도는 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "bWuOTi6mYrI",
+        "author": "Chef Jack Ovens",
+        "creatorId": "Chef Jack Ovens",
+        "title": "The Chicken Caesar Salad That Changed My Mind",
+        "views": 36599,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=bWuOTi6mYrI",
+        "videoUrl": "https://www.youtube.com/watch?v=bWuOTi6mYrI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=bWuOTi6mYrI",
+        "primaryRecipeEvidence": "Chef Jack Ovens 2인 원본: 사워도우 또는 단단한 빵 5장, 올리브오일 22ml로 크루통을 만든다. 빵에 올리브유를 입혀 굽는 대안으로, 기본 브리오슈/베이컨 기름과 동시에 사용하지 않음. 조회수 어제 색인. 날달걀 드레싱은 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "35분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chicken",
+            "name": "닭가슴살",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "romaine",
+            "name": "로메인",
+            "quantity": 1,
+            "unit": "통"
+          },
+          {
+            "id": "bacon",
+            "name": "베이컨",
+            "quantity": 4.5,
+            "unit": "장"
+          },
+          {
+            "id": "bread",
+            "name": "브리오슈",
+            "quantity": 2.25,
+            "unit": "컵",
+            "usage": "깍둑 썰기, 사워도우 선택 시 제외"
+          },
+          {
+            "id": "parmesan",
+            "name": "파르메산 치즈",
+            "quantity": 50,
+            "unit": "g",
+            "usage": "샐러드용"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개",
+            "usage": "드레싱용 완숙"
+          },
+          {
+            "id": "sourdough",
+            "name": "사워도우 빵",
+            "quantity": 5,
+            "unit": "장",
+            "usage": "선택, 브리오슈 대신",
+            "sourceRank": 3,
+            "evidenceNote": "Chef Jack Ovens 2인 원본: 사워도우 또는 단단한 빵 5장, 올리브오일 22ml로 크루통을 만든다. 빵에 올리브유를 입혀 굽는 대안으로, 기본 브리오슈/베이컨 기름과 동시에 사용하지 않음.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "닭 밑간용"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 15,
+            "unit": "ml",
+            "usage": "닭 밑간용"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "anchovy",
+            "name": "앤초비 필레",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "capers",
+            "name": "케이퍼",
+            "quantity": 7.5,
+            "unit": "ml"
+          },
+          {
+            "id": "mustard",
+            "name": "디종 머스터드",
+            "quantity": 11,
+            "unit": "ml"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 0.5,
+            "unit": "쪽",
+            "usage": "일부 크루통 향내기, 나머지 드레싱"
+          },
+          {
+            "id": "lemonjuice",
+            "name": "레몬즙",
+            "quantity": 7.5,
+            "unit": "ml",
+            "usage": "드레싱용"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 2.5,
+            "unit": "ml"
+          },
+          {
+            "id": "neutraloil",
+            "name": "식용유",
+            "quantity": 62.5,
+            "unit": "ml",
+            "usage": "드레싱용, 농도 조절"
+          },
+          {
+            "id": "gratedcheese",
+            "name": "파르메산 치즈",
+            "quantity": 12.5,
+            "unit": "g",
+            "usage": "드레싱용"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량",
+            "usage": "선택, 베이컨 볶는 대안",
+            "sourceRank": 2,
+            "evidenceNote": "Andy Cooks 원본: 베이컨을 찬물에 잠길 만큼 넣어 중불로 시작해 수분을 증발시키고 자기 지방에 앞뒤를 바삭하게 굽는 대안. 기본 오븐 베이컨 대신 선택.",
+            "optional": true
+          },
+          {
+            "id": "oliveoil",
+            "name": "올리브오일",
+            "quantity": 22,
+            "unit": "ml",
+            "usage": "선택, 사워도우 크루통",
+            "sourceRank": 3,
+            "evidenceNote": "Chef Jack Ovens 2인 원본: 사워도우 또는 단단한 빵 5장, 올리브오일 22ml로 크루통을 만든다. 빵에 올리브유를 입혀 굽는 대안으로, 기본 브리오슈/베이컨 기름과 동시에 사용하지 않음.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "달걀은 끓는 물에서 약 10분 삶아 속까지 단단한지 확인하고 찬물에 식혀 껍질을 벗긴다. 로메인은 씻어 물기를 충분히 뺀다."
+        },
+        {
+          "text": "베이컨은 먼저 오븐 또는 아래 팬 대안 중 하나를 선택한다. 기본은 150℃ 오븐에서 바삭하게 구워 기름을 일부 남긴다."
+        },
+        {
+          "text": "팬 대안을 선택했다면 찬물이 베이컨을 살짝 덮도록 넣고 중불에서 수분이 증발할 때까지 익힌 뒤 뒤집어 바삭하게 굽는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Andy Cooks 원본: 베이컨을 찬물에 잠길 만큼 넣어 중불로 시작해 수분을 증발시키고 자기 지방에 앞뒤를 바삭하게 굽는 대안. 기본 오븐 베이컨 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "크루통은 브리오슈 또는 아래 사워도우 대안 중 하나를 선택한다. 기본은 브리오슈를 깍둑 썰고 남긴 베이컨 기름 일부와 마늘 일부에 버무려 팬에서 노릇하게 굽는다."
+        },
+        {
+          "text": "사워도우를 선택했다면 브리오슈와 베이컨 기름 대신 사워도우와 올리브유를 써서 팬에 바삭하게 굽는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jack Ovens 2인 원본: 사워도우 또는 단단한 빵 5장, 올리브오일 22ml로 크루통을 만든다. 빵에 올리브유를 입혀 굽는 대안으로, 기본 브리오슈/베이컨 기름과 동시에 사용하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "닭가슴살은 길게 얇게 펼치고 레몬즙·밑간 식용유·소금·후추로 가볍게 밑간한다. 달군 팬에서 앞뒤를 각각 2~3분부터 구우며 가장 두꺼운 곳이 74℃ 이상이 되도록 충분히 익힌 뒤 잠시 쉬게 하고 썬다."
+        },
+        {
+          "text": "완숙란, 앤초비, 케이퍼, 디종, 남은 마늘, 드레싱용 레몬즙과 식초, 드레싱용 파르메산, 후추를 갈아 준다. 식용유를 조금씩 부어 매끈하게 섞어 드레싱을 만든다."
+        },
+        {
+          "text": "로메인에 드레싱을 조금씩 버무리고 베이컨·크루통·샐러드용 치즈 일부를 섞는다. 닭을 올리고 남은 베이컨·크루통·치즈를 뿌려 바로 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "완숙 달걀로 걸쭉한 드레싱을 만들어 날달걀 없이 완성한다."
+        },
+        {
+          "text": "베이컨을 물에 먼저 익혀 기름을 천천히 녹이는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "Andy Cooks 원본: 베이컨을 찬물에 잠길 만큼 넣어 중불로 시작해 수분을 증발시키고 자기 지방에 앞뒤를 바삭하게 굽는 대안. 기본 오븐 베이컨 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "사워도우와 올리브유로 크루통을 만드는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jack Ovens 2인 원본: 사워도우 또는 단단한 빵 5장, 올리브오일 22ml로 크루통을 만든다. 빵에 올리브유를 입혀 굽는 대안으로, 기본 브리오슈/베이컨 기름과 동시에 사용하지 않음.",
+          "optional": true
+        }
+      ],
+      "handling": "완숙 달걀을 쓰고 닭은 중심 74℃ 이상 익힌다. 생채소와 생닭의 조리도구를 구분한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gambas": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "마늘 오일과 새우·토마토·버섯으로 만드는 감바스 알 아히요",
+    "rankingMethod": "확인 후보 3인 원본 조회수 내림차순. Spain on a Fork oUdJsGO_CiM 137419은 4위로 제외. 백종원 2인분 실측 양은 한입레시피 정리 및 원본 영상 단계 연결 근거.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "jBdQ65yHB_U",
+        "author": "백종원 PAIK JONG WON",
+        "creatorId": "백종원 PAIK JONG WON",
+        "title": "[Sub] 집에서 만든 새우감바스?? '감바스 알 아히요'",
+        "views": 4307359,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://hanip-recipe.github.io/recipes/jBdQ65yHB_U/",
+        "videoUrl": "https://www.youtube.com/watch?v=jBdQ65yHB_U",
+        "recipeEvidenceUrl": "https://hanip-recipe.github.io/recipes/jBdQ65yHB_U/",
+        "primaryRecipeEvidence": "한입레시피 원본 연결과 분량, 단계 타임스탬프 확인. 2인분 새우10마리, 마늘15개, 양송이4개, 방울토마토6개, 고추5개, 올리브유180ml, 맛소금3g, 빵·파슬리·후추. 빵 굽기→마늘 으깨 약불 향 내기→고추·간→새우/채소 익히기. 조회수 색인 5일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "wMO0-r6oqXc",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "Spanish Garlic Shrimp (Gambas al Ajillo) - Food Wishes",
+        "views": 1270051,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=wMO0-r6oqXc",
+        "videoUrl": "https://www.youtube.com/watch?v=wMO0-r6oqXc",
+        "recipeEvidenceUrl": "https://foodwishes.blogspot.com/2018/06/spanish-garlic-shrimp-gambas-al-ajillo.html",
+        "primaryRecipeEvidence": "Food Wishes 공식 블로그: 매콤한 훈제 파프리카가루를 새우에 쓰는 선택 재료, 2인분 1작은술. 원본의 건셰리와 추가 소금은 중복 또는 불필요하여 제외. 조회수 YouTube 색인 6일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "U29hcTae83A",
+        "author": "Chef Jean-Pierre",
+        "creatorId": "Chef Jean-Pierre",
+        "title": "Delicious Garlic Shrimp Recipe Gambas Al Ajillo | Chef Jean-Pierre",
+        "views": 173189,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=U29hcTae83A",
+        "videoUrl": "https://www.youtube.com/watch?v=U29hcTae83A",
+        "recipeEvidenceUrl": "https://chefjeanpierre.com/seafood-recipes/garlic-shrimp-recipe/",
+        "primaryRecipeEvidence": "Chef Jean-Pierre 공식 4인분 레시피: 레몬즙 2큰술로 기름진 맛을 정리. 2인분 1큰술을 불 끈 뒤 선택. 조회수 YouTube 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "shrimp",
+            "name": "칵테일새우(대)",
+            "quantity": 10,
+            "unit": "마리"
+          },
+          {
+            "id": "garlic",
+            "name": "통마늘",
+            "quantity": 15,
+            "unit": "개"
+          },
+          {
+            "id": "mushroom",
+            "name": "양송이버섯",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 6,
+            "unit": "개"
+          },
+          {
+            "id": "chili",
+            "name": "베트남고추",
+            "quantity": 5,
+            "unit": "개",
+            "usage": "매운맛에 따라 줄이기"
+          },
+          {
+            "id": "bread",
+            "name": "바게트",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량",
+            "usage": "곁들임"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "올리브유",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "맛소금",
+            "quantity": 3,
+            "unit": "g",
+            "usage": "조금씩 간 보기"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "parsley",
+            "name": "파슬리가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "paprika",
+            "name": "훈제 파프리카가루",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 고추 일부를 줄이고 새우에 가볍게 묻히기",
+            "sourceRank": 2,
+            "evidenceNote": "Food Wishes 공식 블로그: 매콤한 훈제 파프리카가루를 새우에 쓰는 선택 재료, 2인분 1작은술. 원본의 건셰리와 추가 소금은 중복 또는 불필요하여 제외.",
+            "optional": true
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "선택, 마무리",
+            "sourceRank": 3,
+            "evidenceNote": "Chef Jean-Pierre 공식 4인분 레시피: 레몬즙 2큰술로 기름진 맛을 정리. 2인분 1큰술을 불 끈 뒤 선택.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "바게트를 잘라 마른 팬에 노릇하게 굽는다. 새우는 냉장 해동 후 껍질·내장을 제거하고 종이타월로 물기를 닦는다."
+        },
+        {
+          "text": "마늘을 칼 옆면으로 눌러 으깨고 양송이는 4등분, 방울토마토는 반으로 자른다."
+        },
+        {
+          "text": "선택 시 고추 일부를 줄이고 새우에 훈제 파프리카가루를 가볍게 묻힌다.",
+          "sourceRank": 2,
+          "evidenceNote": "Food Wishes 공식 블로그: 매콤한 훈제 파프리카가루를 새우에 쓰는 선택 재료, 2인분 1작은술. 원본의 건셰리와 추가 소금은 중복 또는 불필요하여 제외.",
+          "optional": true
+        },
+        {
+          "text": "작은 팬에 올리브유와 마늘을 넣고 중약불에서 4~6분, 마늘이 연한 금색이 될 때까지 익힌다. 고추를 잘라 넣고 소금을 나누어 간한다."
+        },
+        {
+          "text": "새우와 양송이, 토마토를 넣고 중약불에서 뒤집어 익힌다. 새우 속까지 불투명하고 단단해질 때까지 충분히 익힌다(중심 63℃). 기름이 연기 나지 않게 조절한다."
+        },
+        {
+          "text": "불을 끄고 후추와 파슬리를 뿌린다."
+        },
+        {
+          "text": "레몬즙을 선택했다면 기름이 식은 뒤 튀지 않게 조금씩 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jean-Pierre 공식 4인분 레시피: 레몬즙 2큰술로 기름진 맛을 정리. 2인분 1큰술을 불 끈 뒤 선택.",
+          "optional": true
+        },
+        {
+          "text": "구운 바게트를 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "마늘을 으깨서 약불로 천천히 향을 내고, 소금은 나누어 넣는다."
+        },
+        {
+          "text": "훈제 파프리카로 은은한 훈제 향을 더하는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "Food Wishes 공식 블로그: 매콤한 훈제 파프리카가루를 새우에 쓰는 선택 재료, 2인분 1작은술. 원본의 건셰리와 추가 소금은 중복 또는 불필요하여 제외.",
+          "optional": true
+        },
+        {
+          "text": "레몬즙을 마무리에 넣어 산뜻하게 하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Chef Jean-Pierre 공식 4인분 레시피: 레몬즙 2큰술로 기름진 맛을 정리. 2인분 1큰술을 불 끈 뒤 선택.",
+          "optional": true
+        }
+      ],
+      "handling": ""
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "fish-and-chips": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "대구살 맥주 반죽 튀김과 감자칩",
+    "rankingMethod": "같은 흰살 생선 맥주반죽·감자칩 요리 후보 3인 조회수 기준. 감자 조리 방식은 TOP1 오븐 후 튀김만 유지. Gordon Ramsey VREp-R-d0Yg는 조회수 확인 불충분 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "iGEq_uCt4DY",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "$4 Fish and Chips | But Cheaper",
+        "views": 1563863,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=iGEq_uCt4DY",
+        "videoUrl": "https://www.youtube.com/watch?v=iGEq_uCt4DY",
+        "recipeEvidenceUrl": "https://www.joshuaweissman.com/recipes/best-crispy-fish-and-chips-recipe",
+        "primaryRecipeEvidence": "공식 원본 6인분: 대구907g, 감자4개, 밀가루150g+덧가루, 소금, 베이킹파우더1작은술, 마늘가루1작은술, 차가운 맥주240ml, 튀김유1.9L. 감자 204℃ 오븐 1시간 구워 밤새 냉장 후 182℃ 튀김; 생선 밑간 8분→덧가루→맥주 반죽 3~4분 튀김. 타르타르 마요230g·세라노2개·레몬·마늘3쪽·샬롯1·딜피클1·머스터드1작은술. 조회수 지난주 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "RN2g9sRuJhA",
+        "author": "Andy Cooks",
+        "creatorId": "Andy Cooks",
+        "title": "The perfect fish and chips - the kiwi way with crunchy beer-battered fish.",
+        "views": 1224260,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=RN2g9sRuJhA",
+        "videoUrl": "https://www.youtube.com/watch?v=RN2g9sRuJhA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=RN2g9sRuJhA",
+        "primaryRecipeEvidence": "Andy Cooks 원본 타르타르소스에 케이퍼(150g 마요에 30g)를 잘게 다져 넣음. 2인 마요 약77g에 15g 선택. 조회수 어제 색인. 감자 반복 튀김 조리법은 TOP1 오븐+튀김 방식과 상충하여 추가하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "auLBC82e3Sw",
+        "author": "Brian Lagerstrom",
+        "creatorId": "Brian Lagerstrom",
+        "title": "Crispy Homemade FISH AND CHIPS Recipe",
+        "views": 651238,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=auLBC82e3Sw",
+        "videoUrl": "https://www.youtube.com/watch?v=auLBC82e3Sw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=auLBC82e3Sw",
+        "primaryRecipeEvidence": "Brian Lagerstrom 원본 설명: 쌀가루·밀가루를 동량 섞어 대구 표면에 얇은 덧가루를 바른 뒤 반죽. 기본 덧가루 절반을 쌀가루로 대체하는 선택. 조회수 2일 전 색인. 감자 식초 삶기/재튀김은 TOP1과 상충하여 미반영.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "100~120분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cod",
+            "name": "대구살",
+            "quantity": 302,
+            "unit": "g"
+          },
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 1.33,
+            "unit": "개",
+            "usage": "큰 러셋 계열"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 50,
+            "unit": "g",
+            "usage": "반죽용"
+          },
+          {
+            "id": "dredge",
+            "name": "덧가루용 밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량",
+            "usage": "생선 표면용"
+          },
+          {
+            "id": "beer",
+            "name": "차가운 맥주",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "baking",
+            "name": "베이킹파우더",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlicpowder",
+            "name": "마늘가루",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "riceflour",
+            "name": "쌀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "usage": "선택, 덧가루용 밀가루 절반을 교체",
+            "sourceRank": 3,
+            "evidenceNote": "Brian Lagerstrom 원본 설명: 쌀가루·밀가루를 동량 섞어 대구 표면에 얇은 덧가루를 바른 뒤 반죽. 기본 덧가루 절반을 쌀가루로 대체하는 선택.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "튀김용 식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량",
+            "usage": "냄비 깊이의 절반 이하"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "usage": "밑간·튀김 뒤 간"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "mayo",
+            "name": "마요네즈",
+            "quantity": 77,
+            "unit": "g",
+            "usage": "살균 시판 제품"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 0.67,
+            "unit": "개",
+            "usage": "즙과 껍질의 노란 부분"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽"
+          },
+          {
+            "id": "shallot",
+            "name": "샬롯",
+            "quantity": 0.33,
+            "unit": "개"
+          },
+          {
+            "id": "pickle",
+            "name": "딜피클",
+            "quantity": 0.33,
+            "unit": "개"
+          },
+          {
+            "id": "mustard",
+            "name": "머스터드",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "serrano",
+            "name": "세라노고추",
+            "quantity": 0.67,
+            "unit": "개",
+            "usage": "맵기 조절"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 5,
+            "unit": "ml",
+            "usage": "타르타르용"
+          },
+          {
+            "id": "capers",
+            "name": "케이퍼",
+            "quantity": 15,
+            "unit": "g",
+            "usage": "선택, 잘게 다져 추가",
+            "sourceRank": 2,
+            "evidenceNote": "Andy Cooks 원본 타르타르소스에 케이퍼(150g 마요에 30g)를 잘게 다져 넣음. 2인 마요 약77g에 15g 선택.",
+            "optional": true
+          },
+          {
+            "id": "ketchup",
+            "name": "케첩",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "usage": "곁들임"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "감자는 전날 204℃ 오븐에서 약 1시간, 속까지 부드럽게 익혀 식힌 뒤 냉장한다. 조리 당일 꺼내 두꺼운 막대 또는 쐐기 모양으로 자르고 표면 물기를 없앤다."
+        },
+        {
+          "text": "세라노고추는 팬에 구워 껍질을 제거하고 레몬즙·마늘·물과 갈아 준다. 마요네즈·다진 샬롯·피클·머스터드·레몬 제스트·갈아 둔 고추를 섞는다."
+        },
+        {
+          "text": "케이퍼를 선택했다면 잘게 다져 소스에 섞고 짠맛을 조절한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Andy Cooks 원본 타르타르소스에 케이퍼(150g 마요에 30g)를 잘게 다져 넣음. 2인 마요 약77g에 15g 선택.",
+          "optional": true
+        },
+        {
+          "text": "대구는 비슷한 크기로 잘라 소금 간을 하고 8분 둔 뒤 물기를 닦는다. 밀가루·베이킹파우더·마늘가루와 소금을 섞고 차가운 맥주를 부어 반죽한다. 어린이가 먹는 경우 맥주 대신 무알코올 탄산수 사용 가능."
+        },
+        {
+          "text": "생선의 덧가루는 밀가루 또는 다음 혼합 가루 중 하나를 선택한다."
+        },
+        {
+          "text": "바삭한 덧가루 대안을 선택했다면 밀가루의 절반을 쌀가루로 바꿔 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Brian Lagerstrom 원본 설명: 쌀가루·밀가루를 동량 섞어 대구 표면에 얇은 덧가루를 바른 뒤 반죽. 기본 덧가루 절반을 쌀가루로 대체하는 선택.",
+          "optional": true
+        },
+        {
+          "text": "생선에 선택한 덧가루를 가볍게 묻히고 남은 가루를 턴다."
+        },
+        {
+          "text": "깊은 냄비에 식용유를 절반 이하로 넣어 180~182℃로 가열한다. 감자를 소량씩 튀겨 노릇해지면 건져 철망에 놓고 소금·후추로 간한다."
+        },
+        {
+          "text": "덧가루 입힌 생선에 차가운 반죽을 씌우고 기름에 조심스럽게 낮춰 넣는다. 약 3~4분부터 색과 내부 익힘을 확인하고 중심 63℃ 이상이 될 때까지 익힌다. 한꺼번에 넣지 않는다."
+        },
+        {
+          "text": "철망에서 물기를 빼고 소금으로 가볍게 간한다. 감자와 소스, 레몬, 케첩을 곁들인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "감자를 전날 구워 냉장해 두면 튀기기 전에 속이 이미 익어 있다."
+        },
+        {
+          "text": "타르타르에 케이퍼를 다져 넣는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "Andy Cooks 원본 타르타르소스에 케이퍼(150g 마요에 30g)를 잘게 다져 넣음. 2인 마요 약77g에 15g 선택.",
+          "optional": true
+        },
+        {
+          "text": "밀가루·쌀가루 동량 덧가루를 선택해 씌운다.",
+          "sourceRank": 3,
+          "evidenceNote": "Brian Lagerstrom 원본 설명: 쌀가루·밀가루를 동량 섞어 대구 표면에 얇은 덧가루를 바른 뒤 반죽. 기본 덧가루 절반을 쌀가루로 대체하는 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "전날 감자를 익힌 뒤 2시간 이내 냉장하고 하룻밤 식힌다. 튀김은 성인이 하며 어린이용은 맥주 대신 무알코올 탄산수를 쓴다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gnocchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "수제 감자 뇨끼와 베이컨 크림소스",
+    "rankingMethod": "동일한 감자 수제 반죽+베이컨+생크림 소스 확인 후보 TOP3. 토마토 베이스 Scarparo 92,678 제외, 우유·치즈만 넣는 영줌마 20,521 제외, 단호박크림 서브큐 및 시판 뇨끼 고르곤졸라 준쿡 제외. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "UnJamCzJdHY",
+        "author": "Jason Cook",
+        "creatorId": "Jason Cook",
+        "title": "크림감자뇨끼  만들기! 반죽은 그대로만 따라하면 성공합니다!소스 레시피",
+        "views": 26069,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=UnJamCzJdHY",
+        "videoUrl": "https://www.youtube.com/watch?v=UnJamCzJdHY",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=UnJamCzJdHY",
+        "primaryRecipeEvidence": "검색 색인 2주 전. 원본 설명 감자 500g, 밀가루 1컵(감자 약 1/3), 노른자 1, 버터 30g, 올리브유 6T, 적양파 반, 양송이 5, 베이컨 3장, 마늘 4~5, 우유 180ml, 생크림 180ml, 파마산 4T. 껍질째 오븐 40~50분, 식혀 으깨고 체에 내린 뒤 반죽 성형과 삶기, 버터에 구움. 마늘·양파·베이컨 볶고 우유 크림 양송이와 치즈 졸임. 감자 오븐 온도 원본 설명 미기재, 집에서 200℃ 제시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "WXk13SeMdEo",
+        "author": "우리집맛선생_평범한재료를 특별한요리로",
+        "creatorId": "우리집맛선생_평범한재료를 특별한요리로",
+        "title": "[Creamy Potato Gnocchi] A Gourmet Dish with a Deeper Sauce than Restaurants | You Won't Fail If Y...",
+        "views": 4761,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=WXk13SeMdEo",
+        "videoUrl": "https://www.youtube.com/watch?v=WXk13SeMdEo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=WXk13SeMdEo",
+        "primaryRecipeEvidence": "검색 색인 3주 전. 우리집맛선생 원본 설명 01:15~01:57: 양송이와 베이컨을 먼저 볶고 우유와 크림을 넣음. TOP1 양송이를 우유와 크림 이후 넣는 순서 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "py1toxZRBsI",
+        "author": "쉽고 재미있는 요리생활, 버터얌",
+        "creatorId": "쉽고 재미있는 요리생활, 버터얌",
+        "title": "감자 뇨끼 레시피 | 꾸덕하고 쫀득한 한국인 입맛 맞춤 이탈리아식 수제비",
+        "views": 537,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=py1toxZRBsI",
+        "videoUrl": "https://www.youtube.com/watch?v=py1toxZRBsI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=py1toxZRBsI",
+        "primaryRecipeEvidence": "검색 색인 2주 전. 버터얌 원본 설명 마지막 플레이팅에 레드페퍼와 로즈마리 사용. 향은 취향에 따라 소량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "75분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 1,
+            "unit": "컵",
+            "usage": "수분량 따라 조금씩 사용"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀노른자",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "bacon",
+            "name": "베이컨",
+            "quantity": 3,
+            "unit": "장"
+          },
+          {
+            "id": "onion",
+            "name": "적양파",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "mushroom",
+            "name": "양송이",
+            "quantity": 5,
+            "unit": "개"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 4,
+            "unit": "쪽"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "id": "cream",
+            "name": "생크림",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "id": "parmesan",
+            "name": "파마산 치즈가루",
+            "quantity": 4,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "butter",
+            "name": "버터",
+            "quantity": 30,
+            "unit": "g",
+            "usage": "전체의 2/3 소스, 1/3 뇨끼 굽기"
+          },
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 6,
+            "unit": "큰술",
+            "usage": "소스와 뇨끼 굽기에 절반씩, 필요량만 사용"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "삶는 물과 간 맞출 만큼"
+          },
+          {
+            "id": "pepper",
+            "name": "후춧가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "rosemary",
+            "name": "로즈마리와 레드페퍼",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "sourceRank": 3,
+            "evidenceNote": "버터얌 원본 설명 마지막 플레이팅에 레드페퍼와 로즈마리 사용. 향은 취향에 따라 소량.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "감자를 깨끗이 씻어 껍질째 200℃ 오븐에서 40~50분 정도, 속까지 부드럽게 익힌다. 한김 식힌 뒤 껍질을 벗겨 으깨고 고운 체에 눌러 내린다."
+        },
+        {
+          "text": "밀가루를 조금씩 나눠 넣으며 노른자와 소금 약간을 섞는다. 반죽은 손에 심하게 달라붙지 않을 정도에서 그만 치대고 길게 굴려 한입 크기로 자른다. 포크로 홈을 낸다."
+        },
+        {
+          "text": "끓는 소금물에 소량씩 넣고 떠오르면 속까지 익었는지 확인해 건진 뒤 체에서 물기를 뺀다."
+        },
+        {
+          "text": "소스용 마늘을 얇게 썰고 적양파를 다진다. 양송이와 베이컨도 썬다. 팬에 오일과 소스용 버터를 넣고 중약불에서 마늘과 양파를 볶다가 베이컨을 넣어 충분히 익힌다. 양송이는 아래 선택 방법 중 하나로 익힌다."
+        },
+        {
+          "text": "양송이의 풍미를 살리고 싶다면 우유를 붓기 전에 베이컨과 함께 양송이를 먼저 볶는다.",
+          "sourceRank": 2,
+          "evidenceNote": "우리집맛선생 원본 설명 01:15~01:57: 양송이와 베이컨을 먼저 볶고 우유와 크림을 넣음. TOP1 양송이를 우유와 크림 이후 넣는 순서 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "우유와 생크림을 넣고 기본 방식이라면 이때 양송이를 넣는다. 파마산 치즈가루를 넣고 중약불에서 버무리기 좋은 농도로 졸인다. 소금과 후추는 맛을 보고 조절한다."
+        },
+        {
+          "text": "별도 팬에 남긴 오일과 버터를 넣고 중약불에 물기 뺀 뇨끼를 노릇하게 굽는다. 따뜻한 소스와 함께 담는다."
+        },
+        {
+          "text": "향을 더하고 싶다면 레드페퍼와 로즈마리를 소량 얹는다.",
+          "sourceRank": 3,
+          "evidenceNote": "버터얌 원본 설명 마지막 플레이팅에 레드페퍼와 로즈마리 사용. 향은 취향에 따라 소량.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "감자를 껍질째 구워 수분을 줄이고 밀가루는 점차 넣어 가볍게 반죽한다."
+        },
+        {
+          "text": "양송이를 소스 넣기 전 볶는 선택으로 향을 살린다.",
+          "sourceRank": 2,
+          "evidenceNote": "우리집맛선생 원본 설명 01:15~01:57: 양송이와 베이컨을 먼저 볶고 우유와 크림을 넣음. TOP1 양송이를 우유와 크림 이후 넣는 순서 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "레드페퍼와 로즈마리로 매운 향과 허브 향을 더하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "버터얌 원본 설명 마지막 플레이팅에 레드페퍼와 로즈마리 사용. 향은 취향에 따라 소량.",
+          "optional": true
+        }
+      ],
+      "handling": "오븐 크기와 감자 크기에 맞춰 시간을 조절한다. 생반죽을 먹지 않고 베이컨을 충분히 익힌다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "margherita-pizza": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "수제 도우 토마토·모차렐라·바질 마르게리타",
+    "rankingMethod": "확인된 동일 직접 수제 도우 마르게리타 후보 중 조회수 순. Gennaro 다른 영상은 동일 시연자 중복 제외. 가정용 팬 초벌 Tasty는 토핑 마무리만 채택, 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "1-SJGQ2HLp8",
+        "author": "Jamie Oliver",
+        "creatorId": "Jamie Oliver",
+        "title": "How to Make Perfect Pizza | Gennaro Contaldo",
+        "views": 16737642,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=1-SJGQ2HLp8",
+        "videoUrl": "https://www.youtube.com/watch?v=1-SJGQ2HLp8",
+        "recipeEvidenceUrl": "https://audiocap.app/making-classic-margherita-pizza-with-gennaro-contaldo-1-SJGQ2HLp8",
+        "primaryRecipeEvidence": "검색 색인 2014-02-20 원본; Gennaro Contaldo 직접 시연(0:43 반죽 강력분500g, 소금1t, 건조 이스트7g, 물325ml; 1:37 치대기, 2:06 4개 분할, 2:19 세몰리나, 3:12~3:25 젖은 천으로 2시간 발효; 3:52~4:57 토마토·파마산·모차렐라 각 피자 50g·바질·오일). 전사 https://audiocap.app/making-classic-margherita-pizza-with-gennaro-contaldo-1-SJGQ2HLp8 ; 같은 셰프 배합/가정 오븐 조리 참고 https://www.citalia.com/gennaro/recipes/homemade-pizza/ (220℃ 8~10분, 발효·이스트는 영상 기준 채택). 2인 반 배합.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "az5D8C6K5Dk",
+        "author": "Tasty",
+        "creatorId": "Tasty",
+        "title": "Homemade Pizza Margherita",
+        "views": 2334482,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=az5D8C6K5Dk",
+        "videoUrl": "https://www.youtube.com/watch?v=az5D8C6K5Dk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=az5D8C6K5Dk",
+        "primaryRecipeEvidence": "검색 색인 어제. Tasty 원본 설명: 오븐에서 꺼낸 뒤 신선한 바질과 올리브오일을 얹어 마무리. TOP1 굽기 전 바질 대신 선택. 팬에서 미리 굽는 원본 방식은 TOP1과 다르므로 채택하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "g-2ME3TsL28",
+        "author": "Anna recetasfaciles",
+        "creatorId": "Anna recetasfaciles",
+        "title": "Homemade Margherita Pizza",
+        "views": 182076,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-2ME3TsL28",
+        "videoUrl": "https://www.youtube.com/watch?v=g-2ME3TsL28",
+        "recipeEvidenceUrl": "https://www.annarecetasfaciles.com/pizza-margarita-receta-con-masa-casera.html",
+        "primaryRecipeEvidence": "검색 색인 지난주. Anna recetasfaciles 공식 레시피: 으깬 토마토를 체에 밭쳐 여분의 물기를 제거하고 소금과 오레가노를 섞음. 도우 눅눅함 예방용 물기 제거와 오레가노 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분 또는 00 밀가루",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "미지근한 물",
+            "quantity": 162.5,
+            "unit": "ml"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 3.5,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "tomato",
+            "name": "으깬 토마토 또는 파사타",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "mozzarella",
+            "name": "모차렐라",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "parmesan",
+            "name": "간 파마산 치즈",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "basil",
+            "name": "생바질",
+            "quantity": 8,
+            "unit": "장"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "dust",
+            "name": "세몰리나 또는 덧밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "반죽이 붙지 않을 만큼"
+          },
+          {
+            "id": "season",
+            "name": "소금·후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "소스 간 맞출 만큼"
+          },
+          {
+            "id": "oregano",
+            "name": "오레가노",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "sourceRank": 3,
+            "evidenceNote": "Anna recetasfaciles 공식 레시피: 으깬 토마토를 체에 밭쳐 여분의 물기를 제거하고 소금과 오레가노를 섞음. 도우 눅눅함 예방용 물기 제거와 오레가노 선택.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "강력분과 소금을 잘 섞고 드라이이스트와 미지근한 물을 더한다. 반죽을 손바닥으로 밀고 접는 동작을 반복해 매끈해지도록 치댄다."
+        },
+        {
+          "text": "먹을 인원에 맞춰 반죽을 나눠 둥글게 만들고 세몰리나나 덧밀가루를 뿌린 판에 놓는다. 깨끗한 젖은 천을 덮어 따뜻한 곳에 약 2시간 발효한다."
+        },
+        {
+          "text": "토마토가 묽으면 먼저 아래 물기 제거 방법을 선택한다. 기본 방법은 토마토소스를 그대로 사용해 소금·후추와 오일 일부로 가볍게 간한다."
+        },
+        {
+          "text": "으깬 토마토가 묽으면 먼저 체에 밭쳐 여분의 물기를 빼고 소금·후추·오일 일부와 오레가노를 조금 섞는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Anna recetasfaciles 공식 레시피: 으깬 토마토를 체에 밭쳐 여분의 물기를 제거하고 소금과 오레가노를 섞음. 도우 눅눅함 예방용 물기 제거와 오레가노 선택.",
+          "optional": true
+        },
+        {
+          "text": "오븐과 오븐용 팬을 220℃로 충분히 예열한다. 반죽은 손으로 가운데를 얇게 펴고 테두리는 살짝 두껍게 남긴다. 오븐용 팬에 옮겨 토마토를 얇게 바르고 파마산·모차렐라와 오일을 올린다. 바질을 언제 올릴지 굽기 전에 선택한다. 기본은 지금 넣는다."
+        },
+        {
+          "text": "예열된 오븐에 넣어 8~10분 정도 굽고 치즈가 녹으며 테두리와 바닥이 노릇하게 익었는지 확인한다. 오븐과 두께에 맞춰 시간을 조절한다."
+        },
+        {
+          "text": "바질의 신선한 향을 원해 미리 바질을 넣지 않았다면 꺼낸 피자 위에 바질과 남긴 소량의 올리브오일을 올린다.",
+          "sourceRank": 2,
+          "evidenceNote": "Tasty 원본 설명: 오븐에서 꺼낸 뒤 신선한 바질과 올리브오일을 얹어 마무리. TOP1 굽기 전 바질 대신 선택.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "나눈 반죽을 젖은 천으로 덮어 충분히 발효한다."
+        },
+        {
+          "text": "바질을 굽기 전 대신 구운 뒤 올리는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "Tasty 원본 설명: 오븐에서 꺼낸 뒤 신선한 바질과 올리브오일을 얹어 마무리. TOP1 굽기 전 바질 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "물기가 많은 토마토는 체에 밭치고 오레가노를 넣는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Anna recetasfaciles 공식 레시피: 으깬 토마토를 체에 밭쳐 여분의 물기를 제거하고 소금과 오레가노를 섞음. 도우 눅눅함 예방용 물기 제거와 오레가노 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "발효 포함 시간. 팬 및 오븐 사용은 성인이 하고, 오븐 온도에 맞춰 바닥까지 익힌다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "mango-sticky-rice": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "태국식 코코넛 찹쌀과 생망고",
+    "rankingMethod": "같은 찐 찹쌀+달콤한 코코넛 소스+망고를 비교한 후보 조회수 순. Pailin 2024 다른 영상은 저자 중복으로 제외. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "HoB9Uj1cdts",
+        "author": "Pailin's Kitchen",
+        "creatorId": "Pailin's Kitchen",
+        "title": "Mango & Sticky Rice Recipe  ข้าวเหนียวมะม่วง - Hot Thai Kitchen",
+        "views": 1475402,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=HoB9Uj1cdts",
+        "videoUrl": "https://www.youtube.com/watch?v=HoB9Uj1cdts",
+        "recipeEvidenceUrl": "https://meta-tags-blog-import.multiscreensite.com/mango-sticky-rice",
+        "primaryRecipeEvidence": "색인 어제. 저자 2014년 글 아카이브: 찹쌀1컵·코코넛밀크2/3컵·소금1/2t·설탕1/2컵; 토핑 소스 코코넛밀크1/2컵·소금1/4t·쌀가루1t·물1T, 녹두2T·망고2~3. 4시간~밤새 불림, 25~30분 찜, 뜨거운 시럽 흡수 20분씩 두 번. 2인 넉넉한 디저트 반 배합, 망고 1개.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "H_R108b6ZQg",
+        "author": "Mark Wiens",
+        "creatorId": "Mark Wiens",
+        "title": "Authentic Mango Sticky Rice Recipe (วิธีทำ ข้าวเหนียวมะม่วง)",
+        "views": 1071723,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=H_R108b6ZQg",
+        "videoUrl": "https://www.youtube.com/watch?v=H_R108b6ZQg",
+        "recipeEvidenceUrl": "https://www.eatingthaifood.com/thai-mango-sticky-rice-recipe/",
+        "primaryRecipeEvidence": "색인 2일 전. Mark Wiens 공식 레시피: 뜨거운 찹쌀에 코코넛 시럽을 한 번에 붓지 않고 조금씩 섞어 흡수 상태를 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Gf7-yDNX2nY",
+        "author": "Marion Grasby",
+        "creatorId": "Marion Grasby",
+        "title": "How To Make Thai Mango Sticky Rice - Marion's Kitchen",
+        "views": 812459,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Gf7-yDNX2nY",
+        "videoUrl": "https://www.youtube.com/watch?v=Gf7-yDNX2nY",
+        "recipeEvidenceUrl": "https://www.marionskitchen.com/mama-noi-thai-mango-sticky-rice/",
+        "primaryRecipeEvidence": "색인 2일 전. Marion Grasby 공식 Mama Noi 레시피: 쌀가루를 코코넛밀크 일부에 먼저 풀고 나머지와 합쳐 소스를 끓임. TOP1 물에 푸는 방법 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "75분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "태국 찹쌀",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "mango",
+            "name": "잘 익은 망고",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "milk",
+            "name": "코코넛밀크",
+            "quantity": 0.3333333333333333,
+            "unit": "컵",
+            "usage": "찹쌀 흡수용"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "beans",
+            "name": "껍질 벗긴 반쪽 녹두",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "topping-milk",
+            "name": "코코넛밀크(곁들임)",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "topping-salt",
+            "name": "소금(곁들임)",
+            "quantity": 0.125,
+            "unit": "작은술"
+          },
+          {
+            "id": "rice-flour",
+            "name": "쌀가루",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "usage": "기본 쌀가루 풀기용; 코코넛밀크에 풀기 선택 시 생략"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "팬에 살짝"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "찹쌀은 여러 번 헹궈 맑은 물이 나올 때까지 씻고 냉장고에서 4시간 이상 또는 하룻밤 물에 불린다. 물기를 빼고 찜기에 올려 25~30분 충분히 찐다."
+        },
+        {
+          "text": "찹쌀이 익는 동안 냄비에 흡수용 코코넛밀크와 설탕, 소금을 넣고 중약불에서 녹여 따뜻하게 둔다."
+        },
+        {
+          "text": "뜨거운 찹쌀에 따뜻한 시럽을 섞기 전에 기본 방법 또는 아래의 나눠 붓기 방법을 고른다. 기본은 골고루 한 번에 붓고 덩어리를 주걱으로 푼다."
+        },
+        {
+          "text": "찹쌀이 지나치게 질어질까 걱정되면 시럽을 처음부터 여러 번 나눠 붓고 흡수 정도를 살핀다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mark Wiens 공식 레시피: 뜨거운 찹쌀에 코코넛 시럽을 한 번에 붓지 않고 조금씩 섞어 흡수 상태를 확인.",
+          "optional": true
+        },
+        {
+          "text": "시럽을 섞은 찹쌀을 덮어 20분 두고 아래위를 섞은 뒤 20분 더 흡수시킨다."
+        },
+        {
+          "text": "곁들임 코코넛 소스용 쌀가루는 기본 물에 미리 풀거나 아래의 코코넛밀크 사용 방법 중 하나를 고른다."
+        },
+        {
+          "text": "물 대신 곁들임 코코넛밀크 일부에 쌀가루를 먼저 푼다. 기본 물은 넣지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Marion Grasby 공식 Mama Noi 레시피: 쌀가루를 코코넛밀크 일부에 먼저 풀고 나머지와 합쳐 소스를 끓임. TOP1 물에 푸는 방법 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "풀어 놓은 쌀가루에 남은 곁들임 코코넛밀크와 소금을 섞고 냄비에서 중불로 저으며 살짝 끓을 때까지 가열해 걸쭉하게 만든다."
+        },
+        {
+          "text": "녹두는 씻어 물에 넣고 끓여 속까지 부드럽게 익힌다. 물기를 빼고 오일을 살짝 바른 팬에 중불로 고르게 볶아 바삭해지면 식힌다."
+        },
+        {
+          "text": "망고는 씻어 씨와 껍질을 제거하고 썬다. 찹쌀과 망고를 담고 코코넛 소스와 바삭한 녹두를 얹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "뜨거운 찹쌀과 따뜻한 코코넛 시럽을 섞고 20분씩 두 번 흡수시킨다."
+        },
+        {
+          "text": "시럽을 조금씩 나눠 넣는 방법으로 흡수 정도를 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mark Wiens 공식 레시피: 뜨거운 찹쌀에 코코넛 시럽을 한 번에 붓지 않고 조금씩 섞어 흡수 상태를 확인.",
+          "optional": true
+        },
+        {
+          "text": "쌀가루를 곁들임 코코넛밀크 일부에 먼저 풀어 덩어리를 줄이는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Marion Grasby 공식 Mama Noi 레시피: 쌀가루를 코코넛밀크 일부에 먼저 풀고 나머지와 합쳐 소스를 끓임. TOP1 물에 푸는 방법 대신 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "불리는 4시간 이상 제외. 찹쌀은 바로 먹고 남은 것은 조리 후 1시간 이내 냉장, 하루 안에 먹는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "patbingsu": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "우유얼음과 단팥, 볶은 콩가루, 연유를 올린 팥빙수",
+    "rankingMethod": "2026-12-30 확인한 우유얼음 팥빙수 원본 중 조회수 순. 망치의 2011년판 물얼음은 기존 우유얼음 유형과 달라 제외. EBS 고준영 13598회는 순위 아래. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "7rapgy1MFTs",
+        "author": "Seonkyoung Longest",
+        "creatorId": "Seonkyoung Longest",
+        "title": "Patbingsu (Korean Ice Dessert Recipe)",
+        "views": 66341,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=7rapgy1MFTs",
+        "videoUrl": "https://www.youtube.com/watch?v=7rapgy1MFTs",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=7rapgy1MFTs",
+        "primaryRecipeEvidence": "원본 설명 (지난주 색인): 우유 2컵·설탕 1/4컵 녹여 하룻밤 얼린 뒤 갈기. 2인에 단팥 2/3컵, 볶은 콩가루 2작은술, 연유 2작은술. 단팥 직접 조리 분량이 많아 완성 단팥만 계량하는 원본 제공량으로 작성.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "PaMAx6agTwk",
+        "author": "오이향 Cookbook",
+        "creatorId": "오이향 Cookbook",
+        "title": "[ENG]🍨팥빙수 만들기🍧 기계없이 쉽게 우유얼음 만드는법  Ice Flakes with a red bean syrup/ Shaved Ice/ Bingsu Recipe",
+        "views": 45114,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=PaMAx6agTwk",
+        "videoUrl": "https://www.youtube.com/watch?v=PaMAx6agTwk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=PaMAx6agTwk",
+        "primaryRecipeEvidence": "오이향 Cookbook 원본 설명: 밀폐 지퍼백에 얼리고 조금 녹여 밀대로 부수는 기계 없는 방법. 원본 얼음 재료는 물 300ml, 우유 300ml, 연유 6큰술; 배합은 TOP1 유지하고 방식만 선택. 지난주 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "YseJEdErwv4",
+        "author": "식품의약품안전처",
+        "creatorId": "식품의약품안전처",
+        "title": "집에서 빙수기 없이 우유 팥빙수 만들기🍨",
+        "views": 32020,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=YseJEdErwv4",
+        "videoUrl": "https://www.youtube.com/watch?v=YseJEdErwv4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=YseJEdErwv4",
+        "primaryRecipeEvidence": "식품의약품안전처 원본 설명: 밀봉한 작은 우유 봉투를 얼음과 소금이 들어 있는 큰 지퍼백에 넣고 흔드는 냉각 방식. 기존 혼합액을 그대로 사용하는 대체 방법. 2개월 전 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 480,
+            "unit": "ml",
+            "usage": "살균 우유"
+          },
+          {
+            "id": "beans",
+            "name": "팥빙수용 단팥",
+            "quantity": 0.6666666666666666,
+            "unit": "컵",
+            "usage": "미리 식혀두기"
+          },
+          {
+            "id": "beanpowder",
+            "name": "볶은 콩가루",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "ricecake",
+            "name": "빙수용 인절미",
+            "quantity": null,
+            "unit": "",
+            "usage": "작게 잘라 선택",
+            "amountText": "조금",
+            "optional": true
+          },
+          {
+            "id": "ice",
+            "name": "얼음",
+            "quantity": null,
+            "unit": "",
+            "usage": "급속 냉각 방식 전용, 외부 큰 봉투에만",
+            "amountText": "필요한 만큼",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "식품의약품안전처 원본 설명: 밀봉한 작은 우유 봉투를 얼음과 소금이 들어 있는 큰 지퍼백에 넣고 흔드는 냉각 방식."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.25,
+            "unit": "컵",
+            "usage": "우유 얼음에 녹이기"
+          },
+          {
+            "id": "condensed",
+            "name": "연유",
+            "quantity": 2,
+            "unit": "작은술",
+            "usage": "토핑"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "usage": "급속 냉각 방식 전용, 먹는 우유에 넣지 않음",
+            "amountText": "필요한 만큼",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "식품의약품안전처 원본 설명: 밀봉한 작은 우유 봉투를 얼음과 소금이 들어 있는 큰 지퍼백에 넣고 흔드는 냉각 방식."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "우유와 설탕을 잘 저어 녹인다. 냉동 전 기본 얼음틀, 지퍼백, 또는 얼음·소금 급속 냉각 방법 중 하나를 선택한다. 단팥과 그릇은 차갑게 준비한다."
+        },
+        {
+          "text": "기본 방법은 우유 혼합액을 얼음틀에 부어 하룻밤 얼린 후 얼음을 갈 수 있는 기계로 곱게 간다. 다른 두 가지 대안을 택했다면 이 단계는 건너뛴다."
+        },
+        {
+          "text": "기계가 없다면 우유 혼합액을 냉동용 지퍼백에 얇게 펴 얼린 뒤 살짝 녹여 밀대로 두드려 부순다.",
+          "sourceRank": 2,
+          "evidenceNote": "오이향 Cookbook 원본 설명: 밀폐 지퍼백에 얼리고 조금 녹여 밀대로 부수는 기계 없는 방법.",
+          "optional": true
+        },
+        {
+          "text": "급속 냉각을 원하면 소금을 섞은 얼음을 큰 밀폐 봉투에 넣고, 우유 혼합액을 잘 밀봉한 작은 봉투에 따로 담아 큰 봉투 안에서 흔든다. 원하는 얼음 질감이 되면 꺼내 봉투 겉면의 소금물을 닦은 뒤 그릇에 담는다.",
+          "sourceRank": 3,
+          "evidenceNote": "식품의약품안전처 원본 설명: 밀봉한 작은 우유 봉투를 얼음과 소금이 들어 있는 큰 지퍼백에 넣고 흔드는 냉각 방식.",
+          "optional": true
+        },
+        {
+          "text": "우유얼음을 그릇에 고르게 나눠 담고 단팥, 콩가루, 연유를 올린다. 인절미를 곁들일 때는 작게 썰어 바로 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "우유를 단맛과 함께 얼려 부드러운 눈꽃 베이스를 만든다."
+        },
+        {
+          "text": "지퍼백과 밀대를 이용하면 전용 빙수기를 쓰지 않아도 된다.",
+          "sourceRank": 2,
+          "evidenceNote": "오이향 Cookbook 원본 설명: 밀폐 지퍼백에 얼리고 조금 녹여 밀대로 부수는 기계 없는 방법.",
+          "optional": true
+        },
+        {
+          "text": "얼음·소금으로 냉각하는 방법은 소금물이 우유에 섞이지 않게 두 겹의 봉투를 쓴다.",
+          "sourceRank": 3,
+          "evidenceNote": "식품의약품안전처 원본 설명: 밀봉한 작은 우유 봉투를 얼음과 소금이 들어 있는 큰 지퍼백에 넣고 흔드는 냉각 방식.",
+          "optional": true
+        }
+      ],
+      "handling": "실제 작업 15분, 기본 냉동은 하룻밤 추가. 지퍼백은 식품용 냉동 제품을 쓰고 얼음은 기계 사용 가능 여부를 확인하세요."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "creme-brulee": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "바닐라 생크림 커스터드 오븐 중탕 후 설탕 표면 캐러멜",
+    "rankingMethod": "2026-12-30 확인 후보 중 생크림 커스터드를 중탕 오븐에 굽고 설탕을 토치로 캐러멜화하는 유형의 원본 조회수 순. HidaMari 8244150회는 우유/크림 반반 비율이며 원본 설명에 중탕 온도·시간 확인 불가로 제외. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "3vib5idIADs",
+        "author": "Home Cooking Adventure",
+        "creatorId": "Home Cooking Adventure",
+        "title": "How to make Creme Brulee - Crème Brûlée Recipe",
+        "views": 3436204,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=3vib5idIADs",
+        "videoUrl": "https://www.youtube.com/watch?v=3vib5idIADs",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=3vib5idIADs",
+        "primaryRecipeEvidence": "원본 설명 오늘 색인: 4인용 노른자 6개, 설탕 100g, 바닐라 7g, 생크림 500g, 표면 설탕 60g. 가장자리로 기포가 오르는 정도로 데운 크림을 노른자에 조금씩 섞고 150℃ 물 중탕 30~35분. 냉장 2시간 이상, 먹기 직전 토치. 3/4 배합으로 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "6tSdlo0r0Io",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "Easy and Amazing Creme Brulee Recipe | Preppy Kitchen",
+        "views": 1249229,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://videodb.org/easy-and-amazing-creme-brulee-recipe-preppy-kitchen/6tSdlo0r0Io",
+        "videoUrl": "https://www.youtube.com/watch?v=6tSdlo0r0Io",
+        "recipeEvidenceUrl": "https://pickscribe.com/v/6tSdlo0r0Io",
+        "primaryRecipeEvidence": "Preppy Kitchen 원본 영상 전사에서 바닐라 빈과 크림을 15분 식혀 향을 우림. 원작은 빈을 걷어내고 낮은 온도로 섞는 방식. 영상 ID 일치하는 videodb 조회수(3일 전 색인).",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "SDawdqxkqnA",
+        "author": "Natashas Kitchen",
+        "creatorId": "Natashas Kitchen",
+        "title": "How To Make Creme Brulee:  SO EASY!!!",
+        "views": 707548,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=SDawdqxkqnA",
+        "videoUrl": "https://www.youtube.com/watch?v=SDawdqxkqnA",
+        "recipeEvidenceUrl": "https://natashaskitchen.com/quick-creme-brulee-recipe/",
+        "primaryRecipeEvidence": "Natashas Kitchen 공식 레시피: 고운 체를 통해 계란 섞은 커스터드를 거른 다음 내열 용기에 나눔. 원본 설명 오늘 색인, 2컵 크림 5노른자/소금 한 꼬집.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "55분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cream",
+            "name": "생크림(지방 35%)",
+            "quantity": 375,
+            "unit": "g"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀노른자",
+            "quantity": 4.5,
+            "unit": "개",
+            "usage": "반 개 분량은 노른자를 풀어 절반을 계량"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 1.125,
+            "unit": "작은술",
+            "usage": "바닐라 빈을 우릴 경우 대체"
+          },
+          {
+            "id": "bean",
+            "name": "바닐라 빈",
+            "quantity": null,
+            "unit": "",
+            "usage": "익스트랙 대신 선택",
+            "amountText": "향 낼 만큼",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Preppy Kitchen 원본 영상 전사에서 바닐라 빈과 크림을 15분 식혀 향을 우림. 원작은 빈을 걷어내고 낮은 온도로 섞는 방식."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sugar",
+            "name": "설탕(커스터드)",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "topsugar",
+            "name": "설탕(표면)",
+            "quantity": 45,
+            "unit": "g"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오븐을 150℃로 예열한다. 내열 래머킨을 준비한다. 노른자와 커스터드용 설탕을 섞는다. 바닐라 익스트랙을 사용할지 바닐라 빈을 우릴지 먼저 선택한다."
+        },
+        {
+          "text": "기본 방법은 노른자에 바닐라 익스트랙을 넣고, 별도 냄비에서 생크림을 가장자리에 기포가 올라올 때까지만 데운다."
+        },
+        {
+          "text": "바닐라 빈을 선택했다면 익스트랙은 넣지 않고 생크림에 빈과 씨를 넣어 데운 후 불을 끄고 15분 우려낸 뒤 빈 껍질을 건진다.",
+          "sourceRank": 2,
+          "evidenceNote": "Preppy Kitchen 원본 영상 전사에서 바닐라 빈과 크림을 15분 식혀 향을 우림. 원작은 빈을 걷어내고 낮은 온도로 섞는 방식.",
+          "optional": true
+        },
+        {
+          "text": "미지근하게 식은 생크림을 노른자에 조금씩 부으면서 계속 저어 덩어리지지 않게 섞는다."
+        },
+        {
+          "text": "노른자 덩어리와 기포를 제거하려면 고운 체로 한 번 거른다.",
+          "sourceRank": 3,
+          "evidenceNote": "Natashas Kitchen 공식 레시피: 고운 체를 통해 계란 섞은 커스터드를 거른 다음 내열 용기에 나눔.",
+          "optional": true
+        },
+        {
+          "text": "내열 그릇에 커스터드를 나눠 담고 더 큰 내열 팬에 옮긴다. 성인이 뜨거운 물을 래머킨 높이 절반까지 조심스럽게 붓고 150℃에서 30~35분 굽는다. 가장자리는 굳고 중심은 살짝 흔들리되 71℃ 이상이 되었는지 확인하고 필요하면 시간을 늘린다."
+        },
+        {
+          "text": "성인이 뜨거운 물에서 래머킨을 조심히 꺼내 식힌다. 오래 실온에 두지 말고 냉장고에서 최소 2시간 굳힌다."
+        },
+        {
+          "text": "먹기 직전 표면 설탕을 고르게 뿌리고 성인이 조리용 토치로 녹여 단단한 캐러멜 층을 만든다. 토치 없이 위험한 달군 숟가락을 사용하지 않는다. 5분 정도 식힌 다음 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "150℃ 오븐의 물 중탕으로 커스터드의 가장자리는 익고 가운데는 살짝 흔들리도록 한다."
+        },
+        {
+          "text": "바닐라 빈을 크림에 15분 우려 향을 내는 방법. 익스트랙 대신 선택한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Preppy Kitchen 원본 영상 전사에서 바닐라 빈과 크림을 15분 식혀 향을 우림. 원작은 빈을 걷어내고 낮은 온도로 섞는 방식.",
+          "optional": true
+        },
+        {
+          "text": "고운 체에 걸러 노른자 덩어리 없이 매끈하게 만든다.",
+          "sourceRank": 3,
+          "evidenceNote": "Natashas Kitchen 공식 레시피: 고운 체를 통해 계란 섞은 커스터드를 거른 다음 내열 용기에 나눔.",
+          "optional": true
+        }
+      ],
+      "handling": "조리 55분 외 냉장 2시간 이상. 달걀은 중심 71℃ 이상 익히고 뜨거운 물·토치는 반드시 성인이 다룹니다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "panna-cotta": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "젤라틴으로 굳힌 바닐라 크림 판나코타와 딸기 소스",
+    "rankingMethod": "12/30 확인 가능한 동일 유형 후보 조회수 순. ETJ9VQmRS5g ChefChef 9884207은 작성자 원본 확인 불가, 블루베리 소스라 제외. Preppy 동일인 2026 리메이크는 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "8kfssCbWj7g",
+        "author": "Laura in the Kitchen",
+        "creatorId": "Laura in the Kitchen",
+        "title": "Panna Cotta Recipe - Laura Vitale - Laura in the Kitchen Episode 315",
+        "views": 1649764,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=8kfssCbWj7g",
+        "videoUrl": "https://www.youtube.com/watch?v=8kfssCbWj7g",
+        "recipeEvidenceUrl": "https://www.laurainthekitchen.com/recipes/panna-cotta/",
+        "primaryRecipeEvidence": "유튜브 색인 4주 전. 공식 2~3인/큰 틀 3개: 젤라틴 1봉, 물2T, 하프앤하프 1컵, 생크림 1/2컵, 바닐라1t, 레몬껍질1/2t, 설탕2T. 소스 딸기1컵, 설탕1T, 레몬즙1t, 전분1/2t+물1T. 데운 유제품에 젤라틴, 체에 걸러 바닐라, 냉장 4h. 소스 믹서, 체, 가열·전분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "p5mSdmO6kEc",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "Panna Cotta",
+        "views": 1459515,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=p5mSdmO6kEc",
+        "videoUrl": "https://www.youtube.com/watch?v=p5mSdmO6kEc",
+        "recipeEvidenceUrl": "https://preppykitchen.com/panna-cotta/",
+        "primaryRecipeEvidence": "원본 설명과 2020 영상 자막에서 딸기를 오븐에 구워 풍미와 시럽 농축. 현 공식 레시피는 425°F(218℃), 20~25분 중간에 한 번 뒤섞음. 기본 소스와 택일. 조회 색인 4일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "qNCamYIFllk",
+        "author": "Allrecipes",
+        "creatorId": "Allrecipes",
+        "title": "How to Make Panna Cotta | Allrecipes",
+        "views": 1224408,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qNCamYIFllk",
+        "videoUrl": "https://www.youtube.com/watch?v=qNCamYIFllk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=qNCamYIFllk",
+        "primaryRecipeEvidence": "원본 영상 설명은 개인용 라메킨에 생베리 토핑으로 제공. 조리하지 않는 생과일 토핑 선택. 조회 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "halfhalf",
+            "name": "하프앤하프(우유·크림 혼합유)",
+            "quantity": 240,
+            "unit": "ml"
+          },
+          {
+            "id": "cream",
+            "name": "생크림",
+            "quantity": 120,
+            "unit": "ml"
+          },
+          {
+            "id": "gelatin",
+            "name": "무향 가루 젤라틴",
+            "quantity": 7,
+            "unit": "g",
+            "usage": "미국 표준 1봉 환산"
+          },
+          {
+            "id": "water",
+            "name": "찬물",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "lemonzest",
+            "name": "레몬 제스트",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 1,
+            "unit": "작은술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "strawberry",
+            "name": "딸기",
+            "quantity": 1,
+            "unit": "컵",
+            "usage": "기본 소스 또는 구이/생과일 중 선택"
+          },
+          {
+            "id": "sugar_sauce",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "기본 또는 구운 딸기 소스용"
+          },
+          {
+            "id": "lemonjuice",
+            "name": "레몬즙",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "기본 소스용"
+          },
+          {
+            "id": "starch",
+            "name": "옥수수전분",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "usage": "기본 소스용"
+          },
+          {
+            "id": "water_sauce",
+            "name": "물",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "기본 소스용"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "찬물에 젤라틴을 뿌려 5분 불린다. 하프앤하프와 생크림, 설탕, 레몬 제스트를 냄비에서 중불로 젓다가 가장자리에 작은 기포가 올라오면 불을 끈다."
+        },
+        {
+          "text": "불린 젤라틴을 넣어 덩어리 없이 녹인 다음 체로 걸러 바닐라를 섞는다. 컵에 나눠 담고 식힌 뒤 덮어 냉장 4시간 이상 굳힌다."
+        },
+        {
+          "text": "딸기 토핑은 기본 소스, 구운 딸기 또는 생딸기 중 하나를 선택한다. 기본이면 딸기와 소스용 설탕·레몬즙을 갈아 체에 거른 다음 약불로 데운다. 물에 푼 전분을 넣고 저어 걸쭉해지면 불을 끄고 완전히 식힌다."
+        },
+        {
+          "text": "구운 딸기 대안을 선택했다면 딸기와 소스용 설탕을 내열 용기에 담아 218℃에서 20~25분 굽는다. 중간에 한 번 뒤섞고 식힌다. 전분·레몬즙·소스용 물은 사용하지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명과 2020 영상 자막에서 딸기를 오븐에 구워 풍미와 시럽 농축. 현 공식 레시피는 425°F(218℃), 20~25분 중간에 한 번 뒤섞음. 기본 소스와 택일.",
+          "optional": true
+        },
+        {
+          "text": "생과일 대안을 골랐다면 소스 재료는 사용하지 않고 씻어 자른 딸기만 얹는다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 영상 설명은 개인용 라메킨에 생베리 토핑으로 제공. 조리하지 않는 생과일 토핑 선택.",
+          "optional": true
+        },
+        {
+          "text": "굳힌 판나코타 위에 선택한 토핑을 얹어 차게 먹는다. 틀에서 꺼낼 때는 성인이 바닥을 따뜻한 물에 잠깐 담가 가장자리를 풀어준다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "젤라틴은 끓이지 않고 뜨거운 크림의 잔열로 녹인다."
+        },
+        {
+          "text": "오븐에 딸기를 구워 시럽을 농축하는 소스 대안.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명과 2020 영상 자막에서 딸기를 오븐에 구워 풍미와 시럽 농축. 현 공식 레시피는 425°F(218℃), 20~25분 중간에 한 번 뒤섞음. 기본 소스와 택일.",
+          "optional": true
+        },
+        {
+          "text": "생딸기만 올리는 산뜻한 토핑 대안.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 영상 설명은 개인용 라메킨에 생베리 토핑으로 제공. 조리하지 않는 생과일 토핑 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "조리 20분 외 냉장 4시간 이상. 구운 소스 선택 시 오븐 시간 추가. 살균 유제품을 쓰고 차게 보관한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "choco-mousse": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "달걀 없는 초콜릿과 휘핑크림 컵 무스",
+    "rankingMethod": "12/30 확인 후보 조회수 순. Gabriel Freitas 4012225는 연유·동결 크림 기반으로 휘핑크림 가나슈 유형과 다름. 물·커피·달걀 방식 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "pGo-1MHk7c8",
+        "author": "Spice Bangla",
+        "creatorId": "Spice Bangla",
+        "title": "Only 2 Ingredient Chocolate Mousse Recipe Just In 15 Minutes",
+        "views": 13138485,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=pGo-1MHk7c8",
+        "videoUrl": "https://www.youtube.com/watch?v=pGo-1MHk7c8",
+        "recipeEvidenceUrl": "https://www.spicebangla.com/chocolate-mousse-recipe/",
+        "primaryRecipeEvidence": "유튜브 색인 어제. 공식 4인 초콜릿 200g, 크림 400ml 가운데 100ml 실온 가나슈, 나머지 차게 휘핑. 중탕 뒤 초콜릿 식혀 조금씩 넣어 휘핑; 냉장 2~3시간 선택. 2인은 절반.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "xy4il46wBHU",
+        "author": "OnePotChefShow",
+        "creatorId": "OnePotChefShow",
+        "title": "2 Ingredient Chocolate Mousse | One Pot Chef",
+        "views": 327837,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=xy4il46wBHU",
+        "videoUrl": "https://www.youtube.com/watch?v=xy4il46wBHU",
+        "recipeEvidenceUrl": "https://www.sidechef.com/recipes/7494/2_ingredient_chocolate_mousse/",
+        "primaryRecipeEvidence": "원작자 SideChef 조리 단계와 영상 설명: 반 분량 크림과 초콜릿을 전자레인지로 가열해 녹이는 대안. 기존 중탕 대신 택일. 조회 색인 오늘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Nx-6MlgTpNA",
+        "author": "Downshiftology",
+        "creatorId": "Downshiftology",
+        "title": "EASY CHOCOLATE MOUSSE (No Eggs, No Baking!)",
+        "views": 161011,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Nx-6MlgTpNA",
+        "videoUrl": "https://www.youtube.com/watch?v=Nx-6MlgTpNA",
+        "recipeEvidenceUrl": "https://downshiftology.com/recipes/chocolate-mousse/",
+        "primaryRecipeEvidence": "Downshiftology 공식 4인 재료: 바닐라와 소금을 휘핑하는 크림에 넣어 향과 단맛 균형. 초콜릿·크림 비율은 TOP1 유지. 조회 색인 4일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chocolate",
+            "name": "다크초콜릿(세미스위트)",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "cream",
+            "name": "무가당 휘핑용 생크림",
+            "quantity": 200,
+            "unit": "ml",
+            "usage": "전체 1/4 가나슈, 나머지 차게 휘핑"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "usage": "선택",
+            "sourceRank": 3,
+            "evidenceNote": "Downshiftology 공식 4인 재료: 바닐라와 소금을 휘핑하는 크림에 넣어 향과 단맛 균형. 초콜릿·크림 비율은 TOP1 유지.",
+            "optional": true
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.125,
+            "unit": "작은술",
+            "usage": "선택, 아주 소량",
+            "sourceRank": 3,
+            "evidenceNote": "Downshiftology 공식 4인 재료: 바닐라와 소금을 휘핑하는 크림에 넣어 향과 단맛 균형. 초콜릿·크림 비율은 TOP1 유지.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "초콜릿을 잘게 썬다. 생크림 전체의 1/4은 실온에 잠깐 두고 나머지는 냉장한다. 중탕 또는 전자레인지 가운데 한 가지를 선택한다."
+        },
+        {
+          "text": "기본 중탕은 열에 견디는 볼에 초콜릿을 담아 약하게 끓는 물 위에 올리고 녹인다. 물이 볼에 들어가지 않게 한다. 실온의 크림을 섞어 매끈하게 만든 뒤 볼을 내려 실온 정도로 식힌다."
+        },
+        {
+          "text": "전자레인지 대안을 골랐다면 중탕 대신 전자레인지용 볼에 초콜릿과 가나슈용 크림을 담고 짧게 나눠 가열하며 매회 저어 녹인다. 완전히 매끈해지면 식힌다.",
+          "sourceRank": 2,
+          "evidenceNote": "원작자 SideChef 조리 단계와 영상 설명: 반 분량 크림과 초콜릿을 전자레인지로 가열해 녹이는 대안. 기존 중탕 대신 택일.",
+          "optional": true
+        },
+        {
+          "text": "향을 더하려면 휘핑을 시작할 때 바닐라와 소금을 아주 조금 함께 넣고 기본대로 진행한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Downshiftology 공식 4인 재료: 바닐라와 소금을 휘핑하는 크림에 넣어 향과 단맛 균형. 초콜릿·크림 비율은 TOP1 유지.",
+          "optional": true
+        },
+        {
+          "text": "차가운 나머지 크림을 거품기로 부드러운 뿔이 설 때까지 휘핑한다. 가나슈를 소량씩 나누어 넣으며 매끈하게 섞는다."
+        },
+        {
+          "text": "컵에 나누어 담아 냉장 2~3시간 차게 굳힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "가나슈가 뜨거울 때 크림을 섞지 않는다."
+        },
+        {
+          "text": "전자레인지에서 짧게 가열해 중탕 대신 녹이는 대안.",
+          "sourceRank": 2,
+          "evidenceNote": "원작자 SideChef 조리 단계와 영상 설명: 반 분량 크림과 초콜릿을 전자레인지로 가열해 녹이는 대안. 기존 중탕 대신 택일.",
+          "optional": true
+        },
+        {
+          "text": "바닐라와 소금 소량으로 초콜릿 향을 살리는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Downshiftology 공식 4인 재료: 바닐라와 소금을 휘핑하는 크림에 넣어 향과 단맛 균형. 초콜릿·크림 비율은 TOP1 유지.",
+          "optional": true
+        }
+      ],
+      "handling": "15분 준비 외 2~3시간 냉장. 살균 크림을 쓰며 완성 뒤 냉장 보관한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "mango-sago": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "망고·코코넛 밀크 베이스와 삶은 작은 사고펄, 망고 과육을 담는 차가운 디저트",
+    "rankingMethod": "12/30 공개 조회 확인 후보 중 코코넛 크림이 포함된 망고 사고 디저트 조회수 순. 81uBS2R4SVI 522561 및 SIDL5MADex4 75994는 코코넛밀크 없는 필리핀 크림 버전 제외. Thermomix wOfm1lErdlM 7038은 별도 가전 방식. Tiffy Cooks는 인스타그램 수치뿐. Luvita 원작 전체에 망고 푸딩과 코코넛 젤리 포함되나 앱 가정용 2인분은 곁들임 선택으로 명시.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "eB83mNxQCn8",
+        "author": "Luvita Ho",
+        "creatorId": "Luvita Ho",
+        "title": "Seger & Creamy pol! MANGO SAGO!",
+        "views": 255366,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=eB83mNxQCn8",
+        "videoUrl": "https://www.youtube.com/watch?v=eB83mNxQCn8",
+        "recipeEvidenceUrl": "https://resep.app/en/videos/5865",
+        "primaryRecipeEvidence": "조회 색인 지난주. 직접 영상 설명 망고600g, 연유50g, 코코넛크림40g, 무가당 연유(증발유)150~200ml, 사고70g, 물1L. 망고푸딩 믹스 1봉과 물500ml, 나타드코코, 망고 조각. 원본 연결 시간표 3:50 사고, 5:49 망고 베이스, 6:40 증발유 농도, 7:21 푸딩 자르기, 8:12 섞기. 원본은 10분 삶고 25~30분 뜸. 2인 가정량 원문 1/3, 곁들임 푸딩과 젤리는 선택으로 명시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "oKcI-MSwr6s",
+        "author": "MyHealthyDish",
+        "creatorId": "MyHealthyDish",
+        "title": "Can My Daughters Make the Viral Asian Dessert, Mango Sago?",
+        "views": 231993,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=oKcI-MSwr6s",
+        "videoUrl": "https://www.youtube.com/watch?v=oKcI-MSwr6s",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=oKcI-MSwr6s",
+        "primaryRecipeEvidence": "MyHealthyDish 원본 설명은 냉장 3~4시간 또는 하룻밤. 냉장한 베이스와 사고를 오래 두어 차게 즐기는 선택, 기본 냉장보다 긴 숙성. 조회 색인 3일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "nNXzpjiVSCI",
+        "author": "Mamagician",
+        "creatorId": "Mamagician",
+        "title": "4 Ingredients Mango Sago | Easy Mango Dessert | Mango Tapioca ‪@mamagician‬​",
+        "views": 172475,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=nNXzpjiVSCI",
+        "videoUrl": "https://www.youtube.com/watch?v=nNXzpjiVSCI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=nNXzpjiVSCI",
+        "primaryRecipeEvidence": "Mamagician 원본 설명: 연유 대신 일반 설탕으로 당도를 선택할 수 있음. 기본 연유를 대체하며 둘 다 넣지 않음. 조회 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mango",
+            "name": "망고 과육",
+            "quantity": 200,
+            "unit": "g",
+            "usage": "일부는 토핑으로 남김"
+          },
+          {
+            "id": "sago",
+            "name": "작은 사고펄(타피오카)",
+            "quantity": 23.3,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "사고 삶는 물",
+            "quantity": 333,
+            "unit": "ml"
+          },
+          {
+            "id": "coconut",
+            "name": "진한 코코넛크림",
+            "quantity": 13.3,
+            "unit": "g"
+          },
+          {
+            "id": "evaporated",
+            "name": "무가당 증발유(에바포레이티드 밀크)",
+            "quantity": 60,
+            "unit": "ml",
+            "usage": "농도 따라 가감"
+          },
+          {
+            "id": "condensed",
+            "name": "가당 연유",
+            "quantity": 16.7,
+            "unit": "g",
+            "usage": "기본 감미료, 설탕 대안과 택일"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pudding",
+            "name": "망고 밀크 푸딩 믹스",
+            "quantity": 0.333,
+            "unit": "봉",
+            "usage": "선택, 500ml 조리용 제품 기준",
+            "optional": true
+          },
+          {
+            "id": "puddingwater",
+            "name": "푸딩용 물",
+            "quantity": 167,
+            "unit": "ml",
+            "usage": "선택, 푸딩 제품 지시 우선",
+            "optional": true
+          },
+          {
+            "id": "nata",
+            "name": "나타드코코",
+            "quantity": 30,
+            "unit": "g",
+            "usage": "선택",
+            "optional": true
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택, 연유 대신 입맛에 맞게 가감",
+            "sourceRank": 3,
+            "evidenceNote": "Mamagician 원본 설명: 연유 대신 일반 설탕으로 당도를 선택할 수 있음. 기본 연유를 대체하며 둘 다 넣지 않음.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "푸딩 곁들임을 선택했다면 제품 지시에 따라 분량의 믹스와 물을 섞어 끓이고 식힌 뒤 냉장하여 굳혀 둔다."
+        },
+        {
+          "text": "냄비에 사고용 물을 끓이고 작은 사고펄을 넣어 저어가며 약 10분 끓인다. 뚜껑을 덮어 불을 끄고 25~30분 뜸 들인다. 중심까지 투명하고 부드러운지 확인하고 흰 심이 남으면 물을 보충해 더 익힌다. 찬물로 헹군 뒤 체에 받친다."
+        },
+        {
+          "text": "망고 껍질과 씨를 제거하고 토핑용 일부를 남겨 잘게 썬다. 기본 감미료 연유 또는 아래 설탕 대안 중 한 가지를 선택한다."
+        },
+        {
+          "text": "연유 대신 일반 설탕을 고른 경우 소량부터 넣고 망고 당도에 맞게 조절한다.",
+          "sourceRank": 3,
+          "evidenceNote": "Mamagician 원본 설명: 연유 대신 일반 설탕으로 당도를 선택할 수 있음. 기본 연유를 대체하며 둘 다 넣지 않음.",
+          "optional": true
+        },
+        {
+          "text": "남은 망고를 코코넛크림과 증발유, 선택한 감미료와 함께 갈아 부드럽게 만든다. 걸쭉하면 증발유를 조금 더한다."
+        },
+        {
+          "text": "망고 베이스에 식힌 사고펄과 망고 조각을 섞는다. 선택한 경우 푸딩과 물기를 뺀 나타드코코를 작게 잘라 넣는다. 냉장해서 차게 먹는다."
+        },
+        {
+          "text": "더 차갑고 맛이 어우러진 상태를 원하면 밀폐하여 냉장 3~4시간 둔 후 낸다.",
+          "sourceRank": 2,
+          "evidenceNote": "MyHealthyDish 원본 설명은 냉장 3~4시간 또는 하룻밤. 냉장한 베이스와 사고를 오래 두어 차게 즐기는 선택, 기본 냉장보다 긴 숙성.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "작은 사고펄은 흰 중심이 없어지고 부드러워졌을 때 건져낸다."
+        },
+        {
+          "text": "냉장 3~4시간 충분히 차게 두는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "MyHealthyDish 원본 설명은 냉장 3~4시간 또는 하룻밤. 냉장한 베이스와 사고를 오래 두어 차게 즐기는 선택, 기본 냉장보다 긴 숙성.",
+          "optional": true
+        },
+        {
+          "text": "망고 당도에 따라 연유 대신 설탕을 소량 쓰는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Mamagician 원본 설명: 연유 대신 일반 설탕으로 당도를 선택할 수 있음. 기본 연유를 대체하며 둘 다 넣지 않음.",
+          "optional": true
+        }
+      ],
+      "handling": "40분 조리 외 냉장 시간 필요. 푸딩을 선택했다면 굳히는 시간도 추가. 살균 유제품 사용, 어린 유아에게 사고펄·코코넛 젤리는 주지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
