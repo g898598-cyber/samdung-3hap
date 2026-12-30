@@ -54,6 +54,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'yangbaechu-kimchi': {'Aaron and Claire': 'Aaro
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'salad-avocado-shrimp': {'Olivia | Primavera Kitchen': '올리비아'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'salad-chicken-caesar': {'Jamie Oliver': '제이미', 'SAM THE COOKING GUY': 'SAM', 'Entertaining With Beth': 'Beth'}, 'salad-quinoa-blackbean-bowl': {'Green Healthy Cooking': 'Green Healthy Cooking', 'Grandma Bessie’s House': 'Bessie'}, 'salad-greek-feta': {'Готовим с Оксаной Пашко': 'Oksana', 'Jamie Oliver': 'Akis'}, 'hambak-steak': {'일식(食)예보': '일식예보', 'Just One Cookbook': '나미'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

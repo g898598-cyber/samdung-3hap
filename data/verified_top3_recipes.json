@@ -52146,5 +52146,888 @@
       "handling": "TOP1 4인 메인 기준을 2인으로 환산하고 일반 토마토 대신 동량의 방울토마토를 사용했다. 고수와 케이준 매운맛은 취향 및 어린이용에 맞게 줄여도 된다. 시즈닝 제품 염도가 다르므로 소금은 맛에 맞게 사용한다. 새우는 중심온도 63℃ 이상 및 속살이 불투명해질 때까지 충분히 가열한다. 생새우를 만진 도구는 세척하고 바로 먹거나 4℃ 이하 냉장, 실온에 오래 두지 않는다. 갑각류·유제품 알레르기 주의."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "salad-chicken-caesar": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "요거트 드레싱과 팬에 구운 닭가슴살·로메인·크루통 치킨 시저 샐러드",
+    "rankingMethod": "동일 닭가슴살 구이·로메인·수제 드레싱·크루통의 독립 3인 후보 관측 조회수 순서. TOP1 요거트 방식으로 기존 경량 드레싱 유형 유지. 기존 caesar-salad의 완숙란/베이컨 중심 영상과 중복 없음.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "uyB_GZNpCQE",
+        "author": "Jamie Oliver",
+        "creatorId": "Jamie Oliver",
+        "title": "Healthy Chicken Caesar Salad | Jamie Oliver",
+        "views": 1345370,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=uyB_GZNpCQE",
+        "videoUrl": "https://www.youtube.com/watch?v=uyB_GZNpCQE",
+        "recipeEvidenceUrl": "https://www.jamieoliver.com/recipes/chicken/healthy-chicken-caesar/",
+        "primaryRecipeEvidence": "2026-12-31 어제 색인. 공식 2인: 닭가슴살 120g씩 2개, 로메인1, 콜리플라워300g, 적양파 작은1, 레몬1, 파마산15g, 앤초비2개, 요거트 수북하게4큰술, 잉글리시 머스터드0.5작은술, 우스터1작은술, 화이트와인식초1큰술, 엑스트라버진 올리브오일2큰술. 로즈메리1줄기, 팬 오일1작은술, 통밀빵1두꺼운 장. 닭을 조금 납작하게 펴 중불 양면 4분, 빵 같은 팬에 굽기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "AnGvJziKNkA",
+        "author": "SAM THE COOKING GUY",
+        "creatorId": "SAM THE COOKING GUY",
+        "title": "Grilled Chicken Caesar Salad for Date Night | SAM THE COOKING GUY 4K",
+        "views": 477484,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=AnGvJziKNkA",
+        "videoUrl": "https://www.youtube.com/watch?v=AnGvJziKNkA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=AnGvJziKNkA",
+        "primaryRecipeEvidence": "지난주 색인. 영상 설명 3:05 드레싱 재료 중 부순 크루통 포함, 구운 닭/로메인/바게트 크루통. TOP1 요거트 드레싱에 소량 크루통 부스러기 혼합만 선택, 별도 오일 드레싱은 배제.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "FSWZXBbEyFw",
+        "author": "Entertaining With Beth",
+        "creatorId": "Entertaining With Beth",
+        "title": "Easy Chicken Caesar Salad Recipe",
+        "views": 422036,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=FSWZXBbEyFw",
+        "videoUrl": "https://www.youtube.com/watch?v=FSWZXBbEyFw",
+        "recipeEvidenceUrl": "https://entertainingwithbeth.com/easy-chicken-caesar-salad-recipe/",
+        "primaryRecipeEvidence": "지난주 색인. 공식 4인분 구운 잣 2큰술을 마지막에 첨가. 영상 원본 자막 https://filmot.com/sidebyside/FSWZXBbEyFw/en/auto.en/English/English%2B(auto-generated)/Easy%2BChicken%2BCaesar%2BSalad%2BRecipe L385~410에서도 확인. 2인 잣1큰술만 선택, 마요 드레싱과 별도 닭 마리네이드는 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chicken",
+            "name": "닭가슴살",
+            "quantity": 240,
+            "unit": "g"
+          },
+          {
+            "id": "romaine",
+            "name": "로메인",
+            "quantity": 1,
+            "unit": "통"
+          },
+          {
+            "id": "cauliflower",
+            "name": "콜리플라워",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "작은 적양파",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "bread",
+            "name": "두꺼운 통밀 식빵",
+            "quantity": 1,
+            "unit": "장"
+          },
+          {
+            "id": "rosemary",
+            "name": "로즈메리",
+            "quantity": 1,
+            "unit": "줄기"
+          },
+          {
+            "id": "oil",
+            "name": "올리브오일(굽기용)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "pine",
+            "name": "잣",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "원본 자막 후반 구운 잣을 첨가하며 식감을 더한다고 설명. 공식 4인 2큰술을 2인 1큰술 환산."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon",
+            "name": "레몬",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "parmesan",
+            "name": "파마산 치즈",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "anchovy",
+            "name": "앤초비 필레",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "yogurt",
+            "name": "플레인 요거트(수북하게)",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "mustard",
+            "name": "머스터드",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "worcestershire",
+            "name": "우스터소스",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "vinegar",
+            "name": "화이트와인 식초",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "olive",
+            "name": "엑스트라버진 올리브오일",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "레몬을 세척하고 껍질 노란 부분만 곱게 갈아 파마산 치즈와 큰 볼에 넣는다. 앤초비를 잘게 썰어 요거트·머스터드·우스터소스와 섞는다."
+        },
+        {
+          "text": "레몬 반 개의 즙과 화이트와인 식초·드레싱용 올리브오일을 섞는다. 적양파를 얇게 채 썰어 드레싱에 먼저 버무린다."
+        },
+        {
+          "text": "콜리플라워와 로메인은 깨끗이 씻어 물기를 제거한다. 콜리플라워를 얇게 썰고 로메인도 가늘게 썰어 적양파 위에 놓되 먹기 직전까지 섞지 않는다."
+        },
+        {
+          "text": "팬에 굽기용 올리브오일을 중불로 달군다. 닭가슴살 두께를 고르게 펴 로즈메리 잎과 소금·후추를 가볍게 뿌린 후 양면 4분 정도 굽고 중심 75℃ 이상까지 익힌다."
+        },
+        {
+          "text": "닭이 완전히 익으면 깨끗한 접시에 옮긴다. 같은 팬에 통밀빵을 깍둑 썰어 넣고 굴려가며 노릇하고 바삭하게 충분히 굽는다."
+        },
+        {
+          "text": "더 걸쭉한 드레싱을 원하면 완성한 크루통 일부를 부숴 드레싱에 섞는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 3:05 드레싱, 설명에서 부순 크루통을 드레싱에 넣음. 기존 크루통 일부만 사용."
+        },
+        {
+          "text": "잣은 선택으로 마른 팬에 노릇하게 볶아 둔다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "원본 자막 후반 구운 잣을 첨가하며 식감을 더한다고 설명. 공식 4인 2큰술을 2인 1큰술 환산."
+        },
+        {
+          "text": "채소를 드레싱과 버무려 접시에 담는다. 구운 닭을 잘라 올리고 남은 크루통과 선택한 볶은 잣을 뿌린다. 남은 레몬 반 개를 곁들여 취향에 맞게 짜 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "적양파를 먼저 드레싱에 섞고 잎채소는 식사 직전에 버무려 아삭함을 살린다."
+        },
+        {
+          "text": "크루통 일부를 부숴 드레싱에 넣으면 농도와 빵의 고소함이 더해진다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 3:05 드레싱, 설명에서 부순 크루통을 드레싱에 넣음. 기존 크루통 일부만 사용."
+        },
+        {
+          "text": "볶은 잣을 마지막에 넣어 고소한 식감을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "원본 자막 후반 구운 잣을 첨가하며 식감을 더한다고 설명. 공식 4인 2큰술을 2인 1큰술 환산."
+        }
+      ],
+      "handling": "TOP1 2인 정량 기준. 기존 경량 요거트 드레싱 유지하며 TOP1에 없는 베이컨·마요는 억지로 추가하지 않음. 잣은 2인 환산 선택, 견과 알레르기 시 생략. 소금은 앤초비·우스터소스의 염도에 맞추어 조절. 닭은 중심온도 75℃ 이상으로 충분히 익히고 생닭 도구는 바로 세척한다. 먹기 직전에 버무리고 남은 샐러드는 4℃ 이하 냉장 보관한다. 생선·유제품·밀·견과 알레르기 유의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "salad-quinoa-blackbean-bowl": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "퀴노아·익힌 검은콩·옥수수·방울토마토·아보카도를 드레싱에 버무리는 남미식 냉샐러드 보울",
+    "rankingMethod": "같은 주재료와 드레싱으로 먹는 샐러드 확인 후보 3명 중 관측 조회수 순서. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ZJXSgR77l7M",
+        "author": "Food Impromptu",
+        "creatorId": "Food Impromptu",
+        "title": "QUINOA BLACK BEAN SALAD RECIPE | HIGH PROTEIN Vegetarian and Vegan Meals Idea",
+        "views": 418248,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZJXSgR77l7M",
+        "videoUrl": "https://www.youtube.com/watch?v=ZJXSgR77l7M",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ZJXSgR77l7M",
+        "primaryRecipeEvidence": "지난주 원본 검색 색인. 영상 설명에서 4~5인 기준 퀴노아 190g, 물 325mL, 올리브유 1.5T, 마늘 1T, 토마토 퓌레 125mL, 냉동 옥수수 200g을 함께 약불 20분 조리, 식힌 뒤 검은콩 250g, 방울토마토 140g, 적양파 65g, 대파 30g, 파프리카 150g, 고수 15g 및 레몬3T·오일1T·메이플2T·커민1t·후추0.5t·소금 간. 아보카도는 먹기 직전 선택 토핑. 4인 기준 반량으로 환산, 앱의 아보카도 보울 정체성 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "tkO8lkMdh1c",
+        "author": "Green Healthy Cooking",
+        "creatorId": "Green Healthy Cooking",
+        "title": "Mexican Quinoa Salad",
+        "views": 112827,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=tkO8lkMdh1c",
+        "videoUrl": "https://www.youtube.com/watch?v=tkO8lkMdh1c",
+        "recipeEvidenceUrl": "https://greenhealthycooking.com/mexican-quinoa-salad/comment-page-1/",
+        "primaryRecipeEvidence": "2개월 전 원본 검색 색인. 퀴노아를 채소육수에 익히고 적양파, 검은콩, 토마토, 옥수수, 아보카도, 고수, 고추와 라임을 섞는 남미식 샐러드. 물 대신 무염 채소육수 사용으로 풍미 보완.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "wrLR_hIkPJQ",
+        "author": "Grandma Bessie’s House",
+        "creatorId": "Grandma Bessie’s House",
+        "title": "QUINOA BLACK BEAN Salad | Healthy SALAD Recipe",
+        "views": 126,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=wrLR_hIkPJQ",
+        "videoUrl": "https://www.youtube.com/watch?v=wrLR_hIkPJQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=wrLR_hIkPJQ",
+        "primaryRecipeEvidence": "2주 전 원본 검색 색인. 퀴노아와 검은콩, 옥수수, 토마토, 아보카도, 고수에 라임·커민 비네그레트. 갈은 커민을 마른 팬에서 중불 1~2분 향 내는 팁만 사용. 저조회수 후보이므로 전체 바이럴 순위로 과장 금지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "35분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "quinoa",
+            "name": "퀴노아(건조)",
+            "quantity": 95,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물(또는 무염 채소육수)",
+            "quantity": 162.5,
+            "unit": "mL"
+          },
+          {
+            "id": "oil_cook",
+            "name": "올리브오일(조리용)",
+            "quantity": 0.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "tomato_puree",
+            "name": "토마토 퓌레",
+            "quantity": 62.5,
+            "unit": "mL"
+          },
+          {
+            "id": "corn",
+            "name": "냉동 옥수수",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "blackbean",
+            "name": "익힌 검은콩(물기 뺀 것)",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 70,
+            "unit": "g"
+          },
+          {
+            "id": "pepper_red",
+            "name": "빨간 파프리카",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "적양파",
+            "quantity": 32.5,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "cilantro",
+            "name": "고수",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "avocado",
+            "name": "아보카도",
+            "quantity": 1,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "oliveoil",
+            "name": "올리브오일",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "maple",
+            "name": "메이플시럽",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "cumin",
+            "name": "커민가루",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.5,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "퀴노아를 체에 담아 맑은 물이 나올 때까지 씻고 물기를 뺀다. 익힌 검은콩도 흐르는 물에 헹궈 물기를 제거한다."
+        },
+        {
+          "text": "냄비에 조리용 올리브오일과 다진 마늘을 넣고 중약불에서 향을 낸다. 토마토 퓌레를 넣어 1~2분 더 볶는다."
+        },
+        {
+          "text": "채소 풍미를 더하려면 계량한 물 전량을 같은 양의 무염 채소육수로 대체한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원저자 영상 설명과 공식 레시피에 퀴노아를 채소육수에 익히는 방법 명시.",
+          "optional": true
+        },
+        {
+          "text": "씻은 퀴노아, 계량한 물(또는 선택한 육수), 냉동 옥수수를 넣고 끓인다. 뚜껑을 덮고 약불로 낮춰 약 20분간 물이 줄고 퀴노아가 익을 때까지 조리한다. 넓은 볼에 펴서 신속히 식힌다."
+        },
+        {
+          "text": "파프리카·적양파·쪽파·고수를 썰고 방울토마토는 반으로 가른다."
+        },
+        {
+          "text": "커민가루를 마른 팬에서 중불로 1~2분 저어 향을 내고 타기 전에 꺼내 식힌다.",
+          "sourceRank": 3,
+          "evidenceNote": "원저자 영상 설명: 커민을 팬에 1~2분 데워 향을 낸다.",
+          "optional": true
+        },
+        {
+          "text": "드레싱용 오일과 레몬즙, 메이플시럽, 커민, 후추 및 소금을 섞는다. 소금은 간을 보며 넣는다."
+        },
+        {
+          "text": "식힌 퀴노아·옥수수에 검은콩, 손질한 채소와 드레싱을 섞는다. 두 그릇에 나누어 담고 아보카도를 먹기 직전에 썰어 얹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "토마토 퓌레와 마늘을 먼저 볶고 퀴노아·옥수수를 함께 익혀 밑간한다."
+        },
+        {
+          "text": "물 대신 같은 양의 무염 채소육수로 퀴노아 풍미를 보완한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원저자 채소육수 조리 방법.",
+          "optional": true
+        },
+        {
+          "text": "커민가루를 마른 팬에 1~2분 살짝 데워 향을 살린다.",
+          "sourceRank": 3,
+          "evidenceNote": "원저자 구운 커민 비네그레트 방법.",
+          "optional": true
+        }
+      ],
+      "handling": "TOP1 4~5인 분량 중 4인 기준 반으로 줄이고, 아보카도를 앱의 대표 토핑으로 유지했다. 반드시 익힌 캔 검은콩 또는 완전히 삶은 검은콩을 쓴다(마른 콩을 5분 데치는 것으로 대체하지 않는다). 냉동 옥수수는 충분히 가열한다. 조리한 퀴노아는 얕은 그릇에 담아 빠르게 식히고 바로 먹지 않으면 냉장한다. 실온 2시간 이상 방치하지 않는다. 4℃ 이하 냉장 2시간 숙성은 선택. 아보카도는 마지막에 넣는다. 어린이용은 소금·후추를 줄인다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "salad-greek-feta": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "생 토마토·오이·파프리카·적양파·올리브·페타 치즈에 레몬과 올리브오일을 넣는 그리스식 샐러드",
+    "rankingMethod": "동일 기본 채소 및 페타의 가열 없는 그리스 샐러드 후보 중 관측 조회수 순. 전체 유튜브 절대 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "xJzdOz5MdA4",
+        "author": "Готовим с Оксаной Пашко",
+        "creatorId": "Готовим с Оксаной Пашко",
+        "title": "How to make the most delicious GREEK SALAD ✧ COOKING AT HOME with Oksana Pashko",
+        "views": 1774981,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=xJzdOz5MdA4",
+        "videoUrl": "https://www.youtube.com/watch?v=xJzdOz5MdA4",
+        "recipeEvidenceUrl": "https://www.vokrugsada.ru/retsepty/klassicheskiy-retsept-grecheskogo-salata/",
+        "primaryRecipeEvidence": "원본 설명 2일 전 색인: 작은 오이5개, 토마토3개, 파프리카1개, 적양파 반개, 씨 없는 올리브10~15, 페타100~150g, 마늘1~2쪽, 소금1작은술, 레몬즙 또는 식초1큰술, 올리브오일4큰술, 후추·오레가노 각각 0.5작은술. 연결 기사에서 마늘을 눌러 드레싱에 섞고 채소 자르는 방법 확인. 원본 인분 미표기, 약 1/2의 가정용 2인 반량.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "iFC7-urzfXw",
+        "author": "Jamie Oliver",
+        "creatorId": "Akis Petretzikis",
+        "title": "How To Make Greek Salad | Akis Petretzikis",
+        "views": 948008,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=iFC7-urzfXw",
+        "videoUrl": "https://www.youtube.com/watch?v=iFC7-urzfXw",
+        "recipeEvidenceUrl": "https://www.jamieoliver.com/inspiration/how-to-make-greek-salad-akis-petretzikis/",
+        "primaryRecipeEvidence": "오늘 색인. 원본 영상 설명 및 공식 채널 페이지에 Akis의 케이퍼·칼라마타 올리브·페타 명시. 셰프 공식 https://akispetretzikis.com/en/recipe/authentic-greek-salad-horiatiki 에 케이퍼1큰술(4~6인) 확인. 2인 기준 케이퍼1작은술 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "dDhOpHcAJGo",
+        "author": "Downshiftology",
+        "creatorId": "Downshiftology",
+        "title": "EASY GREEK SALAD RECIPE | plus meal prep ideas & tips!",
+        "views": 820516,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=dDhOpHcAJGo",
+        "videoUrl": "https://www.youtube.com/watch?v=dDhOpHcAJGo",
+        "recipeEvidenceUrl": "https://downshiftology.com/recipes/greek-salad/",
+        "primaryRecipeEvidence": "원본 2일 전 색인 00:30 채소, 03:37 페타, 04:04 드레싱. 공식 레시피에 디종머스터드와 오일을 천천히 부어 유화하는 기법 명시. 식초 첨가하지 않고 이 기법과 디종 소량만 선택 적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cucumber",
+            "name": "작은 오이",
+            "quantity": 2.5,
+            "unit": "개"
+          },
+          {
+            "id": "tomato",
+            "name": "토마토",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "pepper",
+            "name": "파프리카",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "적양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "olive",
+            "name": "씨 없는 블랙 올리브",
+            "quantity": 6,
+            "unit": "개"
+          },
+          {
+            "id": "feta",
+            "name": "페타 치즈",
+            "quantity": 62.5,
+            "unit": "g"
+          },
+          {
+            "id": "capers",
+            "name": "케이퍼",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Akis 공식 영상 설명과 공식 레시피의 케이퍼, 2인 편의량."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 1,
+            "unit": "쪽"
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "엑스트라버진 올리브오일",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "blackpepper",
+            "name": "후추",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "oregano",
+            "name": "말린 오레가노",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "dijon",
+            "name": "디종머스터드",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "Downshiftology 공식 드레싱의 디종머스터드, 가정용 소량."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오이·토마토·파프리카를 씻어 물기를 제거한다. 오이와 토마토는 먹기 좋은 크기로 썰고 파프리카는 씨를 제거해 큼직하게 썬다. 적양파는 얇게 썬다."
+        },
+        {
+          "text": "마늘을 곱게 눌러 으깬 뒤 레몬즙, 소금 일부, 후추, 오레가노와 올리브오일을 작은 볼에 섞어 드레싱을 만든다."
+        },
+        {
+          "text": "드레싱이 분리되지 않게 하려면 디종머스터드를 레몬즙에 먼저 풀고 올리브오일을 조금씩 부으면서 거품기로 빠르게 섞는다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "원작자 공식 레시피에 디종과 오일을 천천히 부으며 유화하는 방법 명시. 이 단계 선택 시 기본 드레싱을 만들면서 적용하고 오일 추가 없음."
+        },
+        {
+          "text": "채소에 드레싱을 가볍게 버무려 접시에 담고 올리브와 페타를 올린다. 짠 치즈와 올리브의 맛을 본 뒤 남겨 둔 소금으로 필요할 때만 간을 한다."
+        },
+        {
+          "text": "케이퍼를 소량 곁들이면 상큼하고 짭짤한 풍미가 더해진다. 염분이 많으면 물에 헹궈 물기를 빼고 추가한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Akis 원본 소개 및 공식 레시피 케이퍼 명시; 헹굼은 자체 염도 조절 안내."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "채소는 먹기 직전에 썰고 페타는 부서지지 않도록 마지막에 얹는다."
+        },
+        {
+          "text": "케이퍼를 소량 곁들이면 향긋한 짭짤함을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Akis 영상 직접 소개 및 공식 레시피 케이퍼 명시."
+        },
+        {
+          "text": "디종머스터드를 풀고 오일을 천천히 섞으면 드레싱이 잘 유화된다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "Downshiftology 공식 레시피의 유화 방법."
+        }
+      ],
+      "handling": "원본 인분 미표기로 계량을 반량에 가깝게 맞춘 2인용 사이드 샐러드. 오이는 작은 품종 기준, 큰 오이는 1개 정도. 치즈·올리브 염분 때문에 소금은 원본 반량보다 감량했다. 케이퍼와 디종은 선택, 오일과 소금 중복 추가 금지. 세척한 채소와 저온 보관한 치즈는 바로 먹거나 4℃ 이하 냉장 보관. 유제품·겨자 알레르기 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "hambak-steak": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "소스까지 촉촉 수제 함박스테이크",
+    "rankingMethod": "조회 확인 가능한 혼합 다짐육·우유 빵가루·팬 구이·케첩계 소스 후보 중 스냅샷 순위. 원 변형의 돈가스소스와 유사한 우스터계 소스 포함. 식재료별 정확 동일이 아닌 동일 조리유형; 조회 집계 시점 혼재, 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "zW1fz73mD7o",
+        "author": "일식(食)예보",
+        "creatorId": "UCLCZi8ZIv1H54RH9xGKAaww",
+        "title": "일본식 함박스테이크",
+        "views": 702000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%ED%95%A8%EB%B0%95%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC",
+        "videoUrl": "https://www.youtube.com/watch?v=zW1fz73mD7o",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/1BoaDMJN",
+        "primaryRecipeEvidence": "연결 영상 ID와 채널을 원본 링크 및 VideoObject에서 확인. 2인분 다짐육 소200g/돼지100g, 양파 1/2개 전자레인지 2분, 빵가루 2큰술·우유1큰술·달걀1개. 양면 구운 후 물을 넣고 5분 찐 뒤 별도로 양송이, 우스터, 케첩, 청하, 설탕과 마지막 버터 소스.",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "displayName": "일식예보"
+      },
+      {
+        "rank": 2,
+        "videoId": "ggeb4lXdPYo",
+        "author": "Sweet Dumpling",
+        "creatorId": "Sweet Dumpling",
+        "title": "Easy Japanese hamburger Steak Recipe: Japanese Hambagu, Juicy and flavorful (ASMR)",
+        "views": 535667,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=ggeb4lXdPYo",
+        "videoUrl": "https://www.youtube.com/watch?v=ggeb4lXdPYo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ggeb4lXdPYo",
+        "primaryRecipeEvidence": "원작 설명 2019-10-05 게시, 검색색인 2개월 전; 소고기/돼지고기 혼합, 우유와 빵가루에 양파, 팬에 굽고 케첩 우스터 소스 곁들임. 소스에 머스터드 1작은술/고기200g.",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "displayName": "Sweet Dumpling"
+      },
+      {
+        "rank": 3,
+        "videoId": "koDdjLFQt8U",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make Hambagu (Japanese Hamburger Steak) (Recipe) ハンバーグの作り方 (レシピ)",
+        "views": 365587,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=koDdjLFQt8U",
+        "videoUrl": "https://www.youtube.com/watch?v=koDdjLFQt8U",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/hamburger-steak-hambagu/",
+        "primaryRecipeEvidence": "2020-06-12 게시, 검색색인 어제. 공식 원작 레시피에 팬에 구운 패티와 케첩·돈가스소스, 30분 냉장 휴지. 와인 대신 육수 가능.",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "displayName": "Just One Cookbook"
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "35~40분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "소고기 다짐육",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "pork",
+            "name": "돼지고기 다짐육",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.75,
+            "unit": "개"
+          },
+          {
+            "id": "crumb",
+            "name": "빵가루",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1.5,
+            "unit": "개",
+            "usage": "풀어서 사용"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 3,
+            "unit": "꼬집"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 3,
+            "unit": "꼬집"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "usage": "양파와 패티 및 성형용으로 나누어 사용"
+          },
+          {
+            "id": "steamwater",
+            "name": "물",
+            "quantity": 45,
+            "unit": "ml",
+            "usage": "팬에 얕게 깔릴 정도, 필요하면 추가"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "mushroom",
+            "name": "양송이버섯",
+            "quantity": 3,
+            "unit": "개"
+          },
+          {
+            "id": "worcester",
+            "name": "우스터소스",
+            "quantity": 4.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "ketchup",
+            "name": "케첩",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "stock",
+            "name": "저염 육수",
+            "quantity": 45,
+            "unit": "ml",
+            "usage": "청하 대신"
+          },
+          {
+            "id": "butter",
+            "name": "버터",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "mustard",
+            "name": "머스터드",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Sweet Dumpling 원본 설명에 우스터, 케첩 소스에 머스터드 1작은술(고기200g); 450g 패티용 소스에는 선택 1작은술로 시작."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "양파를 잘게 다져 식용유 일부를 섞고 전자레인지에 약 2분간 익힌다. 빵가루, 우유, 푼 달걀, 후추를 넣고 섞은 후 용기를 찬물에 받쳐 완전히 식힌다."
+        },
+        {
+          "text": "차가운 소고기와 돼지고기에 소금을 넣고 먼저 끈기가 생기도록 섞은 뒤 식힌 양파 반죽을 넣어 고루 섞는다."
+        },
+        {
+          "text": "손에 기름을 조금 바르고 3등분해 양손으로 주고받아 공기를 빼고 타원형으로 빚는다. 중앙을 살짝 오목하게 누른다."
+        },
+        {
+          "text": "시간이 충분하면 패티를 덮어 냉장고에 20~30분 넣었다 바로 구우면 모양 유지에 도움이 된다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Just One Cookbook 공식 원작의 팬에 굽기 전 패티 냉장 20~30분. 시간 여유가 있을 때 선택."
+        },
+        {
+          "text": "남은 식용유를 두른 팬을 중불로 달군 뒤 한 면당 2~3분씩 갈색이 나게 굽는다. 약불로 낮추고 물을 조심스럽게 부은 다음 뚜껑을 덮어 5분 이상 익힌다. 중심온도가 75℃ 이상이 될 때까지 확인하며 익힌 뒤 접시로 옮긴다."
+        },
+        {
+          "text": "패티를 구운 팬에서 얇게 썬 양송이버섯을 중불에 1~2분 익힌다. 육수와 우스터소스, 케첩, 설탕을 넣어 중약불에서 2~4분간 농도가 나도록 끓인다."
+        },
+        {
+          "text": "머스터드를 선택한 경우 소스에 조금 섞어 풍미를 더한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Sweet Dumpling 원본 설명에 우스터, 케첩 소스에 머스터드 1작은술(고기200g); 450g 패티용 소스에는 선택 1작은술로 시작."
+        },
+        {
+          "text": "불을 약하게 낮춰 버터를 저어 녹이고 완성된 소스를 구운 패티 위에 끼얹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양파와 달걀을 섞은 반죽은 충분히 식혀 차가운 고기와 섞고, 패티 중앙을 눌러 고르게 익힌다."
+        },
+        {
+          "text": "소스에 머스터드로 산뜻한 풍미를 더할 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Sweet Dumpling 원본 설명에 우스터, 케첩 소스에 머스터드 1작은술(고기200g); 450g 패티용 소스에는 선택 1작은술로 시작."
+        },
+        {
+          "text": "굽기 전에 20~30분 냉장하면 패티가 단단해져 다루기 좋다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Just One Cookbook 공식 원작의 팬에 굽기 전 패티 냉장 20~30분. 시간 여유가 있을 때 선택."
+        },
+        {
+          "text": "다짐육은 중심온도 75℃ 이상으로 완전히 익힌다."
+        }
+      ],
+      "handling": "TOP1 2인 계량을 1.5배 환산. 청하는 가족용 육수로 대체. 기름·찜물은 팬 크기 기준 계량 제안. 선택 냉장시간 별도. 다짐육 중심 75℃로 완전 가열하고 조리 후 2시간 이내 냉장."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
