@@ -46,6 +46,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'bibim-guksu-sauce': {'이 남자의 cook': '�
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'tartar-sauce': {'KAWAHARA｜Japanese traditional food recipes': '가와하라', '랄라제이 레시피': '랄라제이'}, 'teriyaki-sauce': {'Glen And Friends Cooking': '글렌', 'Matt Santos': '맷'}, 'pesto': {'Gennaro Contaldo': 'Gennaro', 'Binging with Babish': '바비쉬'}, 'tomato-sauce': {'CookingwithSugarTV': '슈가', 'Sugar Spun Run': '슈가스펀'}, 'charcuterie-board': {'Joshua Weissman': '조슈아'}, 'gluhwein': {'Jamie Oliver - Drinks': 'Donal', 'Hanbit Cho': '한빛'}, 'roast-beef': {'Brian Lagerstrom': '브라이언'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'cheese-fondue': {'Food Wishes': '셰프 존'}, 'deviled-eggs': {'Preppy Kitchen': 'Preppy'}, 'po-gi-kimchi': {'Seonkyoung Longest': '선경', 'Korean Bapsang': '코리안밥상'}, 'baechu-geotjeori': {'딜리팟dillypot': '딜리팟', '요리다해 DAHAE': '요리다해'}, 'bomdong-geotjeori': {'아빠도 요리해봄!': '아빠도'}, 'chonggak-kimchi': {'함께해요 맛나요리': '맛나요리'}, 'yeolmu-kimchi': {'쿡톡 (빛 & 소금)': '쿡톡', 'A place to find happiness in delicious food': '소소황'}, 'yeolmu-mul-kimchi': {'뚝딱Tooktak': '뚝딱'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

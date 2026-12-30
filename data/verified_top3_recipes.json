@@ -48616,5 +48616,1829 @@
       "handling": "원본 토스트 24개를 1인 2개 기준 4인 8개로 환산. 토마토 냉장 숙성 30분 기준. 남은 토마토는 즉시 냉장하고 가급적 당일 먹는다. 오븐 사용은 성인이 한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "cheese-fondue": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "스위스식 두 치즈 혼합 퐁듀, 빵을 찍는 전채",
+    "rankingMethod": "동일 요리 및 호환 공정의 확보 후보 공개 조회수 비교; 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "wai9B3GUnK0",
+        "author": "Julia Graf - Life in Switzerland",
+        "creatorId": "Julia Graf - Life in Switzerland",
+        "title": "CHEESE FONDUE!! Authentic Family Recipe How Swiss People Make it!",
+        "views": 1113738,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=wai9B3GUnK0",
+        "videoUrl": "https://www.youtube.com/watch?v=wai9B3GUnK0",
+        "recipeEvidenceUrl": "https://mizzchievouz.blogspot.com/2013/01/recipe-cheese-fondue.html",
+        "primaryRecipeEvidence": "색인 3일 전. 영상 2인 치즈400g 반반, 마늘1쪽, 와인150ml, 전분2t, 키르슈1~2t, 빵1개, 넛맥·후추. 작성자 블로그에 전분을 액체와 먼저 혼합한 뒤 끓기 전까지 데워 전체 치즈를 녹이는 공정.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "_GOSp-4U1Qo",
+        "author": "Food Wishes",
+        "creatorId": "Food Wishes",
+        "title": "The Perfect Cheese Fondue Recipe | Food Wishes",
+        "views": 427890,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=_GOSp-4U1Qo",
+        "videoUrl": "https://www.youtube.com/watch?v=_GOSp-4U1Qo",
+        "recipeEvidenceUrl": "https://www.allrecipes.com/article/chef-johns-classic-cheese-fondue/",
+        "primaryRecipeEvidence": "색인 어제. Chef John 전분을 와인과 섞어 데운 뒤 치즈를 넣는 동일 계열, 카옌페퍼 추가. 원본 연동 공정 https://brightculinary.com/recipes/classic-cheese-fondue-7ef33f/ 에 카옌 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "sTUosdKl2lM",
+        "author": "Dragoony's bites",
+        "creatorId": "Dragoony's bites",
+        "title": "Classic Swiss Cheese Fondue Recipe - Easy & Creamy Homemade Fondue",
+        "views": 18792,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=sTUosdKl2lM",
+        "videoUrl": "https://www.youtube.com/watch?v=sTUosdKl2lM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=sTUosdKl2lM",
+        "primaryRecipeEvidence": "색인 3일 전. 설명란 3:42 분리되기 시작할 때 레몬즙 또는 와인을 조금 추가하는 방법.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "25분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "gruyere",
+            "name": "그뤼에르치즈",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "vacherin",
+            "name": "바슈랭 프리부르주아 치즈",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "bread",
+            "name": "바게트",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 8,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "wine",
+            "name": "무알코올 드라이 화이트와인(0.0%)",
+            "quantity": 300,
+            "unit": "ml",
+            "usage": "원본 화이트와인 대체"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "cornstarch",
+            "name": "옥수수전분",
+            "quantity": 4,
+            "unit": "작은술"
+          },
+          {
+            "id": "nutmeg",
+            "name": "넛맥",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "cayenne",
+            "name": "카옌페퍼",
+            "quantity": null,
+            "unit": "",
+            "amountText": "한 꼬집",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "Food Wishes 원본 연동 레시피 액체에 카옌페퍼 약간 추가. 매운맛을 원할 때만 선택."
+          },
+          {
+            "id": "lemon",
+            "name": "레몬즙",
+            "quantity": null,
+            "unit": "",
+            "amountText": "분리될 때 소량",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "Dragoony 원본 3:42 소스가 분리되려 할 때 레몬즙을 조금 추가하는 방법."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "치즈는 갈아 섞고 빵은 한입 크기로 썬다. 토마토는 깨끗이 씻는다."
+        },
+        {
+          "text": "두꺼운 냄비 안쪽에 마늘을 문지르고 무알코올 와인에 전분을 먼저 풀어 넣는다."
+        },
+        {
+          "text": "매콤하게 먹으려면 액체에 카옌페퍼를 조금 넣는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Food Wishes 원본 연동 레시피 액체에 카옌페퍼 약간 추가. 매운맛을 원할 때만 선택."
+        },
+        {
+          "text": "중약불에서 액체를 끓기 직전까지 데운 뒤 치즈를 넣고 자주 저어 매끈하게 녹인다. 넛맥과 후추로 향을 낸다."
+        },
+        {
+          "text": "치즈가 분리되려 하면 레몬즙을 조금씩 넣으며 저어 본다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Dragoony 원본 3:42 소스가 분리되려 할 때 레몬즙을 조금 추가하는 방법."
+        },
+        {
+          "text": "불을 낮춰 따뜻하게 유지하고 빵과 토마토를 찍어 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "치즈에 센 열을 가하지 않고 냄비를 저어 부드러운 상태를 유지한다."
+        },
+        {
+          "text": "카옌페퍼를 조금 섞으면 매콤한 끝맛을 낼 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Food Wishes 원본 연동 레시피 액체에 카옌페퍼 약간 추가. 매운맛을 원할 때만 선택."
+        },
+        {
+          "text": "분리되려 할 때 레몬즙을 조금씩 넣어 다시 섞는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Dragoony 원본 3:42 소스가 분리되려 할 때 레몬즙을 조금 추가하는 방법."
+        }
+      ],
+      "handling": "TOP1 원본 2인분을 두 배로 환산. 가족용으로 와인은 0.0% 무알코올로 대체하고 키르슈 생략. 고온 치즈로 화상 위험이 있어 어린이는 충분히 식힌 후 먹고 냄비는 어른이 다룬다. 개방화염 사용하지 않고 낮은 전기 보온으로 유지. 남은 것은 2시간 안에 냉장."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "deviled-eggs": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "완숙 달걀 반쪽을 마요·머스터드 노른자 크림으로 채운 전채",
+    "rankingMethod": "동일 요리 및 호환 공정의 확보 후보 공개 조회수 비교; 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "KmzbiuW4r1I",
+        "author": "Downshiftology",
+        "creatorId": "Downshiftology",
+        "title": "DEVILED EGGS | how to make the best deviled eggs recipe (paleo, keto, whole30)",
+        "views": 2532510,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=KmzbiuW4r1I",
+        "videoUrl": "https://www.youtube.com/watch?v=KmzbiuW4r1I",
+        "recipeEvidenceUrl": "https://downshiftology.com/recipes/deviled-eggs/",
+        "primaryRecipeEvidence": "색인 3일 전. 원본 6인 달걀6개, 마요3T, 디종1t, 사과식초1t, 소금·후추·파프리카. 완숙 후 노른자를 으깨 양념하고 흰자에 채운다.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "hqkkwIVEE00",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "Easy Deviled Eggs Recipe",
+        "views": 690869,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=hqkkwIVEE00",
+        "videoUrl": "https://www.youtube.com/watch?v=hqkkwIVEE00",
+        "recipeEvidenceUrl": "https://preppykitchen.com/deviled-eggs/",
+        "primaryRecipeEvidence": "색인 오늘. 공식 레시피 푸드프로세서 30초 갈아서 매우 부드러운 속을 만드는 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "piJ1zLpcIP8",
+        "author": "The Cooking Foodie",
+        "creatorId": "The Cooking Foodie",
+        "title": "Deviled Eggs Recipe | How to Make Classic Deviled Eggs",
+        "views": 247992,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=piJ1zLpcIP8",
+        "videoUrl": "https://www.youtube.com/watch?v=piJ1zLpcIP8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=piJ1zLpcIP8",
+        "primaryRecipeEvidence": "색인 4일 전. 설명 완숙 6개, 마요 60g, 식초·머스터드 각1t, 훈연 파프리카로 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "35분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 4,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "mayo",
+            "name": "시판 마요네즈",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "mustard",
+            "name": "디종 머스터드",
+            "quantity": 0.6666666666666666,
+            "unit": "작은술"
+          },
+          {
+            "id": "vinegar",
+            "name": "사과식초",
+            "quantity": 0.6666666666666666,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "paprika",
+            "name": "파프리카가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "smoked_paprika",
+            "name": "훈연 파프리카가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "기본 파프리카 대신 약간",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "The Cooking Foodie 원본 설명 마지막 훈연 파프리카 사용. 기본 파프리카 대신 선택."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "달걀을 끓는 물에 조심히 넣어 흰자와 노른자가 완전히 굳도록 14분 삶은 후 얼음물에 넣어 식힌다."
+        },
+        {
+          "text": "껍질을 벗겨 세로로 반 가르고 노른자만 그릇에 빼낸다."
+        },
+        {
+          "text": "노른자를 포크로 곱게 으깨고 마요네즈, 머스터드, 사과식초를 섞는다. 소금과 후추로 간한다."
+        },
+        {
+          "text": "더 매끈하게 만들려면 속 재료를 푸드프로세서로 30초 갈아 준다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Preppy Kitchen 공식 페이지의 속 재료 푸드프로세서 30초 갈기 팁."
+        },
+        {
+          "text": "노른자 크림을 숟가락이나 짤주머니로 흰자에 채운다. 기본 파프리카가루를 뿌리거나 다음 단계의 선택 재료를 사용한다."
+        },
+        {
+          "text": "훈연 파프리카를 선택하면 기본 파프리카 대신 뿌려 향을 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "The Cooking Foodie 원본 설명 마지막 훈연 파프리카 사용. 기본 파프리카 대신 선택."
+        },
+        {
+          "text": "완성한 달걀은 덮어서 냉장하고 먹기 직전에 꺼낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "노른자까지 완전히 굳은 달걀을 사용하고 충분히 식혀 속을 채운다."
+        },
+        {
+          "text": "푸드프로세서로 짧게 갈아 주면 알갱이 없는 크림이 된다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Preppy Kitchen 공식 페이지의 속 재료 푸드프로세서 30초 갈기 팁."
+        },
+        {
+          "text": "기본 파프리카 대신 훈연 파프리카로 향을 입힌다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "The Cooking Foodie 원본 설명 마지막 훈연 파프리카 사용. 기본 파프리카 대신 선택."
+        }
+      ],
+      "handling": "원본 6인분 6개를 4인 4개(반쪽 8개)로 2/3 환산. 날달걀 마요네즈 사용하지 않으며 2시간 안에 냉장, 더운 곳(32℃ 이상)에서는 1시간 이내 냉장. 남은 음식은 3~4일 이내 먹는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "po-gi-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "배추 잎을 자르지 않고 쪽 단위로 절인 뒤 속을 잎마다 채우는 통배추 포기김치",
+    "rankingMethod": "동일 요리 및 호환 공정의 확보 후보 공개 조회수 비교; 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "eTucCw1w6Ak",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Traditional kimchi recipe (Tongbaechu-kimchi: 통배추김치)",
+        "views": 32037465,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=eTucCw1w6Ak",
+        "videoUrl": "https://www.youtube.com/watch?v=eTucCw1w6Ak",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/tongbaechu-kimchi",
+        "primaryRecipeEvidence": "색인 4일 전. 원본 배추2.7kg, 코셔소금72g, 물2컵, 찹쌀가루2T, 설탕2T, 채무2컵, 당근1컵, 쪽파7~8줄기, 다진 마늘1/2컵, 생강2t, 양파1, 액젓1/2컵, 새우젓1/4컵, 고춧가루2컵. 물에 적셔 잎 사이 소금 뿌리고 2시간 절임, 잎마다 양념 도포.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "9VuJQaXqehY",
+        "author": "Seonkyoung Longest",
+        "creatorId": "Seonkyoung Longest",
+        "title": "Real Korean Napa Cabbage Kimchi",
+        "views": 651537,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=9VuJQaXqehY",
+        "videoUrl": "https://www.youtube.com/watch?v=9VuJQaXqehY",
+        "recipeEvidenceUrl": "https://seonkyounglongest.com/kimchi/",
+        "primaryRecipeEvidence": "색인 어제. 원본은 10lb 배추3통, 사과1개를 양념에 갈음. 약2.7kg 기준 사과 반개 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "qUVEvEmn8D0",
+        "author": "Korean Bapsang",
+        "creatorId": "Korean Bapsang",
+        "title": "Make kimchi like a Korean mom with this small batch recipe! Traditional kimchi (aka Pogi kimchi)",
+        "views": 481253,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=qUVEvEmn8D0",
+        "videoUrl": "https://www.youtube.com/watch?v=qUVEvEmn8D0",
+        "recipeEvidenceUrl": "https://www.koreanbapsang.com/baechu-kimchi-napa-cabbage-kimchi/",
+        "primaryRecipeEvidence": "색인 4일 전. 배추 5~6lb, 찹쌀가루1T에 물 또는 다시마 육수를 사용하여 풀을 쒀 식힌다. 생새우는 사용하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "180분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "배추",
+            "quantity": 2700,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "코셔소금(굵고 성긴 입자)",
+            "quantity": 72,
+            "unit": "g",
+            "usage": "절임 후 씻어 냄"
+          },
+          {
+            "id": "radish",
+            "name": "채 썬 무",
+            "quantity": 2,
+            "unit": "컵"
+          },
+          {
+            "id": "carrot",
+            "name": "채 썬 당근",
+            "quantity": 1,
+            "unit": "컵"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 8,
+            "unit": "줄기"
+          },
+          {
+            "id": "chive",
+            "name": "부추",
+            "quantity": 1,
+            "unit": "컵",
+            "optional": true
+          },
+          {
+            "id": "minari",
+            "name": "식용 재배 미나리",
+            "quantity": 1,
+            "unit": "컵",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "water",
+            "name": "찹쌀풀용 물",
+            "quantity": 480,
+            "unit": "ml"
+          },
+          {
+            "id": "kelp_stock",
+            "name": "다시마 육수",
+            "quantity": 480,
+            "unit": "ml",
+            "usage": "찹쌀풀 물과 동일량 대체, 둘 중 하나",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "Korean Bapsang 공식 레시피 찹쌀풀에 물 대신 다시마 육수 선택 가능. TOP1 물과 같은 양으로 대체."
+          },
+          {
+            "id": "rice_flour",
+            "name": "찹쌀가루",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "ginger",
+            "name": "다진 생강",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "fish_sauce",
+            "name": "멸치액젓",
+            "quantity": 120,
+            "unit": "ml"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "gochugaru",
+            "name": "고춧가루",
+            "quantity": 2,
+            "unit": "컵"
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 0.5,
+            "unit": "개",
+            "sourceRank": 2,
+            "optional": true,
+            "evidenceNote": "Seonkyoung Longest 원본은 배추 약4.5kg에 사과1개를 양념에 갈아 넣는다. 2.7kg 기준 반개 정도로 소량만 선택."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "배추 밑동에 칼집을 내고 손으로 반으로 가른다. 다시 밑동에 칼집을 내 잎이 밑동에 붙은 상태로 둔다."
+        },
+        {
+          "text": "찬물에 배추를 적시고 계량한 소금을 잎 사이에 나누어 뿌린다. 굵은 줄기 부분에 조금 더 뿌려 2시간 절이면서 30분마다 뒤집는다."
+        },
+        {
+          "text": "절이는 동안 찹쌀풀은 물이나 다시마 육수 중 하나를 정해 준비한다."
+        },
+        {
+          "text": "다시마 육수를 선택하면 물과 같은 분량으로 대체해 찹쌀풀을 쑨다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Korean Bapsang 공식 레시피 찹쌀풀에 물 대신 다시마 육수 선택 가능. TOP1 물과 같은 양으로 대체."
+        },
+        {
+          "text": "찹쌀가루를 준비된 액체에 풀어 중불에서 10분 저어 익힌다. 끓기 시작하면 설탕을 넣어 1분 더 저은 뒤 불에서 내려 완전히 식힌다."
+        },
+        {
+          "text": "배추 줄기가 부드럽게 휘면 헹구면서 밑동 칼집을 따라 사등분한다. 체에 올려 물을 충분히 뺀다."
+        },
+        {
+          "text": "찬 찹쌀풀에 다진 마늘·생강·양파·액젓·새우젓·고춧가루를 섞고 무·당근·쪽파와 선택 채소를 넣는다."
+        },
+        {
+          "text": "사과를 선택했다면 껍질과 씨를 제거해 갈아서 양념에 더한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Seonkyoung Longest 원본은 배추 약4.5kg에 사과1개를 양념에 갈아 넣는다. 2.7kg 기준 반개 정도로 소량만 선택."
+        },
+        {
+          "text": "깨끗한 장갑을 끼고 배추 잎마다 양념을 고루 바른다. 겉잎으로 감싸 깨끗한 식품용 김치통에 눌러 담고 여유 공간을 둔 뒤 바로 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "절일 때 잎을 밑동에 붙인 채로 유지해 잎마다 속을 넣을 수 있게 한다."
+        },
+        {
+          "text": "사과를 조금 갈아 양념에 넣으면 과일 맛을 낼 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "Seonkyoung Longest 원본은 배추 약4.5kg에 사과1개를 양념에 갈아 넣는다. 2.7kg 기준 반개 정도로 소량만 선택."
+        },
+        {
+          "text": "찹쌀풀 물을 다시마 육수로 대체해 감칠맛을 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "Korean Bapsang 공식 레시피 찹쌀풀에 물 대신 다시마 육수 선택 가능. TOP1 물과 같은 양으로 대체."
+        }
+      ],
+      "handling": "TOP1 2.7kg 한 배치를 앱 기본 8인으로 설정한 저장용 김치. 소금 종류에 따라 부피와 무게가 다르므로 코셔소금 무게 기준. 절임 120분과 준비 및 물빼기 포함. 완성 후 바로 4℃ 이하 냉장 보관해 천천히 숙성한다. 김치는 깨끗한 도구로 덜어 먹고 가스 배출 가능한 용기를 사용하며 이상한 곰팡이·부패 냄새가 나면 폐기. 생새우·굴을 넣지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "baechu-geotjeori": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "소금 절임 없이 한입 썬 알배추에 양념 직접 무치는 즉석 겉절이",
+    "rankingMethod": "같은 유형의 독립 원본 중 조회수·재료와 조리 근거 확인 후보 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "SIH-Ete1cgU",
+        "author": "목리집 박주부",
+        "creatorId": "목리집 박주부",
+        "title": "절이지 않고 만드는 초간단 겉절이 #kimchi #kfood #겉절이 #쉬운요리 #recipe #배추겉절이",
+        "views": 2010000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://dhesy.com/creators/UCqaJIIqtsAsYdcB6qTK477A",
+        "videoUrl": "https://www.youtube.com/watch?v=SIH-Ete1cgU",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/KelGnOBa",
+        "primaryRecipeEvidence": "Dhesy 오늘 색인 약 201만(반올림). 원본 링크 확인된 레시피오 설명: 작은 알배추 반통, 고춧가루4·까나리액젓2·마늘1·설탕1.5·식초3·참기름2·맛소금1/3수저·깨 적량; 손질 후 직접 가볍게 무침. 2인분 표기는 정리사이트 기준.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "qqkjKNPbIwk",
+        "author": "딜리팟dillypot",
+        "creatorId": "딜리팟dillypot",
+        "title": "5분 만에 끝내는 칼국수집 겉절이 김치 황금레시피",
+        "views": 563455,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/qqkjKNPbIwk",
+        "videoUrl": "https://www.youtube.com/watch?v=qqkjKNPbIwk",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/qqkjKNPbIwk",
+        "primaryRecipeEvidence": "색인 2주 전. 알배추400g, 절임 없이 액젓4·알룰로스1·마늘1·고춧가루4, 통깨, 냉장에서 잠시 숙성 30분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "u75BCeO3TOs",
+        "author": "요리다해 DAHAE",
+        "creatorId": "요리다해 DAHAE",
+        "title": "안절이고 5분컷 겉절이! #레시피 #오늘도요리 #cooking",
+        "views": 228308,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/u75BCeO3TOs",
+        "videoUrl": "https://www.youtube.com/watch?v=u75BCeO3TOs",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/u75BCeO3TOs",
+        "primaryRecipeEvidence": "11월11일 수집 기준, 알배추600g, 고춧가루5·액젓4·매실2·설탕2·마늘1, 까나리/멸치액젓3과 새우젓 국물1을 섞는 선택 비율.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "작은 알배추",
+            "quantity": 1,
+            "unit": "통"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pepper",
+            "name": "고춧가루",
+            "quantity": 8,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "까나리액젓",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 6,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesameoil",
+            "name": "참기름",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "맛소금",
+            "quantity": 0.67,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓 국물",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "요리다해 원본 설명은 까나리 또는 멸치액젓 3과 새우젓 국물 1 혼합 비율. 기존 까나리액젓 일부 대신 사용, 추가 짠맛 금지."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "배추는 잎을 떼고 깨끗한 흐르는 물에 씻은 뒤 채반에 물기를 뺀다. 먹기 편한 크기로 썬다. 소금에 미리 절이지 않는다."
+        },
+        {
+          "text": "새우젓 풍미를 원하면 까나리액젓의 4분의 1을 새우젓 국물로 바꾼다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "요리다해 원본 설명은 까나리 또는 멸치액젓 3과 새우젓 국물 1 혼합 비율. 기존 까나리액젓 일부 대신 사용, 추가 짠맛 금지."
+        },
+        {
+          "text": "고춧가루·액젓·마늘·설탕·식초·참기름·맛소금을 배추 양에 맞춰 일부부터 넣고 살며시 버무린다. 배추 크기와 짠맛을 보아 남은 양념은 필요한 만큼만 더한다."
+        },
+        {
+          "text": "통깨를 뿌려 즉시 먹는다."
+        },
+        {
+          "text": "차게 먹고 싶으면 밀폐용기에 담아 냉장 30분 두었다가 먹는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "딜리팟 설명에 통깨 뿌린 다음 냉장 30분 두는 선택. 노절임 과정 유지."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양념을 하고 냉장 30분 두면 냉장 상태의 겉절이를 즐길 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "딜리팟 설명에 통깨 뿌린 다음 냉장 30분 두는 선택. 노절임 과정 유지."
+        },
+        {
+          "text": "액젓의 일부를 새우젓 국물로 대신해 다른 젓갈 풍미를 낸다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "요리다해 원본 설명은 까나리 또는 멸치액젓 3과 새우젓 국물 1 혼합 비율. 기존 까나리액젓 일부 대신 사용, 추가 짠맛 금지."
+        }
+      ],
+      "handling": "작은 알배추 반통 2인분 원본 정리 기준 2배 환산. 원본 수저는 크기가 명료하지 않아 가정용 큰술 환산 표기이며 양념장은 전량 투입하지 않고 간을 확인한다. 통깨는 가정용 응용량. 선택 냉장 숙성 30분은 조리시간 제외. 남은 것은 바로 냉장 후 2~3일 내 섭취."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "bomdong-geotjeori": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "봄동 생잎을 절이지 않고 고추장·고춧가루 양념에 버무리는 겉절이",
+    "rankingMethod": "같은 유형의 독립 원본 중 조회수·재료와 조리 근거 확인 후보 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "0S2DpcWjAXQ",
+        "author": "임성근 임짱TV",
+        "creatorId": "임성근 임짱TV",
+        "title": "요즘 화제인 봄동겉절이 레시피입니다!",
+        "views": 623539,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://ranktube.co.kr/video/0S2DpcWjAXQ",
+        "videoUrl": "https://www.youtube.com/watch?v=0S2DpcWjAXQ",
+        "recipeEvidenceUrl": "https://www.hemogry.com/recipes/171098c1-3102-4ccf-8c97-60bc65e6e1c2",
+        "primaryRecipeEvidence": "RankTube 12월11일 기준. 원본 링크 확인된 정리에서 봄동3통, 식초60g, 참기름15g, 진간장100g, 물125g, 고춧가루90g, 설탕60g, 마늘40g, 고추장100g; 양념 혼합 후 봄동에 버무림. 10000recipe 7070204가 이를 비슷한 1/3 계량으로 재현.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "EDuo3mC9W-s",
+        "author": "후다닥요리",
+        "creatorId": "후다닥요리",
+        "title": "봄동 겉절이 만들기, 간단하게 만들어 겨울 입맛 돋우는 계절 밑반찬 만드는 법",
+        "views": 501158,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=EDuo3mC9W-s",
+        "videoUrl": "https://www.youtube.com/watch?v=EDuo3mC9W-s",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=EDuo3mC9W-s",
+        "primaryRecipeEvidence": "2주 전 색인. 봄동2포기, 파, 마늘, 매실액, 생강청10ml, 멸치액젓30ml, 간장10ml, 고춧가루30ml, 볶은 깨. 생강청의 향을 선택 이용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "JBMpfGAdgl0",
+        "author": "아빠도 요리해봄!",
+        "creatorId": "아빠도 요리해봄!",
+        "title": "봄동무침 황금레시피#봄동#봄동무침#겉절이 #한정식반찬#봄동비빔밥",
+        "views": 1187,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/JBMpfGAdgl0",
+        "videoUrl": "https://www.youtube.com/watch?v=JBMpfGAdgl0",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/JBMpfGAdgl0",
+        "primaryRecipeEvidence": "지난달 색인. 봄동500g, 파, 참기름, 깨, 설탕1·고춧가루4·마늘2·멸치액젓3·참치액1·매실청2·맛소금. 참치액은 소량 대체 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bomdong",
+            "name": "봄동",
+            "quantity": 1,
+            "unit": "포기"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "참기름",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 33.3,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 41.7,
+            "unit": "g"
+          },
+          {
+            "id": "pepper",
+            "name": "고춧가루",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 13.3,
+            "unit": "g"
+          },
+          {
+            "id": "paste",
+            "name": "고추장",
+            "quantity": 33.3,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "생강청",
+            "quantity": 5,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "후다닥요리 설명에 생강청 사용. 원본 2포기에 수저 1개(10ml), 1포기 기준 5ml 응용."
+          },
+          {
+            "id": "tuna",
+            "name": "참치액",
+            "quantity": 5,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "아빠도 요리해봄! 설명에 참치액과 멸치액젓을 사용. 임성근 간장 일부를 참치액으로 대체해 간장과 중복 염도를 방지."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "봄동 밑동을 잘라 잎을 떼고 흐르는 물에 흙이 남지 않게 씻는다. 물을 빼고 큰 잎만 한입 크기로 썬다."
+        },
+        {
+          "text": "참치액을 쓰려면 진간장 중 같은 무게를 덜어내고 대신 넣는다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "아빠도 요리해봄! 설명에 참치액과 멸치액젓을 사용. 임성근 간장 일부를 참치액으로 대체해 간장과 중복 염도를 방지."
+        },
+        {
+          "text": "식초와 참기름, 진간장, 물, 고춧가루, 설탕, 다진 마늘, 고추장을 한 그릇에 섞어 양념을 만든다."
+        },
+        {
+          "text": "생강 향을 원할 때는 생강청을 양념에 섞는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "후다닥요리 설명에 생강청 사용. 원본 2포기에 수저 1개(10ml), 1포기 기준 5ml 응용."
+        },
+        {
+          "text": "봄동에 양념장을 조금씩 넣어 가볍게 버무리고 간이 맞으면 멈춘다. 별도로 소금에 절이지 않고 먹기 직전에 완성한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "생강청으로 산뜻한 향을 조금 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "후다닥요리 설명에 생강청 사용. 원본 2포기에 수저 1개(10ml), 1포기 기준 5ml 응용."
+        },
+        {
+          "text": "간장 일부를 참치액으로 바꿔 감칠맛을 달리한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "아빠도 요리해봄! 설명에 참치액과 멸치액젓을 사용. 임성근 간장 일부를 참치액으로 대체해 간장과 중복 염도를 방지."
+        }
+      ],
+      "handling": "영상 분량의 1/3을 기본 3인 반찬으로 가정. 봄동 포기 크기가 달라 양념을 전량 쓰지 말고 간을 확인. 소량 선택 팁은 가정용 응용이며 첨가가 아닌 대체. 가급적 바로 먹고 남으면 밀폐 냉장 1~2일 내 섭취."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "chonggak-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "알타리무와 무청을 함께 절여 붉은 양념에 버무리는 총각김치",
+    "rankingMethod": "같은 유형과 원본 조리 근거 확인된 독립 창작자 후보의 공개 색인 조회수 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "MN5AhKpLEK0",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Ponytail Kimchi (Chonggak kimchi: 총각김치)",
+        "views": 1185030,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=MN5AhKpLEK0",
+        "videoUrl": "https://www.youtube.com/watch?v=MN5AhKpLEK0",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/chonggak-kimchi",
+        "primaryRecipeEvidence": "색인 4일 전. 원본 제작자 페이지의 2kg 배합: 소금 반컵 절임 60분, 밀가루 1/4컵·물 2컵·설탕 2T로 풀, 마늘 12쪽·양파 반개·대파 5줄기·고춧가루 1컵·액젓 1/4컵. 작은 무는 통째, 큰 무만 세로 반으로 가름.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "OLADLjM70GQ",
+        "author": "함께해요 맛나요리",
+        "creatorId": "함께해요 맛나요리",
+        "title": "대박식당 알타리 총각김치는 이 가루로 절여 너무 맛있어요! 총각김치5kg  200%성공 노하우 공개합니다💚",
+        "views": 481295,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OLADLjM70GQ",
+        "videoUrl": "https://www.youtube.com/watch?v=OLADLjM70GQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OLADLjM70GQ",
+        "primaryRecipeEvidence": "색인 2주 전. 알타리 5kg, 절임 소금·설탕·물, 양념에 찰밥과 매실청 반컵. 매실청 선택 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "3qZZ-uRAIwk",
+        "author": "요리왕비룡 셰프TV",
+        "creatorId": "요리왕비룡 셰프TV",
+        "title": "총각김치 맛있게 담그는 법! 절이는 방법부터 다릅니다",
+        "views": 144266,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=3qZZ-uRAIwk",
+        "videoUrl": "https://www.youtube.com/watch?v=3qZZ-uRAIwk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=3qZZ-uRAIwk",
+        "primaryRecipeEvidence": "색인 지난달. 알타리 3kg, 찹쌀풀, 양파 반개·배 반개·생강·물 갈기, 양념. 배 선택 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "100분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "radish",
+            "name": "알타리무",
+            "quantity": 1.5,
+            "unit": "kg"
+          },
+          {
+            "id": "salt",
+            "name": "굵은소금(절임용)",
+            "quantity": 0.375,
+            "unit": "컵"
+          },
+          {
+            "id": "greenonion",
+            "name": "대파",
+            "quantity": 3.75,
+            "unit": "대"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.375,
+            "unit": "개"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 9,
+            "unit": "쪽"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 0.1875,
+            "unit": "컵"
+          },
+          {
+            "id": "water",
+            "name": "물(풀용)",
+            "quantity": 1.5,
+            "unit": "컵"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.75,
+            "unit": "컵"
+          },
+          {
+            "id": "fishsauce",
+            "name": "멸치액젓",
+            "quantity": 0.1875,
+            "unit": "컵"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 30,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "함께해요 맛나요리 원본 설명에 매실청 반컵/알타리 5kg. 같은 비율로 선택 응용."
+          },
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 0.25,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "요리왕비룡 원본 설명에서 배 반개를 알타리 3kg 양념에 갈아 넣음. 같은 비율로 선택 응용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "작고 단단한 알타리무를 고른다. 잎은 붙인 채 시든 부분과 흙을 제거한다. 큰 무만 세로로 반 가른다. 깨끗한 물에 씻어 건진다."
+        },
+        {
+          "text": "무에 굵은소금을 골고루 묻혀 30분 지나면 뒤집고 30분 더 절인다. 무가 휘어지면 흐르는 물로 여러 번 헹구고 체에 밭친다."
+        },
+        {
+          "text": "냄비에 물과 밀가루를 풀어 중불에서 저어 끓인다. 걸쭉해지면 설탕을 넣고 1분 더 저은 뒤 불을 끄고 완전히 식힌다."
+        },
+        {
+          "text": "마늘과 양파를 곱게 다지고 대파를 썬다."
+        },
+        {
+          "text": "과일 단맛을 원하면 배를 곱게 갈아 둔다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "요리왕비룡 원본 설명에서 배 반개를 알타리 3kg 양념에 갈아 넣음. 같은 비율로 선택 응용."
+        },
+        {
+          "text": "식힌 풀에 마늘, 양파, 대파, 고춧가루와 액젓을 섞는다."
+        },
+        {
+          "text": "매실청을 선택했다면 양념에 넣고 섞는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "함께해요 맛나요리 원본 설명에 매실청 반컵/알타리 5kg. 같은 비율로 선택 응용."
+        },
+        {
+          "text": "갈아 둔 배를 선택했다면 양념에 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "요리왕비룡 원본 설명에서 배 반개를 알타리 3kg 양념에 갈아 넣음. 같은 비율로 선택 응용."
+        },
+        {
+          "text": "절여 물기 뺀 알타리무를 양념에 살살 버무리고 깨끗한 김치통에 여유를 두고 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "작은 알타리무는 통으로 담아 아삭한 식감을 살린다."
+        },
+        {
+          "text": "매실청을 선택해 산뜻한 향을 더한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "함께해요 맛나요리 원본 설명에 매실청 반컵/알타리 5kg. 같은 비율로 선택 응용."
+        },
+        {
+          "text": "갈아 둔 배를 선택해 자연스러운 단맛을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "요리왕비룡 원본 설명에서 배 반개를 알타리 3kg 양념에 갈아 넣음. 같은 비율로 선택 응용."
+        }
+      ],
+      "handling": "원본 2kg 배합의 0.75배를 기존 6인용 반찬 분량으로 맞춤. 컵은 240ml 기준. 절임용 소금은 헹군다. 발효 중 가스가 차지 않게 공간을 두고, 바로 냉장(4℃ 이하)하여 천천히 숙성하고 깨끗한 도구로 덜어 먹는다. 생선 알레르기와 염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yeolmu-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "열무를 주재료로 얼갈이도 넣는 국물 자작한 양념김치(기존 앱 별칭 열무얼갈이김치)",
+    "rankingMethod": "같은 유형과 원본 조리 근거 확인된 독립 창작자 후보의 공개 색인 조회수 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Psg0M0EsxqI",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "My foolproof 'Yeolmu-kimchi' (young summer radish kimchi) recipe!",
+        "views": 10260082,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Psg0M0EsxqI",
+        "videoUrl": "https://www.youtube.com/watch?v=Psg0M0EsxqI",
+        "recipeEvidenceUrl": "https://www.chefclip.kr/recipe/Psg0M0EsxqI",
+        "primaryRecipeEvidence": "4개월 전 색인. 동일 영상 ID 계량/타임라인 교차 https://www.recipio.kr/recipes/AeLRnkwL : 열무 2kg, 얼갈이 800g, 물 3L/소금 1컵 90분, 물 500ml/밀가루 2스푼 풀·고춧가루 반컵, 믹서 양파140g·사과250g·홍고추150g·마늘70g·생강25g·새우젓80g·배즙180g·까나리액젓150g·매실액30g·물360g, 채 양파280g·쪽파80g.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "cwglSDr3ies",
+        "author": "쿡톡 (빛 & 소금)",
+        "creatorId": "쿡톡 (빛 & 소금)",
+        "title": "차원이 다른 얼갈이열무김치 #김치 #얼갈이열무김치 #레시피",
+        "views": 8255112,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=cwglSDr3ies",
+        "videoUrl": "https://www.youtube.com/watch?v=cwglSDr3ies",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/lBgY0YJZ",
+        "primaryRecipeEvidence": "조회수 오늘 색인 https://allsnsrank.com/youtube/video/cwglSDr3ies . 동일 원본 ID의 레시피오 타임라인 0:47 무 200g 갈아 넣고 건더기 유지하는 팁 (채소 2kg).",
+        "playbackCheckedAt": null,
+        "sec": 47
+      },
+      {
+        "rank": 3,
+        "videoId": "PrAB-LAdB8w",
+        "author": "A place to find happiness in delicious food",
+        "creatorId": "A place to find happiness in delicious food",
+        "title": "[열무얼갈이 김치] 이렇게 담으면 여름내내 반찬걱정없이 든든!! 아삭아삭 열무김치 맛있게 담그는 법",
+        "views": 1397143,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=PrAB-LAdB8w",
+        "videoUrl": "https://www.youtube.com/watch?v=PrAB-LAdB8w",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=PrAB-LAdB8w",
+        "primaryRecipeEvidence": "3일 전 색인. 작은열무1.6kg·얼갈이700g, 양념에 멸치육수 1컵과 생수 1컵 병용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "120분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "radish",
+            "name": "열무",
+            "quantity": 1200,
+            "unit": "g"
+          },
+          {
+            "id": "eolgari",
+            "name": "얼갈이",
+            "quantity": 480,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "천일염(절임용)",
+            "quantity": 0.6,
+            "unit": "컵"
+          },
+          {
+            "id": "brine",
+            "name": "물(절임용)",
+            "quantity": 1800,
+            "unit": "ml"
+          },
+          {
+            "id": "onion",
+            "name": "양파(양념용)",
+            "quantity": 84,
+            "unit": "g"
+          },
+          {
+            "id": "onion2",
+            "name": "양파(채썰기)",
+            "quantity": 168,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 48,
+            "unit": "g"
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "redchili",
+            "name": "홍고추",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "통마늘",
+            "quantity": 42,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 1.2,
+            "unit": "큰술"
+          },
+          {
+            "id": "pastewater",
+            "name": "물(밀가루풀용)",
+            "quantity": 300,
+            "unit": "ml"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.3,
+            "unit": "컵"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 48,
+            "unit": "g"
+          },
+          {
+            "id": "pears",
+            "name": "배즙",
+            "quantity": 108,
+            "unit": "g"
+          },
+          {
+            "id": "anchovy",
+            "name": "까나리액젓",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "id": "plum",
+            "name": "매실액",
+            "quantity": 18,
+            "unit": "g"
+          },
+          {
+            "id": "blendwater",
+            "name": "물(믹서용)",
+            "quantity": 216,
+            "unit": "ml"
+          },
+          {
+            "id": "white",
+            "name": "무",
+            "quantity": 168,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "쿡톡 영상 ID 일치 레시피오 0:47, 무 갈아 건더기까지 더함. 2kg 채소당 무 200g."
+          },
+          {
+            "id": "stock",
+            "name": "멸치육수(믹서 물 일부 대체)",
+            "quantity": 108,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "A place to find happiness in delicious food 원본 설명에 멸치육수 1컵과 생수 1컵. 기본 믹서물 일부를 식힌 육수로 대체하는 응용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "열무와 얼갈이를 손질하여 깨끗이 씻고 먹기 좋은 길이로 자른다. 절임용 물에 천일염을 녹여 골고루 부어 가볍게 뒤집고 90분 절인다."
+        },
+        {
+          "text": "냄비에 풀용 물과 밀가루를 섞어 중불에서 저으며 끓인다. 끓으면 불을 끄고 고춧가루를 넣어 불린 다음 충분히 식힌다."
+        },
+        {
+          "text": "양념용 양파, 사과, 홍고추, 통마늘, 생강을 갈기 좋게 자른다."
+        },
+        {
+          "text": "멸치육수를 선택한다면 믹서용 물의 절반만 식힌 육수로 바꾼다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "A place to find happiness in delicious food 원본 설명에 멸치육수 1컵과 생수 1컵. 기본 믹서물 일부를 식힌 육수로 대체하는 응용."
+        },
+        {
+          "text": "손질한 양념용 채소에 새우젓, 배즙, 까나리액젓, 매실액과 믹서용 물을 넣고 곱게 갈아 식은 풀과 섞는다."
+        },
+        {
+          "text": "무를 선택한다면 양념 일부와 함께 곱게 갈아 건더기까지 양념에 넣는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "쿡톡 영상 ID 일치 레시피오 0:47, 무 갈아 건더기까지 더함. 2kg 채소당 무 200g."
+        },
+        {
+          "text": "절인 열무와 얼갈이를 깨끗한 물로 세 번 살살 헹구고 체에 받쳐 물기를 뺀다. 채 썬 양파와 쪽파를 더하고 식은 양념을 살살 골고루 버무린다."
+        },
+        {
+          "text": "깨끗한 김치통에 눌러 담되 여유 공간을 남기고 냉장 숙성한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "열무를 세게 문지르지 않고 살살 섞어 풋내와 짓무름을 줄인다."
+        },
+        {
+          "text": "무를 갈아 건더기까지 선택해 시원한 국물 맛을 더한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "쿡톡 영상 ID 일치 레시피오 0:47, 무 갈아 건더기까지 더함. 2kg 채소당 무 200g."
+        },
+        {
+          "text": "믹서용 물 일부를 식힌 멸치육수로 바꾸어 감칠맛을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "A place to find happiness in delicious food 원본 설명에 멸치육수 1컵과 생수 1컵. 기본 믹서물 일부를 식힌 육수로 대체하는 응용."
+        }
+      ],
+      "handling": "원본 10인분의 0.6배를 적용. 절임에는 제시한 소금을 사용하고 헹군다. 풀과 육수는 완전히 식힌 뒤 생채소와 섞고, 더운 날은 바로 냉장(4℃ 이하)하며 서늘한 때에도 길게 상온에 두지 않는다. 신맛이 원하는 수준이 되면 냉장 보관 유지. 깨끗한 도구로 덜고 곰팡이 등 이상이 있으면 폐기. 생선·갑각류·밀 알레르기와 염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yeolmu-mul-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "열무를 주재료로 절이고 과채즙을 거른 붉은 물김치",
+    "rankingMethod": "같은 유형과 원본 조리 근거 확인된 독립 창작자 후보의 공개 색인 조회수 비교. 전체 유튜브 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6uOA8ENsmB4",
+        "author": "요리왕비룡 셰프TV",
+        "creatorId": "요리왕비룡 셰프TV",
+        "title": "소금만으로 절이지마세요! 대박집 열무물김치 이렇게 만들어 정말 맛있어요~",
+        "views": 7145173,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=6uOA8ENsmB4",
+        "videoUrl": "https://www.youtube.com/watch?v=6uOA8ENsmB4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=6uOA8ENsmB4",
+        "primaryRecipeEvidence": "색인 5일 전. 열무 2kg, 절임 물 2L/소금 반컵 30분, 물500ml·밀가루5T 풀, 사과1·배1·무1/4·고춧가루4T·새우젓2T·마늘10·물500ml 갈아 거름. 국물 물2L·소금 반컵·매실청 반컵·소주1컵·까나리액젓1/4컵, 홍고추15·청양고추10·양파2·쪽파1단. 가정용 무알코올로 소주 대신 같은 양 생수.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ScZ7_l4Zopo",
+        "author": "강쉪",
+        "creatorId": "강쉪",
+        "title": "시원한 열무물김치 맛있게 담는법~ 홍고추갈아서 시원 깔끔하게~ [강쉪]",
+        "views": 204244,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ScZ7_l4Zopo",
+        "videoUrl": "https://www.youtube.com/watch?v=ScZ7_l4Zopo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ScZ7_l4Zopo",
+        "primaryRecipeEvidence": "색인 2주 전. 열무 한 단 절임 40분, 부추 한 줌 및 채양파, 과채·젓갈·밥풀 기반 물김치. 부추만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "IZBaB2Em1Bk",
+        "author": "뚝딱Tooktak",
+        "creatorId": "뚝딱Tooktak",
+        "title": "열무물김치 열무 주무르면(치대면) 안 되나요?? 그 진실을 알려드립니다.",
+        "views": 59693,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=IZBaB2Em1Bk",
+        "videoUrl": "https://www.youtube.com/watch?v=IZBaB2Em1Bk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=IZBaB2Em1Bk",
+        "primaryRecipeEvidence": "색인 지난주. 열무 절이고 과채즙 및 보리물 베이스, 다진 마늘·생강을 다시팩에 넣는 팁. 생강 향주머니만 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "60분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "radish",
+            "name": "열무",
+            "quantity": 800,
+            "unit": "g"
+          },
+          {
+            "id": "brine",
+            "name": "물(절임용)",
+            "quantity": 800,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "천일염(절임용)",
+            "quantity": 0.2,
+            "unit": "컵"
+          },
+          {
+            "id": "redchili",
+            "name": "홍고추",
+            "quantity": 6,
+            "unit": "개"
+          },
+          {
+            "id": "greenchili",
+            "name": "청양고추",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.8,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 0.4,
+            "unit": "단"
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 0.4,
+            "unit": "개"
+          },
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 0.4,
+            "unit": "개"
+          },
+          {
+            "id": "white",
+            "name": "무",
+            "quantity": 0.1,
+            "unit": "개"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 4,
+            "unit": "쪽"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": null,
+            "unit": "",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "강쉪 설명의 열무 1단에 부추 한 줌(1/3단) 함께 사용. 원본에서 선택 응용.",
+            "amountText": "작은 한 줌"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": null,
+            "unit": "",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "뚝딱Tooktak 원본 설명에서 다진 마늘과 생강을 다시팩에 넣어 국물을 향긋하게 함. 생강만 선택 응용하고 마늘은 기본대로 갈아 사용.",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "pastewater",
+            "name": "물(풀용)",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "id": "blendwater",
+            "name": "물(믹서용)",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "id": "chili",
+            "name": "굵은 고춧가루",
+            "quantity": 1.6,
+            "unit": "큰술"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 0.8,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "생수(국물용)",
+            "quantity": 872,
+            "unit": "ml"
+          },
+          {
+            "id": "salt2",
+            "name": "천일염(국물용)",
+            "quantity": 0.2,
+            "unit": "컵"
+          },
+          {
+            "id": "plum",
+            "name": "매실액",
+            "quantity": 0.2,
+            "unit": "컵"
+          },
+          {
+            "id": "fish",
+            "name": "까나리액젓",
+            "quantity": 0.1,
+            "unit": "컵"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "풀용 물의 절반에 밀가루를 풀고 나머지 물을 냄비에서 끓인다. 풀어 둔 밀가루물을 부어 중불로 저어 끓여 걸쭉해지면 완전히 식힌다."
+        },
+        {
+          "text": "열무 뿌리의 흙과 상한 잎을 제거하고 깨끗이 씻어 먹기 좋게 자른다. 절임용 물에 천일염을 녹이고 30분 절이되 중간에 가볍게 뒤집는다. 찬물에 헹궈 물기를 뺀다."
+        },
+        {
+          "text": "사과, 배, 무를 잘라 마늘, 굵은 고춧가루, 새우젓, 믹서용 물과 함께 갈고 깨끗한 면보에 걸러 즙을 받는다."
+        },
+        {
+          "text": "국물용 생수에 천일염, 매실액, 까나리액젓을 녹인 다음 과채즙과 식은 밀가루풀을 골고루 섞는다."
+        },
+        {
+          "text": "국물에 생강 향을 원하면 다진 생강을 깨끗한 다시팩에 넣어 담가 두었다가 먹기 전 건진다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "뚝딱Tooktak 원본 설명에서 다진 마늘과 생강을 다시팩에 넣어 국물을 향긋하게 함. 생강만 선택 응용하고 마늘은 기본대로 갈아 사용."
+        },
+        {
+          "text": "홍고추, 청양고추, 양파, 쪽파를 먹기 좋게 썬다."
+        },
+        {
+          "text": "부추를 선택한다면 씻어서 먹기 좋게 자르고 썰어 둔 채소에 더한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "강쉪 설명의 열무 1단에 부추 한 줌(1/3단) 함께 사용. 원본에서 선택 응용."
+        },
+        {
+          "text": "물기 뺀 열무와 손질한 채소에 국물을 붓고 부드럽게 섞는다. 깨끗한 용기에 담아 여유 공간을 남겨 냉장 숙성한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "갈아 낸 과채즙을 면보에 거르면 물김치가 매끄럽다."
+        },
+        {
+          "text": "부추를 선택해 향과 식감을 더한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "강쉪 설명의 열무 1단에 부추 한 줌(1/3단) 함께 사용. 원본에서 선택 응용."
+        },
+        {
+          "text": "생강 향은 다시팩으로 더해 건더기가 국물에 섞이지 않게 한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "뚝딱Tooktak 원본 설명에서 다진 마늘과 생강을 다시팩에 넣어 국물을 향긋하게 함. 생강만 선택 응용하고 마늘은 기본대로 갈아 사용."
+        }
+      ],
+      "handling": "원본 2kg 열무의 0.4배를 6인 반찬 분량으로 환산. 원본 컵 180ml, 숟가락 기준. 소주는 가정용 무알코올로 같은 부피의 생수로 대체(국물용 물 800+72ml). 절임 소금은 헹궈 제거한다. 깨끗한 용기에 채소가 국물에 잠기게 하여 4℃ 이하 냉장 숙성하고 깨끗한 도구로 덜어 먹는다. 더운 날 상온 장시간 숙성 금지. 생선·갑각류·밀 알레르기 및 염분 주의. 국물 양념은 원본 계량을 기준으로 하되 짠 국물을 과량 마시지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pa-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "쪽파 액젓 절임 후 붉은 양념에 버무리는 김치(무채 곁들인 TOP1)",
+    "rankingMethod": "검색 색인 및 원저자 페이지의 공개 조회수 확인된 동일 조리 유형 후보 비교, 전수 순위 아님. 하누리홈쿡은 직접 조리한 독립 영상이며 이영자 방송 수치 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "aAMJlRWNUdY",
+        "author": "김진옥요리가좋다",
+        "creatorId": "김진옥요리가좋다",
+        "title": "파김치에 이것을 넣어 보세요#파김치맛있게담그는법#파김치#쪽파김치",
+        "views": 3146400,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=aAMJlRWNUdY",
+        "videoUrl": "https://www.youtube.com/watch?v=aAMJlRWNUdY",
+        "recipeEvidenceUrl": "https://app.samsungfood.com/recipes/10701935835a2d97d4fa7a09fde233ce649",
+        "primaryRecipeEvidence": "색인 3개월 전 원본 공개 수치. 깐쪽파 1kg·무 300g, 멸치액젓 150ml 절임. 양파 150g·찬밥3T·새우젓3T·배즙100ml·멸치다시마육수100ml·마늘40g를 갈고 생강1/3T·매실청4T·설탕1T·고춧가루 약150g·깨2T. 같은 작성자 Samsung Food 계량 일치 및 30~40분 흰대 액젓 절임, 채 썬 무를 양념에 넣고 절임 액젓을 되섞어 버무리는 과정 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "8s7pgTty-j4",
+        "author": "하누리홈쿡",
+        "creatorId": "하누리홈쿡",
+        "title": "진짜쉽다~이영자표 미니멀 파김치 레시피 #이영자파김치 #이영자쪽파김치 #초간단파김치",
+        "views": 2793354,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=8s7pgTty-j4",
+        "videoUrl": "https://www.youtube.com/watch?v=8s7pgTty-j4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=8s7pgTty-j4",
+        "primaryRecipeEvidence": "색인 2일 전. 이영자표 재료를 직접 응용해 만든 영상으로 양파를 가늘게 썰어 파 사이에 넣는 별도 처리 확인. 방송 원본 조회수로 환산하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "-p_5xjsxESg",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Green onion kimchi (Pa-kimchi: 파김치)",
+        "views": 1294207,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=-p_5xjsxESg",
+        "videoUrl": "https://www.youtube.com/watch?v=-p_5xjsxESg",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/pa-kimchi",
+        "primaryRecipeEvidence": "공식 레시피 자체 게시 영상 조회수(오늘 색인). 파를 젓갈에 절이고 풀·고춧가루·설탕으로 양념; 배합은 본 레시피에 적용하지 않음. 보관 전 파를 소량씩 묶는 처리 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "60분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 800,
+            "unit": "g"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 240,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 120,
+            "unit": "ml"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "rice",
+            "name": "찬밥",
+            "quantity": 2.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 2.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "pear",
+            "name": "배즙",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "stock",
+            "name": "멸치다시마육수",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 32,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "다진 생강",
+            "quantity": 0.267,
+            "unit": "큰술"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 3.2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.8,
+            "unit": "큰술"
+          },
+          {
+            "id": "gochu",
+            "name": "고춧가루",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1.6,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쪽파 뿌리와 시든 잎을 정리해 흐르는 물에 깨끗이 씻고 충분히 물기를 뺀다. 굵은 흰 줄기는 세로로 가른다."
+        },
+        {
+          "text": "쪽파의 흰대에 멸치액젓을 집중적으로 뿌린 뒤 볼을 비스듬히 놓는다. 30~40분 절이며 중간에 뒤집어 준다. 액젓은 버리지 않는다."
+        },
+        {
+          "text": "양파의 일부는 가늘게 채 썰어 마지막에 섞어도 좋다.",
+          "sourceRank": 2,
+          "evidenceNote": "하누리홈쿡 원본 설명에서 얇은 채 양파를 양념에 묻혀 쪽파 사이에 넣음. 기본 양파 일부를 갈지 않고 사용.",
+          "optional": true
+        },
+        {
+          "text": "무는 채 썰고, 양파와 마늘·찬밥·새우젓·배즙·멸치다시마육수를 함께 곱게 간다. 생강·매실청·설탕·고춧가루와 섞고 무채를 넣는다."
+        },
+        {
+          "text": "쪽파를 절이고 남은 액젓과 통깨를 양념에 넣는다. 절인 쪽파에 양념을 골고루 묻힌다. 채 썬 양파를 준비했다면 쪽파 사이에 넣는다."
+        },
+        {
+          "text": "몇 가닥씩 한 끼 분량으로 묶어 깨끗한 김치통에 차례대로 담아두면 편하다.",
+          "sourceRank": 3,
+          "evidenceNote": "Maangchi 공식 레시피에서 파를 조금씩 한 묶음으로 정리해 한 번 꺼낼 분량씩 보관.",
+          "optional": true
+        },
+        {
+          "text": "깨끗한 용기에 눌러 담고 바로 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양파 일부를 얇게 채 썰어 쪽파 사이에 넣으면 아삭한 식감이 살아난다.",
+          "sourceRank": 2,
+          "evidenceNote": "하누리홈쿡 원본 설명에서 얇은 채 양파를 양념에 묻혀 쪽파 사이에 넣음. 기본 양파 일부를 갈지 않고 사용.",
+          "optional": true
+        },
+        {
+          "text": "파를 한 끼 분량씩 묶어 담으면 꺼내기가 쉽다.",
+          "sourceRank": 3,
+          "evidenceNote": "Maangchi 공식 레시피에서 파를 조금씩 한 묶음으로 정리해 한 번 꺼낼 분량씩 보관.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 쪽파 1kg 배합을 기존 앱 4인 가족용 반찬 배치 쪽파 800g에 맞춰 0.8배로 환산했으며, 한 끼에 전량을 먹는 분량은 아니다. 고춧가루는 원본 표기 250ml 약150g을 기준으로 환산. 무는 단맛 있는 제철 무 사용. 깨끗한 용기에 담아 바로 4℃ 이하 냉장 보관하고 곰팡이나 이상 냄새가 나면 폐기한다. 새우·생선 알레르기 확인."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
