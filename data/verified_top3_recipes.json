@@ -41594,5 +41594,1544 @@
       "handling": "40분 조리 외 냉장 시간 필요. 푸딩을 선택했다면 굳히는 시간도 추가. 살균 유제품 사용, 어린 유아에게 사고펄·코코넛 젤리는 주지 않는다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "egg-pudding": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "컵 바닥 캐러멜과 우유·달걀을 냄비 물중탕으로 익힌 에그푸딩",
+    "rankingMethod": "2026-12-30 확인한 캐러멜을 바닥에 먼저 붓고 냄비 중탕하는 원본 후보 중 조회수 순. 거대 오븐 푸딩과 캐러멜을 나중에 얹는 젤라틴 버전 제외. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "N6JZx86OyXM",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "How to Make Custard Pudding (Easy Custard Pudding Recipe | Egg Pudding) | Cooking with Dog",
+        "views": 5956200,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=N6JZx86OyXM",
+        "videoUrl": "https://www.youtube.com/watch?v=N6JZx86OyXM",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/easy-custard-pudding/",
+        "primaryRecipeEvidence": "원본 설명 및 공식 레시피 4개: 달걀 2개, 우유 250ml, 설탕 5큰술; 캐러멜 설탕 4큰술, 물 1큰술, 뜨거운 물 1.5~2큰술; 컵에 무염버터. 낮은 불 물중탕 18~20분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "xOnxJ3nKvRE",
+        "author": "ochikeron",
+        "creatorId": "ochikeron",
+        "title": "How to Make Japanese Purin (Custard Pudding / Crème Caramel Recipe) | OCHIKERON",
+        "views": 1803763,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=xOnxJ3nKvRE",
+        "videoUrl": "https://www.youtube.com/watch?v=xOnxJ3nKvRE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=xOnxJ3nKvRE",
+        "primaryRecipeEvidence": "원본 설명: 불을 끈 뒤 5분간 뜸을 들임. 기본 중탕 시간이 끝난 뒤 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OQ2Aa3z2xJM",
+        "author": "자도르",
+        "creatorId": "자도르",
+        "title": "(No oven) Caramel Custard Pudding / Egg Pudding / Leche Flan",
+        "views": 83948,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OQ2Aa3z2xJM",
+        "videoUrl": "https://www.youtube.com/watch?v=OQ2Aa3z2xJM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OQ2Aa3z2xJM",
+        "primaryRecipeEvidence": "원본 설명: 바닐라 향은 선택이며 달걀 냄새를 덜 느끼게 함; 원본 우유·생크림/노른자의 배합은 섞지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1.5,
+            "unit": "개",
+            "usage": "반 개 등 소수 분량은 달걀을 미리 풀어 필요한 무게만 계량"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 187.5,
+            "unit": "ml"
+          },
+          {
+            "id": "custard-sugar",
+            "name": "설탕(푸딩용)",
+            "quantity": 3.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": null,
+            "unit": "",
+            "amountText": "컵에 바를 만큼",
+            "usage": "컵 안쪽에 얇게 바름"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "원본 설명: 바닐라 향은 선택이며 달걀 냄새를 덜 느끼게 함; 원본 우유·생크림/노른자의 배합은 섞지 않음."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "caramel-sugar",
+            "name": "설탕(캐러멜용)",
+            "quantity": 3.0,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 0.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "hotwater",
+            "name": "뜨거운 물",
+            "quantity": 1.125,
+            "unit": "큰술",
+            "usage": "캐러멜용, 튐 주의; 농도에 따라 약간 조절"
+          },
+          {
+            "id": "bathwater",
+            "name": "중탕 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "컵 높이 절반 정도",
+            "usage": "냄비에만 사용"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "인분 수에 맞는 내열 푸딩 컵 안쪽에 무염버터를 아주 얇게 바른다. 냄비에 캐러멜용 설탕과 물을 넣고 중약불에서 갈색이 날 때까지 녹인다."
+        },
+        {
+          "text": "불을 끄고 얼굴과 손을 멀리한 채 뜨거운 물을 조금씩 더한다. 심하게 튈 수 있으므로 반드시 성인이 한다. 캐러멜을 컵 바닥에 고르게 나눈다."
+        },
+        {
+          "text": "표시된 분량의 달걀을 거품이 나지 않게 풀어 준다. 소수 분량은 미리 풀어 필요한 무게만 계량한다. 우유에 푸딩용 설탕을 넣어 따뜻하게 데워 녹인 뒤 달걀에 조금씩 부으면서 섞는다."
+        },
+        {
+          "text": "달걀 향에 민감하다면 우유 혼합물에 바닐라 익스트랙을 약간 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 바닐라 향은 선택이며 달걀 냄새를 덜 느끼게 함; 원본 우유·생크림/노른자의 배합은 섞지 않음.",
+          "optional": true
+        },
+        {
+          "text": "체에 걸러 컵에 담고 내열 뚜껑 또는 포일로 덮는다. 냄비 바닥에 면행주를 깔아 컵을 놓고 중탕 물을 컵 높이 절반까지 채운다."
+        },
+        {
+          "text": "물은 세게 끓이지 않고 약불로 18~20분 익힌다. 안전하게 가운데 71°C 이상, 묽은 달걀물이 남지 않은 상태가 되어야 한다. 덜 익었다면 약불로 더 익힌다."
+        },
+        {
+          "text": "불을 끈 상태에서 뚜껑을 닫아 5분 정도 뜸을 들일 수 있다. 완전히 익었는지는 별도로 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명: 불을 끈 뒤 5분간 뜸을 들임. 기본 중탕 시간이 끝난 뒤 선택.",
+          "optional": true
+        },
+        {
+          "text": "컵을 조심히 꺼내 잠깐 식힌 다음 냉장고에 2시간 이상 두어 차갑게 굳힌다. 가장자리를 느슨하게 해 접시에 뒤집어 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "설탕이 갈색으로 변하면 불을 끄고 물을 아주 조심히 넣는다."
+        },
+        {
+          "text": "5분 뜸 들이기로 잔열을 사용할 수 있으나 완숙 여부를 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명: 불을 끈 뒤 5분간 뜸을 들임. 기본 중탕 시간이 끝난 뒤 선택.",
+          "optional": true
+        },
+        {
+          "text": "향을 보완하고 싶을 때 바닐라 익스트랙을 소량 선택한다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 바닐라 향은 선택이며 달걀 냄새를 덜 느끼게 함; 원본 우유·생크림/노른자의 배합은 섞지 않음.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 컵 4개 분량의 0.75배로 조정. 중탕 약 18~20분, 조리 약 40분에 냉장 2시간 이상 별도."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gotgam-mari": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "곶감에 볶은 호두를 끼워 말고 얇게 써는 전통 곶감말이",
+    "rankingMethod": "2026-12-30 확인한 곶감과 호두 중심의 원본 후보 중 조회수 순. 크림치즈 원본은 같은 곶감·호두 말이 유형이며 기존 앱에도 치즈 선택이 있어 손질 비법만 사용. 세라 12635회 및 두레생협 1934회 순위 밖. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "E0KudVD-0Ig",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Walnuts wrapped in persimmons (gotgamssam: 곶감쌈)",
+        "views": 293221,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=E0KudVD-0Ig",
+        "videoUrl": "https://www.youtube.com/watch?v=E0KudVD-0Ig",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/gotgamssam",
+        "primaryRecipeEvidence": "공식 페이지 오늘 집계 293221회, 2주 전 원본 색인 293114회. 곶감 2개, 볶은 반쪽 호두 6개; 곶감 펴서 맞닿게 놓고 호두 반쪽 3개씩 맞물려 말고 냉동 후 약 8mm 두께. 너무 건조하면 꿀 조금.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "9mt48v8ZGlQ",
+        "author": "이맘때",
+        "creatorId": "이맘때",
+        "title": "🏵곶감말이 만들기(feat.호두전처리:)｜크림치즈+호두+잣｜간편한 디저트!! 선물용으로 좋아요!! dried persimmon rolls",
+        "views": 132145,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=9mt48v8ZGlQ",
+        "videoUrl": "https://www.youtube.com/watch?v=9mt48v8ZGlQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=9mt48v8ZGlQ",
+        "primaryRecipeEvidence": "원본 설명: 냉동 곶감은 30분 전에 꺼내고 꼭지를 위로 당겨 잘라 과육 손실을 줄임.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "lMoUeinYv7M",
+        "author": "뚝딱Tooktak",
+        "creatorId": "뚝딱Tooktak",
+        "title": "곶감말이 ( 명절 곶감정과, 곶감호두말이 )",
+        "views": 13113,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=lMoUeinYv7M",
+        "videoUrl": "https://www.youtube.com/watch?v=lMoUeinYv7M",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=lMoUeinYv7M",
+        "primaryRecipeEvidence": "원본 설명: 김발과 랩을 함께 사용해 단단히 눌러 모양 잡기, 수정과 곁들이기. 기본 곶감·호두 분량은 TOP1 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "persimmon",
+            "name": "곶감",
+            "quantity": 3.0,
+            "unit": "개",
+            "usage": "부드러운 반건조 곶감"
+          },
+          {
+            "id": "walnut",
+            "name": "볶은 호두 반쪽",
+            "quantity": 9.0,
+            "unit": "개"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true,
+            "usage": "곶감이 너무 마를 때만"
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "냉동 곶감이라면 30분 전에 꺼내 둔다. 꼭지를 살짝 당겨 잘라내면 과육을 더 보존할 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명: 냉동 곶감은 30분 전에 꺼내고 꼭지를 위로 당겨 잘라 과육 손실을 줄임.",
+          "optional": true
+        },
+        {
+          "text": "곶감의 한쪽 면에만 칼집을 넣고 펼쳐 씨와 딱딱한 심을 제거한다. 손질한 곶감을 평평하게 만들고 가장자리를 맞닿게 놓아 한 줄로 만든다. 너무 건조한 경우만 꿀을 얇게 바른다."
+        },
+        {
+          "text": "호두 반쪽을 가능한 만큼 두 줄로 맞물려 올린다. 남는 반쪽은 중앙에 끼운다. 곶감으로 감싸면서 빈틈 없이 말아준다."
+        },
+        {
+          "text": "한꺼번에 여러 개를 만들거나 손으로 모양을 잡기 어렵다면 식품용 랩을 깐 김발로 둘러 눌러 단단하게 만든다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 김발과 랩을 함께 사용해 단단히 눌러 모양 잡기, 수정과 곁들이기. 기본 곶감·호두 분량은 TOP1 유지.",
+          "optional": true
+        },
+        {
+          "text": "랩으로 싸서 눌러 모양을 잡은 뒤 냉동실에 넣는다. 썰 수 있을 정도로 단단해지면 랩을 벗기고 약 8mm 두께로 썬다. 딱딱하게 언 채 먹지 않고 먹기 직전 부드럽게 해동한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반쪽 호두를 서로 맞물리게 넣으면 아름다운 단면이 생긴다."
+        },
+        {
+          "text": "냉동 곶감을 미리 꺼내 손질하고 꼭지를 잡아당겨 과육 손실을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명: 냉동 곶감은 30분 전에 꺼내고 꼭지를 위로 당겨 잘라 과육 손실을 줄임.",
+          "optional": true
+        },
+        {
+          "text": "김발과 랩으로 고르게 압착하면 원통 모양이 잡힌다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 설명: 김발과 랩을 함께 사용해 단단히 눌러 모양 잡기, 수정과 곁들이기. 기본 곶감·호두 분량은 TOP1 유지.",
+          "optional": true
+        }
+      ],
+      "handling": "3인 간식으로 원본(곶감 2개, 호두 반쪽 6개)을 1.5배 조정. 손질 약 15분, 해동·냉동 시간 별도."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "patjuk": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "팥을 체에 거르고 찹쌀 새알심을 넣는 동지 팥죽",
+    "rankingMethod": "2026-12-30 확인한 원본 세 창작자의 관측 조회수 순. 유튜브 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "zU4KpvG_a1I",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Red Bean Porridge (Patjuk: 팥죽)",
+        "views": 778949,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=zU4KpvG_a1I",
+        "videoUrl": "https://www.youtube.com/watch?v=zU4KpvG_a1I",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/dongji-patjuk",
+        "primaryRecipeEvidence": "공식 레시피 4인: 팥 1컵·물 10컵(일반 냄비), 찹쌀가루 2컵(새알심)+1/2컵(풀)+1큰술(덧가루), 새알심 끓는 물 1컵, 풀 물 1컵, 새알심 소금 1/2작은술·설탕 1큰술, 죽 소금 2작은술. 3인으로 3/4 배합 조정.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "oyCxicLybpM",
+        "author": "엄마의집밥",
+        "creatorId": "엄마의집밥",
+        "title": "동지 팥죽 만드는법 전통방식으로 새알심 팥죽 만들기",
+        "views": 424353,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=oyCxicLybpM",
+        "videoUrl": "https://www.youtube.com/watch?v=oyCxicLybpM",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=oyCxicLybpM",
+        "primaryRecipeEvidence": "엄마의집밥 원본 설명: 팥 5~7분 데친 첫 물을 버리기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "JYcEHIXK44M",
+        "author": "조리사 엄마 집밥",
+        "creatorId": "조리사 엄마 집밥",
+        "title": "동지 팥죽 구수하게｜쓴맛 없고 새알 안 퍼지는 비법",
+        "views": 187245,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=JYcEHIXK44M",
+        "videoUrl": "https://www.youtube.com/watch?v=JYcEHIXK44M",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/JYcEHIXK44M",
+        "primaryRecipeEvidence": "조리사 엄마 집밥 원본 기록: 삶은 팥 중 일부를 통팥으로 따로 덜어 두기 (원본 마른팥 3컵 중 익힌 팥 1컵).",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "180분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beans",
+            "name": "마른 팥",
+            "quantity": 0.75,
+            "unit": "컵",
+            "usage": "씻어 골라내기"
+          },
+          {
+            "id": "water",
+            "name": "삶는 물",
+            "quantity": 7.5,
+            "unit": "컵",
+            "usage": "팥 삶기, 거른 팥물은 1인분당 약 2컵 목표"
+          },
+          {
+            "id": "flour",
+            "name": "찹쌀가루",
+            "quantity": 1.5,
+            "unit": "컵",
+            "usage": "새알심 반죽용"
+          },
+          {
+            "id": "hotwater",
+            "name": "뜨거운 물",
+            "quantity": 0.75,
+            "unit": "컵",
+            "usage": "새알심 반죽용, 조금씩 붓기"
+          },
+          {
+            "id": "slurryflour",
+            "name": "찹쌀가루",
+            "quantity": 0.375,
+            "unit": "컵",
+            "usage": "농도용 찹쌀 풀"
+          },
+          {
+            "id": "slurrywater",
+            "name": "풀 물",
+            "quantity": 0.75,
+            "unit": "컵",
+            "usage": "찹쌀 풀에 넣기"
+          },
+          {
+            "id": "dustflour",
+            "name": "찹쌀가루",
+            "quantity": 0.75,
+            "unit": "큰술",
+            "usage": "새알심 덧가루"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "doughsalt",
+            "name": "새알심 소금",
+            "quantity": 0.375,
+            "unit": "작은술",
+            "usage": ""
+          },
+          {
+            "id": "doughsugar",
+            "name": "새알심 설탕",
+            "quantity": 0.75,
+            "unit": "큰술",
+            "usage": ""
+          },
+          {
+            "id": "salt",
+            "name": "팥죽 소금",
+            "quantity": 1.5,
+            "unit": "작은술",
+            "usage": "간 보며 조금씩"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": null,
+            "unit": "",
+            "usage": "먹을 때 기호에 따라",
+            "amountText": "기호껏",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "팥을 씻어 돌이나 상한 알을 골라낸다. 첫물 데치기는 선택 사항이다."
+        },
+        {
+          "text": "떫은맛을 줄이고 싶으면 별도의 충분한 물에 팥을 5~7분 데쳐 그 물을 버리고 새로 계량한 삶는 물을 넣는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "엄마의집밥 원본 설명: 팥 5~7분 데친 첫 물을 버리기."
+        },
+        {
+          "text": "팥과 삶는 물을 냄비에 넣어 중강불에서 30분, 약불에서 90분 정도 푹 삶는다. 넘침과 물 마름을 확인하고 필요한 경우 뜨거운 물을 보충한다. 팥이 손쉽게 으깨질 만큼 익으면 20~30분 식힌다."
+        },
+        {
+          "text": "통팥 식감을 좋아하면 잘 익힌 팥 일부를 덜어 두고 마지막에 다시 넣는다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "조리사 엄마 집밥 원본 기록: 삶은 팥 중 일부를 통팥으로 따로 덜어 두기 (원본 마른팥 3컵 중 익힌 팥 1컵)."
+        },
+        {
+          "text": "삶은 팥을 체에 눌러 내리고 팥 삶은 물과 섞는다. 거른 팥물은 1인분당 약 2컵이 되도록 농도를 조절한다."
+        },
+        {
+          "text": "새알심용 찹쌀가루·소금·설탕에 뜨거운 물을 조금씩 넣어 주걱으로 섞고, 손으로 만져도 안전하게 식으면 매끈해질 때까지 반죽한다. 덮어 20분 두었다 다시 치대 작고 둥글게 만들고 덧가루를 묻힌다."
+        },
+        {
+          "text": "팥물을 끓이며 새알심을 넣고 8~10분 저어 익힌다. 속까지 잘 익었는지 확인한다. 찹쌀 풀은 따로 고르게 풀어 넣고 저으며 다시 끓인다. 통팥을 덜어 두었다면 이때 섞는다."
+        },
+        {
+          "text": "팥죽용 소금을 조금씩 넣어 간을 보고 그릇에 담는다. 설탕은 먹을 때 기호에 맞게 넣고, 남은 죽은 얕은 용기에 나누어 신속히 식혀 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "새알심 반죽은 안전한 온도로 식힌 뒤 두 번 치대고, 죽의 농도는 별도의 찹쌀 풀로 맞춘다."
+        },
+        {
+          "text": "첫 데친 물을 버리고 새 물로 삶는 방법은 떫은맛이 걱정될 때 선택한다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "엄마의집밥 원본 설명: 팥 5~7분 데친 첫 물을 버리기."
+        },
+        {
+          "text": "익힌 통팥을 일부 남겨 마지막에 섞으면 부드러운 죽과 다른 씹는 식감을 낼 수 있다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "조리사 엄마 집밥 원본 기록: 삶은 팥 중 일부를 통팥으로 따로 덜어 두기 (원본 마른팥 3컵 중 익힌 팥 1컵)."
+        }
+      ],
+      "handling": "팥이 충분히 익을 때까지 삶고, 끓는 팥죽이 튀지 않도록 약불로 줄여 저어준다. 어린이와 노인은 새알심을 작게 잘라 먹고 남은 죽은 장시간 실온에 두지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "sujeonggwa": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "곶감·생강·계피·잣 전통 수정과",
+    "rankingMethod": "확인된 전통 수정과 3개 후보 중 명시 조회순. 조회가 확인되지 않은 딸을 위한 레시피는 제외. 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "TEXQko6yBg0",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Korean dessert (Sujeonggwa: 수정과)",
+        "views": 242005,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=TEXQko6yBg0",
+        "videoUrl": "https://www.youtube.com/watch?v=TEXQko6yBg0",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/sujeonggwa",
+        "primaryRecipeEvidence": "Maangchi 공식 사이트 직접 연결 조회수 및 4~5인분: 곶감4~5, 계피5대, 생강 반 컵, 설탕1컵, 물7.5~8컵, 잣 적당량. 강불20분+중불25분, 설탕 녹이고 식힌 뒤 여과, 곶감 넣어 12시간 이상 냉장.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "npe2IqGu0i0",
+        "author": "엄마의집밥",
+        "creatorId": "엄마의집밥",
+        "title": "수정과 만드는법 끓이는 방법만 바꿔도 맛 차이가 이렇게 다릅니다",
+        "views": 124702,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=npe2IqGu0i0",
+        "videoUrl": "https://www.youtube.com/watch?v=npe2IqGu0i0",
+        "recipeEvidenceUrl": "https://recicue.com/recipes/npe2IqGu0i0",
+        "primaryRecipeEvidence": "엄마의집밥 원본 재료 대추 10개(60g)/물 3L 및 레시큐의 생강·계피 개별 40분 추출. TOP1 물 7.5컵 규모에는 대추 약 6개, 별도 우림은 기존 한 냄비 방식 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "730hXbiby_8",
+        "author": "최주부",
+        "creatorId": "최주부",
+        "title": "수정과 만들기, 건강하고 맛있게 만드는법!",
+        "views": 34292,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=730hXbiby_8",
+        "videoUrl": "https://www.youtube.com/watch?v=730hXbiby_8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=730hXbiby_8",
+        "primaryRecipeEvidence": "최주부 원본 설명: 곶감은 냉동하여 썰면 모양이 고르게 잡힌다. 차갑게 보관된 곶감은 필요한 만큼 꺼내 장식용으로 썬다.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "780분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cinnamon",
+            "name": "통계피",
+            "quantity": 5,
+            "unit": "대"
+          },
+          {
+            "id": "ginger",
+            "name": "편 생강",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 7.5,
+            "unit": "컵"
+          },
+          {
+            "id": "persimmon",
+            "name": "곶감",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "pine",
+            "name": "잣",
+            "quantity": null,
+            "unit": "",
+            "amountText": "그릇마다 조금"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "컵"
+          },
+          {
+            "id": "dates",
+            "name": "대추",
+            "quantity": 6,
+            "unit": "개",
+            "sourceRank": 2,
+            "evidenceNote": "엄마의집밥 원본 재료 대추 10개(60g)/물 3L 및 레시큐의 생강·계피 개별 40분 추출. TOP1 물 7.5컵 규모에는 대추 약 6개, 별도 우림은 기존 한 냄비 방식 대신 선택.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "생강 껍질을 벗겨 편으로 썰고 통계피는 깨끗이 헹군다. 곶감은 꼭지를 제거하고 씻어 둔다."
+        },
+        {
+          "text": "생강·계피를 함께 우릴지 다음 별도 우림 방식으로 할지 선택한다. 기본은 물에 생강과 계피를 함께 넣고 센불 20분, 중불 25분 끓인다."
+        },
+        {
+          "text": "별도 우림을 선택했다면 생강과 통계피를 각 냄비에 넣고 물을 반씩 나눠 약 40분 우리고 합친다. 대추도 씻어 생강 쪽에 함께 우린다. 기본 방식과 중복해 끓이지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "엄마의집밥 원본 재료 대추 10개(60g)/물 3L 및 레시큐의 생강·계피 개별 40분 추출. TOP1 물 7.5컵 규모에는 대추 약 6개, 별도 우림은 기존 한 냄비 방식 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "액에 설탕을 넣고 녹인 뒤 식힌다. 체로 생강, 계피와 대추(사용한 경우)를 건진다."
+        },
+        {
+          "text": "깨끗한 용기에 담고 일반 곶감 또는 다음 곶감 모양 내기 방법 중 한 가지를 선택해 냉장한다."
+        },
+        {
+          "text": "모양을 살리려면 띄울 곶감 일부를 따로 냉동했다 살짝 해동하여 예쁘게 썬다.",
+          "sourceRank": 3,
+          "evidenceNote": "최주부 원본 설명: 곶감은 냉동하여 썰면 모양이 고르게 잡힌다. 차갑게 보관된 곶감은 필요한 만큼 꺼내 장식용으로 썬다.",
+          "optional": true
+        },
+        {
+          "text": "곶감을 넣은 수정과를 냉장고에서 12시간 이상 차게 두었다 잣을 조금 띄워 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "생강과 계피 향을 충분히 우린 뒤 설탕을 녹이고 차게 숙성한다."
+        },
+        {
+          "text": "계피와 생강을 별도로 우려 대추 향을 더하는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "엄마의집밥 원본 재료 대추 10개(60g)/물 3L 및 레시큐의 생강·계피 개별 40분 추출. TOP1 물 7.5컵 규모에는 대추 약 6개, 별도 우림은 기존 한 냄비 방식 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "곶감 장식은 냉동하여 모양을 잡고 썬다.",
+          "sourceRank": 3,
+          "evidenceNote": "최주부 원본 설명: 곶감은 냉동하여 썰면 모양이 고르게 잡힌다. 차갑게 보관된 곶감은 필요한 만큼 꺼내 장식용으로 썬다.",
+          "optional": true
+        }
+      ],
+      "handling": "냉장 숙성 포함. 실온 장시간 방치를 피하고 소분해 냉장한다. 뜨거운 물과 칼은 성인이 다룬다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "milk-bread": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "우유·버터·이스트 직접반죽 식빵",
+    "rankingMethod": "버터와 우유가 실제 반죽에 포함된 직접반죽 식빵 확인 후보에서 조회수순. 무버터 반죽/탕종/모닝빵 제외. 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "X1vSF67A7lg",
+        "author": "Savor Easy",
+        "creatorId": "Savor Easy",
+        "title": "How To Make A Super Soft Milk Bread Loaf | Easy To Make",
+        "views": 7307865,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=X1vSF67A7lg",
+        "videoUrl": "https://www.youtube.com/watch?v=X1vSF67A7lg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=X1vSF67A7lg",
+        "primaryRecipeEvidence": "원본 설명: 우유236ml, 설탕10g+50g, 활성 건조이스트2t, 중력분375g+치대기용1/3~1/2컵, 소금5g, 달걀1, 버터75g, 식용유2T, 달걀1+우유1T 표면용. 10분 효모, 10분 치대기, 약60분 1차, 2등분 한쪽 3롤, 2차 후 180℃18~20분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "rLec1qGY8l0",
+        "author": "Kimiya Lim",
+        "creatorId": "Kimiya Lim",
+        "title": "How To Make A Super Soft Milk Bread Loaf",
+        "views": 3976388,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=rLec1qGY8l0",
+        "videoUrl": "https://www.youtube.com/watch?v=rLec1qGY8l0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=rLec1qGY8l0",
+        "primaryRecipeEvidence": "Kimiya Lim 원본 배합에는 강력분220g당 분유1큰술. TOP1 375g(+덧가루)에 1.5~1.7큰술 선택으로 가정용 근사 조정.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mPbMUD8yp3U",
+        "author": "Kkuume 꾸움",
+        "creatorId": "Kkuume 꾸움",
+        "title": "Faster Milk Loaf/Whole Wheat Loaf Bread",
+        "views": 256067,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=mPbMUD8yp3U",
+        "videoUrl": "https://www.youtube.com/watch?v=mPbMUD8yp3U",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=mPbMUD8yp3U",
+        "primaryRecipeEvidence": "꾸움 원본 설명: 글루텐 형성에는 버터를 초반이 아니라 반죽이 형성된 후 넣는 편이 유리. TOP1의 녹인 버터 초기 첨가 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 375,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "미지근한 우유",
+            "quantity": 236,
+            "unit": "ml"
+          },
+          {
+            "id": "yeast",
+            "name": "활성 드라이이스트",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "butter",
+            "name": "녹인 버터",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "dust",
+            "name": "덧밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "치대기용 1/3~1/2컵 범위에서 필요한 만큼"
+          },
+          {
+            "id": "powder",
+            "name": "분유",
+            "quantity": 1.5,
+            "unit": "큰술",
+            "sourceRank": 2,
+            "evidenceNote": "Kimiya Lim 원본 배합에는 강력분220g당 분유1큰술. TOP1 375g(+덧가루)에 1.5~1.7큰술 선택으로 가정용 근사 조정.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "wash-egg",
+            "name": "달걀물용 달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "wash-milk",
+            "name": "달걀물용 우유",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "미지근한 우유에 재료 설탕 일부(약 1/6)와 활성 드라이이스트를 섞고 10분 가량 두어 거품이 생기는지 확인한다."
+        },
+        {
+          "text": "분유를 선택했다면 본 반죽을 시작하기 전에 밀가루에 섞어 둔다.",
+          "sourceRank": 2,
+          "evidenceNote": "Kimiya Lim 원본 배합에는 강력분220g당 분유1큰술. TOP1 375g(+덧가루)에 1.5~1.7큰술 선택으로 가정용 근사 조정.",
+          "optional": true
+        },
+        {
+          "text": "밀가루, 남은 설탕, 소금에 달걀과 이스트 혼합물을 섞는다. 기본은 녹인 버터까지 함께 넣는다. 버터를 늦게 넣는 방법을 택했다면 지금 반죽에는 버터를 넣지 않는다."
+        },
+        {
+          "text": "버터를 처음부터 섞지 않고 반죽이 한 덩어리가 된 후 넣어 매끄럽게 치댄다.",
+          "sourceRank": 3,
+          "evidenceNote": "꾸움 원본 설명: 글루텐 형성에는 버터를 초반이 아니라 반죽이 형성된 후 넣는 편이 유리. TOP1의 녹인 버터 초기 첨가 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "덧밀가루를 조금씩 뿌리고 손에는 식용유 일부를 발라 약 10분간 매끄럽고 탄력이 생길 때까지 치댄다. 기름 바른 볼에 덮어 1시간가량 두 배가 되도록 발효한다."
+        },
+        {
+          "text": "가스를 빼고 먹을 양과 틀 크기에 맞춰 나눈다. 기준 배합은 작은 식빵 두 개 분량: 두 덩어리로 나누어 한 덩어리는 통식빵, 다른 덩어리는 3개로 나누어 밀고 돌돌 말아 틀에 넣는다."
+        },
+        {
+          "text": "식빵틀에 기름을 얇게 바르고 유산지를 깐 뒤 반죽을 넣고 덮어 2차 발효한다. 충분히 부풀면 오븐을 180℃로 15분 예열한다."
+        },
+        {
+          "text": "달걀물용 달걀과 우유를 섞어 발효가 끝난 표면에 가볍게 바른 뒤 180℃에서 18~20분 굽는다. 표면이 노릇하고 속까지 익으면 식힘망에 식힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "이스트 활성과 1차 발효 두 배를 확인하고 충분히 성형한다."
+        },
+        {
+          "text": "분유를 가루 재료에 함께 섞어 우유 향을 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Kimiya Lim 원본 배합에는 강력분220g당 분유1큰술. TOP1 375g(+덧가루)에 1.5~1.7큰술 선택으로 가정용 근사 조정.",
+          "optional": true
+        },
+        {
+          "text": "버터를 뒤에 넣어 식빵 결이 형성되기 쉽게 하는 방법.",
+          "sourceRank": 3,
+          "evidenceNote": "꾸움 원본 설명: 글루텐 형성에는 버터를 초반이 아니라 반죽이 형성된 후 넣는 편이 유리. TOP1의 녹인 버터 초기 첨가 대신 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "6인분은 기준 배합으로 만든 작은 식빵 2개를 나누어 먹는 분량. 2차 발효는 부피를 기준으로 하며 시간은 환경에 따라 다름. 오븐은 성인이 사용."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "baguette": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "강력분·물·소금·이스트 직접 반죽 바게트",
+    "rankingMethod": "일치 확인된 직접 이스트 바게트 후보 3개 조회 순. Mr Baguette는 8~10시간 배합은 제외하고 공기 보존 팁만. 전체 영상 순위를 주장하지 않음.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "m08i8oXpFB0",
+        "author": "John Kirkwood",
+        "creatorId": "John Kirkwood",
+        "title": "How to make French Baguettes at home",
+        "views": 20574221,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=m08i8oXpFB0",
+        "videoUrl": "https://www.youtube.com/watch?v=m08i8oXpFB0",
+        "recipeEvidenceUrl": "https://www.profoodhomemade.com/recipes/beautiful-french-baguette",
+        "primaryRecipeEvidence": "2026-12-20 DigitalCreators 조회 집계. 창작자 사이트 700g 강력분, 물 520g, 소금 8g, 이스트 2g; 45분씩 4회, 15분 휴지, 20+10~12분 최종발효, 220℃ 16~20분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Z-husjZkxHw",
+        "author": "Mr Baguette",
+        "creatorId": "Mr Baguette",
+        "title": "The 5 minute baguette",
+        "views": 4921281,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Z-husjZkxHw",
+        "videoUrl": "https://www.youtube.com/watch?v=Z-husjZkxHw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Z-husjZkxHw",
+        "primaryRecipeEvidence": "Mr Baguette 원본 설명: 반죽을 누르지 않고 스크레이퍼로 나눠 공기를 보존하며 길게 늘인다. 긴 하룻밤 발효 배합은 채택하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "5FR__Gt0CSo",
+        "author": "Brian Lagerstrom",
+        "creatorId": "Brian Lagerstrom",
+        "title": "The Easiest Actually Good Baguette You Can Make at Home",
+        "views": 1840600,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=5FR__Gt0CSo",
+        "videoUrl": "https://www.youtube.com/watch?v=5FR__Gt0CSo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=5FR__Gt0CSo",
+        "primaryRecipeEvidence": "Brian Lagerstrom 원본 설명: 내열 금속 포일 팬으로 덮어 굽고 15분 후 덮개를 제거하여 수증기를 유지. TOP1 시간·온도 유지, 별도 물 팬 방식 대신 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "260분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 700,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 520,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 8,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 2,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "dust",
+            "name": "덧밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "작업대에 뿌릴 만큼"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "반죽 덮개·팬에 얇게 바를 만큼"
+          },
+          {
+            "id": "steam",
+            "name": "스팀용 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "내열 금속 물받이용"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "강력분, 소금, 이스트를 섞고 물을 붓는다. 주걱으로 가루가 사라질 만큼 섞어 끈적한 반죽을 만든 뒤 덮는다."
+        },
+        {
+          "text": "45분 두었다가 젖은 손으로 반죽을 5~6회 접는다. 이 과정을 세 번 더 반복하여 총 네 차례 45분씩 숙성한다."
+        },
+        {
+          "text": "덧밀가루를 뿌린 작업대에 반죽을 옮겨 같은 크기로 나눈다. 짧게 예비 성형하고 기름을 얇게 바른 덮개를 씌워 15분 휴지한다."
+        },
+        {
+          "text": "스크레이퍼로 반죽을 자르고, 가스가 지나치게 빠지지 않도록 누르지 말고 부드럽게 늘려 성형한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mr Baguette 원본 설명: 반죽을 누르지 않고 스크레이퍼로 나눠 공기를 보존하며 길게 늘인다. 긴 하룻밤 발효 배합은 채택하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "먹을 인원에 맞춘 반죽을 길다랗게 성형하고 가루를 뿌린 깨끗한 발효 천 위에 둔다. 20분 발효하고 오븐을 220℃로 예열하는 동안 10~12분 더 발효한다."
+        },
+        {
+          "text": "기름 바른 금속 팬에 옮기고 표면에 물을 가볍게 분무한 뒤 칼집을 낸다. 기본 스팀 물받이 방식 또는 다음 금속 덮개 방식 중 하나를 먼저 선택한다. 기본 방식은 오븐에 사용 가능한 금속 용기에 뜨거운 물을 넣고 제조사 지침에 따라 아래칸에 놓아 220℃에서 16~20분 노릇하게 굽는 것이다."
+        },
+        {
+          "text": "덮개 방식을 선택했다면 스팀 물받이 없이 반죽 위를 오븐용 금속 포일 팬으로 덮어 220℃에서 굽는다. 15분 후 오븐 장갑으로 덮개를 조심히 제거하고 남은 시간 굽는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Brian Lagerstrom 원본 설명: 내열 금속 포일 팬으로 덮어 굽고 15분 후 덮개를 제거하여 수증기를 유지. TOP1 시간·온도 유지, 별도 물 팬 방식 대신 선택.",
+          "optional": true
+        },
+        {
+          "text": "껍질이 노릇하고 속까지 익으면 식힘망으로 옮겨 충분히 식힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "45분씩 네 차례 휴지와 접기로 반죽의 조직을 만든다."
+        },
+        {
+          "text": "성형할 때 반죽을 짓누르지 않아 기포를 보존한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Mr Baguette 원본 설명: 반죽을 누르지 않고 스크레이퍼로 나눠 공기를 보존하며 길게 늘인다. 긴 하룻밤 발효 배합은 채택하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "내열 금속 포일 덮개로 스팀을 만드는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Brian Lagerstrom 원본 설명: 내열 금속 포일 팬으로 덮어 굽고 15분 후 덮개를 제거하여 수증기를 유지. TOP1 시간·온도 유지, 별도 물 팬 방식 대신 선택.",
+          "optional": true
+        }
+      ],
+      "handling": "발효·휴지 포함. 오븐 예열·칼집·뜨거운 물과 덮개는 성인만. 뜨거운 유리나 오븐 내부 열선에 물을 뿌리지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "croissant": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "버터층을 접어 만드는 기본 수제 크루아상",
+    "rankingMethod": "동일한 직접 반죽·버터 시트 접기 방식의 조사 확인 후보 TOP3, 전체 유튜브 순위 아님. TOP3 Filmot 표시 반올림 값.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "hJxaVD6eAtc",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "How To Make Proper Croissants Completely By Hand",
+        "views": 11822008,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=hJxaVD6eAtc",
+        "videoUrl": "https://www.youtube.com/watch?v=hJxaVD6eAtc",
+        "recipeEvidenceUrl": "https://www.joshuaweissman.com/recipes/best-croissant-recipe",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 작성자 레시피 6개, 물130g/이스트6g/강력분250g/설탕30g/소금5g/노른자18g/반죽버터25g/접기138g/달걀물1개. 냉장 숙성 12h 이상, 4절·3절 접기 사이 냉장 1h, 25℃ 2h 발효, 일반오븐 204℃ 15~20분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "vpwY3nmLLaA",
+        "author": "NYT Cooking",
+        "creatorId": "NYT Cooking",
+        "title": "Make Perfect Croissants With Claire Saffitz | Try This at Home | NYT Cooking",
+        "views": 5904265,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=vpwY3nmLLaA",
+        "videoUrl": "https://www.youtube.com/watch?v=vpwY3nmLLaA",
+        "recipeEvidenceUrl": "https://pickscribe.com/v/vpwY3nmLLaA/",
+        "primaryRecipeEvidence": "유튜브 검색 색인 수일 전. 동일 영상 자막 14분 이후: 끓어오른 물 담은 팬을 전원 끈 오븐 안에 먼저 두어 식으면서 습한 발효 환경을 조성.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "g5WJsdgpePg",
+        "author": "HNC Kitchen",
+        "creatorId": "HNC Kitchen",
+        "title": "Beautiful Croissant Easy Recipe With 27 Layers [Subtitles] HNC Kitchen",
+        "views": 26300,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://filmot.com/sidebyside/g5WJsdgpePg/en/en/English/English/Beautiful%2BCroissant%2BEasy%2BRecipe%2BWith%2B27%2BLayers%2B%5BSubtitles%5D%2BHNC%2BKitchen",
+        "videoUrl": "https://www.youtube.com/watch?v=g5WJsdgpePg",
+        "recipeEvidenceUrl": "https://filmot.com/sidebyside/g5WJsdgpePg/en/en/English/English/Beautiful%2BCroissant%2BEasy%2BRecipe%2BWith%2B27%2BLayers%2B%5BSubtitles%5D%2BHNC%2BKitchen",
+        "primaryRecipeEvidence": "Filmot 26.3K 표시(반올림 수치). 동일 영상 자막에서 plain croissant에 선택적으로 슈가파우더를 뿌림. 정량 미표시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "1220~1820분",
+      "difficulty": "어려움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 166.67,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 86.67,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 4,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 3.33,
+            "unit": "g"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀노른자",
+            "quantity": 12,
+            "unit": "g"
+          },
+          {
+            "id": "butter_dough",
+            "name": "무염버터",
+            "quantity": 16.67,
+            "unit": "g",
+            "usage": "반죽용"
+          },
+          {
+            "id": "butter_sheet",
+            "name": "무염버터",
+            "quantity": 92,
+            "unit": "g",
+            "usage": "접기용"
+          },
+          {
+            "id": "egg",
+            "name": "풀어 놓은 달걀",
+            "quantity": 0.67,
+            "unit": "개",
+            "usage": "표면 바르기용"
+          },
+          {
+            "id": "dust_flour",
+            "name": "덧가루용 강력분",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "powder",
+            "name": "슈가파우더",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "Filmot 26.3K 표시(반올림 수치). 동일 영상 자막에서 plain croissant에 선택적으로 슈가파우더를 뿌림. 정량 미표시."
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "미지근한 물에 이스트를 풀어 10분 둔다. 강력분에 설탕과 소금을 섞고, 이스트 물·노른자·녹여 식힌 반죽용 버터를 넣어 날가루 없이 섞는다. 반죽을 짧게 치대 매끈해지면 덮어 냉장 10분 휴지한다."
+        },
+        {
+          "text": "반죽의 네 방향을 당겨 가운데로 접고 10분 냉장한다. 한 번 더 반복한 다음 냉장 25분 후 평평한 사각으로 밀고 밀봉해 냉장고에서 12시간 이상 숙성한다."
+        },
+        {
+          "text": "접기용 버터는 종이 사이에서 밀어 균일한 사각 시트로 만들고 15~25분 냉장한다. 반죽을 펼쳐 버터를 감싼 뒤 접합부를 완전히 닫는다."
+        },
+        {
+          "text": "반죽을 길게 밀어 한쪽은 전체 길이의 3/4, 맞은쪽은 1/4이 되게 접어 맞붙인 뒤 반으로 접고 밀봉해 1시간 냉장한다. 방향을 90도 돌려 다시 길게 민 후 3등분 접고 1시간 이상 냉장한다."
+        },
+        {
+          "text": "반죽을 약 6mm 두께로 고르게 밀어 긴 삼각형으로 나눈다. 넓은 쪽부터 말고 끝이 아래로 오게 팬에 얹은 뒤 달걀물을 얇게 바른다."
+        },
+        {
+          "text": "전원을 끈 오븐 안에 뜨거운 물 담은 내열 팬을 먼저 넣고 온도가 식어 25℃ 정도가 될 때 반죽을 들여보내면 습한 발효 환경을 만들 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 수일 전. 동일 영상 자막 14분 이후: 끓어오른 물 담은 팬을 전원 끈 오븐 안에 먼저 두어 식으면서 습한 발효 환경을 조성.",
+          "optional": true
+        },
+        {
+          "text": "25℃ 전후에서 약 2시간 발효해 통통하고 흔들리는 정도를 확인한다. 27℃를 넘지 않도록 하고 달걀물을 한 번 더 살짝 바른다."
+        },
+        {
+          "text": "일반 오븐을 204℃로 예열하고 15~20분 노릇하게 굽는다. 식힘망에서 충분히 식힌다."
+        },
+        {
+          "text": "원한다면 식힌 크루아상에 슈가파우더를 살짝 뿌린다.",
+          "sourceRank": 3,
+          "evidenceNote": "Filmot 26.3K 표시(반올림 수치). 동일 영상 자막에서 plain croissant에 선택적으로 슈가파우더를 뿌림. 정량 미표시.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "접는 동안 반죽이 뻣뻣하거나 버터가 스며들면 30분 냉장해 두 층을 유지한다."
+        },
+        {
+          "text": "발효용 오븐에 내열 팬의 따뜻한 물로 습도를 조성한다. 온도를 25℃로 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 수일 전. 동일 영상 자막 14분 이후: 끓어오른 물 담은 팬을 전원 끈 오븐 안에 먼저 두어 식으면서 습한 발효 환경을 조성.",
+          "optional": true
+        },
+        {
+          "text": "식힌 빵에 슈가파우더를 가볍게 뿌릴 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "Filmot 26.3K 표시(반올림 수치). 동일 영상 자막에서 plain croissant에 선택적으로 슈가파우더를 뿌림. 정량 미표시.",
+          "optional": true
+        }
+      ],
+      "handling": "뜨거운 오븐과 뜨거운 물은 성인이 다룬다. 발효 시간은 반죽 상태에 맞춰 조절하며 치대거나 접을 때 버터가 녹지 않게 한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "salt-bread": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "차가운 가염버터가 들어간 기본 소금빵",
+    "rankingMethod": "동일한 버터 충전식 소금빵의 조사 확인 후보 TOP3. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "LlFBwh0gnNE",
+        "author": "The moody bakery club (더 무디 베이커리 클럽)",
+        "creatorId": "The moody bakery club (더 무디 베이커리 클럽)",
+        "title": "치즈인줄? 소금빵 50번 넘게 만들어보고 정착한 쫄깃한 소금빵 레시피 / how to make salted butter rolls",
+        "views": 566216,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/LlFBwh0gnNE",
+        "videoUrl": "https://www.youtube.com/watch?v=LlFBwh0gnNE",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/LlFBwh0gnNE",
+        "primaryRecipeEvidence": "allsnsrank 12/28 수집 원본 설명 복제. 7개: 물130, 이스트3, 강력175, 박력25, 설탕12, 소금4, 분유10, 무염버터12, 가염버터49g. 반죽 8+3분, 발효60분, 휴지20분, 성형 후 50분, 물분무와 펄솔트, 예열 200℃ 13분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "DksCKiwO-Cg",
+        "author": "Sunday Baking",
+        "creatorId": "Sunday Baking",
+        "title": "Famous Japanese Salted Butter Roll (Shio Pan) | 진짜 맛있는 소금빵 레시피 (시오빵)",
+        "views": 51840,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=DksCKiwO-Cg",
+        "videoUrl": "https://www.youtube.com/watch?v=DksCKiwO-Cg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=DksCKiwO-Cg",
+        "primaryRecipeEvidence": "유튜브 검색 색인 4일 전. 영상 설명에 속에 넣는 가염버터는 차가운 상태로 자른다고 명시. 물칠/굵은 소금은 TOP1 중복.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OFS8cNtXF34",
+        "author": "SweetHailey",
+        "creatorId": "SweetHailey",
+        "title": "Salted Butter Bread : Shio Roll Bread, Dinner Roll  소금빵, 시오빵 만들기 | SweetHailey",
+        "views": 32379,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OFS8cNtXF34",
+        "videoUrl": "https://www.youtube.com/watch?v=OFS8cNtXF34",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OFS8cNtXF34",
+        "primaryRecipeEvidence": "유튜브 검색 색인 3일 전. 설명 재료에 성형용 우유 30g 및 바다소금, 차가운 가염버터 80g/16개. 우유칠은 선택이며 TOP1의 물칠 대체.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 5,
+      "time": "160분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 92.86,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 2.14,
+            "unit": "g"
+          },
+          {
+            "id": "bread_flour",
+            "name": "강력분",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "cake_flour",
+            "name": "박력분",
+            "quantity": 17.86,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 8.57,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 2.86,
+            "unit": "g"
+          },
+          {
+            "id": "milkpowder",
+            "name": "탈지분유",
+            "quantity": 7.14,
+            "unit": "g"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 8.57,
+            "unit": "g",
+            "usage": "반죽용"
+          },
+          {
+            "id": "salted_butter",
+            "name": "가염버터",
+            "quantity": 35,
+            "unit": "g",
+            "usage": "속에 넣을 분량"
+          },
+          {
+            "id": "coarse_salt",
+            "name": "굵은소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "겉에 약간"
+          },
+          {
+            "id": "brush_milk",
+            "name": "우유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "표면에 약간",
+            "sourceRank": 3,
+            "evidenceNote": "유튜브 검색 색인 3일 전. 설명 재료에 성형용 우유 30g 및 바다소금, 차가운 가염버터 80g/16개. 우유칠은 선택이며 TOP1의 물칠 대체.",
+            "optional": true
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "강력분, 박력분, 설탕, 소금, 탈지분유를 섞는다. 이스트를 물에 푼 뒤 함께 넣어 반죽기로 섞고 날가루가 사라지면 약 8분 반죽한다. 탄력이 생기면 무염버터를 넣고 3분 더 치댄다."
+        },
+        {
+          "text": "반죽을 덮어 26~28℃에서 약 1시간, 2~3배로 부풀 때까지 1차 발효한다. 반죽을 원하는 개수로 균등하게 나눠 물방울 모양으로 만들고 덮어 20분 휴지한다."
+        },
+        {
+          "text": "충전용 가염버터는 길게 잘라 냉장해 성형할 때까지 차가운 상태로 준비한다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 4일 전. 영상 설명에 속에 넣는 가염버터는 차가운 상태로 자른다고 명시. 물칠/굵은 소금은 TOP1 중복.",
+          "optional": true
+        },
+        {
+          "text": "반죽을 길쭉한 삼각형으로 밀고 넓은 부분에 충전용 버터를 균등하게 넣는다. 옆면을 잘 감싸면서 돌돌 말고 끝은 아래로 둔다."
+        },
+        {
+          "text": "약 50분, 거의 두 배로 부풀 때까지 2차 발효한다. 뜨거워져 버터가 새어나오지 않도록 온도를 조절하고 필요하면 발효 시간을 늘린다."
+        },
+        {
+          "text": "표면 물 분무 또는 다음 우유칠 방식 중 하나를 고른다. 기본은 물을 조금 뿌린 뒤 굵은소금을 약간 얹는다."
+        },
+        {
+          "text": "우유칠을 선택했다면 물 대신 우유를 아주 엷게 바르고 소금을 얹는다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 3일 전. 설명 재료에 성형용 우유 30g 및 바다소금, 차가운 가염버터 80g/16개. 우유칠은 선택이며 TOP1의 물칠 대체.",
+          "optional": true
+        },
+        {
+          "text": "200℃로 예열한 오븐에서 약 13분 노릇하게 굽고 식힘망에 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "탈지분유가 없으면 TOP1 대체법에 따라 물 21.4g, 우유 71.4g으로 분유와 원래 물을 대체한다(5개 기준)."
+        },
+        {
+          "text": "차가운 가염버터로 충전하면 성형 중 녹아 나오지 않도록 관리하기 쉽다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 4일 전. 영상 설명에 속에 넣는 가염버터는 차가운 상태로 자른다고 명시. 물칠/굵은 소금은 TOP1 중복.",
+          "optional": true
+        },
+        {
+          "text": "물칠 대신 우유를 얇게 발라 마무리할 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 3일 전. 설명 재료에 성형용 우유 30g 및 바다소금, 차가운 가염버터 80g/16개. 우유칠은 선택이며 TOP1의 물칠 대체.",
+          "optional": true
+        }
+      ],
+      "handling": "완전히 식힌 후 밀폐해 냉동한다. TOP1 재가열 170℃ 에어프라이어 약 4~5분. 발효 중 버터가 녹지 않게 확인하며 뜨거운 오븐은 성인이 다룬다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ciabatta": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "무반죽 접기 방식 기본 치아바타",
+    "rankingMethod": "기본 이탈리아 치아바타 무반죽 조리의 확인 후보 TOP3; 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "9dCcTK7oJLA",
+        "author": "Bincy Chris",
+        "creatorId": "Bincy Chris",
+        "title": "Easy Artisan Ciabatta Bread Recipe/Rustic Italian Bread/No Knead Rustic Bread",
+        "views": 2175146,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=9dCcTK7oJLA",
+        "videoUrl": "https://www.youtube.com/watch?v=9dCcTK7oJLA",
+        "recipeEvidenceUrl": "https://merryboosters.com/artisan-ciabatta-bread/",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 창작자 공식 사이트 3개: 밀가루350g, 물280g, 이스트1t, 소금1t; 2시간 동안 30분마다 3회 접기, 3등분 후 45분 발효, 232℃ 10분 및 204℃ 12~15분, 증기. 오일은 완성빵 곁들임 용도.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "APKiFBfnt9E",
+        "author": "Emma's Goodies",
+        "creatorId": "Emma's Goodies",
+        "title": "4 Ingredient, NO-Knead Ciabatta Bread Recipe | The EASIEST Way to make Ciabatta",
+        "views": 670779,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=APKiFBfnt9E",
+        "videoUrl": "https://www.youtube.com/watch?v=APKiFBfnt9E",
+        "recipeEvidenceUrl": "https://www.emmafontanella.com/easy-no-knead-ciabatta-bread",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 원본 및 작성자 사이트: 밀가루 흡수력에 따라 필요시 물 2~3T 추가하고 끈적한 반죽 상태 유지. 원본은 냉장 overnight 방식이므로 추가 발효는 혼합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "YwwfI1dSp-U",
+        "author": "Bigger Bolder Baking with Gemma Stafford",
+        "creatorId": "Bigger Bolder Baking with Gemma Stafford",
+        "title": "Bakery-Style Ciabatta Bread — No Kneading, No Equipment, No Fuss",
+        "views": 288429,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=YwwfI1dSp-U",
+        "videoUrl": "https://www.youtube.com/watch?v=YwwfI1dSp-U",
+        "recipeEvidenceUrl": "https://www.biggerbolderbaking.com/no-knead-ciabatta-recipe/",
+        "primaryRecipeEvidence": "유튜브 검색 색인 5일 전. 공식 작성자 사이트 보관법 및 Pro Chef Tips에서 먹을 조각으로 먼저 썰어 냉동하면 토스트용 개별 사용이 편하다고 제안. TOP1도 냉동 보관을 안내하지만 자르고 얼리는 설명은 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "200분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 350,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 280,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "flour_dust",
+            "name": "덧가루용 강력분",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "olive_oil",
+            "name": "올리브오일",
+            "quantity": null,
+            "unit": "",
+            "amountText": "곁들이기용 약간"
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "물에 이스트와 소금을 풀고 강력분을 섞어 뻑뻑한 가루가 보이지 않는 질척한 반죽으로 만든다. 뚜껑을 덮어 둔다."
+        },
+        {
+          "text": "밀가루 흡수력이 커서 반죽이 지나치게 되직하면 표시된 물을 다 넣은 뒤 추가 물을 조금씩 부어 부드럽고 끈적한 상태로 맞춘다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 지난주. 원본 및 작성자 사이트: 밀가루 흡수력에 따라 필요시 물 2~3T 추가하고 끈적한 반죽 상태 유지. 원본은 냉장 overnight 방식이므로 추가 발효는 혼합하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "30분 쉬고 손을 살짝 적셔 반죽을 한 방향씩 당겨 중앙에 접는다. 네 방향을 접고 다시 덮어 쉬는 과정을 30분 간격으로 총 3회 진행해 전체 1차 발효 시간을 2시간으로 맞춘다."
+        },
+        {
+          "text": "밀가루 뿌린 작업대로 옮겨 기포가 꺼지지 않게 직사각형으로 펼친다. 길게 한 번 말아 접합부를 닫은 뒤 먹을 분량에 맞게 균등하게 자른다."
+        },
+        {
+          "text": "기본 방식은 덧가루 뿌린 작업대에서 반죽 표면을 덮어 45분 발효한다."
+        },
+        {
+          "text": "발효한 반죽을 스크래퍼로 들어 옮기며 길쭉한 직사각형으로 조심스레 늘려 종이호일에 올린다. 반죽 표면에 물을 살짝 뿌린다."
+        },
+        {
+          "text": "232℃로 충분히 예열한 오븐과 팬에서 10분 굽고 204℃로 낮춰 12~15분 더 굽는다. 식힘망에서 식혀 원하는 경우 올리브오일과 함께 낸다."
+        },
+        {
+          "text": "남은 빵은 완전히 식혀 먹을 만큼 썬 뒤 소분해서 냉동한다. 토스트 만들 때 필요한 만큼만 꺼내 쓰기 편하다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 5일 전. 공식 작성자 사이트 보관법 및 Pro Chef Tips에서 먹을 조각으로 먼저 썰어 냉동하면 토스트용 개별 사용이 편하다고 제안. TOP1도 냉동 보관을 안내하지만 자르고 얼리는 설명은 없음.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽은 물 비중이 높아 손을 적시고 접으면 덧가루 과다 없이 기포를 살릴 수 있다."
+        },
+        {
+          "text": "밀가루에 따라 물을 소량 추가하며 끈적한 반죽 상태를 확인한다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 검색 색인 지난주. 원본 및 작성자 사이트: 밀가루 흡수력에 따라 필요시 물 2~3T 추가하고 끈적한 반죽 상태 유지. 원본은 냉장 overnight 방식이므로 추가 발효는 혼합하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "냉동 전 미리 썰어 토스트용으로 필요한 만큼만 꺼낸다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 5일 전. 공식 작성자 사이트 보관법 및 Pro Chef Tips에서 먹을 조각으로 먼저 썰어 냉동하면 토스트용 개별 사용이 편하다고 제안. TOP1도 냉동 보관을 안내하지만 자르고 얼리는 설명은 없음.",
+          "optional": true
+        }
+      ],
+      "handling": "뜨거운 예열 팬과 오븐은 성인이 다루고 물은 오븐 유리나 열선에 뿌리지 않는다. 식힘망에서 완전히 식힌 뒤 보관한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

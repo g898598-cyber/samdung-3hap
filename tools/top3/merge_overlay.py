@@ -36,6 +36,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'yang-gocchi': {'曼食慢语 Amanda Tastes': '
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'caesar-salad': {'Andy Cooks': '앤디', 'Chef Jack Ovens': '잭 오븐스'}, 'gambas': {'Food Wishes': '셰프 존', 'Chef Jean-Pierre': '장피에르'}, 'fish-and-chips': {'Andy Cooks': '앤디', 'Brian Lagerstrom': '브라이언'}, 'gnocchi': {'우리집맛선생_평범한재료를 특별한요리로': '우리집맛선생', '쉽고 재미있는 요리생활, 버터얌': '버터얌'}, 'margherita-pizza': {'Anna recetasfaciles': '안나'}, 'mango-sticky-rice': {'Mark Wiens': '마크 윈스', 'Marion Grasby': '마리온'}, 'patbingsu': {'오이향 Cookbook': '오이향', '식품의약품안전처': '식약처'}, 'creme-brulee': {'Preppy Kitchen': 'Preppy', 'Natashas Kitchen': '나타샤'}, 'panna-cotta': {'Preppy Kitchen': 'Preppy'}, 'choco-mousse': {'OnePotChefShow': 'OnePotChef'}, 'mango-sago': {'MyHealthyDish': 'MyHealthyDish', 'Mamagician': 'Mamagician'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'egg-pudding': {'Cooking with Dog': '쿠킹위드독', 'ochikeron': '오치케론'}, 'gotgam-mari': {'뚝딱Tooktak': '뚝딱'}, 'patjuk': {'조리사 엄마 집밥': '조리사엄마'}, 'milk-bread': {'Kkuume 꾸움': '꾸움'}, 'baguette': {'Mr Baguette': 'Mr Baguette', 'Brian Lagerstrom': '브라이언'}, 'croissant': {'Joshua Weissman': '조슈아', 'NYT Cooking': 'NYT', 'HNC Kitchen': 'HNC'}, 'salt-bread': {'The moody bakery club (더 무디 베이커리 클럽)': '무디베이커리', 'Sunday Baking': '선데이베이킹', 'SweetHailey': '헤일리'}, 'ciabatta': {'Bincy Chris': '빈시', "Emma's Goodies": '엠마', 'Bigger Bolder Baking with Gemma Stafford': '젬마'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
