@@ -44436,5 +44436,1272 @@
       "handling": "오븐과 뜨거운 버터는 성인이 다룬다. 달걀은 잘 섞은 뒤 무게로 분량을 나누면 소량 조절 시 편하다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "financier": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "갈색버터와 아몬드가루를 넣은 기본 금괴형 휘낭시에",
+    "rankingMethod": "기본 휘낭시에를 포함한 동일 후보 3편의 관측 조회수 순. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "3LO8L4Dyx8Y",
+        "author": "진영 Jinyeong",
+        "creatorId": "진영 Jinyeong",
+        "title": "앞으로 휘낭시에는 이 레시피로 정착합니다,, 5가지맛 휘낭시에💗(기본,무화과크림치즈,코코넛,솔티카라멜,츄러스)financier",
+        "views": 2785351,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=3LO8L4Dyx8Y",
+        "videoUrl": "https://www.youtube.com/watch?v=3LO8L4Dyx8Y",
+        "recipeEvidenceUrl": "https://www.chefchef.app/en/recipe/%ED%9C%98%EB%82%AD%EC%8B%9C%EC%97%90-3LO8L4Dyx8Y",
+        "primaryRecipeEvidence": "유튜브 색인 3일 전. 공식 설명 기본 6개: 버터80g(태우기 전), 흰자60g, 설탕60g, 꿀10g, 아몬드가루45g, 박력분15g, BP1g. 동일 영상 연결 요약에서 50~60℃ 갈색버터를 나누어 섞고 휴지 없이 190℃ 14분, 팬닝 30~35g 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "NuiqH_VGmR4",
+        "author": "밍스베이킹 Ming's baking",
+        "creatorId": "밍스베이킹 Ming's baking",
+        "title": "한가지 반죽으로 4가지 맛 휘낭시에 만들기 (로투스.초코칩.크림치즈.기본) financier",
+        "views": 371140,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=NuiqH_VGmR4",
+        "videoUrl": "https://www.youtube.com/watch?v=NuiqH_VGmR4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=NuiqH_VGmR4",
+        "primaryRecipeEvidence": "유튜브 색인 지난주. 기본 반죽 포함. 버터 바른 팬을 냉장고에 두고 버터를 굳히는 방법; 자체 반죽 1시간 휴지 및 185℃ 14분은 TOP1과 다르므로 혼합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "jv5iDyi5fOI",
+        "author": "Grooming Kitchen",
+        "creatorId": "Grooming Kitchen",
+        "title": "휘낭시에 영상 많죠? 이건 달라요🔥 일본 제과학교 출신 파티셰가 알려주는 휘낭시에 완벽 레시피",
+        "views": 363035,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=jv5iDyi5fOI",
+        "videoUrl": "https://www.youtube.com/watch?v=jv5iDyi5fOI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=jv5iDyi5fOI",
+        "primaryRecipeEvidence": "유튜브 색인 2주 전. 기본 휘낭시에 12개: 버터137g, 흰자110g, 설탕100g, 트레할로스26g, 물엿24g, 박력분37g, 아몬드가루65g, 전분6g, 소금2g. 유화 상태와 냉장 휴지 설명. 배합·공정 차이로 추가하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "40~50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "butter",
+            "name": "무염버터(태우기 전)",
+            "quantity": 106.67,
+            "unit": "g"
+          },
+          {
+            "id": "egg_white",
+            "name": "달걀흰자",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 13.33,
+            "unit": "g"
+          },
+          {
+            "id": "almond",
+            "name": "아몬드가루",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "flour",
+            "name": "박력분",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "bp",
+            "name": "베이킹파우더",
+            "quantity": 1.33,
+            "unit": "g"
+          },
+          {
+            "id": "pan_butter",
+            "name": "틀 바르는 버터",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "휘낭시에 틀에 별도 버터를 얇게 바르고 오븐은 190℃로 예열한다. 흰자는 실온에 둔다."
+        },
+        {
+          "text": "원한다면 버터를 바른 틀을 냉장고에 미리 넣어 버터를 굳혀 둔다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 지난주. 기본 반죽 포함. 버터 바른 팬을 냉장고에 두고 버터를 굳히는 방법; 자체 반죽 1시간 휴지 및 185℃ 14분은 TOP1과 다르므로 혼합하지 않음.",
+          "optional": true
+        },
+        {
+          "text": "밝은색 냄비에서 무염버터를 중약불로 녹인다. 거품이 잦아들고 갈색 반점과 고소한 향이 나면 불을 끄고 잔열로 더 타지 않도록 식힌다."
+        },
+        {
+          "text": "흰자에 설탕과 꿀을 섞는다. 거품을 크게 올리지 않고, 아몬드가루·박력분·베이킹파우더를 체에 내려 가볍게 섞는다."
+        },
+        {
+          "text": "갈색버터가 50~60℃로 내려가면 체에 걸러 나눠 넣고 분리되지 않게 섞는다."
+        },
+        {
+          "text": "반죽을 짤주머니로 틀마다 고르게 나누고 별도 휴지 없이 190℃에서 약 14분 굽는다. 겉면이 짙은 노릇한 색이면 꺼낸다."
+        },
+        {
+          "text": "틀에서 꺼내 식힘망에서 식혀 겉의 바삭한 식감을 살린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "버터의 갈색 반점과 고소한 향을 함께 확인하고 검게 타기 전에 불을 끈다."
+        },
+        {
+          "text": "버터가 너무 뜨거우면 흰자가 익을 수 있으니 50~60℃로 식혀 섞는다."
+        },
+        {
+          "text": "틀에 바른 버터를 냉장고에서 굳힌 뒤 반죽을 짤 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 지난주. 기본 반죽 포함. 버터 바른 팬을 냉장고에 두고 버터를 굳히는 방법; 자체 반죽 1시간 휴지 및 185℃ 14분은 TOP1과 다르므로 혼합하지 않음.",
+          "optional": true
+        }
+      ],
+      "handling": "뜨거운 버터와 오븐은 성인이 다룬다. 아몬드 알레르기 주의. 틀을 늘려도 각 칸의 반죽 깊이는 유지한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "choux": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "바삭한 기본 슈 껍질에 바닐라 커스터드 크림을 채우는 슈크림",
+    "rankingMethod": "크림을 채운 기본 슈 3편 확인 후보 관측 조회수 순. 크림의 배합과 굽기 온도는 TOP1 유지.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "kYHGO4rvelo",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "Cream Puffs with Custard Filling Recipe (Crispy Choux Créme with Pastry Cream) | Cooking with Dog",
+        "views": 3029173,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYHGO4rvelo",
+        "videoUrl": "https://www.youtube.com/watch?v=kYHGO4rvelo",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/cream-puffs/",
+        "primaryRecipeEvidence": "유튜브 색인 2일 전. 공식 레시피 12개: 물100ml, 버터60g, 소금 한 꼬집, 박력60g, 달걀3개. 200℃ 30분. 커스터드 우유400ml, 바닐라빈1/3, 노른자4개, 설탕100g, 박력분2T, 전분2T, 생크림100ml, 설탕1/2T. 생크림 거품 2/3 사용 권장.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "n-zbtxvPZlw",
+        "author": "매일맛나 delicious day",
+        "creatorId": "매일맛나 delicious day",
+        "title": "Cream Puffs(Choux Cream) Recipe :: Choux Pastry :: Dessert Recipe",
+        "views": 2343982,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=n-zbtxvPZlw",
+        "videoUrl": "https://www.youtube.com/watch?v=n-zbtxvPZlw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=n-zbtxvPZlw",
+        "primaryRecipeEvidence": "유튜브 색인 2일 전. 코팅 냄비보다 스테인리스 냄비로 바닥 막을 확인하며 반죽을 볶기, 굽는 중 문을 열지 않기, 바닥이 과하게 그을리면 팬 한 장 덧대기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "XLxZHE9OY48",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "The BEST Cream Puffs Recipe",
+        "views": 795268,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=XLxZHE9OY48",
+        "videoUrl": "https://www.youtube.com/watch?v=XLxZHE9OY48",
+        "recipeEvidenceUrl": "https://preppykitchen.com/passionfruit-cream-puffs/",
+        "primaryRecipeEvidence": "유튜브 색인 3일 전. 공식 레시피는 커스터드 슈. 미리 구운 빈 껍질이 눅눅해졌을 때 300℉(약150℃) 오븐에서 5~10분 재가열 팁, 크림 채우기 전에 식힘.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "90~120분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "아주 약간"
+          },
+          {
+            "id": "flour",
+            "name": "박력분",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "powdered_sugar",
+            "name": "슈가파우더",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "milk",
+            "name": "크림용 우유",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라빈",
+            "quantity": 0.17,
+            "unit": "개"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀노른자",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "sugar",
+            "name": "커스터드용 설탕",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "cream_flour",
+            "name": "크림용 박력분",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "starch",
+            "name": "옥수수전분",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "cream",
+            "name": "생크림",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "id": "cream_sugar",
+            "name": "생크림용 설탕",
+            "quantity": 0.25,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "스테인리스 냄비를 이용하면 슈 반죽이 익으며 바닥에 생기는 얇은 막이 잘 보인다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 2일 전. 코팅 냄비보다 스테인리스 냄비로 바닥 막을 확인하며 반죽을 볶기, 굽는 중 문을 열지 않기, 바닥이 과하게 그을리면 팬 한 장 덧대기.",
+          "optional": true
+        },
+        {
+          "text": "냄비에 물·버터·소금을 넣고 중불로 끓인다. 버터가 완전히 녹고 보글보글 끓으면 불을 끄고 체 친 박력분을 빠르게 섞는다."
+        },
+        {
+          "text": "다시 중불에서 주걱으로 치대듯 저어 바닥에 얇은 막이 남을 때까지 익힌다. 다른 볼에 옮겨 달걀이 익지 않을 정도로 식힌다."
+        },
+        {
+          "text": "달걀은 풀어 나누어 넣고 매번 잘 섞는다. 주걱에 묻은 반죽이 V자 모양으로 천천히 늘어지면 남은 달걀은 넣지 않는다."
+        },
+        {
+          "text": "유산지에 지름 5cm 정도의 동그라미 표시를 하고 반죽을 고르게 짠다. 젖은 손가락으로 뾰족한 꼭지를 눌러 정리하고 물을 가볍게 분무한다."
+        },
+        {
+          "text": "아래쪽만 과하게 뜨거운 오븐이면 굽기 전에 빈 팬을 한 장 덧대 바닥의 열을 완화한다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 2일 전. 코팅 냄비보다 스테인리스 냄비로 바닥 막을 확인하며 반죽을 볶기, 굽는 중 문을 열지 않기, 바닥이 과하게 그을리면 팬 한 장 덧대기.",
+          "optional": true
+        },
+        {
+          "text": "200℃로 예열한다. 슈를 충분히 노릇해질 때까지 약 30분 굽되, 중간에 오븐 문을 열지 않는다."
+        },
+        {
+          "text": "슈를 식힘망에 옮긴다. 미리 구워 둔 빈 슈가 눅눅하다면 150℃ 오븐에서 5~10분 데워 바삭하게 되살린 뒤 완전히 식힌다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 색인 3일 전. 공식 레시피는 커스터드 슈. 미리 구운 빈 껍질이 눅눅해졌을 때 300℉(약150℃) 오븐에서 5~10분 재가열 팁, 크림 채우기 전에 식힘.",
+          "optional": true
+        },
+        {
+          "text": "크림은 바닐라빈 씨와 껍질을 우유에 넣어 약불로 데운다. 다른 볼에 노른자와 커스터드용 설탕을 섞고 박력분과 전분을 체에 내려 넣는다."
+        },
+        {
+          "text": "따뜻한 우유 일부를 달걀 혼합물에 조금씩 섞고 체로 걸러 나머지 우유에 합친다. 계속 저으며 끓여 걸쭉해지고 기포가 올라오면 불을 끈다."
+        },
+        {
+          "text": "크림을 차가운 그릇에 옮기고 표면에 랩을 밀착해 신속히 식힌 뒤 냉장한다. 생크림에 별도 설탕을 넣고 거품을 단단하게 올린다."
+        },
+        {
+          "text": "식힌 커스터드를 부드럽게 풀고 생크림 거품의 2/3 정도를 섞어 농도를 조절한다. 식은 슈 옆면을 절개해 크림을 채우고 선택으로 슈가파우더를 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "달걀은 한꺼번에 붓지 말고 V자 반죽 농도를 확인한다."
+        },
+        {
+          "text": "바닥이 과하게 그을리는 오븐은 빈 팬 한 장을 덧대 구울 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 2일 전. 코팅 냄비보다 스테인리스 냄비로 바닥 막을 확인하며 반죽을 볶기, 굽는 중 문을 열지 않기, 바닥이 과하게 그을리면 팬 한 장 덧대기.",
+          "optional": true
+        },
+        {
+          "text": "미리 구운 빈 슈는 150℃에서 잠깐 재가열한 뒤 식히면 다시 바삭해진다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 색인 3일 전. 공식 레시피는 커스터드 슈. 미리 구운 빈 껍질이 눅눅해졌을 때 300℉(약150℃) 오븐에서 5~10분 재가열 팁, 크림 채우기 전에 식힘.",
+          "optional": true
+        }
+      ],
+      "handling": "달걀과 우유가 들어간 커스터드는 충분히 가열하고 신속히 냉장한다. 채운 슈는 냉장 보관해 가급적 당일, 최대 이틀 내 먹는다. 오븐과 뜨거운 냄비는 성인이 다룬다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "donut": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "설탕 묻힌 이스트 발효 링 도넛",
+    "rankingMethod": "튀김 링 도넛 동일 확인 후보 3편의 관측 조회수 순. 달걀 없는 요거트 배합과 구움 도넛은 방식이 달라 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "PRH64zvMs0w",
+        "author": "마미오븐 MOMMY OVEN",
+        "creatorId": "마미오븐 MOMMY OVEN",
+        "title": "Soft and fluffy homemade donut recipe/세상 부드러운 도넛",
+        "views": 7836424,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=PRH64zvMs0w",
+        "videoUrl": "https://www.youtube.com/watch?v=PRH64zvMs0w",
+        "recipeEvidenceUrl": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-donut-phu-duong-mem-ngon-don-gian-ma-khong-can-22802",
+        "primaryRecipeEvidence": "유튜브 색인 2일 전. 원본 8개: 우유190g, 이스트7g, 설탕35g, 소금7g, 달걀1개, 강력분350g, 버터40g; 180℃ 튀김, 식힌 후 설탕. 동일 영상 명시한 조리 자료에서 15분 휴지, 버터 첨가 후 반죽 10~14분, 1시간 1차, 15분 중간, 1시간 2차 발효 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "r4sKZsKzre4",
+        "author": "The cookbook",
+        "creatorId": "The cookbook",
+        "title": "Doughnut/ Donut recipe/ Sugar Doughnuts / fluffy yeast donuts/ The Cookbook",
+        "views": 2679429,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=r4sKZsKzre4",
+        "videoUrl": "https://www.youtube.com/watch?v=r4sKZsKzre4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=r4sKZsKzre4",
+        "primaryRecipeEvidence": "유튜브 색인 지난주. 달걀·이스트·우유·버터 반죽을 기름에 튀기고 설탕 코팅. 반죽이 처음에는 끈적하나 치대면 정리되는 팁. 오븐 대체는 다른 조리 방식이라 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OY2edngsL6o",
+        "author": "Food52",
+        "creatorId": "Food52",
+        "title": "How To Make Donuts with Erin McDowell | Dear Test Kitchen",
+        "views": 1411684,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OY2edngsL6o",
+        "videoUrl": "https://www.youtube.com/watch?v=OY2edngsL6o",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OY2edngsL6o",
+        "primaryRecipeEvidence": "유튜브 색인 3일 전. 반죽 1:17, 밀기 5:47, 튀기기 10:42, 계피설탕 마무리 15:47로 원본 설명에 확인. 계피 설탕 옵션은 기존 앱도 사용하므로 새로운 출처 표기 없이 유지.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "180~210분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 142.5,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "인스턴트 드라이이스트",
+            "quantity": 5.25,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 26.25,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 5.25,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 0.75,
+            "unit": "개"
+          },
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 262.5,
+            "unit": "g"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "튀김용 식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "충분히"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "coat_sugar",
+            "name": "마무리 설탕",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계핏가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "취향껏",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "우유에 이스트를 풀고 설탕·소금·달걀을 섞는다. 강력분을 넣어 마른 가루가 없어질 정도로 모으고 덮어 15분 쉬게 한다."
+        },
+        {
+          "text": "실온에 둔 버터를 반죽에 넣어 5~7분 치댄 다음 늘렸다 모으는 동작을 5~7분 더 반복한다."
+        },
+        {
+          "text": "처음 반죽이 끈적해도 바로 밀가루를 더 붓지 말고 탄력 있고 매끈해질 때까지 치대 본다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 지난주. 달걀·이스트·우유·버터 반죽을 기름에 튀기고 설탕 코팅. 반죽이 처음에는 끈적하나 치대면 정리되는 팁. 오븐 대체는 다른 조리 방식이라 제외.",
+          "optional": true
+        },
+        {
+          "text": "둥글린 반죽을 덮고 약 1시간, 부피가 2~3배가 될 때까지 1차 발효한다."
+        },
+        {
+          "text": "완성할 개수에 맞게 반죽을 나눠 둥글리고 15분 덮어 둔다. 살짝 눌러 밀고 가운데를 둥글게 찍어 링으로 만든다. 남은 반죽은 모아 마지막 도넛으로 활용한다."
+        },
+        {
+          "text": "유산지 위에 반죽을 놓고 덮어 약 1시간 더, 부피가 두 배가 될 때까지 발효한다."
+        },
+        {
+          "text": "깊은 팬의 기름을 180℃로 맞춘다. 유산지를 조심히 제거한 반죽을 소량씩 넣고 양면이 고르게 황금빛이 되고 속까지 익을 때까지 튀긴다. 온도가 과하게 올라가지 않도록 조절한다."
+        },
+        {
+          "text": "식힘망에 건져 기름을 빼고 식힌 뒤 설탕 또는 선택 계핏가루를 섞은 설탕을 가볍게 입힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "1차·2차 발효는 시계만 보지 말고 부풀어 오른 크기를 확인한다."
+        },
+        {
+          "text": "반죽이 끈적하다고 과량의 밀가루를 추가하면 도넛이 단단해질 수 있다.",
+          "sourceRank": 2,
+          "evidenceNote": "유튜브 색인 지난주. 달걀·이스트·우유·버터 반죽을 기름에 튀기고 설탕 코팅. 반죽이 처음에는 끈적하나 치대면 정리되는 팁. 오븐 대체는 다른 조리 방식이라 제외.",
+          "optional": true
+        },
+        {
+          "text": "180℃ 기름 온도를 유지하고 식힌 뒤 설탕을 묻혀 녹는 것을 줄인다."
+        }
+      ],
+      "handling": "달걀은 풀어 무게로 계량한다. 기름은 깊은 냄비에 절반 미만으로 채우고 물기 없는 도구를 사용한다. 어린이는 뜨거운 기름 근처에 가지 않게 하고 성인이 튀긴다. 발효 시간은 실내 온도에 따라 달라진다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pretzel": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "베이킹소다 물에 데쳐 굽는 소프트 프레첼",
+    "rankingMethod": "동일 조리 유형에서 이번 조사로 조회수·조리 근거가 확인된 후보의 내림차순. 유튜브 전체 순위는 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "WMx9ynviC3o",
+        "author": "Tasty",
+        "creatorId": "Tasty",
+        "title": "Homemade Soft Pretzels",
+        "views": 2820836,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=WMx9ynviC3o",
+        "videoUrl": "https://www.youtube.com/watch?v=WMx9ynviC3o",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=WMx9ynviC3o",
+        "primaryRecipeEvidence": "원본 설명 색인 지난주. 8개 기준 물 1.5컵, 소금과 설탕 각 1T, 드라이이스트 1팩, 밀가루 4.5컵, 식용유3T, 베이킹소다 2/3컵, 달걀2개, 굵은소금. 이스트 5분, 따뜻한 곳 1시간 발효, 매듭 성형, 소다물 앞뒤 30초, 달걀물과 소금, 230℃ 10~15분. 물의 부피는 원본 설명에 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "r3vC5l5NxjA",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "Soft Pretzel Recipe",
+        "views": 1086670,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=r3vC5l5NxjA",
+        "videoUrl": "https://www.youtube.com/watch?v=r3vC5l5NxjA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=r3vC5l5NxjA",
+        "primaryRecipeEvidence": "원본 설명에서 쇼핑몰 프레첼 풍미를 원할 때 굽기 전후 버터를 바르는 방법을 명시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "oDG0JSrA7eo",
+        "author": "Chef Billy Parisi",
+        "creatorId": "Chef Billy Parisi",
+        "title": "Homemade Soft Pretzel Recipe",
+        "views": 717150,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=oDG0JSrA7eo",
+        "videoUrl": "https://www.youtube.com/watch?v=oDG0JSrA7eo",
+        "recipeEvidenceUrl": "https://www.billyparisi.com/homemade-soft-pretzel-recipe/",
+        "primaryRecipeEvidence": "빌리 파리시 공식 레시피는 데칠 물 1갤런에 베이킹소다 3/4컵, 30초 데치기. 반죽 12개에 황설탕을 넣어 발효하는 방식도 제시.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "90~120분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 405,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "미지근한 물",
+            "quantity": 270,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "고운소금",
+            "quantity": 13.5,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 9,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "액티브 드라이이스트",
+            "quantity": 5.25,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 33.75,
+            "unit": "ml"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 18,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "원본 설명에서 쇼핑몰 프레첼 풍미를 원할 때 굽기 전후 버터를 바르는 방법을 명시.",
+            "usage": "달걀물 대신 굽기 전후 바르기"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "bathwater",
+            "name": "데칠 물",
+            "quantity": 2500,
+            "unit": "ml"
+          },
+          {
+            "id": "soda",
+            "name": "식용 베이킹소다",
+            "quantity": 8,
+            "unit": "큰술"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1.5,
+            "unit": "개",
+            "usage": "풀어서 표면에 바를 분량"
+          },
+          {
+            "id": "coarse",
+            "name": "굵은소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "표면에 조금"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "미지근한 물에 설탕과 소금을 녹이고 이스트를 섞어 5분쯤 두어 거품이 올라오는지 확인한다."
+        },
+        {
+          "text": "중력분과 식용유 대부분을 넣어 반죽을 한 덩어리로 치대고 나머지 기름을 그릇에 바른다. 덮어서 따뜻한 곳에서 약 1시간, 두 배 가까이 커질 때까지 발효한다."
+        },
+        {
+          "text": "반죽을 원하는 개수로 균등하게 나눠 긴 줄 모양으로 밀고 양끝을 교차해 매듭을 만든 뒤 끝을 아래쪽 반죽에 눌러 붙인다."
+        },
+        {
+          "text": "큰 냄비에서 데칠 물을 끓이고 식용 베이킹소다를 조금씩 넣는다. 넘치지 않게 주의하고 약한 끓임으로 낮춰 한두 개씩 약 30초 데친 뒤 건진다.",
+          "sourceRank": 3,
+          "evidenceNote": "빌리 파리시 공식 레시피는 데칠 물 1갤런에 베이킹소다 3/4컵, 30초 데치기. 반죽 12개에 황설탕을 넣어 발효하는 방식도 제시."
+        },
+        {
+          "text": "선택: 달걀물 대신 녹인 버터를 굽기 전후에 나누어 바르면 진한 풍미가 난다. 굽기 전에 원하는 방식을 정한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명에서 쇼핑몰 프레첼 풍미를 원할 때 굽기 전후 버터를 바르는 방법을 명시."
+        },
+        {
+          "text": "기본은 달걀물을 얇게 바르고, 선택 버터 버전은 달걀물 대신 녹인 버터를 얇게 바른다. 어느 쪽이든 굵은소금을 조금 뿌린다."
+        },
+        {
+          "text": "230℃로 예열한 오븐에서 10~15분 구워 갈색 표면이 되고 속까지 익으면 꺼낸다."
+        },
+        {
+          "text": "버터 버전을 선택했다면 구운 직후 남겨 둔 녹인 버터를 얇게 더 발라 향을 살린다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명에서 쇼핑몰 프레첼 풍미를 원할 때 굽기 전후 버터를 바르는 방법을 명시."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "매듭 끝은 눌러서 잘 붙여야 데칠 때 풀리지 않는다."
+        },
+        {
+          "text": "소다물 농도는 데칠 물과 함께 맞추고 잠깐만 데친다.",
+          "sourceRank": 3,
+          "evidenceNote": "빌리 파리시 공식 레시피는 데칠 물 1갤런에 베이킹소다 3/4컵, 30초 데치기. 반죽 12개에 황설탕을 넣어 발효하는 방식도 제시."
+        },
+        {
+          "text": "달걀물 대신 버터를 굽기 전후에 바르면 진한 풍미를 얻을 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명에서 쇼핑몰 프레첼 풍미를 원할 때 굽기 전후 버터를 바르는 방법을 명시."
+        }
+      ],
+      "handling": "끓는 소다물과 오븐은 성인이 다룬다. 식용 베이킹소다만 사용하고 배수용 가성소다와 혼동하지 않는다. 식힌 프레첼은 밀폐·냉동 후 오븐에서 데운다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "focaccia": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "올리브오일에 로즈마리·방울토마토를 더한 포카치아(당일 접기 발효)",
+    "rankingMethod": "동일 조리 유형에서 이번 조사로 조회수·조리 근거가 확인된 후보의 내림차순. 유튜브 전체 순위는 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "SzECOCrCSWg",
+        "author": "Food Language",
+        "creatorId": "Food Language",
+        "title": "How to Bake the Best Focaccia Bread You've Ever Tasted",
+        "views": 6400000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=SzECOCrCSWg",
+        "videoUrl": "https://www.youtube.com/watch?v=SzECOCrCSWg",
+        "recipeEvidenceUrl": "https://food-language.com/recipes/the-best-focaccia-bread-ever/",
+        "primaryRecipeEvidence": "조회수 TubeAI 채널 집계 6.4M(반올림), https://tubeai.app/youtube/channels/food-language ; YouTube University 지난주 집계 5.6M로 관측 차이 있음. 공식 레시피에 물400ml, 밀가루500g, 이스트12g 생 또는6g 건조, 설탕1t, 오일2T, 소금2t, 30분 휴지/접기 2회/팬 휴지30분, 물·소금 토핑, 230℃ 20분. 원본은 기본형이며 로즈마리/토마토 토핑은 앱 유지 변형.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "NGnMrM9qDtE",
+        "author": "Claire Saffitz x Dessert Person",
+        "creatorId": "Claire Saffitz x Dessert Person",
+        "title": "Claire Saffitz Makes Soft & Crispy Focaccia | Dessert Person",
+        "views": 3144480,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=NGnMrM9qDtE",
+        "videoUrl": "https://www.youtube.com/watch?v=NGnMrM9qDtE",
+        "recipeEvidenceUrl": "https://brightculinary.com/recipes/soft-and-crispy-focaccia-with-garlic-and-rosemary-451328/",
+        "primaryRecipeEvidence": "조회수 https://digitalcreators.jp/en/channel/en/UCvw6Y1kr_8bp6B5m1dqNyiw/popular-videos/ 12월 집계. 9:22 마늘·로즈마리를 올리브오일에 미리 담가 향을 내고 고춧가루를 더하는 토핑 방식. 기본 반죽 방식은 TOP1과 달라 혼합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "UI7KidsTbLI",
+        "author": "Alexandra's Kitchen",
+        "creatorId": "Alexandra's Kitchen",
+        "title": "The Best Focaccia Bread",
+        "views": 2962338,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=UI7KidsTbLI",
+        "videoUrl": "https://www.youtube.com/watch?v=UI7KidsTbLI",
+        "recipeEvidenceUrl": "https://alexandracooks.com/2018/03/02/overnight-refrigerator-focaccia-best-focaccia/",
+        "primaryRecipeEvidence": "공식 레시피 9×13인치 팬을 버터로 얇게 바른 후 올리브오일을 사용하여 달라붙지 않게 하는 방법. 냉장 장기 발효는 별개의 반죽 배합이라 미적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "120~150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 6,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "oil",
+            "name": "올리브오일",
+            "quantity": 2,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pan_oil",
+            "name": "팬·토핑용 올리브오일",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "tomato",
+            "name": "방울토마토",
+            "quantity": 8,
+            "unit": "개"
+          },
+          {
+            "id": "rosemary",
+            "name": "로즈마리",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "coarse",
+            "name": "굵은소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "sprinkle_water",
+            "name": "표면에 뿌릴 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "쪽",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "9:22 마늘·로즈마리를 올리브오일에 미리 담가 향을 내고 고춧가루를 더하는 토핑 방식. 기본 반죽 방식은 TOP1과 달라 혼합하지 않음."
+          },
+          {
+            "id": "butter",
+            "name": "팬에 바를 무염버터",
+            "quantity": 5,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "공식 레시피 9×13인치 팬을 버터로 얇게 바른 후 올리브오일을 사용하여 달라붙지 않게 하는 방법. 냉장 장기 발효는 별개의 반죽 배합이라 미적용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "물에 이스트와 설탕을 풀고 강력분을 넣어 마른 가루가 보이지 않도록 섞는다. 올리브오일과 소금을 더해 골고루 섞고 덮어 30분 휴지한다."
+        },
+        {
+          "text": "손에 물을 묻혀 반죽 네 방향을 가운데로 접고 중앙을 들어 그릇에 가볍게 내려놓기를 반복한다. 30분 쉬었다가 같은 방법으로 다시 접는다."
+        },
+        {
+          "text": "선택: 팬에 무염버터를 얇게 먼저 바르면 빵이 팬에 달라붙는 것을 줄일 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "공식 레시피 9×13인치 팬을 버터로 얇게 바른 후 올리브오일을 사용하여 달라붙지 않게 하는 방법. 냉장 장기 발효는 별개의 반죽 배합이라 미적용."
+        },
+        {
+          "text": "팬에 오일을 넉넉히 바르고 반죽을 옮겨 오일을 조금 더 두른다. 부드럽게 펼친 뒤 덮어 30분 정도 쉰다."
+        },
+        {
+          "text": "선택으로 토핑용 오일 일부에 로즈마리와 다진 마늘을 넣어 실온에서 반죽 휴지 시간 동안 향을 낸다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "9:22 마늘·로즈마리를 올리브오일에 미리 담가 향을 내고 고춧가루를 더하는 토핑 방식. 기본 반죽 방식은 TOP1과 달라 혼합하지 않음."
+        },
+        {
+          "text": "230℃로 예열한다. 손가락에 오일을 묻혀 반죽을 바닥 가까이까지 눌러 홈을 낸다. 방울토마토를 반으로 잘라 놓고 로즈마리와 남긴 오일을 뿌린다. 선택한 향 오일이 있다면 일반 토핑용 오일 대신 사용한다."
+        },
+        {
+          "text": "표면에 물을 조금 뿌리고 소금을 살짝 뿌린다. 20분 정도 구워 겉이 노릇하고 속이 익으면 꺼내 식힘망에 올린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽을 억지로 치대지 않고 물에 적신 손으로 두 차례 접어 반죽의 구조를 만든다."
+        },
+        {
+          "text": "로즈마리와 마늘을 오일에 잠깐 담가 향을 올려 토핑에 써도 좋다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "9:22 마늘·로즈마리를 올리브오일에 미리 담가 향을 내고 고춧가루를 더하는 토핑 방식. 기본 반죽 방식은 TOP1과 달라 혼합하지 않음."
+        },
+        {
+          "text": "팬에 버터를 소량 칠하고 오일을 둘러 달라붙는 것을 줄인다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "공식 레시피 9×13인치 팬을 버터로 얇게 바른 후 올리브오일을 사용하여 달라붙지 않게 하는 방법. 냉장 장기 발효는 별개의 반죽 배합이라 미적용."
+        }
+      ],
+      "handling": "오븐은 성인이 다룬다. 마늘을 넣은 향 오일은 장기 실온 보관하지 말고 즉시 사용한다. 빵은 식혀 밀폐하고 남은 것은 냉동한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ssamjang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "된장·고추장을 섞는 고깃집용 비가열 쌈장",
+    "rankingMethod": "동일 조리 유형에서 이번 조사로 조회수·조리 근거가 확인된 후보의 내림차순. 유튜브 전체 순위는 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "P7_X99-h9L4",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Ssamjang (Korean dipping sauce: 쌈장)",
+        "views": 665242,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=P7_X99-h9L4",
+        "videoUrl": "https://www.youtube.com/watch?v=P7_X99-h9L4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=P7_X99-h9L4",
+        "primaryRecipeEvidence": "원본 설명 4인분: 된장 1/4컵, 고추장1T, 대파1대, 다진양파 1/4컵, 꿀2t, 통깨2t, 참기름2t. 전부 혼합해 고기나 쌈채소에 제공. 단맛 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "jPMML2ykPig",
+        "author": "최주부 Choi JuBu",
+        "creatorId": "최주부 Choi JuBu",
+        "title": "쌈장 만들기 | 집에서도 식당처럼 맛있게 만드는 법",
+        "views": 279938,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=jPMML2ykPig",
+        "videoUrl": "https://www.youtube.com/watch?v=jPMML2ykPig",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=jPMML2ykPig",
+        "primaryRecipeEvidence": "원본 영상 설명: 매실청으로 단맛과 맛술로 농도를 내고, 청양고추 씨를 제거하며 깨를 으깨 고소함을 살림. 단맛은 TOP1 꿀 대신 매실청을 선택할 수 있게 함.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "NBL0rKZnvqM",
+        "author": "Modern Pepper",
+        "creatorId": "Modern Pepper",
+        "title": "How to make AUTHENTIC Korean BBQ Dipping Sauce Recipe [SsamJang] 숨겨 놓고 몰래 먹는 쌈장",
+        "views": 49003,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=NBL0rKZnvqM",
+        "videoUrl": "https://www.youtube.com/watch?v=NBL0rKZnvqM",
+        "recipeEvidenceUrl": "https://www.modernpepper.com/post/ssamjang",
+        "primaryRecipeEvidence": "공식 쌈장 황금레시피 2:49: 된장 1T에 버터 1/2T를 섞는 비법. 일반 쌈장과 별도로 풍미 추가 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "5~10분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "doenjang",
+            "name": "된장",
+            "quantity": 6,
+            "unit": "큰술"
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1.5,
+            "unit": "대"
+          },
+          {
+            "id": "onion",
+            "name": "다진 양파",
+            "quantity": 6,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "매실청으로 대체 가능"
+          },
+          {
+            "id": "sesame",
+            "name": "볶은 통깨",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "원본 영상 설명: 매실청으로 단맛과 맛술로 농도를 내고, 청양고추 씨를 제거하며 깨를 으깨 고소함을 살림. 단맛은 TOP1 꿀 대신 매실청을 선택할 수 있게 함.",
+            "usage": "꿀 대신 선택"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "공식 쌈장 황금레시피 2:49: 된장 1T에 버터 1/2T를 섞는 비법. 일반 쌈장과 별도로 풍미 추가 선택.",
+            "usage": "부드럽게 해서 풍미를 낼 때 조금"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "대파와 양파를 곱게 다진다."
+        },
+        {
+          "text": "선택: 매실청을 쓰고 싶다면 꿀 대신 사용한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 설명: 매실청으로 단맛과 맛술로 농도를 내고, 청양고추 씨를 제거하며 깨를 으깨 고소함을 살림. 단맛은 TOP1 꿀 대신 매실청을 선택할 수 있게 함."
+        },
+        {
+          "text": "된장, 고추장, 다진 채소, 참기름과 선택한 단맛 재료를 섞어 고루 풀어 준다."
+        },
+        {
+          "text": "볶은 통깨를 넣어 마무리한다."
+        },
+        {
+          "text": "고소한 풍미를 더하고 싶으면 실온에 잠깐 둔 부드러운 무염버터를 조금 넣어 잘 섞는다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "공식 쌈장 황금레시피 2:49: 된장 1T에 버터 1/2T를 섞는 비법. 일반 쌈장과 별도로 풍미 추가 선택."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "채소를 잘게 다져야 장이 쌈에 골고루 묻는다."
+        },
+        {
+          "text": "매실청으로 꿀을 대체하면 단맛 외에 산뜻한 향을 낼 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "원본 영상 설명: 매실청으로 단맛과 맛술로 농도를 내고, 청양고추 씨를 제거하며 깨를 으깨 고소함을 살림. 단맛은 TOP1 꿀 대신 매실청을 선택할 수 있게 함."
+        },
+        {
+          "text": "무염버터를 조금 넣으면 고소하고 부드러운 쌈장을 만들 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "공식 쌈장 황금레시피 2:49: 된장 1T에 버터 1/2T를 섞는 비법. 일반 쌈장과 별도로 풍미 추가 선택."
+        }
+      ],
+      "handling": "생채소가 들어간 쌈장은 깨끗한 용기에 담아 바로 냉장하고 가급적 수일 내 먹는다. 꿀은 돌 이전 영아에게 주지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "bibimbap-gochujang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "나물·돌솥 비빔밥에 바로 비비는 비가열 고추장 양념",
+    "rankingMethod": "비빔밥에 쓰는 비가열 고추장 소스 분량이 별도 확인되는 영상 후보의 공개 조회수 스냅샷 비교. 전체 유튜브 전수 순위 아님. 소스만 아니라 완성 비빔밥 영상에는 양념장 부분만 활용.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Cdb2B_zX7Fk",
+        "author": "요리쟁이",
+        "creatorId": "요리쟁이",
+        "title": "비빔밥 야채 하나하나 볶지 마세요! 냄비 하나로 비빔밥이랑 국까지 만듭니다!",
+        "views": 571114,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/Cdb2B_zX7Fk",
+        "videoUrl": "https://www.youtube.com/watch?v=Cdb2B_zX7Fk",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/Cdb2B_zX7Fk",
+        "primaryRecipeEvidence": "원본 영상 설명 2:47 비빔밥 양념장 별도 조리 항목: 고추장3T, 깨소금1T, 다진마늘1/2T, 식초1t, 올리고당1T, 참기름1T, 후추. 공개 색인 지난주. 소스만 따로 구성; 인분 명시 없음.",
+        "playbackCheckedAt": null,
+        "sec": 167
+      },
+      {
+        "rank": 2,
+        "videoId": "hqNUtQ2YFqU",
+        "author": "금은동",
+        "creatorId": "금은동",
+        "title": "비빔밥이나 볶음밥 할 때 넣으면 맛있는 고추장 양념장 만들기",
+        "views": 325410,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=hqNUtQ2YFqU",
+        "videoUrl": "https://www.youtube.com/watch?v=hqNUtQ2YFqU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=hqNUtQ2YFqU",
+        "primaryRecipeEvidence": "공식 설명에서 고추장과 고춧가루를 함께 사용하며 냉장 숙성해서 사용. TOP1에는 고춧가루 없음. 간장과 조미료 추가는 TOP1의 염도와 상충해 제외. 검색 색인 3주 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "ocN5rXMYoPw",
+        "author": "Wandercooks",
+        "creatorId": "Wandercooks",
+        "title": "Simple Korean Bibimbap Sauce Recipe",
+        "views": 164983,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ocN5rXMYoPw",
+        "videoUrl": "https://www.youtube.com/watch?v=ocN5rXMYoPw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ocN5rXMYoPw",
+        "primaryRecipeEvidence": "공식 설명 및 계량에서 고추장 2T에 매실청 1T를 더하고 설탕/꿀, 마늘, 참기름, 쌀식초 혼합. 매실청을 TOP1 올리고당 대신 선택할 수 있도록 응용; 첨가 중복은 피함. 색인 4일 전.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "5분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "ground_sesame",
+            "name": "깨소금",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "oligo",
+            "name": "올리고당",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame_oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "chili_flakes",
+            "name": "고춧가루",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 2,
+            "evidenceNote": "금은동 원본은 고추장과 고춧가루를 함께 쓰고 냉장 숙성한다. TOP1에는 생략된 고춧가루를 취향에 따라 소량 덧넣는 가정용 응용.",
+            "optional": true
+          },
+          {
+            "id": "plum_syrup",
+            "name": "매실청",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "올리고당 대신 선택",
+            "sourceRank": 3,
+            "evidenceNote": "Wandercooks 원본은 매실청을 별도로 더한다. TOP1 올리고당과 중복 단맛을 피하려 대체용으로 응용한다.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "깨끗한 볼에 고추장, 다진 마늘, 식초를 넣고 덩어리 없이 섞는다."
+        },
+        {
+          "text": "달콤새콤한 과일 향을 원하면 올리고당 대신 분량의 매실청을 사용한다. 둘을 동시에 전량 넣지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Wandercooks 원본은 매실청을 별도로 더한다. TOP1 올리고당과 중복 단맛을 피하려 대체용으로 응용한다.",
+          "optional": true
+        },
+        {
+          "text": "기본은 올리고당을 넣어 섞고 깨소금, 참기름, 후추를 넣는다. 매실청을 사용했다면 올리고당은 생략한다."
+        },
+        {
+          "text": "선택: 더 칼칼한 맛을 원하면 고춧가루를 조금 섞고 냉장고에 잠시 두어 가루가 불도록 한다.",
+          "sourceRank": 2,
+          "evidenceNote": "금은동 원본은 고추장과 고춧가루를 함께 쓰고 냉장 숙성한다. TOP1에는 생략된 고춧가루를 취향에 따라 소량 덧넣는 가정용 응용.",
+          "optional": true
+        },
+        {
+          "text": "밥에 소량부터 얹어 채소와 고루 비비고 간을 보며 추가한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "짜지 않게 한 번에 모두 붓지 말고 작은 숟가락으로 조금씩 넣는다."
+        },
+        {
+          "text": "고춧가루를 선택해 넣을 때는 냉장 휴지해 가루를 불린다.",
+          "sourceRank": 2,
+          "evidenceNote": "금은동 원본은 고추장과 고춧가루를 함께 쓰고 냉장 숙성한다. TOP1에는 생략된 고춧가루를 취향에 따라 소량 덧넣는 가정용 응용.",
+          "optional": true
+        },
+        {
+          "text": "올리고당 대신 매실청을 선택하면 과일의 새콤달콤한 맛을 더할 수 있다.",
+          "sourceRank": 3,
+          "evidenceNote": "Wandercooks 원본은 매실청을 별도로 더한다. TOP1 올리고당과 중복 단맛을 피하려 대체용으로 응용한다.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 소스 전체 분량을 약 6회 소량 사용 기준으로 나누어 표시(실제 밥 양과 간에 따라 다름). 추가 재료는 선택이며 가정용 환산. 남은 소스는 깨끗한 밀폐용기에 냉장하고 2~3일 안에 먹는다. 밥이나 사용한 숟가락이 닿은 소스는 보관하지 않는다. 기존 3주 보관 문구 사용 금지."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
