@@ -38,6 +38,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'caesar-salad': {'Andy Cooks': '앤디', 'Chef 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'egg-pudding': {'Cooking with Dog': '쿠킹위드독', 'ochikeron': '오치케론'}, 'gotgam-mari': {'뚝딱Tooktak': '뚝딱'}, 'patjuk': {'조리사 엄마 집밥': '조리사엄마'}, 'milk-bread': {'Kkuume 꾸움': '꾸움'}, 'baguette': {'Mr Baguette': 'Mr Baguette', 'Brian Lagerstrom': '브라이언'}, 'croissant': {'Joshua Weissman': '조슈아', 'NYT Cooking': 'NYT', 'HNC Kitchen': 'HNC'}, 'salt-bread': {'The moody bakery club (더 무디 베이커리 클럽)': '무디베이커리', 'Sunday Baking': '선데이베이킹', 'SweetHailey': '헤일리'}, 'ciabatta': {'Bincy Chris': '빈시', "Emma's Goodies": '엠마', 'Bigger Bolder Baking with Gemma Stafford': '젬마'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'bagel': {'Preppy Kitchen': 'Preppy', 'Adam Ragusea': '애덤'}, 'danpat-bbang': {'테이스티': '테이스티', '창규': '창규'}, 'banana-muffin': {'Room For Dessert': 'Room For Dessert', 'Preppy Kitchen': 'Preppy'}, 'brownie': {'쿠킹트리': '쿠킹트리', 'Martha Stewart': '마사'}, 'choco-chip-cookie': {'Philip Lemoine': '필립', 'Joshua Weissman': '조슈아'}, 'pound-cake': {'HADA at HOME하다앳홈': '하다앳홈', "Gom's Easy Baking": '곰베이킹'}, 'madeleine': {'Preppy Kitchen': 'Preppy', 'CupcakeJemma': '젬마'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

@@ -43133,5 +43133,1308 @@
       "handling": "뜨거운 예열 팬과 오븐은 성인이 다루고 물은 오븐 유리나 열선에 뿌리지 않는다. 식힘망에서 완전히 식힌 뒤 보관한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "bagel": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "끓는 물에 데친 뒤 굽는 기본 뉴욕식 플레인 베이글(에브리싱 토핑 생략)",
+    "rankingMethod": "동일 음식군 중 이번 조사에서 조회수·레시피가 확인된 후보 3편의 조회수 내림차순. 전체 유튜브 순위는 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "W8j-ZUp7KD0",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "How To Make New York Style Bagels",
+        "views": 3315428,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=W8j-ZUp7KD0",
+        "videoUrl": "https://www.youtube.com/watch?v=W8j-ZUp7KD0",
+        "recipeEvidenceUrl": "https://www.joshuaweissman.com/recipes/best-new-york-bagels-recipe",
+        "primaryRecipeEvidence": "유튜브 검색 색인 2일 전. 동일 제목의 공식 레시피 8개: 물297g, 드라이이스트10g, 설탕23g, 강력분500g, 소금6g, 기름 약간, 달걀1개. 32℃ 물에 이스트/설탕 10분, 10분 치대기, 60분 발효, 10분 휴지, 앞뒤 1~2분씩 데치고 218℃ 20분. 에브리싱 토핑은 플레인 변형에서 생략.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "KRXVJt5J5tA",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "Easy Homemade Bagels",
+        "views": 1170794,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=KRXVJt5J5tA",
+        "videoUrl": "https://www.youtube.com/watch?v=KRXVJt5J5tA",
+        "recipeEvidenceUrl": "https://preppykitchen.com/bagel-recipe/",
+        "primaryRecipeEvidence": "공식 레시피에 삶는 물에 설탕 또는 보리 맥아 시럽을 넣어 광택과 식감을 높인다는 설명. TOP1은 맹물.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "cF-vuTPdOhQ",
+        "author": "Adam Ragusea",
+        "creatorId": "Adam Ragusea",
+        "title": "Homemade bagels | boiled New York / Montreal style hybrid",
+        "views": 756845,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=cF-vuTPdOhQ",
+        "videoUrl": "https://www.youtube.com/watch?v=cF-vuTPdOhQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=cF-vuTPdOhQ",
+        "primaryRecipeEvidence": "원본 영상 설명에서 성형 후 냉장 숙성 최대 이틀이 풍미를 높인다고 명시. 기본 20분 상온 발효와 대체 방식. TOP1에는 냉장 숙성 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "120~150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "강력분",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 148.5,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "액티브 드라이이스트",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 11.5,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 3,
+            "unit": "g"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "그릇과 팬에 약간"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "표면에 바를 분량"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "boiling_water",
+            "name": "데칠 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "베이글이 충분히 잠길 만큼"
+          },
+          {
+            "id": "bath_sugar",
+            "name": "설탕 또는 보리 맥아 시럽",
+            "quantity": null,
+            "unit": "",
+            "amountText": "데치는 물에 약간",
+            "sourceRank": 2,
+            "evidenceNote": "공식 레시피에 삶는 물에 설탕 또는 보리 맥아 시럽을 넣어 광택과 식감을 높인다는 설명. TOP1은 맹물.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "물은 약 32℃로 맞추고 이스트와 설탕을 섞어 10분 정도 기포가 올라오도록 둔다."
+        },
+        {
+          "text": "강력분과 소금을 섞은 뒤 이스트물을 부어 하나로 모으고 약 10분 동안 매끈하고 탄력 있게 반죽한다."
+        },
+        {
+          "text": "기름을 얇게 바른 볼에 반죽을 넣고 덮어 약 1시간, 두 배 정도로 부풀 때까지 발효한다."
+        },
+        {
+          "text": "가스를 빼고 원하는 개수로 균등하게 나눈 뒤 둥글리고 덮어서 10분 쉰다. 가운데에 손가락을 넣어 지름 2.5cm 정도의 구멍을 만들고 고리 모양으로 다듬는다."
+        },
+        {
+          "text": "선택: 성형 후 덮어서 냉장고에서 천천히 숙성하면 풍미가 진해진다. 최대 이틀을 넘지 않으며 기본 방식에는 필요 없다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 영상 설명에서 성형 후 냉장 숙성 최대 이틀이 풍미를 높인다고 명시. 기본 20분 상온 발효와 대체 방식. TOP1에는 냉장 숙성 없음.",
+          "optional": true
+        },
+        {
+          "text": "오븐을 218℃로 예열하고 큰 냄비에 물을 끓여 약불로 낮춘다."
+        },
+        {
+          "text": "선택: 데칠 물에 설탕 또는 보리 맥아 시럽을 약간 녹여 구운 뒤 표면 광택을 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "공식 레시피에 삶는 물에 설탕 또는 보리 맥아 시럽을 넣어 광택과 식감을 높인다는 설명. TOP1은 맹물.",
+          "optional": true
+        },
+        {
+          "text": "베이글이 서로 붙지 않게 조금씩 넣어 앞면과 뒷면 각각 1~2분 데친 뒤 물기를 털어 기름 바른 팬에 놓는다. 달걀을 풀어 표면에 얇게 바른다."
+        },
+        {
+          "text": "예열한 오븐에서 약 20분, 표면이 노릇해질 때까지 굽는다. 한 김 식힌 다음 자른다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "물에 데치는 단계가 쫄깃한 껍질을 형성하므로 생략하지 않는다."
+        },
+        {
+          "text": "삶는 물에 설탕이나 보리 맥아 시럽을 조금 넣는 방식도 가능하다.",
+          "sourceRank": 2,
+          "evidenceNote": "공식 레시피에 삶는 물에 설탕 또는 보리 맥아 시럽을 넣어 광택과 식감을 높인다는 설명. TOP1은 맹물.",
+          "optional": true
+        },
+        {
+          "text": "반죽을 성형한 뒤 냉장 숙성하면 빵 향이 좋아진다.",
+          "sourceRank": 3,
+          "evidenceNote": "원본 영상 설명에서 성형 후 냉장 숙성 최대 이틀이 풍미를 높인다고 명시. 기본 20분 상온 발효와 대체 방식. TOP1에는 냉장 숙성 없음.",
+          "optional": true
+        }
+      ],
+      "handling": "조리 120~150분 외 냉장 숙성 선택 시 추가 시간. 완전히 식힌 뒤 밀폐해 냉동하고 먹을 때 해동하여 토스트한다. 끓는 물과 오븐은 성인이 다룬다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "danpat-bbang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "오븐에 굽는 둥근 팥앙금 단팥빵",
+    "rankingMethod": "동일한 팥앙금 봉입 오븐빵 확인 후보 중 3명의 원본 조회수 순. 전체 유튜브 순위 아님. 자도르 154288, Little Hands 58369, Petite Sweets 6211, MiKiYum 2936보다 확인 TOP3 조회수가 높았음.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Ofob7LKg19k",
+        "author": "JOC",
+        "creatorId": "Just One Cookbook",
+        "title": "How To Make Anpan, Japanese Sweet Red Bean Bun (Recipe)",
+        "views": 495179,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Ofob7LKg19k",
+        "videoUrl": "https://www.youtube.com/watch?v=Ofob7LKg19k",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/anpan/",
+        "primaryRecipeEvidence": "원본 8개 분량: 강력분225g, 박력분25g, 설탕50g, 소금4g, 이스트3g, 달걀50g, 우유50ml, 물50ml, 버터35g, 팥앙금280g; 표면 달걀1, 물2큰술, 검은깨2작은술. 공식 글에 버터 뒤첨가, 1차 1~2시간, 분할·15분 휴지, 앙금 포장, 2차30분, 달걀물·검은깨, 200℃13~15분 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "H2N_WVZXxME",
+        "author": "테이스티",
+        "creatorId": "Tasty Cooking Studio",
+        "title": "Red Bean Buns Recipe - 豆沙包~ 簡單做法",
+        "views": 190090,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=H2N_WVZXxME",
+        "videoUrl": "https://www.youtube.com/watch?v=H2N_WVZXxME",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=H2N_WVZXxME",
+        "primaryRecipeEvidence": "Tasty Cooking Studio 원본 설명 배합 밀가루 600g에 분유 20g; TOP1 밀가루 187.5g에 비례한 6.25g 선택 추가.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "JQydz4R-it4",
+        "author": "창규",
+        "creatorId": "창규TV Changgyu",
+        "title": "인생 단팥빵 레시피 공개합니다. 하루가 지나도 부드럽고 촉촉하고 달콤한 단팥빵 만들기",
+        "views": 177881,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=JQydz4R-it4",
+        "videoUrl": "https://www.youtube.com/watch?v=JQydz4R-it4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=JQydz4R-it4",
+        "primaryRecipeEvidence": "창규TV 원본 설명은 오븐에서 꺼내자마자 우유를 코팅하는 방법을 명시. 분량 미기재로 얇게 바를 실용량을 제안.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "240분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bread-flour",
+            "name": "강력분",
+            "quantity": 168.75,
+            "unit": "g"
+          },
+          {
+            "id": "cake-flour",
+            "name": "박력분",
+            "quantity": 18.75,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 37.5,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 3,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "인스턴트 드라이이스트",
+            "quantity": 2.25,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀(반죽용)",
+            "quantity": 37.5,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "우유(반죽용)",
+            "quantity": 37.5,
+            "unit": "ml"
+          },
+          {
+            "id": "water",
+            "name": "물(반죽용)",
+            "quantity": 37.5,
+            "unit": "ml"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 26.25,
+            "unit": "g"
+          },
+          {
+            "id": "redbean",
+            "name": "팥앙금",
+            "quantity": 210,
+            "unit": "g"
+          },
+          {
+            "id": "dust",
+            "name": "덧밀가루",
+            "quantity": null,
+            "unit": "",
+            "amountText": "필요할 때만 소량"
+          },
+          {
+            "id": "milkpowder",
+            "name": "분유",
+            "quantity": 6.25,
+            "unit": "g",
+            "sourceRank": 2,
+            "evidenceNote": "Tasty Cooking Studio 원본 설명 배합 밀가루 600g에 분유 20g; TOP1 밀가루 187.5g에 비례한 6.25g 선택 추가.",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "egg-wash",
+            "name": "달걀(표면용)",
+            "quantity": 37.5,
+            "unit": "g"
+          },
+          {
+            "id": "wash-water",
+            "name": "물(표면용)",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "black-sesame",
+            "name": "볶은 검은깨",
+            "quantity": 1.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "milk-coat",
+            "name": "우유(구운 빵 코팅용)",
+            "quantity": 1,
+            "unit": "큰술",
+            "sourceRank": 3,
+            "evidenceNote": "창규TV 원본 설명은 오븐에서 꺼내자마자 우유를 코팅하는 방법을 명시. 분량 미기재로 얇게 바를 실용량을 제안.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "강력분, 박력분, 설탕, 소금, 인스턴트 이스트를 골고루 섞는다."
+        },
+        {
+          "text": "우유 풍미를 진하게 하고 싶다면 가루 재료에 분유를 선택해서 섞는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Tasty Cooking Studio 원본 설명 배합 밀가루 600g에 분유 20g; TOP1 밀가루 187.5g에 비례한 6.25g 선택 추가.",
+          "optional": true
+        },
+        {
+          "text": "반죽용 달걀과 30℃ 정도의 우유·물을 넣고 섞어 한 덩어리가 되면 작업대에서 약 5분 접어가며 치댄다."
+        },
+        {
+          "text": "말랑한 버터를 반죽에 넣어 감싼 뒤 계속 치댄다. 약 10분 접고 늘려 얇은 막이 찢어지지 않을 정도의 탄력을 확인한다."
+        },
+        {
+          "text": "반죽을 둥글려 덮고 따뜻한 곳에 1~2시간, 두 배가 될 때까지 1차 발효한다. 팥앙금을 인분 수대로 균등하게 나눈다."
+        },
+        {
+          "text": "가스를 빼고 반죽을 인분 수대로 균등 분할해 둥글린다. 덮어서 15분 휴지한다."
+        },
+        {
+          "text": "반죽을 납작하게 펴고 팥앙금을 가운데 올려 감싼 뒤 이음새를 꼼꼼히 붙인다. 이음새가 바닥을 향하게 팬에 간격을 두고 놓는다."
+        },
+        {
+          "text": "덮어서 약 30분, 거의 두 배가 되도록 2차 발효한다. 오븐은 200℃로 예열한다."
+        },
+        {
+          "text": "표면용 달걀과 물을 섞어 붓으로 얇게 바른다. 둥근 도구에 달걀물과 검은깨를 묻혀 가운데 살짝 찍거나 깨를 뿌린다. 200℃에서 13~15분 속까지 익도록 굽고 식힘망으로 옮긴다."
+        },
+        {
+          "text": "오븐에서 꺼낸 직후 우유를 표면에 아주 얇게 발라 부드러운 껍질을 만든다. 이 방법은 선택이다.",
+          "sourceRank": 3,
+          "evidenceNote": "창규TV 원본 설명은 오븐에서 꺼내자마자 우유를 코팅하는 방법을 명시. 분량 미기재로 얇게 바를 실용량을 제안.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽은 얇게 늘어날 때까지 치대고 앙금이 새지 않게 이음새를 꼭 집는다."
+        },
+        {
+          "text": "분유를 밀가루에 함께 섞어 우유 풍미를 더한다.",
+          "sourceRank": 2,
+          "evidenceNote": "Tasty Cooking Studio 원본 설명 배합 밀가루 600g에 분유 20g; TOP1 밀가루 187.5g에 비례한 6.25g 선택 추가.",
+          "optional": true
+        },
+        {
+          "text": "구운 직후 우유를 얇게 바르는 것으로 촉촉한 표면을 시도한다.",
+          "sourceRank": 3,
+          "evidenceNote": "창규TV 원본 설명은 오븐에서 꺼내자마자 우유를 코팅하는 방법을 명시. 분량 미기재로 얇게 바를 실용량을 제안.",
+          "optional": true
+        }
+      ],
+      "handling": "기준 6개. 달걀은 풀어 무게로 나눠 사용하면 인분 조절이 쉽다. 완전히 식혀 밀봉하고 서늘한 곳에서 2~3일 또는 냉동으로 보관. 오븐 사용은 성인이 맡는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "banana-muffin": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "으깬 바나나·녹인 버터로 구운 바나나 머핀(6개)",
+    "rankingMethod": "동일 구운 바나나 밀가루 머핀의 확인 후보 조회수 순. 오트/노버터 특화 제외. Preppy Kitchen 2026 최신 영상(389758회)은 같은 창작자여서 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "vkWGldvvx2o",
+        "author": "Allrecipes",
+        "creatorId": "Allrecipes",
+        "title": "How to Make Banana Muffins | Allrecipes",
+        "views": 2638761,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=vkWGldvvx2o",
+        "videoUrl": "https://www.youtube.com/watch?v=vkWGldvvx2o",
+        "recipeEvidenceUrl": "https://www.allrecipes.com/recipe/42719/banana-muffins-ii/",
+        "primaryRecipeEvidence": "3일 전 색인. 공식 12개: 중력분 1.5컵, 베이킹파우더와 소다 각 1작은술, 소금 0.5작은술, 큰 바나나 3개, 설탕 0.75컵, 달걀 1개, 녹인 버터 1/3컵. 175℃ 25~30분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "cnfYJl7fmVQ",
+        "author": "Room For Dessert",
+        "creatorId": "Room For Dessert",
+        "title": "BEST Banana Muffins Recipe",
+        "views": 1858683,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=cnfYJl7fmVQ",
+        "videoUrl": "https://www.youtube.com/watch?v=cnfYJl7fmVQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=cnfYJl7fmVQ",
+        "primaryRecipeEvidence": "Room For Dessert 원본 설명 6개 분량의 설탕 25g 별도 표면 토핑; 반죽은 TOP1 그대로 두고 선택. 지난주 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Z2ljgiT7LVo",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "AMAZING Banana Muffin Recipe",
+        "views": 1133481,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Z2ljgiT7LVo",
+        "videoUrl": "https://www.youtube.com/watch?v=Z2ljgiT7LVo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Z2ljgiT7LVo",
+        "primaryRecipeEvidence": "Preppy Kitchen 원본 2020 영상 설명에서 구운 다진 견과를 추가할 수 있다고 명시. 6개에 호두 30g은 앱 분량 조정. 지난주 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "35~40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "banana",
+            "name": "잘 익은 큰 바나나",
+            "quantity": 1.5,
+            "unit": "개"
+          },
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "풀어 계량한 달걀",
+            "quantity": 25,
+            "unit": "g",
+            "usage": "달걀을 풀어 표시된 무게만 계량"
+          },
+          {
+            "id": "butter",
+            "name": "녹인 무염버터",
+            "quantity": 38,
+            "unit": "g",
+            "usage": "녹인 뒤 식혀 계량"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "bp",
+            "name": "베이킹파우더",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "bs",
+            "name": "베이킹소다",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "topping",
+            "name": "토핑용 설탕",
+            "quantity": 25,
+            "unit": "g",
+            "usage": "선택; 반죽에 넣지 않음",
+            "sourceRank": 2,
+            "evidenceNote": "Room For Dessert 원본 설명 6개 분량의 설탕 25g 별도 표면 토핑; 반죽은 TOP1 그대로 두고 선택.",
+            "optional": true
+          },
+          {
+            "id": "walnut",
+            "name": "구운 다진 호두",
+            "quantity": 30,
+            "unit": "g",
+            "usage": "선택",
+            "sourceRank": 3,
+            "evidenceNote": "Preppy Kitchen 원본 2020 영상 설명에서 구운 다진 견과를 추가할 수 있다고 명시. 6개에 호두 30g은 앱 분량 조정.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오븐을 175℃로 예열하고 인분 수에 맞춰 표준 머핀틀에 유산지를 깐다. 바나나는 껍질을 벗기고 으깬다."
+        },
+        {
+          "text": "중력분, 베이킹파우더, 베이킹소다, 소금을 한 그릇에 체 쳐 둔다."
+        },
+        {
+          "text": "으깬 바나나, 설탕, 풀어 계량한 달걀, 식힌 녹인 버터를 섞는다."
+        },
+        {
+          "text": "가루를 넣고 날가루가 사라질 때까지만 접듯 섞는다."
+        },
+        {
+          "text": "고소한 맛을 원하면 구워 식힌 다진 호두를 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "Preppy Kitchen 원본 2020 영상 설명에서 구운 다진 견과를 추가할 수 있다고 명시. 6개에 호두 30g은 앱 분량 조정.",
+          "optional": true
+        },
+        {
+          "text": "머핀틀마다 반죽을 2/3 높이까지 나눠 담는다."
+        },
+        {
+          "text": "바삭한 설탕 표면을 원하면 별도 토핑용 설탕을 머핀 위에 나눠 뿌린다.",
+          "sourceRank": 2,
+          "evidenceNote": "Room For Dessert 원본 설명 6개 분량의 설탕 25g 별도 표면 토핑; 반죽은 TOP1 그대로 두고 선택.",
+          "optional": true
+        },
+        {
+          "text": "175℃에서 25~30분 굽고 꼬치에 젖은 반죽이 묻지 않고 윗면이 눌렀을 때 탄력 있게 돌아올 때 꺼낸다. 틀에서 잠시 식혀 망으로 옮긴다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽을 오래 저으면 질겨지므로 가볍게 섞는다."
+        },
+        {
+          "text": "별도 설탕 토핑은 표면에만 뿌린다.",
+          "sourceRank": 2,
+          "evidenceNote": "Room For Dessert 원본 설명 6개 분량의 설탕 25g 별도 표면 토핑; 반죽은 TOP1 그대로 두고 선택.",
+          "optional": true
+        },
+        {
+          "text": "견과를 먼저 구워 식혀 넣으면 향이 살아난다.",
+          "sourceRank": 3,
+          "evidenceNote": "Preppy Kitchen 원본 2020 영상 설명에서 구운 다진 견과를 추가할 수 있다고 명시. 6개에 호두 30g은 앱 분량 조정.",
+          "optional": true
+        }
+      ],
+      "handling": "틀의 크기와 반죽량으로 굽는 시간 조절; 완전히 식힌 뒤 밀폐한다. 견과 알레르기 확인."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "brownie": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "녹인 다크초콜릿과 코코아로 구운 진한 퍼지 브라우니",
+    "rankingMethod": "녹인 초콜릿이 반죽에 들어가는 동일 유형 후보의 조회수 순. Preppy Kitchen 6709238회는 코코아 반죽에 초콜릿 칩만 넣어 녹인 초콜릿을 쓰지 않는 유형으로 제외. 동일 Tasty 중복 및 쿠키·소스형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "lIb_741_dIw",
+        "author": "Tasty",
+        "creatorId": "Tasty",
+        "title": "The Best Fudgy Brownies Ever! • Tasty",
+        "views": 13485368,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=lIb_741_dIw",
+        "videoUrl": "https://www.youtube.com/watch?v=lIb_741_dIw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=lIb_741_dIw",
+        "primaryRecipeEvidence": "오늘 색인. 9조각 기준 초콜릿 8oz(절반 녹임), 버터 3/4컵, 설탕 1¼컵, 달걀 2, 바닐라 2작은술, 밀가루 3/4컵, 코코아 1/4컵, 소금 1작은술. 180℃ 20~25분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "0IRilKlXAOI",
+        "author": "쿠킹트리",
+        "creatorId": "쿠킹트리",
+        "title": "진하고 쫀득한~ 퍼지 브라우니 만들기",
+        "views": 4926363,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=0IRilKlXAOI",
+        "videoUrl": "https://www.youtube.com/watch?v=0IRilKlXAOI",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=0IRilKlXAOI",
+        "primaryRecipeEvidence": "쿠킹트리 원본 설명: 구워 식힌 브라우니를 냉장실에서 하루 굳히면 쫀득한 식감. TOP1 완전히 굽고 식힌 후 선택. 오늘 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "koVOKDdXOPQ",
+        "author": "Martha Stewart",
+        "creatorId": "Martha Stewart",
+        "title": "Martha Stewart’s Fudgy Brownies",
+        "views": 316023,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=koVOKDdXOPQ",
+        "videoUrl": "https://www.youtube.com/watch?v=koVOKDdXOPQ",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=koVOKDdXOPQ",
+        "primaryRecipeEvidence": "Martha Stewart 원본 설명은 팬에 코코아파우더를 입혀 초콜릿 풍미를 강화한다고 명시. 팬에 유산지를 깐 뒤 선택적으로 얇게 뿌리는 활용량 1작은술. 3일 전 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "40분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chocolate",
+            "name": "다크초콜릿",
+            "quantity": 202,
+            "unit": "g",
+            "usage": "절반 녹이고 나머지 잘게 썰기"
+          },
+          {
+            "id": "butter",
+            "name": "녹인 무염버터",
+            "quantity": 151,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 222,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "풀어 계량한 달걀",
+            "quantity": 89,
+            "unit": "g",
+            "usage": "달걀을 풀어 표시된 무게만 계량"
+          },
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "id": "cocoa",
+            "name": "무가당 코코아파우더",
+            "quantity": 19,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 1.75,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.875,
+            "unit": "작은술"
+          },
+          {
+            "id": "dust",
+            "name": "팬용 코코아파우더",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "선택; 얇게 뿌림",
+            "sourceRank": 3,
+            "evidenceNote": "Martha Stewart 원본 설명은 팬에 코코아파우더를 입혀 초콜릿 풍미를 강화한다고 명시. 팬에 유산지를 깐 뒤 선택적으로 얇게 뿌리는 활용량 1작은술.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "180℃로 예열한다. 정사각 18~20cm 금속팬에 유산지를 깐다."
+        },
+        {
+          "text": "코코아 향을 더 원하면 유산지 표면에 별도 코코아를 아주 얇게 뿌린다.",
+          "sourceRank": 3,
+          "evidenceNote": "Martha Stewart 원본 설명은 팬에 코코아파우더를 입혀 초콜릿 풍미를 강화한다고 명시. 팬에 유산지를 깐 뒤 선택적으로 얇게 뿌리는 활용량 1작은술.",
+          "optional": true
+        },
+        {
+          "text": "초콜릿을 다지고 절반을 중탕으로 녹여 미지근하게 식힌다."
+        },
+        {
+          "text": "녹인 버터와 설탕을 섞고 풀어 계량한 달걀과 바닐라를 넣어 1~2분 밝고 가볍게 휘핑한다."
+        },
+        {
+          "text": "식힌 녹인 초콜릿을 섞은 다음 밀가루, 코코아, 소금을 체 쳐 넣어 가볍게 접듯 섞는다."
+        },
+        {
+          "text": "남은 초콜릿 조각을 넣고 준비한 팬에 고르게 편다."
+        },
+        {
+          "text": "180℃에서 약 20~25분 굽되 중심이 충분히 익었는지 확인한다. 꼬치로 초콜릿 덩어리를 피해서 찔러 젖은 생반죽이 묻으면 몇 분 더 굽는다."
+        },
+        {
+          "text": "팬에서 완전히 식힌 뒤 기본 방식 또는 다음 냉장 숙성 방식 중 하나를 선택한다. 기본 방식은 바로 인분 수에 맞춰 자르는 것이다."
+        },
+        {
+          "text": "더 쫀득한 식감을 원하면 자르기 전에 밀폐하여 냉장실에서 하루 굳힌 뒤 자른다.",
+          "sourceRank": 2,
+          "evidenceNote": "쿠킹트리 원본 설명: 구워 식힌 브라우니를 냉장실에서 하루 굳히면 쫀득한 식감. TOP1 완전히 굽고 식힌 후 선택.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "초콜릿이 뜨거우면 달걀이 익으므로 미지근하게 식힌 뒤 넣는다."
+        },
+        {
+          "text": "완전히 익혀 식힌 뒤 냉장 하루 숙성은 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "쿠킹트리 원본 설명: 구워 식힌 브라우니를 냉장실에서 하루 굳히면 쫀득한 식감. TOP1 완전히 굽고 식힌 후 선택.",
+          "optional": true
+        },
+        {
+          "text": "팬 표면에 코코아를 소량 입히면 초콜릿 풍미가 더해진다.",
+          "sourceRank": 3,
+          "evidenceNote": "Martha Stewart 원본 설명은 팬에 코코아파우더를 입혀 초콜릿 풍미를 강화한다고 명시. 팬에 유산지를 깐 뒤 선택적으로 얇게 뿌리는 활용량 1작은술.",
+          "optional": true
+        }
+      ],
+      "handling": "원본 9조각을 8/9 비율로 환산. 18~20cm 팬에서 실제 반죽 두께에 따라 시간 조절. 완전히 식혀 밀폐하거나 냉장 보관."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "choco-chip-cookie": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "녹인 버터로 만드는 겉바속쫀 초콜릿 칩/청크 쿠키",
+    "rankingMethod": "녹인 버터를 사용하는 확인 후보 동일 유형의 조회수 순. Tasty 37311042회는 동일 창작자 튜토리얼(별도 배합 확인되지 않음); The Cooking Foodie 10848386회 및 Preppy Kitchen 1200725회는 상온 버터 크림화 방식으로 제외. Levain 호두 대형 유형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "3vUtRRZG0xY",
+        "author": "Tasty",
+        "creatorId": "Tasty",
+        "title": "The Best Chewy Chocolate Chip Cookies",
+        "views": 22633132,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=3vUtRRZG0xY",
+        "videoUrl": "https://www.youtube.com/watch?v=3vUtRRZG0xY",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=3vUtRRZG0xY",
+        "primaryRecipeEvidence": "2일 전 색인. 영상 설명 12개: 설탕 1/2컵, 갈색설탕 3/4컵, 소금 1작은술, 녹인 버터 1/2컵, 달걀 1개, 바닐라 1작은술, 중력분 1¼컵, 베이킹소다 1/2작은술, 초콜릿 4oz+4oz. 냉장 최소30분, 180℃ 12~15분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "4kP0v0rXqfA",
+        "author": "Philip Lemoine",
+        "creatorId": "Philip Lemoine",
+        "title": "The BEST CHEWY Chocolate Chip Cookies Recipe",
+        "views": 3404541,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=4kP0v0rXqfA",
+        "videoUrl": "https://www.youtube.com/watch?v=4kP0v0rXqfA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=4kP0v0rXqfA",
+        "primaryRecipeEvidence": "Philip Lemoine 원본 설명에서 전체 달걀 외 노른자 1개를 별도로 넣는 쫀득형 대안. 100g 밀가루 기준 추가 노른자 6g은 304g 원본 대비 비례 활용, 선택으로만 제시. 4일 전 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "TlzVUIMI6gk",
+        "author": "Joshua Weissman",
+        "creatorId": "Joshua Weissman",
+        "title": "Chewy Chocolate Chip Cookies",
+        "views": 913726,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=TlzVUIMI6gk",
+        "videoUrl": "https://www.youtube.com/watch?v=TlzVUIMI6gk",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=TlzVUIMI6gk",
+        "primaryRecipeEvidence": "Joshua Weissman 원본 설명에 마무리용 플레이크 소금을 뿌리는 방법 명시. 8개 한 꼬집은 앱 소량 사용 제안. 2일 전 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "butter",
+            "name": "녹인 무염버터",
+            "quantity": 76,
+            "unit": "g"
+          },
+          {
+            "id": "brown-sugar",
+            "name": "갈색설탕",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 67,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "풀어 계량한 달걀",
+            "quantity": 33,
+            "unit": "g",
+            "usage": "달걀을 풀어 표시된 무게만 계량"
+          },
+          {
+            "id": "semisweet",
+            "name": "세미스위트 초콜릿 칩",
+            "quantity": 76,
+            "unit": "g"
+          },
+          {
+            "id": "dark",
+            "name": "다크초콜릿 칩 또는 청크",
+            "quantity": 76,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 0.667,
+            "unit": "작은술"
+          },
+          {
+            "id": "soda",
+            "name": "베이킹소다",
+            "quantity": 0.333,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.667,
+            "unit": "작은술"
+          },
+          {
+            "id": "yolk",
+            "name": "달걀노른자",
+            "quantity": 6,
+            "unit": "g",
+            "usage": "선택; 추가",
+            "sourceRank": 2,
+            "evidenceNote": "Philip Lemoine 원본 설명에서 전체 달걀 외 노른자 1개를 별도로 넣는 쫀득형 대안. 100g 밀가루 기준 추가 노른자 6g은 304g 원본 대비 비례 활용, 선택으로만 제시.",
+            "optional": true
+          },
+          {
+            "id": "flake",
+            "name": "플레이크 소금",
+            "quantity": 1,
+            "unit": "꼬집",
+            "usage": "선택; 쿠키 전체에 얇게 뿌릴 소량",
+            "sourceRank": 3,
+            "evidenceNote": "Joshua Weissman 원본 설명에 마무리용 플레이크 소금을 뿌리는 방법 명시. 8개 한 꼬집은 앱 소량 사용 제안.",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "녹인 버터가 미지근해지면 두 종류 설탕과 소금을 넣어 뭉침 없이 섞는다."
+        },
+        {
+          "text": "달걀과 바닐라를 넣고 거품기로 가볍게 휘젓는다."
+        },
+        {
+          "text": "더 쫀득한 반죽을 원하면 선택으로 계량한 노른자를 추가해 섞는다.",
+          "sourceRank": 2,
+          "evidenceNote": "Philip Lemoine 원본 설명에서 전체 달걀 외 노른자 1개를 별도로 넣는 쫀득형 대안. 100g 밀가루 기준 추가 노른자 6g은 304g 원본 대비 비례 활용, 선택으로만 제시.",
+          "optional": true
+        },
+        {
+          "text": "중력분과 베이킹소다를 체 쳐 넣고 주걱으로 날가루가 없어질 때까지만 섞는다."
+        },
+        {
+          "text": "두 종류 초콜릿을 섞어 넣고 반죽을 덮어 냉장실에서 30분 이상 휴지한다."
+        },
+        {
+          "text": "180℃로 예열된 오븐용 팬에 유산지를 깔고 인분 수에 맞춰 나눈 반죽을 넓은 간격(약 10cm)으로 놓는다. 한 팬에 부족하면 나눠 굽는다."
+        },
+        {
+          "text": "12~15분 굽고 가장자리가 노릇하며 가운데에 날반죽이 남지 않도록 익힌다. 필요하면 시간을 조금 늘린다. 팬에서 모양이 잡히게 식힌다."
+        },
+        {
+          "text": "단짠 맛을 원하면 표시된 플레이크 소금을 전체 쿠키 위에 조금씩 흩뿌린다.",
+          "sourceRank": 3,
+          "evidenceNote": "Joshua Weissman 원본 설명에 마무리용 플레이크 소금을 뿌리는 방법 명시. 8개 한 꼬집은 앱 소량 사용 제안.",
+          "optional": true
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "냉장 휴지하면 반죽 모양을 잡고 풍미가 깊어진다."
+        },
+        {
+          "text": "추가 노른자는 선택; 기본 배합에는 넣지 않아도 된다.",
+          "sourceRank": 2,
+          "evidenceNote": "Philip Lemoine 원본 설명에서 전체 달걀 외 노른자 1개를 별도로 넣는 쫀득형 대안. 100g 밀가루 기준 추가 노른자 6g은 304g 원본 대비 비례 활용, 선택으로만 제시.",
+          "optional": true
+        },
+        {
+          "text": "플레이크 소금은 반죽 소금과 별도로 소량 마무리하는 선택.",
+          "sourceRank": 3,
+          "evidenceNote": "Joshua Weissman 원본 설명에 마무리용 플레이크 소금을 뿌리는 방법 명시. 8개 한 꼬집은 앱 소량 사용 제안.",
+          "optional": true
+        }
+      ],
+      "handling": "조리 30분 외 반죽 냉장 휴지 30분 이상. 원본 12개를 2/3 비율로 환산. 오븐마다 굽는 정도 확인; 식힌 뒤 밀폐."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "pound-cake": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "플레인 버터 크림화 파운드케이크",
+    "rankingMethod": "동일한 기본 플레인 버터 파운드 크림화 방식의 확인 후보 3편. 사워크림형·역크림화형은 별도 방식으로 제외. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ltW2YtA3zLo",
+        "author": "Cooking tree 쿠킹트리",
+        "creatorId": "Cooking tree 쿠킹트리",
+        "title": "기본! 파운드 케이크 만들기 : Pound Cake Recipe | Cooking tree",
+        "views": 643993,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=ltW2YtA3zLo",
+        "videoUrl": "https://www.youtube.com/watch?v=ltW2YtA3zLo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ltW2YtA3zLo",
+        "primaryRecipeEvidence": "유튜브 검색 색인 4일 전. 원본 설명: 무염버터·설탕·박력분 각300g, 소금3g, 달걀6개, 바닐라10g, BP6g, 우유80g. 소형틀 15.5×7.8×6.5cm는 원래 배합 1/3. 165℃ 45분, 냉장 숙성.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "DueI4TUmUT0",
+        "author": "HADA at HOME하다앳홈",
+        "creatorId": "HADA at HOME하다앳홈",
+        "title": "집에 다 있는 재료! 진짜 기본 파운드케이크 레시피 Easy Pound Cake Recipe",
+        "views": 217559,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=DueI4TUmUT0",
+        "videoUrl": "https://www.youtube.com/watch?v=DueI4TUmUT0",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=DueI4TUmUT0",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 기본 플레인 레시피, 170℃ 40분, 버터/박력 각170g, 설탕140g, 달걀3개, 바닐라5mL, BP2g, 소금2g. 배합 차이는 선택 비법으로 혼합하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "-beB64jcgj4",
+        "author": "Gom's Easy Baking",
+        "creatorId": "Gom's Easy Baking",
+        "title": "보들보들 기본 파운드케이크 만들기 (종이컵 계량)",
+        "views": 166180,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=-beB64jcgj4",
+        "videoUrl": "https://www.youtube.com/watch?v=-beB64jcgj4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=-beB64jcgj4",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 작은 오븐에서 윗면만 먼저 그을릴 때 호일로 덮는 팁; 겉이 타고 속이 안 익으면 온도를 낮추는 안내.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "65분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 3.33,
+            "unit": "g"
+          },
+          {
+            "id": "flour",
+            "name": "박력분",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "baking_powder",
+            "name": "베이킹파우더",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 26.67,
+            "unit": "g"
+          },
+          {
+            "id": "extra_butter",
+            "name": "틀·윗면용 무염버터",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "작은 파운드틀에 버터를 바르고 오븐을 165℃로 예열한다. 달걀과 버터는 미리 실온에 둔다."
+        },
+        {
+          "text": "부드러워진 무염버터에 설탕과 소금을 세 번에 걸쳐 섞으며 밝고 폭신해질 때까지 휘핑한다."
+        },
+        {
+          "text": "풀어 놓은 달걀에 바닐라를 섞고 버터 반죽에 조금씩 부어 섞는다. 앞서 부은 달걀이 흡수된 뒤 다음 양을 넣는다."
+        },
+        {
+          "text": "박력분과 베이킹파우더를 체에 내려 넣고 섞다가 우유를 넣어 반죽이 고르게 섞일 때까지만 정리한다."
+        },
+        {
+          "text": "틀에 반죽을 붓고 톡톡 쳐 큰 공기를 뺀다. 반죽 중앙에 별도 버터를 가늘게 한 줄 올린다."
+        },
+        {
+          "text": "165℃에서 약 45분 굽고 꼬치로 가운데가 익었는지 확인한다."
+        },
+        {
+          "text": "윗면만 빨리 색이 진해지면 열에 견디는 호일을 느슨하게 덮고 속까지 익힌다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 지난주. 작은 오븐에서 윗면만 먼저 그을릴 때 호일로 덮는 팁; 겉이 타고 속이 안 익으면 온도를 낮추는 안내.",
+          "optional": true
+        },
+        {
+          "text": "틀에서 꺼내 식힘망에서 식힌 뒤 밀봉한다. 냉장고에서 하루 숙성한 후 썰면 더 촉촉하다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "차갑지 않은 달걀을 조금씩 넣어 유화가 깨지는 것을 줄인다."
+        },
+        {
+          "text": "반죽 중앙에 버터를 가늘게 짜면 윗면이 가지런히 갈라진다."
+        },
+        {
+          "text": "작은 오븐에서 윗면이 먼저 탈 조짐이 보이면 호일을 느슨하게 덮는다.",
+          "sourceRank": 3,
+          "evidenceNote": "유튜브 검색 색인 지난주. 작은 오븐에서 윗면만 먼저 그을릴 때 호일로 덮는 팁; 겉이 타고 속이 안 익으면 온도를 낮추는 안내.",
+          "optional": true
+        }
+      ],
+      "handling": "뜨거운 틀과 오븐은 성인이 다룬다. 완성 분량을 바꿀 때 틀 수와 크기를 조절하여 원래 반죽 깊이를 유지한다. 식힌 뒤 냉장 숙성한다. 냉장 하루 숙성은 별도."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "madeleine": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "조개 모양 기본 레몬·버터 마들렌",
+    "rankingMethod": "동일한 기본 조개형 프랑스 구움과자 후보 3편의 관측 조회수 순. 전체 유튜브 순위 아님. 갈색버터·레몬 글레이즈는 TOP1에도 이미 있어 추가 출처 표기 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "RZOnIDzyWQo",
+        "author": "Joy of Baking",
+        "creatorId": "Joy of Baking",
+        "title": "Madeleines Recipe Demonstration - Joyofbaking.com",
+        "views": 1361390,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=RZOnIDzyWQo",
+        "videoUrl": "https://www.youtube.com/watch?v=RZOnIDzyWQo",
+        "recipeEvidenceUrl": "https://www.joyofbaking.com/madeleines.html",
+        "primaryRecipeEvidence": "유튜브 검색 색인 오늘. 저자 공식 레시피 24개: 버터113g, 중력분130g, BP1/2t, 소금1/4t, 달걀3개, 흰설탕100g, 흑설탕30g, 바닐라1t, 레몬제스트1t(선택). 1~2시간 이상 냉장, 190℃ 8~11분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "f2wuhcWnk-k",
+        "author": "Preppy Kitchen",
+        "creatorId": "Preppy Kitchen",
+        "title": "How to Make Madeleines",
+        "views": 1167667,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=f2wuhcWnk-k",
+        "videoUrl": "https://www.youtube.com/watch?v=f2wuhcWnk-k",
+        "recipeEvidenceUrl": "https://preppykitchen.com/madeleines/",
+        "primaryRecipeEvidence": "유튜브 검색 색인 지난주. 원본 설명은 버터를 갈색으로 가열해 풍미를 내는 팁. 공식 레시피에서 버터를 갈색으로 만들 경우 더 많은 버터에서 시작한 다음 필요한 양을 재어 쓰라고 설명.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OgAQoptggAo",
+        "author": "CupcakeJemma",
+        "creatorId": "CupcakeJemma",
+        "title": "Classic Madeleines Recipe | A Fluffly French Classic | Cupcake Jemma",
+        "views": 320765,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=OgAQoptggAo",
+        "videoUrl": "https://www.youtube.com/watch?v=OgAQoptggAo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=OgAQoptggAo",
+        "primaryRecipeEvidence": "유튜브 검색 색인 5일 전. 원본 설명: 레몬 글레이즈는 레몬즙1T+슈가파우더3T+찬물 소량. TOP1도 레몬 글레이즈 안내하므로 중복이며, 대신 마들렌 틀이 없으면 일반 컵케이크 틀로 대체 가능하나 TOP1에 미니머핀틀 안내도 있어 중복으로 미채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "90~150분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 37.67,
+            "unit": "g"
+          },
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 43.33,
+            "unit": "g"
+          },
+          {
+            "id": "baking_powder",
+            "name": "베이킹파우더",
+            "quantity": 0.17,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.08,
+            "unit": "작은술"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 33.33,
+            "unit": "g"
+          },
+          {
+            "id": "brown_sugar",
+            "name": "황설탕",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "id": "vanilla",
+            "name": "바닐라 익스트랙",
+            "quantity": 0.33,
+            "unit": "작은술"
+          },
+          {
+            "id": "lemon_zest",
+            "name": "레몬껍질 간 것",
+            "quantity": 0.33,
+            "unit": "작은술",
+            "optional": true
+          },
+          {
+            "id": "pan_butter",
+            "name": "틀 바르는 버터",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "pan_flour",
+            "name": "틀 바르는 중력분",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "powdered_sugar",
+            "name": "슈가파우더",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": []
+      },
+      "steps": [
+        {
+          "text": "무염버터를 녹여 따뜻하게 유지한다. 중력분, 베이킹파우더, 소금을 섞어 둔다."
+        },
+        {
+          "text": "상온 달걀과 설탕, 황설탕을 5~8분 정도 휘핑해 옅고 되직한 거품을 만든다. 바닐라와 원한다면 레몬 껍질을 섞는다."
+        },
+        {
+          "text": "가루를 세 차례 체에 내려 달걀 거품에 넣고 거품이 꺼지지 않게 주걱으로 섞는다."
+        },
+        {
+          "text": "반죽 일부를 따뜻한 버터와 먼저 섞는다. 다시 전체 반죽에 부어 버터가 고루 섞일 만큼만 가볍게 접듯 섞는다."
+        },
+        {
+          "text": "반죽을 덮어 냉장고에 적어도 1~2시간, 가능하면 하룻밤 둔다."
+        },
+        {
+          "text": "조개형 틀에 별도 버터를 바르고 중력분을 뿌린 다음 남는 가루는 털어낸다. 틀을 냉장고에 10분 정도 넣어 버터를 굳힌다. 오븐은 190℃로 예열한다."
+        },
+        {
+          "text": "반죽을 틀 중앙에 볼록하게 담아 190℃에서 8~11분 굽는다. 가장자리가 노릇하고 가운데가 살짝 눌렀을 때 돌아오면 꺼낸다."
+        },
+        {
+          "text": "틀에서 바로 분리해 식힘망에 놓고 원한다면 슈가파우더를 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "따뜻한 녹인 버터에 반죽 일부를 먼저 섞어 거품이 꺼지거나 버터가 분리되는 것을 줄인다."
+        },
+        {
+          "text": "냉장 휴지와 차갑게 한 틀을 이용하면 가운데 배꼽이 올라오는 데 도움이 된다."
+        },
+        {
+          "text": "향을 더하려면 녹인 버터 대신 갈색버터를 사용할 수 있다. 갈색버터를 만드는 동안 수분이 날아가므로 완성 무게를 맞춘다."
+        }
+      ],
+      "handling": "오븐과 뜨거운 버터는 성인이 다룬다. 달걀은 잘 섞은 뒤 무게로 분량을 나누면 소량 조절 시 편하다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
