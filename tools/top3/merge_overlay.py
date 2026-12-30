@@ -48,6 +48,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'tartar-sauce': {'KAWAHARA｜Japanese tradition
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'cheese-fondue': {'Food Wishes': '셰프 존'}, 'deviled-eggs': {'Preppy Kitchen': 'Preppy'}, 'po-gi-kimchi': {'Seonkyoung Longest': '선경', 'Korean Bapsang': '코리안밥상'}, 'baechu-geotjeori': {'딜리팟dillypot': '딜리팟', '요리다해 DAHAE': '요리다해'}, 'bomdong-geotjeori': {'아빠도 요리해봄!': '아빠도'}, 'chonggak-kimchi': {'함께해요 맛나요리': '맛나요리'}, 'yeolmu-kimchi': {'쿡톡 (빛 & 소금)': '쿡톡', 'A place to find happiness in delicious food': '소소황'}, 'yeolmu-mul-kimchi': {'뚝딱Tooktak': '뚝딱'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'gimjang-kimchi': {"숙이네 레시피Sook's Recipe": '숙이네'}, 'oi-sobagi': {'카드셰프 체리': '체리'}, 'oi-kimchi': {'딸을 위한 레시피 Recipes for daughters': '딸을위한레시피'}})
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])

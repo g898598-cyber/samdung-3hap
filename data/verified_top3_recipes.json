@@ -50440,5 +50440,1138 @@
       "handling": "원본 쪽파 1kg 배합을 기존 앱 4인 가족용 반찬 배치 쪽파 800g에 맞춰 0.8배로 환산했으며, 한 끼에 전량을 먹는 분량은 아니다. 고춧가루는 원본 표기 250ml 약150g을 기준으로 환산. 무는 단맛 있는 제철 무 사용. 깨끗한 용기에 담아 바로 4℃ 이하 냉장 보관하고 곰팡이나 이상 냄새가 나면 폐기한다. 새우·생선 알레르기 확인."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "baek-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "고춧가루 없이 배추 포기를 절여 다시마 국물에 담근 백김치",
+    "rankingMethod": "동일 백김치 유형의 독립 창작자 공개색인 조회수 비교; 전체 전수 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "khS1HlvjS7U",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "줄서서먹는 대박집 백김치 \"이것\"넣어서 만들었습니다",
+        "views": 13369847,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://btskfood.com/categories",
+        "videoUrl": "https://www.youtube.com/watch?v=khS1HlvjS7U",
+        "recipeEvidenceUrl": "https://video.korea.com/view/?id=khS1HlvjS7U",
+        "primaryRecipeEvidence": "원본 설명 보존: 알배추 3kg, 절임물 5.5L와 천일염 2컵 및 뉴슈가 1/2스푼, 찹쌀가루 2스푼과 물 2컵, 다시마50g과 물5L(5분), 액젓100g, 소주 반병, 천일염1.5스푼, 뉴슈가0.5스푼, 마늘35g·생강15g·고추씨20g·배 반개 향주머니, 무·배·사과·쪽파·홍고추. 어린이용 소주 대신 같은 부피 물, 고추씨·홍고추 생략.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "SXtZz4_7yIw",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Non-Spicy Kimchi (White kimchi: Baek-Kimchi: 백김치)",
+        "views": 1153550,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.maangchi.com/recipe/baekkimchi",
+        "videoUrl": "https://www.youtube.com/watch?v=SXtZz4_7yIw",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/baekkimchi",
+        "primaryRecipeEvidence": "원작자 레시피에 절인 배추 잎 사이에 채소 소와 잣, 과채즙 소금물. 잣 고명만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "FoqyZiSvxw0",
+        "author": "엄마의손맛",
+        "creatorId": "엄마의손맛",
+        "title": "백김치 이 방법은 100% 환호합니다✔️ 인기만점 백김치 레시피",
+        "views": 312842,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/FoqyZiSvxw0",
+        "videoUrl": "https://www.youtube.com/watch?v=FoqyZiSvxw0",
+        "recipeEvidenceUrl": "https://allsnsrank.com/youtube/video/FoqyZiSvxw0",
+        "primaryRecipeEvidence": "영상 설명에 알배추5포기, 무1개, 쪽파120g, 청갓, 삭힌고추, 양파·배·마늘·생강·물3L·소금·매실청100ml·액젓100ml. 매실청만 소량 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "알배추",
+            "quantity": 1.5,
+            "unit": "kg"
+          },
+          {
+            "id": "brinewater",
+            "name": "물(절임용)",
+            "quantity": 2.75,
+            "unit": "L"
+          },
+          {
+            "id": "brinesalt",
+            "name": "천일염(절임용)",
+            "quantity": 1,
+            "unit": "컵"
+          },
+          {
+            "id": "brinesweet",
+            "name": "뉴슈가(절임용)",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "fruitwater",
+            "name": "물(과일용)",
+            "quantity": 270,
+            "unit": "ml"
+          },
+          {
+            "id": "fruitsalt",
+            "name": "천일염(과일용)",
+            "quantity": 0.25,
+            "unit": "큰술"
+          },
+          {
+            "id": "pine",
+            "name": "잣",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "Maangchi 원문 Directions의 배추소 사이에 잣을 넣는 방식. 기존 백김치 고명과도 일치."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "stockwater",
+            "name": "물(육수용)",
+            "quantity": 2.5,
+            "unit": "L"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "id": "pastewater",
+            "name": "물(풀용)",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "id": "riceflour",
+            "name": "찹쌀가루",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "천일염(국물용)",
+            "quantity": 0.75,
+            "unit": "큰술"
+          },
+          {
+            "id": "sweet",
+            "name": "뉴슈가(국물용)",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "water",
+            "name": "생수(무알코올 대체용)",
+            "quantity": 90,
+            "unit": "ml"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 17.5,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "엄마의손맛 영상 원문 설명: 백김치 국물의 매실청 100ml. 소량 선택 응용."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "알배추는 깨끗이 씻고 길게 반으로 가른다. 절임용 물에 천일염과 뉴슈가를 녹여 배추를 담그고 냉장 상태에서 줄기가 부드럽게 휘어질 때까지 절인다. 중간에 뒤집고 찬물로 헹궈 물기를 뺀다."
+        },
+        {
+          "text": "육수용 물에 다시마를 넣고 끓기 시작하면 5분 후 건진 뒤 완전히 식힌다. 풀용 물 절반에 찹쌀가루를 녹인 뒤 나머지 물을 끓여 섞고 중약불로 저어 걸쭉해지면 식힌다."
+        },
+        {
+          "text": "준비한 배의 절반은 갈고 마늘과 생강은 다져 깨끗한 면포 주머니에 넣는다. 무는 얇게 썰고 나머지 배와 사과는 썬 뒤 과일용 소금물에 잠깐 담갔다가 건진다. 쪽파를 먹기 좋게 자른다."
+        },
+        {
+          "text": "식힌 육수에 찹쌀풀, 멸치액젓, 국물용 소금, 뉴슈가, 생수를 섞는다. 향주머니를 넣어 즙이 우러나게 한다."
+        },
+        {
+          "text": "은은한 과일 단맛을 원하면 국물에 매실청을 조금 넣는다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의손맛 영상 원문 설명: 백김치 국물의 매실청 100ml. 소량 선택 응용."
+        },
+        {
+          "text": "깨끗한 김치통에 절인 배추와 무, 쪽파, 배, 사과를 담는다."
+        },
+        {
+          "text": "잣을 선택하면 배추 사이에 조금씩 넣는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Maangchi 원문 Directions의 배추소 사이에 잣을 넣는 방식. 기존 백김치 고명과도 일치."
+        },
+        {
+          "text": "섞어 둔 국물을 부어 배추가 잠기도록 누르고, 용기 위 여유 공간을 남겨 뚜껑을 닫아 냉장 숙성한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "다시마 육수와 찹쌀풀은 충분히 식힌 후 섞는다."
+        },
+        {
+          "text": "고소한 맛을 원하면 잣을 배추 사이에 넣는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "Maangchi 원문 Directions의 배추소 사이에 잣을 넣는 방식. 기존 백김치 고명과도 일치."
+        },
+        {
+          "text": "단맛을 원할 때 매실청을 소량 넣어 맛을 조절한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의손맛 영상 원문 설명: 백김치 국물의 매실청 100ml. 소량 선택 응용."
+        }
+      ],
+      "handling": "원본 3kg 배추의 1/2 환산, 소주 90ml를 같은 양 생수로 대체, 어린이용 매운 고추씨·홍고추 생략. 무·쪽파의 중량은 가정용 환산량, 원본 뉴슈가는 제품별 단맛 차이가 있으므로 소량 조절. 절임 시간은 상태로 확인하며 실제 절임·냉장 숙성 시간은 50분 조리시간 별도. 깨끗한 도구와 용기를 쓰고 4℃ 이하에서 냉장 숙성, 이상한 냄새나 곰팡이가 나면 폐기. 잣 알레르기·유아 질식 주의, 어린이는 잣 생략. 멸치액젓 알레르기 및 염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "baechu-mul-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "배추 중심의 붉은 물김치, 고춧가루와 과채즙을 거른 국물",
+    "rankingMethod": "동일 조리유형 독립 창작자 중 확인 가능한 공개 색인 조회수 비교 (유튜브 전체 순위 아님). 반올림 수치는 근사치.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "7SofAEBSPAw",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "알배추물김치가 이렇게 맛있다니 놀랍습니다",
+        "views": 5031774,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=7SofAEBSPAw",
+        "videoUrl": "https://www.youtube.com/watch?v=7SofAEBSPAw",
+        "recipeEvidenceUrl": "https://cookbrief.com/r/fqepdh/albaechumulgimchi",
+        "primaryRecipeEvidence": "색인 지난주. 알배추 2.3kg, 천일염1컵·물1L로 1시간 절임, 대파5대, 홍고추3·청양고추3, 고춧가루 반컵, 찹쌀풀 반컵, 배1·양파1·마늘10·생강1, 생수 총 2.5L, 천일염3.5숟가락, 소주 반컵, 뉴슈가 1/3숟가락. 고춧가루 30분 불리고 과채즙 거름. 소주는 물로 대체.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "WsYMGDA2VII",
+        "author": "엄마의집밥",
+        "creatorId": "엄마의집밥",
+        "title": "알배추가 있다면 무조건 만드세요, 한번보면 평생 써먹는 레시피! 알배추물김치 알배기물김치 배추물김치",
+        "views": 1702417,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=WsYMGDA2VII",
+        "videoUrl": "https://www.youtube.com/watch?v=WsYMGDA2VII",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=WsYMGDA2VII",
+        "primaryRecipeEvidence": "색인 지난주. 배추 손질 후1.3kg, 굵은소금103g, 쪽파·홍고추, 물1.25L, 매실액60g, 소금29g, 갈아 거르는 무230g·홍고추60g·마늘40g·생강13g·밀가루풀. 무만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "x44TpqLpU_E",
+        "author": "신나는셰프 김선영",
+        "creatorId": "신나는셰프 김선영",
+        "title": "매일 먹어도 맛있는 알배추 물김치! 설탕 대신 '이것' 넣어야 국물이 끝까지 맑아요",
+        "views": 58623,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=x44TpqLpU_E",
+        "videoUrl": "https://www.youtube.com/watch?v=x44TpqLpU_E",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=x44TpqLpU_E",
+        "primaryRecipeEvidence": "색인 2일 전. 알배추1.5kg, 소금1컵·물1L 절임, 고춧가루 반컵·물2컵 불림, 쪽파 홍고추 청양고추, 배 양파 마늘 생강 새우젓 찬밥5큰술 국물 갈기. 찬밥을 풀 대체하는 선택 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "110분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "알배추",
+            "quantity": 920,
+            "unit": "g"
+          },
+          {
+            "id": "brine",
+            "name": "물(절임용)",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "천일염(절임용)",
+            "quantity": 0.4,
+            "unit": "컵"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 2,
+            "unit": "대"
+          },
+          {
+            "id": "redchili",
+            "name": "홍고추",
+            "quantity": 1.2,
+            "unit": "개"
+          },
+          {
+            "id": "greenchili",
+            "name": "청양고추",
+            "quantity": 1.2,
+            "unit": "개"
+          },
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 0.4,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.4,
+            "unit": "개"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 4,
+            "unit": "쪽"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 0.4,
+            "unit": "톨"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 160,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "엄마의집밥 원본 설명에서 무230g을 배추 1.3kg에 함께 갈아 국물을 냄. 무를 선택적으로 더해 국물의 시원한 맛을 보탬."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.2,
+            "unit": "컵"
+          },
+          {
+            "id": "paste",
+            "name": "찹쌀풀",
+            "quantity": 0.2,
+            "unit": "컵"
+          },
+          {
+            "id": "water",
+            "name": "생수(국물용)",
+            "quantity": 1040,
+            "unit": "ml"
+          },
+          {
+            "id": "salt2",
+            "name": "천일염(국물용)",
+            "quantity": 1.4,
+            "unit": "큰술"
+          },
+          {
+            "id": "sweetener",
+            "name": "뉴슈가",
+            "quantity": 0.133,
+            "unit": "큰술"
+          },
+          {
+            "id": "rice",
+            "name": "찬밥(찹쌀풀 대신)",
+            "quantity": 3,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "신나는셰프 김선영 원본 설명에서 찬밥 5큰술을 갈아 국물에 사용. 찹쌀풀 대신 찬밥을 사용하는 선택 대체."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "알배추의 겉잎과 밑동을 손질하고 길게 쪼갠 뒤 씻는다. 절임용 물에 준비한 천일염의 반을 녹여 배추에 부어 적시고 나머지 소금을 줄기 사이에 뿌린다. 1시간 동안 절이며 중간에 뒤집는다."
+        },
+        {
+          "text": "국물용 생수 일부에 고춧가루를 풀어 30분 불린다. 대파는 먹기 좋게 썰고 홍고추 일부와 청양고추를 고명용으로 썬다."
+        },
+        {
+          "text": "찬밥을 선택하면 찹쌀풀 대신 사용하도록 준비한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "신나는셰프 김선영 원본 설명에서 찬밥 5큰술을 갈아 국물에 사용. 찹쌀풀 대신 찬밥을 사용하는 선택 대체."
+        },
+        {
+          "text": "무를 선택하면 껍질을 깨끗이 손질해 작게 잘라 놓는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "엄마의집밥 원본 설명에서 무230g을 배추 1.3kg에 함께 갈아 국물을 냄. 무를 선택적으로 더해 국물의 시원한 맛을 보탬."
+        },
+        {
+          "text": "배와 양파, 마늘, 생강, 남은 홍고추, 찹쌀풀(또는 선택한 찬밥)을 국물용 생수 일부와 곱게 간다. 무를 선택한 경우 함께 간다."
+        },
+        {
+          "text": "절인 배추는 찬물로 2~3번 헹군 다음 채반에 놓아 30분간 물기를 뺀다."
+        },
+        {
+          "text": "간 재료와 불린 고춧가루를 고운 체에 받쳐 국물용 남은 생수를 부어 가며 즙을 받는다. 천일염과 뉴슈가를 녹여 간한다."
+        },
+        {
+          "text": "배추를 먹기 좋은 크기로 자르고 대파와 고추를 곁들여 깨끗한 통에 담는다. 국물을 부어 채소가 잠기게 한 뒤 바로 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고춧가루를 물에 충분히 불려 체에 거르면 국물의 건더기가 줄어든다."
+        },
+        {
+          "text": "무를 함께 갈아 시원한 맛을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "엄마의집밥 원본 설명에서 무230g을 배추 1.3kg에 함께 갈아 국물을 냄. 무를 선택적으로 더해 국물의 시원한 맛을 보탬."
+        },
+        {
+          "text": "찬밥을 찹쌀풀 대신 갈아 국물 양념을 준비할 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "신나는셰프 김선영 원본 설명에서 찬밥 5큰술을 갈아 국물에 사용. 찹쌀풀 대신 찬밥을 사용하는 선택 대체."
+        }
+      ],
+      "handling": "원본 배추 2.3kg의 0.4배를 6인 반찬 분량으로 조절했다. 소주 대신 생수 40ml 추가(총 1040ml), 생식 가정용 무알코올 응용. 찬밥은 준비 직후 냉장한 밥만 사용하며 찹쌀풀과 중복 사용하지 않는다. 끓여 만든 풀은 완전히 식힌 뒤 사용. 원본 200ml 컵, 원본 나무숟가락은 일반 큰술 근사 환산, 뉴슈가는 제품 표시 기준으로 소량만 사용. 깨끗한 용기와 도구, 4℃ 이하 냉장 숙성, 오래 상온 보관하지 않기. 국물 과다 섭취·염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "gimjang-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "생배추를 절여 김칫소를 잎 사이에 바르는 대용량 김장",
+    "rankingMethod": "동일 조리유형 독립 창작자 중 확인 가능한 공개 색인 조회수 비교 (유튜브 전체 순위 아님). 반올림 수치는 근사치.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "2in-CHykGfA",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "배추 10포기로 김장김치 100%성공 노하우 공개합니다",
+        "views": 3001960,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=2in-CHykGfA",
+        "videoUrl": "https://www.youtube.com/watch?v=2in-CHykGfA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=2in-CHykGfA",
+        "primaryRecipeEvidence": "색인 3일 전. 배추35kg, 절임 물15L·소금860g+뿌림1440g, 쪽파600g, 홍갓1단, 무2개, 다시마40g·표고6개 육수2L, 찹쌀가루2컵·물1L, 고춧가루1.2kg, 매실액400g, 소금2숟가락. 배2 양파2 마늘400g 생강250g 청각100g 생새우400g 건고추500g 새우젓300g 액젓600g 멸치생젓300g(끓임물2컵), 믹서 물3컵. 생새우는 완전히 익혀 식혀 사용하도록 가정용 안전 응용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "uA1q3ClNadU",
+        "author": "숙이네 레시피Sook's Recipe",
+        "creatorId": "숙이네 레시피Sook's Recipe",
+        "title": "김장김치 맛있게 담그기, 배추절이기, 김장김치 양념만들기(Korean Kimchi Recipe eng sub)ㅣ숙이네 Sook's Home",
+        "views": 998655,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=uA1q3ClNadU",
+        "videoUrl": "https://www.youtube.com/watch?v=uA1q3ClNadU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=uA1q3ClNadU",
+        "primaryRecipeEvidence": "색인 3주 전. 생배추24kg 절임 물5.5L·소금1.5kg, 무, 갓, 쪽파, 양파4, 사과3, 배2, 마늘1.5컵, 찹쌀풀, 청각, 새우젓·액젓. 사과만 선택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Dc87g-S03uw",
+        "author": "엄마의집밥",
+        "creatorId": "엄마의집밥",
+        "title": "김장김치 이것만알면 배추 100포기도 쉽게 담가요, 배추 절이기 / 김치양념 / 육수 비법",
+        "views": 264147,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=Dc87g-S03uw",
+        "videoUrl": "https://www.youtube.com/watch?v=Dc87g-S03uw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=Dc87g-S03uw",
+        "primaryRecipeEvidence": "색인 2일 전. 배추 8kg, 무채1kg+무쪽500g, 청갓·쪽파, 소금절임, 찹쌀죽, 북어육수, 고춧가루와 매실액 및 마늘 생강. 김치통 사이에 무쪽 넣기.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 10,
+      "time": "180분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cabbage",
+            "name": "배추",
+            "quantity": 10,
+            "unit": "kg"
+          },
+          {
+            "id": "brine",
+            "name": "물(절임용)",
+            "quantity": 4.286,
+            "unit": "L"
+          },
+          {
+            "id": "salt",
+            "name": "천일염(절임용)",
+            "quantity": 657,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 171,
+            "unit": "g"
+          },
+          {
+            "id": "mustard",
+            "name": "홍갓",
+            "quantity": 0.286,
+            "unit": "단"
+          },
+          {
+            "id": "radish",
+            "name": "무(채)",
+            "quantity": 0.57,
+            "unit": "개"
+          },
+          {
+            "id": "radish2",
+            "name": "무(통에 넣을 무쪽)",
+            "quantity": 0.5,
+            "unit": "kg",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "엄마의집밥 원본 설명에서 큰 무쪽을 김치통 사이 층마다 넣음. 무채와 별개로 무쪽을 선택 응용."
+          },
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 0.57,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.57,
+            "unit": "개"
+          },
+          {
+            "id": "apple",
+            "name": "사과",
+            "quantity": 1.25,
+            "unit": "개",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "숙이네 레시피 원본 설명에 사과3개(배추24kg 기준)가 포함됨. 기본 배는 유지하고 사과만 선택."
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 114,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 71,
+            "unit": "g"
+          },
+          {
+            "id": "cheonggak",
+            "name": "건청각",
+            "quantity": 29,
+            "unit": "g"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우(완전히 익혀 사용)",
+            "quantity": 114,
+            "unit": "g"
+          },
+          {
+            "id": "driedchili",
+            "name": "건고추",
+            "quantity": 143,
+            "unit": "g"
+          },
+          {
+            "id": "driedmushroom",
+            "name": "건표고",
+            "quantity": 1.7,
+            "unit": "개"
+          },
+          {
+            "id": "kelp",
+            "name": "다시마",
+            "quantity": 11.4,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "brothwater",
+            "name": "물(육수용)",
+            "quantity": 571,
+            "unit": "ml"
+          },
+          {
+            "id": "flour",
+            "name": "찹쌀가루",
+            "quantity": 0.57,
+            "unit": "컵"
+          },
+          {
+            "id": "pastewater",
+            "name": "물(풀용)",
+            "quantity": 286,
+            "unit": "ml"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 343,
+            "unit": "g"
+          },
+          {
+            "id": "plum",
+            "name": "매실액",
+            "quantity": 114,
+            "unit": "g"
+          },
+          {
+            "id": "salt2",
+            "name": "천일염(양념용)",
+            "quantity": 0.57,
+            "unit": "큰술"
+          },
+          {
+            "id": "shrimp2",
+            "name": "새우젓",
+            "quantity": 86,
+            "unit": "g"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 171,
+            "unit": "g"
+          },
+          {
+            "id": "saltfish",
+            "name": "멸치생젓",
+            "quantity": 86,
+            "unit": "g"
+          },
+          {
+            "id": "saltfishwater",
+            "name": "물(멸치젓 끓임용)",
+            "quantity": 114,
+            "unit": "ml"
+          },
+          {
+            "id": "blendwater",
+            "name": "물(믹서용)",
+            "quantity": 171,
+            "unit": "ml"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "배추의 상한 겉잎을 떼고 밑동 쪽에 칼집을 낸 뒤 손으로 반으로 가른다. 절임용 소금의 약 37%를 절임용 물에 녹이고 배추를 적신다. 나머지 소금은 배추 줄기 사이에 뿌려 고르게 절인다. 중간에 위아래를 바꾸고 줄기가 부드럽게 휘어질 때까지 확인한다."
+        },
+        {
+          "text": "절인 배추를 깨끗한 찬물에 세 번 헹궈 소금기를 빼고 엎어서 물기를 충분히 제거한다."
+        },
+        {
+          "text": "육수용 물 일부에 건표고를 불려 다시마와 함께 약불에 우린 후 건더기를 건져 완전히 식힌다. 풀용 물에 찹쌀가루를 풀어 저으며 끓여 걸쭉해지면 식힌다."
+        },
+        {
+          "text": "멸치생젓을 끓임용 물과 함께 끓여 식힌다. 새우는 완전히 가열해 익히고 식힌다. 생새우를 그대로 갈아 넣지 않는다."
+        },
+        {
+          "text": "청각과 건고추는 씻고 불린 뒤 물기를 뺀다. 배, 양파, 마늘, 생강, 익힌 새우, 건고추, 청각, 젓갈을 잘게 썬다."
+        },
+        {
+          "text": "사과를 선택하는 경우 씨를 제거하고 믹서에 넣을 크기로 자른다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "숙이네 레시피 원본 설명에 사과3개(배추24kg 기준)가 포함됨. 기본 배는 유지하고 사과만 선택."
+        },
+        {
+          "text": "손질한 배, 양파, 마늘, 생강, 청각, 건고추, 익힌 새우, 새우젓, 끓인 멸치생젓, 멸치액젓을 믹서용 물과 육수로 곱게 간다. 사과를 선택한 경우 함께 간다."
+        },
+        {
+          "text": "간 재료에 식은 찹쌀풀, 고춧가루, 매실액, 양념용 천일염을 넣고 섞는다. 무채와 손질한 홍갓, 쪽파를 넣어 김칫소를 만든다."
+        },
+        {
+          "text": "절인 배추 줄기 쪽부터 잎 사이에 소를 바른 뒤 겉잎으로 감싼다."
+        },
+        {
+          "text": "무쪽을 선택하면 깨끗이 씻어 큼직하게 썰어 준비한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의집밥 원본 설명에서 큰 무쪽을 김치통 사이 층마다 넣음. 무채와 별개로 무쪽을 선택 응용."
+        },
+        {
+          "text": "배추를 김치통에 차곡차곡 담는다. 무쪽을 선택하면 배추 층 사이에 나누어 넣는다. 윗부분을 눌러 공기를 줄이고 즉시 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "배추 줄기가 유연하게 휘는 상태를 확인한 뒤 헹군다."
+        },
+        {
+          "text": "사과를 갈아 양념의 과일 풍미를 높인다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "숙이네 레시피 원본 설명에 사과3개(배추24kg 기준)가 포함됨. 기본 배는 유지하고 사과만 선택."
+        },
+        {
+          "text": "김치통 중간에 무쪽을 넣어 함께 숙성한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "엄마의집밥 원본 설명에서 큰 무쪽을 김치통 사이 층마다 넣음. 무채와 별개로 무쪽을 선택 응용."
+        }
+      ],
+      "handling": "원본 35kg의 2/7배, 10kg 김장용 대량 배치 분량. 10인 표시는 저장용 반찬 배치이며 한 끼 섭취량이 아니다. 표시된 180분은 실제 손질·양념 작업의 예상 시간으로 별도 절임·배수·냉장 숙성 시간이 필요하다. 절임은 배추 크기와 온도에 따라 달라져 줄기 상태로 확인한다. 장시간 절임은 냉장 또는 차가운 환경에서 하고 완성 직후 4℃ 이하 냉장 숙성. 수산물은 생새우 대신 75℃ 이상 충분히 익힌 새우를 식혀 사용, 젓갈은 정상 보관된 제품 사용. 생선·갑각류 알레르기와 염분 주의. 깨끗한 용기와 도구를 사용한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "oi-sobagi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "십자 칼집을 내 부추 소를 채우는 오이소박이",
+    "rankingMethod": "동일 조리유형 독립 창작자 중 확인 가능한 공개 색인 조회수 비교 (유튜브 전체 순위 아님). 반올림 수치는 근사치.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "ApQUENQbgiY",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Cucumber kimchi (Oi-sobagi: 오이소박이)",
+        "views": 7100000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://filmot.com/sidebyside/ApQUENQbgiY/en/es-419/English/Spanish%2B%28Latin%2BAmerica%29/Cucumber%2Bkimchi%2B%28Oi-sobagi%3A%2B%EC%98%A4%EC%9D%B4%EC%86%8C%EB%B0%95%EC%9D%B4%29",
+        "videoUrl": "https://www.youtube.com/watch?v=ApQUENQbgiY",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/oisobagi-kimchi",
+        "primaryRecipeEvidence": "Filmot 색인 2개월 전 7.1M 근사치; 공식 레시피 오이 2lb, 소금2T, 부추1컵, 마늘4쪽, 당근1개, 양파1컵, 고춧가루 반컵, 액젓3T, 설탕1T, 물1/4컵, 깨1T. 십자로 내고 각 면 10분 소금 절임, 헹궈 물기 뺀 뒤 소를 채움.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "mi_Iwe74K6Q",
+        "author": "카드셰프 체리",
+        "creatorId": "카드셰프 체리",
+        "title": "오이소박이는 생각보다 쉽다",
+        "views": 2829000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EC%9D%B4%EC%86%8C%EB%B0%95%EC%9D%B4",
+        "videoUrl": "https://www.youtube.com/watch?v=mi_Iwe74K6Q",
+        "recipeEvidenceUrl": "https://www.recipio.kr/en/recipes/rBNVx0Bk",
+        "primaryRecipeEvidence": "색인 3주 전 Recipio 카드 282.9만 근사치. https://www.hemogry.com/recipes/f6a94952-35e1-49c8-9285-d9ca43beb030 제목 및 동일 원본 ID 확인. 00:42~00:49 양념 5분 불림. 뜨거운 소금물 절임은 기본과 상충해 미채택.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "H59us4QYu-0",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "반찬가게 인기메뉴! '오이소박이' 레시피!",
+        "views": 1408000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EC%9D%B4%EC%86%8C%EB%B0%95%EC%9D%B4",
+        "videoUrl": "https://www.youtube.com/watch?v=H59us4QYu-0",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/ZJDVVvB6",
+        "primaryRecipeEvidence": "Recipio 카드 140.8만 근사치. 추추 원본 설명 제목 일치, 영상 연결 레시피 00:33 찐고구마50g을 오이10개 분량 양념에 갈아 넣음. 액젓 절임은 기본과 상충해 적용하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "40분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cucumber",
+            "name": "오이",
+            "quantity": 450,
+            "unit": "g"
+          },
+          {
+            "id": "salt",
+            "name": "소금(절임용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파(채)",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "sweetpotato",
+            "name": "찐 고구마",
+            "quantity": 25,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "추추 원본 연결 레시피 00:33 오이10개에 찐고구마50g을 갈아 양념의 농도를 높임. 기본 오이450g 기준 소량 선택 응용."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 1.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 0.5,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오이를 깨끗이 씻어 길이가 길면 먹기 좋은 크기로 나눈다. 한쪽 끝을 1cm 남긴 상태로 십자 칼집을 내어 소를 담을 자리를 만든다."
+        },
+        {
+          "text": "오이 안팎에 절임용 소금을 골고루 문지르고 10분, 뒤집어 다시 10분 절인다. 찬물에 헹군 뒤 채반에 세워 물기를 뺀다."
+        },
+        {
+          "text": "부추는 짧게 자르고 당근과 양파는 곱게 채 썬다. 마늘을 다진다."
+        },
+        {
+          "text": "고구마를 선택한다면 푹 쪄서 식힌 후 껍질을 벗기고 곱게 으깨 둔다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "추추 원본 연결 레시피 00:33 오이10개에 찐고구마50g을 갈아 양념의 농도를 높임. 기본 오이450g 기준 소량 선택 응용."
+        },
+        {
+          "text": "고춧가루, 액젓, 설탕, 물, 통깨, 다진 마늘을 섞어 양념을 만든다. 고구마를 선택한 경우 이때 섞는다."
+        },
+        {
+          "text": "양념을 5분 정도 두어 고춧가루가 수분을 흡수하게 한 뒤 채소를 섞는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "카드셰프 체리 원본 영상 연결 레시피 00:42: 양념을 섞은 뒤 5분 둔다. 기본과 중복되지 않는 양념 불리기."
+        },
+        {
+          "text": "부추, 당근, 양파를 양념에 넣어 부드럽게 버무린다. 오이 칼집 사이에 소를 나누어 채운 뒤 깨끗한 밀폐용기에 담아 냉장한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "십자 칼집은 끝까지 자르지 않아야 오이가 벌어져도 붙어 있다."
+        },
+        {
+          "text": "양념을 5분 불려 색과 질감을 안정시킨다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "카드셰프 체리 원본 영상 연결 레시피 00:42: 양념을 섞은 뒤 5분 둔다. 기본과 중복되지 않는 양념 불리기."
+        },
+        {
+          "text": "찐 고구마를 곱게 으깨 양념의 농도를 높인다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "추추 원본 연결 레시피 00:33 오이10개에 찐고구마50g을 갈아 양념의 농도를 높임. 기본 오이450g 기준 소량 선택 응용."
+        }
+      ],
+      "handling": "원본 오이 약 907g의 절반을 4인 반찬 분량으로 환산. 소금 절임 후 반드시 헹구고 즉시 먹거나 4℃ 이하 냉장 보관한다. 깨끗한 용기와 도구를 사용하고 수일 내 섭취한다. 생선과 깨 알레르기 및 염분 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "oi-kimchi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-30",
+    "style": "오이를 한입 크기로 완전히 잘라 소금물에 짧게 절여 붉은 양념에 버무리는 즉석 김치(소박이 아님)",
+    "rankingMethod": "공개 조회수 색인 및 원본 연결 레시피 페이지의 동일 조리 유형 후보 비교, 전수 순위 아님. 통키의 다른 7일 오이김치는 동일 창작자라 제외. 딸을 위한 레시피 제목은 오이소박이도 표기되나 실제 절단 후 버무리는 방식임.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "B6Svjpqd3aw",
+        "author": "1분요리왕 통키",
+        "creatorId": "1분요리왕 통키",
+        "title": "[⭐️500만⭐️] 오이김치 3분이면 됩니다 #오이김치 #1분요리왕통키 #레시피",
+        "views": 5480164,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://ranktube.co.kr/video/B6Svjpqd3aw",
+        "videoUrl": "https://www.youtube.com/watch?v=B6Svjpqd3aw",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/ZJD11xw6",
+        "primaryRecipeEvidence": "RankTube 11월26일 공개 조회수. Recipio 원본 링크 일치: 오이5개, 부추100g, 양파1개, 끓는 물2L에 꽃소금1T 녹여 부은 뒤 3분과 물기 제거·식힘, 고춧가루5T·마늘2T·멸치액젓5T·생강청0.5T·새우젓1T·매실액1T로 양파부터 버무리고 오이 및 부추, 통깨로 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "TnezZAbcF9k",
+        "author": "Mom's Taste",
+        "creatorId": "Mom's Taste",
+        "title": "Oi Kimchi (Cucumber Kimchi)",
+        "views": 5295950,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.youtube.com/watch?v=TnezZAbcF9k",
+        "videoUrl": "https://www.youtube.com/watch?v=TnezZAbcF9k",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=TnezZAbcF9k",
+        "primaryRecipeEvidence": "지난주 원본 색인. 오이6개, 물1L·굵은소금3T·물엿100g, 부추100g·양파1/4개, 고춧가루4T·멸치액젓2T·새우젓1T·생강청1T·마늘1T·매실청2T·물3T·설탕1T. 동일 버무리는 김치 제목과 계량 확인되나 세부 절임/물엿 투입 시점 확인 부족, TOP1과 다른 절임 조합은 추가하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "uVs5L7iWBJs",
+        "author": "딸을 위한 레시피 Recipes for daughters",
+        "creatorId": "딸을 위한 레시피 Recipes for daughters",
+        "title": "맛있는 오이소박이는 이렇게 담구세요. 틀림없습니다! 우리가족 행복하게 하는 오이김치",
+        "views": 4272000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EC%9D%B4%EA%B9%80%EC%B9%98",
+        "videoUrl": "https://www.youtube.com/watch?v=uVs5L7iWBJs",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/6edV71wx",
+        "primaryRecipeEvidence": "오늘 색인 427.2만, 원본 링크 일치. 오이를 완전히 갈라 먹기 좋게 썰어 절인 뒤 밀가루풀·무채·양파·부추와 젓갈 양념에 버무림. 03:35 고춧가루 양념이 불도록 기다리며 처음 색만 보고 고춧가루 더 넣지 않는 처리 확인. 다른 풀/절임 조합은 적용하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "cucumber",
+            "name": "오이",
+            "quantity": 5,
+            "unit": "개"
+          },
+          {
+            "id": "chive",
+            "name": "부추",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "물(절임용)",
+            "quantity": 2000,
+            "unit": "ml"
+          },
+          {
+            "id": "salt",
+            "name": "꽃소금(절임용)",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gochu",
+            "name": "고춧가루",
+            "quantity": 5,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "fish",
+            "name": "멸치액젓",
+            "quantity": 5,
+            "unit": "큰술"
+          },
+          {
+            "id": "ginger",
+            "name": "생강청",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "plum",
+            "name": "매실청",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "오이를 깨끗이 씻어 양끝을 제거하고 4등분한 다음 세로로 갈라 한입 크기로 썬다. 부추는 씻어 물기를 빼고 4cm로 썰며 양파는 얇게 채 썬다."
+        },
+        {
+          "text": "물을 팔팔 끓여 꽃소금을 녹이고 불을 끈다. 오이를 내열 볼에 담아 끓인 소금물을 조심히 붓고 3분 뒤 바로 건진다. 채반에 펼쳐 물기를 빼고 완전히 식힌다."
+        },
+        {
+          "text": "고춧가루·마늘·멸치액젓·생강청·새우젓·매실청을 섞어 양념장을 만든다. 액젓은 처음에 일부만 넣고 맛을 보며 나머지를 조절한다."
+        },
+        {
+          "text": "양념을 최소 5분 두어 고춧가루가 수분을 먹도록 하고, 처음 색이 연해 보여도 바로 고춧가루를 더 넣지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "딸을 위한 레시피 원본 연결 레시피오 03:35 및 핵심 포인트: 양념에 부추를 섞어 오이가 절여질 때까지 고춧가루를 불리고 처음 색을 보고 더 넣지 않음. 시간 5분은 가정용 적용.",
+          "optional": true
+        },
+        {
+          "text": "양파를 양념장에 먼저 살짝 버무린 뒤 식은 오이를 넣어 고르게 색을 입힌다. 부추는 마지막에 넣고 살살 섞은 뒤 통깨를 뿌린다."
+        },
+        {
+          "text": "깨끗한 용기에 담아 바로 냉장하고 차갑게 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "양념을 최소 5분 두어 고춧가루가 수분을 먹도록 하고, 처음 색이 연해 보여도 바로 고춧가루를 더 넣지 않는다.",
+          "sourceRank": 3,
+          "evidenceNote": "딸을 위한 레시피 원본 연결 레시피오 03:35 및 핵심 포인트: 양념에 부추를 섞어 오이가 절여질 때까지 고춧가루를 불리고 처음 색을 보고 더 넣지 않음. 시간 5분은 가정용 적용.",
+          "optional": true
+        },
+        {
+          "text": "TOP1 방식은 끓는 소금물에 3분만 두고 바로 건져 식혀야 아삭하다."
+        }
+      ],
+      "handling": "원본 오이 5개를 기존 앱 4인 가족 반찬 배치로 적용한 분량이며 한 끼 전량 섭취량이 아니다. 깨끗한 밀폐 용기에 담아 즉시 4℃ 이하 냉장하고 1~2일 내 먹는다. 생선·새우 알레르기에 주의. 가열한 소금물은 화상에 주의. 통깨 약간을 가정용 1작은술로 환산."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
