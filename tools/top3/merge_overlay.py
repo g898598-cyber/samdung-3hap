@@ -58,6 +58,15 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'salad-chicken-caesar': {'Jamie Oliver': '제�
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'jeyuk-deopbap': {'Making simple Korean food': '자취요리신'}, 'spam-mayo': {'냠냠간단요리-Yum Yum Easy Meal': '냠냠'}, 'tuna-kimchi-rice': {'자취요리신 simple cooking': '자취요리신'}, 'maneul-tongdak': {'Cooking with Cosori (Chef Margaret)': 'Cosori', 'Munchy Goddess': 'Munchy Goddess'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'jogi-gui': {'뚝딱Tooktak': '뚝딱', 'Soon Cook TV': '순쿡'}, 'tteokgalbi': {'오메추 : 오늘의 메뉴를 추천합니다.': '오메추'}, 'beoseot-sotbap': {'살림하는 봉봉 Bonbon': '봉봉', '극한의 효율식 l freshbites': '효율식'}})
+# Only these reviewed records had legacy display copy contradicting the new content.
+REVIEWED_DISPLAY_COPY = {
+    'ori-jumulleok': {'name':'매콤 훈제오리주물럭','hook':'매콤 촉촉','intro':'훈제오리에 매콤한 양념을 재워 볶고 부추무침을 곁들입니다. 조리 25분, 숙성 30분 별도.','tagline':'훈제오리와 부추무침'},
+    'tteokgalbi': {'intro':'다진 소고기와 돼지고기를 섞어 치대고 노릇하게 굽습니다. 두부는 선택.','tagline':'고소하고 촉촉한 떡갈비'},
+    'jogi-gui': {'tagline':'쌀뜨물·생강술로 노릇하게'},
+    'beoseot-sotbap': {'intro':'표고버섯과 들기름, 쯔유로 향을 낸 뒤 약불로 익혀 뜸을 들입니다.','tagline':'표고버섯 향 가득'},
+}
+
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
     obj,n=json.JSONDecoder().raw_decode(txt[start:])
@@ -101,6 +110,7 @@ def merge(data, overlay, validator=validate):
                  tips={},time=time,difficulty=p['difficulty'],verifiedTop3=copy.deepcopy(src),
                  verifiedReview={'reviewedAt':rec['reviewedAt'],'style':rec['style'],'rankingMethod':rec['rankingMethod'],'timeLabel':p['time'],'status':rec['status'],'releaseBasis':rec.get('releaseBasis'),'playbackStatus':'confirmed' if all(s.get('playbackCheckedAt') for s in src) else 'pending'})
         if p.get('tagline'): r['tagline']=p['tagline']
+        if rid in REVIEWED_DISPLAY_COPY: r.update(REVIEWED_DISPLAY_COPY[rid])
         # Old unverified short and videos are superseded only for this ID.
         r['short']={**src[0],'type':'yt','url':'https://www.youtube.com/watch?v='+src[0]['videoId']}
         r['videos']={}

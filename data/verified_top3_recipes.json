@@ -54348,5 +54348,811 @@
       "handling": ""
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "tteokgalbi": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "소·돼지 다짐육 간장양념 납작 팬구이 떡갈비",
+    "rankingMethod": "2026-12-31 공개 원본 연결 및 검색 색인 조회수 확인. 반올림/집계시차 포함. 확인 가능한 동일 조리유형 후보 내 순위; 유튜브 전체 전수순위 아님.",
+    "sources": [
+      {
+        "videoId": "Mh82Ylct4Go",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "육즙 가득한 소고기·돼지고기 떡갈비",
+        "views": 901000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/떡갈비",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/6wG8G5B1",
+        "primaryRecipeEvidence": "8인 2kg 혼합육, 찹쌀가루40g, 진간장180g, 채소, 납작 팬구이. 상세 원본 링크 확인.",
+        "videoUrl": "https://www.youtube.com/watch?v=Mh82Ylct4Go",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "rank": 1
+      },
+      {
+        "videoId": "P64WKm81okA",
+        "author": "오메추 : 오늘의 메뉴를 추천합니다.",
+        "creatorId": "오메추 : 오늘의 메뉴를 추천합니다.",
+        "title": "육즙 가득 초간단 떡갈비",
+        "views": 595000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/떡갈비",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/Le7P03Jx",
+        "primaryRecipeEvidence": "고기 혼합 반죽을 팬에서 뚜껑 덮어 조리하는 방식.",
+        "videoUrl": "https://www.youtube.com/watch?v=P64WKm81okA",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "rank": 2
+      },
+      {
+        "videoId": "NcFLAdfRlQ8",
+        "author": "요리왕비룡 셰프TV",
+        "creatorId": "요리왕비룡 셰프TV",
+        "title": "뚝딱 만드는 가정용 떡갈비 레시피! 너무 쉽고 정말 맛있어요~!",
+        "views": 132754,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=NcFLAdfRlQ8",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/qJnVZ2J5",
+        "primaryRecipeEvidence": "원본 설명 설탕 먼저 10분 밑간. 상세에는 가래떡을 감싼 버전과 기본 납작 버전 모두 확인.",
+        "videoUrl": "https://www.youtube.com/watch?v=NcFLAdfRlQ8",
+        "playbackCheckedAt": null,
+        "sec": 0,
+        "rank": 3
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "35~45분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "beef",
+            "name": "다진 소고기",
+            "quantity": 375,
+            "unit": "g"
+          },
+          {
+            "id": "pork",
+            "name": "다진 돼지고기",
+            "quantity": 375,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 37.5,
+            "unit": "g"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 7.5,
+            "unit": "g",
+            "optional": true,
+            "usage": "어린이는 생략"
+          },
+          {
+            "id": "rice-flour",
+            "name": "찹쌀가루",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "tofu",
+            "name": "단단한 두부",
+            "quantity": 90,
+            "unit": "g",
+            "optional": true,
+            "usage": "기존 앱 두부 넣는 응용, 물기 꽉 짜기"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "soy",
+            "name": "진간장",
+            "quantity": 67.5,
+            "unit": "g",
+            "usage": "처음 2/3만 넣고 익힌 소량 반죽으로 간 확인"
+          },
+          {
+            "id": "syrup",
+            "name": "물엿",
+            "quantity": 16.875,
+            "unit": "g"
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 5.625,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 28.125,
+            "unit": "g"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 22.5,
+            "unit": "g"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "약간",
+            "amountText": "약간"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 15,
+            "unit": "ml"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "고기는 차갑게 두고 양파와 대파를 곱게 다진다. 매운맛을 원하면 고추도 다진다. 두부를 사용할 때는 면포로 물기를 충분히 뺀다."
+        },
+        {
+          "text": "선택: 설탕 일부를 고기에 먼저 섞어 냉장고에서 10분 둔다. 남은 설탕만 양념에 넣는다.",
+          "sourceRank": 3,
+          "evidenceNote": "비룡 원본 설탕 먼저 넣고 10분 밑간",
+          "optional": true
+        },
+        {
+          "text": "고기에 채소, 선택 두부, 찹쌀가루, 물엿, 굴소스, 설탕, 마늘, 참기름, 후추를 넣는다. 진간장은 처음 2/3만 넣고 끈기가 생길 때까지 치댄다. 작은 조각을 완전히 익혀 맛보고 간장을 더할지 결정한다."
+        },
+        {
+          "text": "반죽을 일정한 크기로 나누고 손바닥 사이로 가볍게 옮겨 공기를 뺀다. 1.5~2cm 두께의 납작한 모양으로 빚는다."
+        },
+        {
+          "text": "팬에 기름을 얇게 바르고 중약불에서 예열한다. 서로 닿지 않도록 나누어 올려 한 판당 약 12~18분, 자주 뒤집으며 굽는다."
+        },
+        {
+          "text": "선택: 겉면이 노릇해졌는데 중심이 덜 익었으면 약불로 낮추고 뚜껑을 덮어 속까지 익힌다.",
+          "sourceRank": 2,
+          "evidenceNote": "오메추 원본 팬 뚜껑으로 속까지 익힘",
+          "optional": true
+        },
+        {
+          "text": "가장 두꺼운 부분 중심이 75℃에 도달한 뒤 1분 이상 익었는지 확인한다. 접시에 담고 잠시 식힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "고기 반죽을 차갑게 유지하고 충분히 치대어 결착력을 높인다."
+        },
+        {
+          "text": "설탕 일부로 먼저 밑간해 두기.",
+          "sourceRank": 3,
+          "evidenceNote": "비룡 원본 설탕 먼저 넣고 10분 밑간",
+          "optional": true
+        },
+        {
+          "text": "속만 덜 익었으면 약불로 뚜껑 덮어 굽기.",
+          "sourceRank": 2,
+          "evidenceNote": "오메추 원본 팬 뚜껑으로 속까지 익힘",
+          "optional": true
+        }
+      ],
+      "handling": "밑간 선택 시 냉장 10분 별도. 남은 반죽은 소분 냉동, 냉장 해동 후 완전히 익힌다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jogi-gui": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "생강술과 쌀뜨물로 노릇노릇한 조기 팬구이",
+    "rankingMethod": "동일 조리유형의 확인 후보 3명, 공개 검색·색인 관찰값 비교. 1위 CreatorRank 32.1만 반올림 수치이며 11/22 초기 집계 1,303과 시점 다름. 2위 엠마루 공개 색인 304,502, 3위 유튜브 색인 54,008. 전수·실시간 순위 아님. 실제 재생 미검증.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "SZamw0CBNu0",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "조기 10배 맛있게 굽는 비법",
+        "views": 321000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://creatorrank.co.kr/video/SZamw0CBNu0/%EC%A1%B0%EA%B8%B0-10%EB%B0%B0-%EB%A7%9B%EC%9E%88%EA%B2%8C-%EA%B5%BD%EB%8A%94-%EB%B9%84%EB%B2%95",
+        "videoUrl": "https://www.youtube.com/watch?v=SZamw0CBNu0",
+        "recipeEvidenceUrl": "https://cookbrief.com/r/xk68zu/jogigui",
+        "primaryRecipeEvidence": "원본 설명: 두절참조기 6마리, 생강즙·소주 각 1스푼, 소금 3꼬집, 쌀뜨물, 식용유. 11/30 cookbrief 단계 요약에서 쌀뜨물 5분, 생강술, 팬 뚜껑 틈 두고 5분 뒤 뒤집기 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "_fYBNfNTx4w",
+        "author": "뚝딱Tooktak",
+        "creatorId": "뚝딱Tooktak",
+        "title": "명절 조기구이 내장 손질하면 비린내 싹 잡아요! 프라이팬에 냄새 안 배도록 굽는 tip!",
+        "views": 304502,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://new.emmaru.com/youtube/Youtuber.do?YoutubeCode=UCkxvX8lNP_TkiLde378oHUg&c=DBDTC2&f=8&page=8&q=&s=1&t=0",
+        "videoUrl": "https://www.youtube.com/watch?v=_fYBNfNTx4w",
+        "recipeEvidenceUrl": "https://new.emmaru.com/youtube/Youtuber.do?YoutubeCode=UCkxvX8lNP_TkiLde378oHUg&c=DBDTC2&f=8&page=8&q=&s=1&t=0",
+        "primaryRecipeEvidence": "원본 제목과 엠마루 설명 색인에서 조기 3마리, 천일염·생강술, 대파, 식용유 및 5시간 미리 밑간 확인. lampcook 목록 영상 ID와 제목·길이 10:01 일치.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "lsfq61KAfks",
+        "author": "Soon Cook TV",
+        "creatorId": "Soon Cook TV",
+        "title": "깔끔하고 단백한 조기구이 맛있게 굽는 법!",
+        "views": 54008,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=lsfq61KAfks",
+        "videoUrl": "https://www.youtube.com/watch?v=lsfq61KAfks",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=lsfq61KAfks",
+        "primaryRecipeEvidence": "원본 설명 조기 3마리, 밀가루 4큰술, 소금 1큰술, 식용유; 밀가루로 얇게 코팅해 기름 튐 줄이는 비법.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "20분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "fish",
+            "name": "손질 두절참조기",
+            "quantity": 2,
+            "unit": "마리"
+          },
+          {
+            "id": "ricewater",
+            "name": "쌀뜨물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "적당량"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": null,
+            "unit": "",
+            "amountText": "팬 바닥을 덮을 만큼"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "순쿡 밀가루 코팅, 통조기 3마리당 4큰술 중 얇게 묻힐 양만 사용"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "ginger",
+            "name": "생강즙",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "soju",
+            "name": "소주",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "꼬집"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "냉동 손질 조기를 찬 쌀뜨물에 5분 담갔다 건져 키친타월로 물기를 닦는다. 냉동 상태가 단단하면 냉장 해동한다. 가시와 남은 내장을 확인한다."
+        },
+        {
+          "text": "생강즙과 소주를 섞어 양면에 바른 뒤 소금으로 밑간한다. 염장 조기라면 소금은 생략한다."
+        },
+        {
+          "text": "미리 준비한 해동 조기는 소금을 뿌려 냉장고에서 5시간 밑간하는 방법도 있다. 이 경우 미리 쌀뜨물 손질과 생강술을 마치고 굽기 직전 물기를 닦으며 소금을 다시 뿌리지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "뚝딱Tooktak 원본 설명의 5시간 전 천일염 밑간, 냉장 보관은 안전 보완",
+          "optional": true
+        },
+        {
+          "text": "기름 튐이 걱정되면 밀가루를 양면에 아주 얇게 묻히고 여분을 털어낸다.",
+          "sourceRank": 3,
+          "evidenceNote": "Soon Cook TV 원본 밀가루 코팅",
+          "optional": true
+        },
+        {
+          "text": "기름을 두른 팬을 중불로 달군 후 조기를 넣고 뚜껑을 살짝 걸쳐 수증기가 빠지며 기름이 튀지 않게 한다. 한쪽이 노릇해질 때까지 약 5분 굽는다."
+        },
+        {
+          "text": "뒤집어 중약불로 약 4~5분 더 구우며 가장 두꺼운 부분 중심온도가 63℃ 이상이고 속살이 불투명하며 쉽게 갈라지는지 확인한다. 두껍거나 덜 익었으면 시간을 늘린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "쌀뜨물 5분과 생강즙·소주를 활용하고 뚜껑을 살짝 열어 굽는다."
+        },
+        {
+          "text": "미리 해동한 조기는 5시간 냉장 밑간하는 대안도 있다. 소금을 중복하지 않는다.",
+          "sourceRank": 2,
+          "evidenceNote": "뚝딱Tooktak 5시간 선밑간",
+          "optional": true
+        },
+        {
+          "text": "밀가루를 얇게 코팅하면 기름 튐을 줄인다.",
+          "sourceRank": 3,
+          "evidenceNote": "Soon Cook TV 원본 설명",
+          "optional": true
+        }
+      ],
+      "handling": "기본 조리 20분. 해동 및 선택 5시간 냉장 밑간은 별도. 염장 조기라면 소금을 추가하지 않는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "beoseot-sotbap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "향긋한 표고버섯 솥밥",
+    "rankingMethod": "생쌀을 솥에서 지은 버섯솥밥의 확인 가능한 서로 다른 3인 원본 조회수 순. 시점이 서로 다르고 전체 전수 순위 아님. 찬밥 재가열형 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Gs0Lh-sZQyU",
+        "author": "리틀식탁 Little Table",
+        "creatorId": "리틀식탁 Little Table",
+        "title": "솥밥장인이 알려주는 버섯솥밥",
+        "views": 907000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%86%A5%EB%B0%A5",
+        "videoUrl": "https://www.youtube.com/watch?v=Gs0Lh-sZQyU",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/Le7l51Jx",
+        "displayName": "리틀식탁",
+        "primaryRecipeEvidence": "12/31 갱신된 레시피오 재료·단계 및 동일 원작자 인스타그램 연결 Hemogry https://www.hemogry.com/recipes/4ae1a869-eb43-4b7e-b39e-43411b7fc823 일치. 쌀300ml, 물290ml, 표고4, 들기름1T·쯔유2T·무염버터1T, 멸치코인, 후추, 부추, 노른자. 쌀20분, 버섯 볶음과 밥용 다짐 분리, 중불5분·약불10분·뜸15분. 원본 JSON-LD ID 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "COTS1x5DUV0",
+        "author": "살림하는 봉봉 Bonbon",
+        "creatorId": "살림하는 봉봉 Bonbon",
+        "title": "버섯 있으면? 무조건 버섯솥밥 #스타우브",
+        "views": 556000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://dhesy.com/creators/UC4cCkFrP3vHlgc_7cNdUGgA",
+        "videoUrl": "https://www.youtube.com/watch?v=COTS1x5DUV0",
+        "recipeEvidenceUrl": "https://www.hemogry.com/recipes/2ef00020-621a-4a93-a670-9bc3b5ed76ff",
+        "displayName": "봉봉",
+        "primaryRecipeEvidence": "Dhesy 12/22 집계 55.6만 동일 제목. 레시피오 https://www.recipio.kr/recipes/zBkKdGBm와 Hemogry 원본 JSON-LD COTS1x5DUV0 동일. 00:41 깨를 갈아 버터 향과 섞는 팁(기본 쌀·버터와 중복되지 않는 마무리).",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mv-ZzNP_BYU",
+        "author": "극한의 효율식 l freshbites",
+        "creatorId": "극한의 효율식 l freshbites",
+        "title": "실패없는 버섯솥밥, 이대로만 하세요",
+        "views": 250000,
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%86%A5%EB%B0%A5",
+        "videoUrl": "https://www.youtube.com/watch?v=mv-ZzNP_BYU",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/beE6lVJg",
+        "displayName": "효율식",
+        "primaryRecipeEvidence": "이전 batch20_c.md 보존된 조회 스냅샷 25만(반올림, 현재 수치 미확인). 원본 ID 12/31 레시피오 원본 링크와 JSON-LD 일치. 참기름에 다진 마늘 1t 향 내고 버섯 볶기, 1~2인용 150g 버섯/180ml 불린쌀. 기본 들기름 볶음에 선택 마늘만 추가.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "50~55분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "rice",
+            "name": "쌀",
+            "quantity": 300,
+            "unit": "ml"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 290,
+            "unit": "ml"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "perilla",
+            "name": "들기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개",
+            "optional": true
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "봉봉 00:41, 볶아 둔 버섯과 버터 향에 절구로 갈아 둔 깨를 섞는 마무리."
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "효율식 레시피오 1단계의 마늘 1작은술을 기름에 먼저 볶는 방법. 기본 버섯 볶음용 기름을 그대로 사용하며 가정용으로 2인분에 1작은술 적용."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "tsuyu",
+            "name": "쯔유",
+            "quantity": 2,
+            "unit": "큰술",
+            "usage": "볶음용과 밥물용 반씩"
+          },
+          {
+            "id": "stock",
+            "name": "멸치 코인육수",
+            "quantity": 0.5,
+            "unit": "개",
+            "usage": "제품 염도에 따라 조절"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.25,
+            "unit": "작은술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쌀은 씻어서 체에 받쳐 20분간 둔다. 표고버섯은 밑동을 정리하고 절반은 얇게 썰고 나머지는 잘게 다진다."
+        },
+        {
+          "text": "원한다면 볶음용 들기름에 마늘을 넣어 약불에서 20초간 저으며 향을 낸다. 갈색으로 타지 않도록 한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "효율식 레시피오 1단계의 마늘 1작은술을 기름에 먼저 볶는 방법. 기본 버섯 볶음용 기름을 그대로 사용하며 가정용으로 2인분에 1작은술 적용."
+        },
+        {
+          "text": "편으로 썬 표고버섯에 쯔유의 절반과 후추를 버무린다. 준비한 들기름(선택 마늘을 볶은 기름이면 그대로 사용)에 중약불로 2~3분 볶아 덜어 둔다."
+        },
+        {
+          "text": "솥에 쌀, 물, 잘게 다진 표고버섯, 남은 쯔유, 멸치 코인육수와 버터를 담는다. 중불에서 바닥을 살살 저어가며 5분 정도 끓인다."
+        },
+        {
+          "text": "밥 위에 볶은 버섯을 펼치고 뚜껑을 덮어 약불로 10분 익힌 뒤 불을 끄고 15분 뜸을 들인다. 밥알이 아직 뻣뻣하면 물을 조금 보충해 약불로 더 익힌다."
+        },
+        {
+          "text": "부추는 잘게 썰어 뜸을 들인 솥밥에 뿌리고 섞는다. 달걀을 곁들일 경우 별도 팬에서 노른자와 흰자가 완전히 익도록 구워 나누어 올린다."
+        },
+        {
+          "text": "원한다면 통깨를 절구에 살짝 빻아 완성한 솥밥에 섞는다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "봉봉 00:41, 볶아 둔 버섯과 버터 향에 절구로 갈아 둔 깨를 섞는 마무리."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "표고버섯을 다진 것과 얇게 썬 것으로 나누면 밥에 버섯 향이 배고 토핑의 식감도 남는다."
+        },
+        {
+          "text": "쌀을 씻고 체에 받친 뒤 20분 두었다가 익힌다. 뚜껑을 덮은 약불 조리와 불 끈 뒤 뜸을 구분한다."
+        },
+        {
+          "text": "통깨를 바로 빻아 섞으면 고소한 향을 더 살릴 수 있다.",
+          "sourceRank": 2,
+          "optional": true,
+          "evidenceNote": "봉봉 00:41, 볶아 둔 버섯과 버터 향에 절구로 갈아 둔 깨를 섞는 마무리."
+        },
+        {
+          "text": "버섯을 볶기 전 마늘을 기름에 잠깐 볶아 향을 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "효율식 레시피오 1단계의 마늘 1작은술을 기름에 먼저 볶는 방법. 기본 버섯 볶음용 기름을 그대로 사용하며 가정용으로 2인분에 1작은술 적용."
+        }
+      ],
+      "handling": "TOP1 양과 조리법을 유지. 부추·후추·코인육수 양은 가정용 계량이며 쯔유 염도에 맞춰 육수량을 조절한다. 2인 앱 기준, 원본 생노른자 대신 완전가열 달걀 선택. 깨는 TOP2, 마늘 선볶음은 TOP3 선택. 남은 밥은 신속히 식혀 냉장한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "ori-jumulleok": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "매콤 훈제오리주물럭과 부추무침",
+    "rankingMethod": "2026-12-28 열람 공개 레시피 목록과 원본 연결 상세에 표시된 후보 내 조회수 비교. 레시피오·한입레시피 수집시각 미명시, 반올림 포함. 전체 유튜브 전수 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "uOucYqKkpWk",
+        "author": "만개의레시피 10K Recipe",
+        "creatorId": "만개의레시피 10K Recipe",
+        "title": "훈제오리주물럭과 부추무침",
+        "views": 451000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EB%A6%AC%EC%A3%BC%EB%AC%BC%EB%9F%AD",
+        "videoUrl": "https://www.youtube.com/watch?v=uOucYqKkpWk",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/beEKnmwg",
+        "primaryRecipeEvidence": "원본에 연결된 상세 레시피(2인 500g), 25분 조리, 양념 비율 및 감자/당근/표고 먼저, 양파/대파 나중, 부추무침 별도. 동일 제작자 별도 원본의 숙성 단계 교차 확인(조회수 별도).",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "dZeezDMxzi4",
+        "author": "킴서울 Kim seoul",
+        "creatorId": "킴서울 Kim seoul",
+        "title": "훈제오리 주물럭",
+        "views": 126000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EB%A6%AC%EC%A3%BC%EB%AC%BC%EB%9F%AD",
+        "videoUrl": "https://www.youtube.com/watch?v=dZeezDMxzi4",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/lw0A8GB9",
+        "primaryRecipeEvidence": "훈제오리 600g에 들깨가루10g, 500g 기준 약8g으로 보완.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "mLaYL0HVwA4",
+        "author": "신내린셰프",
+        "creatorId": "신내린셰프",
+        "title": "훈제오리 주물럭",
+        "views": 103000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%98%A4%EB%A6%AC%EC%A3%BC%EB%AC%BC%EB%9F%AD",
+        "videoUrl": "https://www.youtube.com/watch?v=mLaYL0HVwA4",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/zJRg6Pnw",
+        "primaryRecipeEvidence": "훈제오리 원본 깻잎 마지막 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "55분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "duck",
+            "name": "훈제오리",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 3,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.75,
+            "unit": "개",
+            "usage": "볶음용 2/3, 부추무침용 1/3"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 1,
+            "unit": "대"
+          },
+          {
+            "id": "chives",
+            "name": "부추",
+            "quantity": 130,
+            "unit": "g"
+          },
+          {
+            "id": "sesame",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "perilla-powder",
+            "name": "들깨가루",
+            "quantity": 8,
+            "unit": "g",
+            "sourceRank": 2,
+            "evidenceNote": "킴서울 600g 기준10g을 500g에 약8g 환산",
+            "optional": true
+          },
+          {
+            "id": "perilla-leaves",
+            "name": "깻잎",
+            "quantity": 5,
+            "unit": "장",
+            "optional": true
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 2.5,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "red-pepper",
+            "name": "고춧가루",
+            "quantity": 2,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "soy",
+            "name": "진간장 (볶음 양념)",
+            "quantity": 2,
+            "unit": "밥숟갈",
+            "usage": "절반부터 간 확인"
+          },
+          {
+            "id": "oligo",
+            "name": "올리고당",
+            "quantity": 1.5,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "mirin",
+            "name": "맛술",
+            "quantity": 1.5,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "plum",
+            "name": "매실액 (볶음 양념)",
+            "quantity": 2,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "ginger",
+            "name": "다진 생강",
+            "quantity": 0.3333333333333333,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "dip-soy",
+            "name": "간장 (부추무침)",
+            "quantity": 2,
+            "unit": "밥숟갈",
+            "usage": "기호에 따라 감량"
+          },
+          {
+            "id": "dip-plum",
+            "name": "매실액 (부추무침)",
+            "quantity": 2,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "sesame-oil",
+            "name": "참기름 (부추무침)",
+            "quantity": 1,
+            "unit": "밥숟갈"
+          },
+          {
+            "id": "ground-sesame",
+            "name": "갈은 깨 (부추무침)",
+            "quantity": 1,
+            "unit": "밥숟갈"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "고추장, 고춧가루, 볶음용 간장과 매실액, 올리고당, 맛술, 마늘, 생강을 섞고 훈제오리에 버무려 냉장 30분 재운다."
+        },
+        {
+          "text": "감자를 2~3mm 반달, 당근은 얇은 채, 표고버섯은 편, 양파는 채, 대파는 어슷하게 자른다. 부추는 5cm로 자른다."
+        },
+        {
+          "text": "팬에 양념 오리와 감자, 당근, 표고를 넣고 기름 없이 중약불 7~10분 볶는다. 감자가 익는지 확인하고 양념이 타면 물을 소량 보충한다. 기름이 많으면 일부 덜어낸다."
+        },
+        {
+          "text": "준비한 양파의 2/3와 대파를 넣고 중강불 1~2분 볶는다. 포장지의 조리 지침에 맞추어 속까지 가열한다. 비가열 훈제품이면 중심 75℃ 이상 1분 유지해서 완전히 익힌다."
+        },
+        {
+          "text": "기호에 맞게 깻잎을 채 썰어 마지막 20~30초 섞는다.",
+          "optional": true
+        },
+        {
+          "text": "불 끄기 직전에 들깨가루를 뿌려 섞어도 좋다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "킴서울 원본 들깨가루"
+        },
+        {
+          "text": "깨끗한 새 볼에서 부추, 남은 양파와 부추무침용 간장, 매실액, 참기름, 갈은 깨를 가볍게 섞는다. 접시에 펼치고 볶은 오리를 올려 통깨를 뿌린다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "감자처럼 단단한 채소를 먼저 충분히 익힌 뒤 양파·대파를 더하고 부추는 별도로 무친다."
+        },
+        {
+          "text": "불 끄기 직전에 들깨가루를 더하면 고소한 향.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "킴서울 들깨가루"
+        }
+      ],
+      "handling": "실제 조리 25분, 냉장 숙성 30분 포함 총 55분. 훈제오리는 제품 표시대로 충분히 가열한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
