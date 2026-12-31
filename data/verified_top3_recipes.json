@@ -57061,5 +57061,534 @@
       "handling": "밥솥 권장 최대선·보온 온도 확인. 밥알도 먼저 끓이는 것은 가정용 안전 보완. 시간이 더 필요하면 적정 온도에서 상태를 확인하여 보온하고 실온에 오랫동안 방치하지 않는다. 끓인 뒤 2시간 안에 냉장하고 3일 이내 섭취하거나 냉동 보관한다. 엿기름은 보리(글루텐 포함). 준비/당화시간 포함 약 330분, 냉장 시간 별도."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "airfryer-gyeranppang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "핫케이크 믹스 반죽을 틀에 넣고 치즈와 통달걀 올리는 에어프라이어 계란빵",
+    "rankingMethod": "2026-12-31 열람, 세 동형 확인 후보의 원본 색인 조회수 비교. 맘스레시피 더 높은 조회이나 공정 자료 부족. 전체 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "S_eRwAYRllE",
+        "author": "365일 치팅데이 레시피",
+        "creatorId": "UCm86mketHL5xaWMASFc_QVg",
+        "title": "절대 알려주지 말라고 했는데 계란빵 아저씨 죄송합니다",
+        "views": 183947,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=S_eRwAYRllE",
+        "videoUrl": "https://www.youtube.com/watch?v=S_eRwAYRllE",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/Gez1PVBA",
+        "primaryRecipeEvidence": "원본 설명 250g 믹스/150ml 우유/15ml 알룰로스/달걀/모짜렐라/파슬리, 170도15분. 연결 레시피 원본 연결 동일, 틀 기름 코팅과 반죽 1/3, 달걀 1개씩 확인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "aUBxIPRjtAE",
+        "author": "밥상차려주는남자",
+        "creatorId": "밥상차려주는남자",
+        "title": "Korean Egg Bread in the Air Fryer | Fill the Cups Halfway for Fluffy Mini Loaves",
+        "views": 139366,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=aUBxIPRjtAE",
+        "videoUrl": "https://www.youtube.com/watch?v=aUBxIPRjtAE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=aUBxIPRjtAE",
+        "primaryRecipeEvidence": "원본 200g 믹스, 달걀4~5, 우유120ml, 기름2T, 맛소금1T 표기이나 살짝 뿌리기. 대파, 치즈, 베이컨, 옥수수 선택; 버터/기름, 소금/맛소금 대체. 반죽 달걀1, 통달걀 또는 작은 틀 메추리알, 노른자 찌르기, 170도 12~15/20~25분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "OftlUlWpGgY",
+        "author": "슬비하이",
+        "creatorId": "슬비하이",
+        "title": "핫케이크 가루로 !계란🍳빵! 만들기 / 에어프라이어 요리 / 치즈계란빵 / 단돈 3000원으로 '길거리 계란빵' 5개 만들 수 있다?",
+        "views": 207,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=OftlUlWpGgY",
+        "videoUrl": "https://www.youtube.com/watch?v=OftlUlWpGgY",
+        "recipeEvidenceUrl": "https://www.10000recipe.com/recipe/6975553",
+        "primaryRecipeEvidence": "원본 영상 제목과 저자 동일한 제작자 직접 5개 계란빵 상세 게시. 믹스3컵, 우유1컵, 달걀6, 버터1T, 소금/설탕/피자치즈/파슬리 약간. 버터 코팅, 노른자 찌르기, 예열 175도25분. TOP1 온도 및 1/3 틀 유지. 12/31 root verified first-party page embeds exact OftlUlWpGgY, not title-only inference.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 3,
+      "time": "25~40분",
+      "difficulty": "아주 쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "mix",
+            "name": "핫케이크 가루",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 120,
+            "unit": "ml"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 4,
+            "unit": "개",
+            "usage": "인분수만큼 토핑·나머지 반죽"
+          },
+          {
+            "id": "mozzarella",
+            "name": "모짜렐라 치즈",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "id": "ham",
+            "name": "햄 또는 베이컨",
+            "quantity": 2,
+            "unit": "장",
+            "usage": "둘 중 하나"
+          },
+          {
+            "id": "cheddar",
+            "name": "체다치즈",
+            "quantity": 1,
+            "unit": "장"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 10,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "원본 선택 고명"
+          },
+          {
+            "id": "corn",
+            "name": "옥수수",
+            "quantity": 15,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "원본 선택 고명"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "allulose",
+            "name": "알룰로스",
+            "quantity": 12,
+            "unit": "ml",
+            "usage": "설탕 조금으로 대체 가능",
+            "optional": true
+          },
+          {
+            "id": "oil",
+            "name": "녹인 버터 또는 식용유",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "둘 중 하나"
+          },
+          {
+            "id": "salt",
+            "name": "소금 또는 맛소금",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "parsley",
+            "name": "파슬리",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "title": "반죽",
+          "text": "토핑용은 인분 수만큼 남기고 나머지 달걀을 풀어 우유·믹스·알룰로스와 섞는다."
+        },
+        {
+          "title": "틀 준비",
+          "text": "버터는 약 30초 녹여 틀에 바른다(식용유 대체). 반죽은 1/3만 채운다.",
+          "sourceRank": 3,
+          "evidenceNote": "슬비하이 제작자 원본 연결 레시피의 버터 30초 녹여 코팅; 버터 대신 기름 가능."
+        },
+        {
+          "title": "토핑",
+          "text": "모짜렐라를 나눠 담고 틀마다 달걀 1개를 올린다. 노른자를 살짝 찌르고 소금을 뿌린다.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 02:46~03:19, 노른자 찌르기"
+        },
+        {
+          "title": "치즈·햄",
+          "text": "햄 또는 베이컨과 체다치즈를 올린다. 대파·옥수수는 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 선택 토핑"
+        },
+        {
+          "title": "굽기",
+          "text": "예열한 170℃에서 15분부터 확인한다. 큰 틀은 20~25분까지, 달걀·반죽 완전히 익을 때까지 굽는다."
+        },
+        {
+          "title": "마무리",
+          "text": "파슬리 뿌리고 한 김 식힌 뒤 꺼낸다. 남은 반죽은 따로 익혀 먹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "틀 1/3만 채우고 모짜렐라 위 달걀. 남은 반죽은 별도로."
+        },
+        {
+          "text": "노른자 찌르기, 큰 틀은 20~25분. 대파·옥수수 선택.",
+          "sourceRank": 2,
+          "evidenceNote": "원본 설명"
+        },
+        {
+          "text": "버터를 약 30초 녹여 틀에 바른다. 식용유 대체 가능."
+        }
+      ],
+      "handling": "3개 기준, 선택 토핑량은 편집값. 반죽용 달걀은 풀어서 환산량만 사용. 오븐용 내열 틀 사용."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "soboro-bbang": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "속을 채우지 않는 땅콩 소보로 발효빵",
+    "rankingMethod": "동일 유형이며 전 재료·공정 확인된 독립 원본 3편의 검색 색인 조회수 내림차순. 전체 유튜브 순위 아님. 더 높은 미확인 후보 제외 사유는 batch40_d.md에 기록.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "vl-NniFO21I",
+        "author": "Rascipe 라시피",
+        "creatorId": "Rascipe 라시피",
+        "title": "홈베이킹] 소보로 빵ㅣ☺︎자세한 설명이 자막으로 추가되었습니다.☺︎ㅣStreusel Bread Recipe",
+        "views": 198203,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=vl-NniFO21I",
+        "videoUrl": "https://www.youtube.com/watch?v=vl-NniFO21I",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=vl-NniFO21I",
+        "primaryRecipeEvidence": "지난주 색인. 8개 빵: 강력분300, 설탕30, 소금4, 이스트5, 우유200(질면160), 무염버터30g. 토핑 땅콩버터40, 버터50, 설탕60(선택20~30 추가), 물엿15, 달걀20, 박력130, 아몬드30, BP4g. 저속 혼합, 버터 후 중속20분, 1차60분, 토핑 냉장, 분할15분 휴지, 재둥글리기와 물칠, 2차50분, 180℃10~12분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "ybtjgNEZiKE",
+        "author": "J'adore자도르",
+        "creatorId": "J'adore자도르",
+        "title": "집에서 만들면 더 맛있는 소보로빵 (With 위즈웰 루미오븐)",
+        "views": 89556,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=ybtjgNEZiKE",
+        "videoUrl": "https://www.youtube.com/watch?v=ybtjgNEZiKE",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=ybtjgNEZiKE",
+        "primaryRecipeEvidence": "2일 전 색인. 12개: 빵 강력분295, 중력70, 우유190, 달걀55, 설탕45, 물엿12, 소금5, 이스트5, 버터50g. 토핑 버터105, 땅콩버터45, 설탕135, 물엿20, 소금2, 달걀22, 박력225, BP4g. 토핑 냉장 30분 이상 후 비벼 작은 덩어리. 반죽 중속7+버터8분, 27~28℃ 60분/2.5배, 15분 휴지, 물칠, 2차40+20분, 열풍 180℃14분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "gGNwzbncVGw",
+        "author": "Lovely baking 러블리베이킹",
+        "creatorId": "Lovely baking 러블리베이킹",
+        "title": "Sub) 소보로 듬뿍 소보로빵 Korea style Streusel Bread (Bread from the Squid Game)  | 러블리 베이킹(Lovely Baking)",
+        "views": 13692,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=gGNwzbncVGw",
+        "videoUrl": "https://www.youtube.com/watch?v=gGNwzbncVGw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=gGNwzbncVGw",
+        "primaryRecipeEvidence": "4일 전 색인. 6개: 강력230 우유105 이스트5 소금5 버터40 달걀34 설탕36 탈지분유 선택4g. 토핑 중력100 설탕60 소금1 버터50 땅콩버터15 달걀10 물엿10 BP2g. 손반죽7분, 1차60분/2~3배, 토핑 차게, 중간15분, 물 묻혀 토핑, 2차40~45분, 170℃15~17분. 분유는 자체 배합이라 1위 배합에 강제로 섞지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "155~175분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "bread_flour",
+            "name": "강력분",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "id": "milk",
+            "name": "우유",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 67.5,
+            "unit": "g",
+            "usage": "반죽 1/3·토핑 2/3"
+          },
+          {
+            "id": "salt_dough",
+            "name": "소금(빵 반죽)",
+            "quantity": 3,
+            "unit": "g"
+          },
+          {
+            "id": "yeast",
+            "name": "드라이이스트",
+            "quantity": 3.75,
+            "unit": "g"
+          },
+          {
+            "id": "butter",
+            "name": "무염버터",
+            "quantity": 60,
+            "unit": "g",
+            "usage": "반죽 3/8·토핑 5/8"
+          },
+          {
+            "id": "coat_water",
+            "name": "성형용 물",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "peanut_butter",
+            "name": "땅콩버터",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "id": "syrup",
+            "name": "물엿",
+            "quantity": 11.25,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "달걀(토핑)",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "cake_flour",
+            "name": "박력분",
+            "quantity": 97.5,
+            "unit": "g"
+          },
+          {
+            "id": "almond_flour",
+            "name": "아몬드가루",
+            "quantity": 22.5,
+            "unit": "g"
+          },
+          {
+            "id": "baking_powder",
+            "name": "베이킹파우더",
+            "quantity": 3,
+            "unit": "g"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "따뜻한 우유·강력분·이스트·설탕 1/3·소금을 저속으로 섞는다. 버터 3/8을 넣고 중속 20분 치댄다."
+        },
+        {
+          "text": "덮어서 1시간 발효한다. 부피가 2~2.5배 늘면 다음 단계로 간다."
+        },
+        {
+          "text": "발효 중 남은 버터와 땅콩버터에 남은 설탕·물엿을 섞고 달걀을 나눠 넣는다."
+        },
+        {
+          "text": "박력분·아몬드가루·베이킹파우더를 가볍게 섞어 냉장 30분 이상 둔다.",
+          "sourceRank": 2,
+          "evidenceNote": "자도르 원본 설명: 토핑 냉장 30분 이상 휴지 후 잘게 부수기.",
+          "optional": true
+        },
+        {
+          "text": "반죽을 인분 수만큼 나눠 둥글리고 15분 휴지한다. 다시 둥글려 가스를 뺀다."
+        },
+        {
+          "text": "표면에 물을 살짝 묻혀 소보로를 고루 붙인다. 팬에 놓고 약 50분 2차 발효한다."
+        },
+        {
+          "text": "180℃ 예열 오븐에서 10~12분, 안까지 익고 윗면이 노릇해질 때까지 굽는다. 식힘망에서 식힌다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽은 충분히 치대고 2배 이상 부풀린 뒤 토핑을 붙여 굽는다."
+        },
+        {
+          "text": "토핑을 30분 이상 차게 두고 작은 덩어리로 부순다.",
+          "sourceRank": 2,
+          "evidenceNote": "자도르 원본 토핑 5단계.",
+          "optional": true
+        },
+        {
+          "text": "2차 발효가 과하면 소보로가 떨어질 수 있다. 시간보다 부푸는 상태를 본다.",
+          "sourceRank": 3,
+          "evidenceNote": "러블리베이킹 원본 14단계 과발효 경고.",
+          "optional": true
+        }
+      ],
+      "handling": "우유는 반죽 상태를 보며 조금씩 넣는다. 땅콩·아몬드·우유·달걀·밀 알레르기 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "castella": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "전란 거품·꿀을 쓰는 나가사키식 카스텔라",
+    "rankingMethod": "동일 유형이며 전 재료·공정 확인된 독립 원본 3편의 검색 색인 조회수 내림차순. 전체 유튜브 순위 아님. 더 높은 미확인 후보 제외 사유는 batch40_d.md에 기록.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6_jUbk_Y5v8",
+        "author": "Cooking with Dog",
+        "creatorId": "Cooking with Dog",
+        "title": "The Best Castella Recipe (Moist and Gooey Kasutera Sponge Cake) | Cooking with Dog",
+        "views": 1121088,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=6_jUbk_Y5v8",
+        "videoUrl": "https://www.youtube.com/watch?v=6_jUbk_Y5v8",
+        "recipeEvidenceUrl": "https://cookingwithdog.com/recipe/castella-kasutera-sponge-cake/",
+        "primaryRecipeEvidence": "유튜브 어제 색인; 공식 설명과 동일 19×19×8cm 1판: 달걀300g 설탕200g 꿀3T 뜨거운 물3T 강력분150g 굵은설탕 선택1T. 달걀 중탕 후 고속8분, 꿀물 고속1분 저속1분, 가루 중속2분, 큰 기포 제거, 170℃15분→160℃50분, 탈형 냉각 냉장 하루.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "a2vaM_aRHv4",
+        "author": "Just One Cookbook",
+        "creatorId": "Just One Cookbook",
+        "title": "How to Make Castella (Recipe) カステラの作り方（レシピ）",
+        "views": 333208,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=a2vaM_aRHv4",
+        "videoUrl": "https://www.youtube.com/watch?v=a2vaM_aRHv4",
+        "recipeEvidenceUrl": "https://www.justonecookbook.com/castella/",
+        "primaryRecipeEvidence": "오늘 색인. 2013 영상 원본 2개 22×11×7cm: 달걀6개, 설탕200g, 강력분200g, 꿀5T, 따뜻한 물2.5T, 별도 꿀1T+물0.5T 붓칠. 제작자 2025 개정 1개 레시피: 물2T 꿀3T 물엿1T 강력100g 달걀150g 설탕100g 굵은설탕0.5T. 밝은색 틀, 달걀 고속3~5분, 꿀 혼합 저속30초, 가루 저속30초; 180℃ 4회 기포 제거 후 추가28~30분, 식혀 냉장12시간. 원본과 개정 배합을 합치지 않음. 원본 붓칠 단계 보조 https://www.tumblr.com/tagged/kitchen%20witch%20magic 의 2013 영상연결 재현 글 참고.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "XtdlFjf4nSg",
+        "author": "HiroMaru CooK TV",
+        "creatorId": "HiroMaru CooK TV",
+        "title": "Japanese Honey Castella Cake【Honey plenty】日本のカステラの作り方【はちみつと水あめたっぷり】",
+        "views": 77936,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=XtdlFjf4nSg",
+        "videoUrl": "https://www.youtube.com/watch?v=XtdlFjf4nSg",
+        "recipeEvidenceUrl": "https://www.kurashiru.com/recipe_cards/45cedb64-fc96-4720-8dab-a785b0b813aa",
+        "primaryRecipeEvidence": "4일 전 원본 색인 및 원작자 카드 일치. 18cm 정사각형: 달걀5개 설탕150g 박력75g 강력75g 꿀45g 물엿15g 뜨거운 물45ml 미림15ml. 꿀/물엿/미림/물을 중탕, 전란 40℃ 중탕 후 휘핑, 가루 혼합, 꿀액과 소량 반죽을 섞어 합침, 기포 제거, 170℃30~35분→220℃3~5분, 초기5분 뒤 1분씩 기포 제거, 뒤집어 식힌 뒤 냉장 하루.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 8,
+      "time": "1530~1560분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "water",
+            "name": "뜨거운 물",
+            "quantity": 3,
+            "unit": "큰술"
+          },
+          {
+            "id": "bread_flour",
+            "name": "강력분",
+            "quantity": 150,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "coarse_sugar",
+            "name": "굵은 설탕",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "19×19×8cm 내열 틀에 유산지를 깐다. 원하면 바닥에 굵은 설탕을 고루 뿌린다."
+        },
+        {
+          "text": "전란과 설탕을 중탕해 약 40℃로 데운 뒤 고속으로 약 8분 휘핑한다. 거품 자국이 잠시 남을 때까지 올린다.",
+          "sourceRank": 3,
+          "evidenceNote": "히로마루 원본 중탕 온도 약 40℃.",
+          "optional": true
+        },
+        {
+          "text": "뜨거운 물에 꿀을 풀어 넣고 고속 1분, 저속 1분 섞는다."
+        },
+        {
+          "text": "강력분을 넣고 중속으로 약 2분 매끈하게 섞는다."
+        },
+        {
+          "text": "틀에 부어 큰 기포를 없앤 뒤 170℃ 예열 오븐에서 15분, 160℃에서 약 50분 굽는다. 가운데 날반죽이 묻어나지 않으면 꺼낸다."
+        },
+        {
+          "text": "틀에서 벗겨 식히고 밀봉해 냉장 하루 숙성한다. 인분 수에 맞게 잘라 낸다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "달걀 거품을 충분히 올리고 큰 기포를 없앤 뒤 굽는다. 식혀 하루 숙성."
+        },
+        {
+          "text": "금속 틀은 밝은 색으로 고르면 가장자리 과다 갈변을 줄인다.",
+          "sourceRank": 2,
+          "evidenceNote": "Just One Cookbook 2025 제작자 개정판: 밝은색 금속 틀 권장.",
+          "optional": true
+        },
+        {
+          "text": "전란을 약 40℃까지 중탕하면 거품을 올리기 쉽다.",
+          "sourceRank": 3,
+          "evidenceNote": "히로마루 원본 약 40℃ 중탕.",
+          "optional": true
+        }
+      ],
+      "handling": "조리 약 90분, 냉장 하루 별도. 수량 변경 시 동일 깊이의 틀에 나눠 굽고 굽는 상태를 확인. 밀·달걀 알레르기 주의. 12개월 미만 영아에게 꿀 금지."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }

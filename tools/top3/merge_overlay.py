@@ -64,8 +64,11 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'geundae-guk': {'사위TV_요리와 일상': '�
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'yakgwa': {'안젤라베이킹 Anjela baking & cooking':'안젤라','EBS 최고의 요리비결':'고준영'}, 'dantanmen': {'매일진진 every day JINJIN (황진선)':'진진'}, 'sikhye': {'Maangchi':'망치','스윗더미 . Sweet The MI':'스윗더미'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'airfryer-gyeranppang': {'밥상차려주는남자':'밥차남'}, 'soboro-bbang': {"J'adore자도르":'자도르','Lovely baking 러블리베이킹':'러블리'}, 'castella': {'Just One Cookbook':'나미','HiroMaru CooK TV':'히로마루'}})
+
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
+    'airfryer-gyeranppang': {'intro':'반죽을 틀 1/3만 채우고 치즈·달걀·햄을 올려 170℃에서 달걀과 반죽을 완전히 익힙니다.', 'tagline':'170℃ · 노릇한 완숙 계란빵','hook':'노릇한 계란빵'},
     'yakgwa': {'intro':'반죽을 접어 겹을 잡고 두 번 튀긴 약과에 조청 집청을 충분히 배게 합니다.','tagline':'꿀 향과 바삭한 겹'},
     'geundae-guk': {'intro':'멸치다시마육수에 된장과 건새우를 넣고 근대를 부드럽게 끓입니다. 마지막으로 간을 맞춥니다.'},
     'ori-jumulleok': {'name':'매콤 훈제오리주물럭','hook':'매콤 촉촉','intro':'훈제오리에 매콤한 양념을 재워 볶고 부추무침을 곁들입니다. 조리 25분, 숙성 30분 별도.','tagline':'훈제오리와 부추무침'},
