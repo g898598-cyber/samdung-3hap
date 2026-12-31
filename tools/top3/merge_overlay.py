@@ -95,7 +95,7 @@ def merge(data, overlay, validator=validate):
         time=int(m.group(2) or m.group(1))
         def label(row):
             rank=row.get('sourceRank')
-            return DISPLAY_AUTHOR_BY_RECIPE.get(rid, {}).get(src[rank-1]['author'], DISPLAY_AUTHOR.get(src[rank-1]['author'], src[rank-1]['author'])) if rank in (2,3) else ''
+            return DISPLAY_AUTHOR_BY_RECIPE.get(rid, {}).get(src[rank-1]['author'], DISPLAY_AUTHOR.get(src[rank-1]['author'], src[rank-1]['author'])) if rank in (2,3) or (rid=='curry-rice' and rank==1) else ''
         def prose(row):
             note=label(row)
             text=row['text'].replace('(추추 기본)','(추추)')
