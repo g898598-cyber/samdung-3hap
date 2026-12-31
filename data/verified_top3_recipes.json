@@ -55154,5 +55154,582 @@
       "handling": "실제 조리 25분, 냉장 숙성 30분 포함 총 55분. 훈제오리는 제품 표시대로 충분히 가열한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "myeongnan-jjigae": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "파지 명란젓, 무, 두부, 고춧가루로 끓이는 칼칼한 명란찌개",
+    "rankingMethod": "2026-12-31 확인 가능한 동일 명란젓·두부·고춧가루 국물 독립 후보 3인의 공개 관찰값 비교. 1·3위 레시피오 원본 연결/JSON-LD 대조 및 목록의 반올림 수치, 2위 유튜브 검색 색인 5개월 전 수치. 전수·실시간 순위 아님. 실제 재생 미검증.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "RgkB2pKvzIs",
+        "author": "비타민 밥상",
+        "creatorId": "비타민 밥상",
+        "title": "못난이 명란젓으로 끓인 알탕. 초간단",
+        "views": 302000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EC%95%8C%ED%83%95",
+        "videoUrl": "https://www.youtube.com/watch?v=RgkB2pKvzIs",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/WwYVdWBo",
+        "primaryRecipeEvidence": "레시피오 원본 링크와 VideoObject 동일. 2인 명란젓 8덩이, 무 1토막, 대파 2개, 양파 조금, 두부 1/2모, 물600ml, 코인육수2알, 마늘·멸치액젓·고춧가루 각1숟갈. 무부터 육수, 명란·마늘·액젓, 두부·고춧가루, 명란 익으면 채소 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "vfXc740Rsnw",
+        "author": "햇림",
+        "creatorId": "햇림",
+        "title": "[명란젓요리] 명란젓찌개 만드는법, 간단한 알탕 끓이는법 만들기 쉬워요.",
+        "views": 150132,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=vfXc740Rsnw",
+        "videoUrl": "https://www.youtube.com/watch?v=vfXc740Rsnw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=vfXc740Rsnw",
+        "primaryRecipeEvidence": "원본 설명: 멸치다시마육수 1L, 명란 2~3개·두부1/3모·양파1/4·무·애호박·대파·고춧가루1·새우젓0.5·마늘0.5. 무 먼저 익히고 양파·애호박·고춧가루를 끓여 명란·두부·대파를 뒤에 넣음. 애호박은 앱 기존 재료이므로 이름표기하지 않음. 새우젓은 3위와 겹침.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "gsBO9azauMs",
+        "author": "감귤이네 식탁 gamgyul table",
+        "creatorId": "감귤이네 식탁 gamgyul table",
+        "title": "얼큰하고 시원한 명란찌개 레시피 #명란 #알탕 #국물요리 #찌개",
+        "views": 34000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/%EB%AA%85%EB%9E%80%EC%B0%8C%EA%B0%9C",
+        "videoUrl": "https://www.youtube.com/watch?v=gsBO9azauMs",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/0J37z9JM",
+        "primaryRecipeEvidence": "레시피오 원본 링크와 VideoObject 일치. 명란·두부·애호박·양파·무·대파·고춧가루·마늘·새우젓·육수. 명란 넣은 뒤 중약불 5~7분 거품 걷고 너무 세게 젓지 않아 모양 유지. 짠지 보고 새우젓 조금씩 마무리. 양은 미기재라 TOP1 비율 고정.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "roe",
+            "name": "파지 명란젓",
+            "quantity": 8,
+            "unit": "덩이",
+            "usage": "작게 자른 파지 조각 기준"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 1,
+            "unit": "토막"
+          },
+          {
+            "id": "tofu",
+            "name": "두부",
+            "quantity": 0.5,
+            "unit": "모"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 2,
+            "unit": "대"
+          },
+          {
+            "id": "zucchini",
+            "name": "애호박",
+            "quantity": 0.25,
+            "unit": "개",
+            "optional": true,
+            "usage": "기존 앱 응용"
+          },
+          {
+            "id": "egg",
+            "name": "달걀",
+            "quantity": 1,
+            "unit": "개",
+            "optional": true,
+            "usage": "기존 앱 응용"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 600,
+            "unit": "ml"
+          },
+          {
+            "id": "stock",
+            "name": "코인육수",
+            "quantity": 2,
+            "unit": "알",
+            "usage": "제품 표시 희석량에 맞춰 감량 가능"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "fishsauce",
+            "name": "멸치액젓",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "염도에 따라 감량"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "무는 얇은 나박 모양으로 썰고, 두부는 먹기 좋게 썬다. 양파·대파를 썰고 애호박을 쓰면 반달로 자른다. 명란은 작은 파지 조각을 준비한다."
+        },
+        {
+          "text": "냄비에 물과 무를 넣고 끓인다. 코인육수를 제품 희석 비율에 맞춰 넣고 무가 말랑해질 때까지 중불로 끓인다."
+        },
+        {
+          "text": "선택으로 애호박을 쓰면 양파 일부와 함께 무가 익은 뒤 넣어 살짝 끓인다. 이어 명란을 넣고 마늘과 액젓을 더한다. 액젓은 먼저 절반 이하부터 넣고 나중에 간을 맞춘다."
+        },
+        {
+          "text": "두부와 고춧가루를 넣어 중불에서 다시 끓인다. 가장 두꺼운 명란의 속까지 불투명하고 단단해질 때까지 익힌다. 가능하면 중심 63℃ 이상을 확인한다."
+        },
+        {
+          "text": "명란 모양을 살리고 싶으면 중약불로 줄여 5~7분 이상 잔잔하게 끓이며 세게 젓지 말고 거품만 걷어낸다. 명란이 덜 익으면 시간을 늘린다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "감귤이네 식탁: 중약불 5~7분 거품 제거, 명란을 눌러 젓지 않기."
+        },
+        {
+          "text": "명란이 속까지 익으면 남은 양파와 대파를 넣고 한소끔 더 끓인다. 선택 달걀은 풀어서 넣은 뒤 완전히 굳을 때까지 익힌다. 짜면 물을 조금 보충하고 다시 끓인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "작은 파지 명란젓을 사용하면 통명란보다 손질이 간편하다. 무를 충분히 익힌 국물부터 준비한다."
+        },
+        {
+          "text": "명란이 부서지지 않게 저어주는 횟수를 줄이고 거품만 걷어낸다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "감귤이네 식탁 레시피오 설명."
+        }
+      ],
+      "handling": "비타민 밥상 2인분의 파지 명란·무·육수와 양념 기준. 양파는 가정용 계량, 애호박·달걀은 기존 앱의 선택 응용(원작자 이름 없음). 명란·육수의 염도에 맞춰 액젓과 코인육수 감량. 햇림의 육수·채소·새우젓 방법은 TOP1과 겹치거나 기존 재료이므로 별도 비법으로 이름을 붙이지 않음. 명란과 달걀은 충분히 가열."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "naengi-doenjangguk": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "멸치 육수 두부 냉이 된장국",
+    "rankingMethod": "조회 확인한 동일 조리유형 원본 후보 기준. 레시피오 된장국 목록 오늘 색인 추추 42.4만 반올림. 후다닥 유튜브 3개월 전 154345, 영자씨 유튜브 2주 전 65898. 전수 순위·실제 재생 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6lUwqBnUD6A",
+        "author": "추추의 한끼식사",
+        "creatorId": "추추의 한끼식사",
+        "title": "된장국이 세상 맛있어지는 '냉이된장국' 알려드릴게요!",
+        "views": 424000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.recipio.kr/dishes/된장국",
+        "videoUrl": "https://www.youtube.com/watch?v=6lUwqBnUD6A",
+        "recipeEvidenceUrl": "https://www.recipio.kr/recipes/zejG1QJ4",
+        "primaryRecipeEvidence": "오늘 갱신 상세 4인 냉이120g, 물1.5L, 멸치 한줌, 된장2스푼 참치액1스푼 다진마늘1스푼(10ml), 무200g, 양파120g, 두부250g, 청양고추10g, 대파25g, 국간장0.5스푼. 동일 원본 Hemogry 3ef3c5c4-898d-4a83-8387-e4d8827185bf와 일치. 육수 20분, 무 5~7분, 두부 양파 3~5분, 냉이 마지막 1~2분.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "TBxpcpoiAmo",
+        "author": "후다닥요리",
+        "creatorId": "후다닥요리",
+        "title": "추운날에는 뜨거운 국물, 그래서 냉이된장국 👍👍 멸치 대신 이것 넣어 끓여 보세요.",
+        "views": 154345,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=TBxpcpoiAmo",
+        "videoUrl": "https://www.youtube.com/watch?v=TBxpcpoiAmo",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=TBxpcpoiAmo",
+        "primaryRecipeEvidence": "원본 공개 설명 냉이400g 쌀뜨물2.5L 집된장1.5숟가락 고추장1숟가락 새우가루2숟가락 대파2 마늘0.5숟가락(10ml). 새우가루로 멸치 대체.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "z0xoiQ1YS6c",
+        "author": "Young-Ja's Kitchen",
+        "creatorId": "Young-Ja's Kitchen",
+        "title": "냉이된장국 (냉이 손질) | 함께 요리해요 | 영자씨의 부엌",
+        "views": 65898,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=z0xoiQ1YS6c",
+        "videoUrl": "https://www.youtube.com/watch?v=z0xoiQ1YS6c",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=z0xoiQ1YS6c",
+        "primaryRecipeEvidence": "원본 공개 설명 냉이200g, 멸치육수1500ml, 쌀뜨물500ml, 다시마1장, 콩나물200g, 된장1T, 마늘20g. 콩나물만 별도 선택 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "40~45분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "naengi",
+            "name": "냉이",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 750,
+            "unit": "ml"
+          },
+          {
+            "id": "anchovy",
+            "name": "국물멸치",
+            "quantity": 0.5,
+            "unit": "줌",
+            "usage": "새우가루 선택 시 생략"
+          },
+          {
+            "id": "radish",
+            "name": "무",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "tofu",
+            "name": "두부",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 5,
+            "unit": "g",
+            "optional": true,
+            "usage": "어린이는 생략"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 12.5,
+            "unit": "g"
+          },
+          {
+            "id": "potato",
+            "name": "감자",
+            "quantity": 60,
+            "unit": "g",
+            "optional": true,
+            "usage": "기존 앱 감자 응용, 무 일부를 대체해 사용"
+          },
+          {
+            "id": "sprouts",
+            "name": "콩나물",
+            "quantity": 60,
+            "unit": "g",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "영자씨의 부엌 원본 냉이200g과 콩나물200g. 2인 기본 냉이60g에 맞춰 콩나물60g 선택."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "doenjang",
+            "name": "된장",
+            "quantity": 10,
+            "unit": "ml",
+            "usage": "원본 밥숟가락 10ml 환산"
+          },
+          {
+            "id": "tuna",
+            "name": "참치액",
+            "quantity": 5,
+            "unit": "ml",
+            "usage": "새우가루 선택 시 생략"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 5,
+            "unit": "ml"
+          },
+          {
+            "id": "soup-soy",
+            "name": "국간장",
+            "quantity": 2.5,
+            "unit": "ml",
+            "usage": "싱거울 때만"
+          },
+          {
+            "id": "shrimp",
+            "name": "건새우가루",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "후다닥 원본 재료에 멸치 대신 새우가루 2숟가락(10ml 계량)과 쌀뜨물 2.5L; 750ml 기준 6ml, 약 1작은술. 멸치 및 액젓 대신 선택."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "냉이는 시든 잎을 떼고 찬물에 10분 담가 뿌리 사이 흙을 제거한다. 흐르는 물로 깨끗해질 때까지 여러 번 헹구어 한입 크기로 자른다."
+        },
+        {
+          "text": "기본 육수는 손질한 국물멸치를 물에 넣고 끓기 시작하면 중불로 20분 더 끓인 뒤 멸치를 건진다. 새우가루를 선택했다면 이 멸치 육수 단계는 생략한다."
+        },
+        {
+          "text": "새우 풍미를 원하면 멸치 육수 대신 준비한 물에 새우가루를 풀어 끓이고 참치액도 생략한다. 갑각류 알레르기가 있으면 이 방법은 쓰지 않는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "후다닥 원본 재료에 멸치 대신 새우가루 2숟가락(10ml 계량)과 쌀뜨물 2.5L; 750ml 기준 6ml, 약 1작은술. 멸치 및 액젓 대신 선택."
+        },
+        {
+          "text": "육수를 끓이는 동안 무는 얇게, 양파는 한입 크기로 썬다. 두부는 먹기 좋게 자르고 대파와 선택 고추는 송송 썬다. 감자를 쓰면 작게 썰어 준비한 무의 일부 대신 사용한다."
+        },
+        {
+          "text": "된장을 육수에 풀고 마늘, 참치액(선택 새우가루로 육수를 냈다면 생략), 무와 선택 감자를 넣어 중불에서 5~7분, 무와 감자가 부드러워질 때까지 끓인다."
+        },
+        {
+          "text": "양파와 두부, 선택 고추를 넣고 3~5분 더 끓인다."
+        },
+        {
+          "text": "콩나물을 더하려면 양파와 두부 넣는 단계에서 씻은 콩나물을 함께 넣고 3~5분간 끓여 충분히 익힌다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "영자씨의 부엌 원본 냉이200g과 콩나물200g. 2인 기본 냉이60g에 맞춰 콩나물60g 선택."
+        },
+        {
+          "text": "마지막에 냉이를 넣고 1~2분 끓여 뿌리까지 먹기 좋게 익히고, 대파를 넣는다. 간이 부족할 때만 국간장을 조금씩 넣고 한소끔 끓여 마무리한다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "냉이는 마지막에 넣어 향이 오래 살아 있도록 하고 된장·참치액으로 기본 간을 잡은 뒤 국간장은 부족할 때만 사용한다."
+        },
+        {
+          "text": "멸치 대신 건새우가루를 써 구수한 풍미를 더할 수 있다. 참치액 중복 사용은 피한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "후다닥 원본 재료에 멸치 대신 새우가루 2숟가락(10ml 계량)과 쌀뜨물 2.5L; 750ml 기준 6ml, 약 1작은술. 멸치 및 액젓 대신 선택."
+        },
+        {
+          "text": "콩나물을 보태 국물에 시원한 맛과 식감을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "영자씨의 부엌 원본 냉이200g과 콩나물200g. 2인 기본 냉이60g에 맞춰 콩나물60g 선택."
+        }
+      ],
+      "handling": "조리 전 냉이 뿌리 흙 제거. 원본 4인에서 2인으로 환산(10ml 밥숟가락). 감자만 기존 앱 응용 선택으로 유지, 귀속 없음. 새우가루는 멸치와 참치액 대체 선택이며 알레르기 주의. 남은 국은 신속히 냉장한다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "jjajang-bap": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "춘장을 볶은 돼지고기 채소 짜장소스를 밥에 얹기",
+    "rankingMethod": "확인한 원본 후보 조회수 순. 웹 검색 색인과 원작자 글의 스냅샷, 전체 유튜브 전수 순위 아님. 춘장짜장밥 및 그 볶음춘장 소스만 포함. 분말·면 전용 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "jQwEoAkoQWw",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Rice with blackbean sauce (Jjajangbap: 짜장밥)",
+        "views": 260249,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.maangchi.com/recipe/jjajangbap",
+        "videoUrl": "https://www.youtube.com/watch?v=jQwEoAkoQWw",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/jjajangbap",
+        "primaryRecipeEvidence": "원본 제목, 1주 전 조회색인. 같은 창작자의 정량 레시피 https://www.maangchi.com/recipe/jjajangbap 2~3인, 춘장1/4컵, 식용유1T, 양배추/양파 각8oz, 돼지고기1lb, 감자전분1T, 참기름1t. 춘장2분 볶음, 돼지고기5~6분, 채소4~5분, 물1컵 뚜껑6~7분 후 전분물. 원작자 페이지 오늘 표시 조회수 260249회 사용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "elE_OyJ9aqA",
+        "author": "Oh, my.",
+        "creatorId": "Oh, my.",
+        "title": "춘장으로 짜장밥 만들기/춘장볶는법/중화춘장/Chinese chili paste/ jjajang sauce",
+        "views": 80396,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=elE_OyJ9aqA",
+        "videoUrl": "https://www.youtube.com/watch?v=elE_OyJ9aqA",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=elE_OyJ9aqA",
+        "primaryRecipeEvidence": "1주 전 검색 색인. 제목 명시 짜장밥, 직접 볶은 춘장 소스, 마늘0.5, 설탕3, 후추, 전분. 원본 설명은 소스 중심이며 돼지고기·채소 양 미표기, 마늘 단위 미표기. 일반적인 마늘 사용이므로 차별점 귀속하지 않음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "eVfhrK3xbC4",
+        "author": "YoriTV",
+        "creatorId": "YoriTV",
+        "title": "[한그릇요리] 짜증날  땐 뭐다? 춘장 짜장밥.....K-food recipe Black Soybean Sauce Rice",
+        "views": 3350,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=eVfhrK3xbC4",
+        "videoUrl": "https://www.youtube.com/watch?v=eVfhrK3xbC4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=eVfhrK3xbC4",
+        "primaryRecipeEvidence": "검색색인 3주 전. 볶은춘장3숟갈, 간장1, 굴소스1, 설탕1, 식용유2, 물전분2, 돼지고기200g, 양파1, 대파, 애호박, 달걀1. 미리 볶은 춘장 사용은 같은 완성 방식; 굴소스 선택 팁만 적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25~30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "돼지고기 목살",
+            "quantity": 450,
+            "unit": "g"
+          },
+          {
+            "id": "cabbage",
+            "name": "양배추",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "id": "rice",
+            "name": "밥",
+            "quantity": 2,
+            "unit": "공기"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 240,
+            "unit": "ml"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "blackbean",
+            "name": "춘장",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "약간"
+          },
+          {
+            "id": "starch",
+            "name": "감자전분",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "slurry-water",
+            "name": "전분물용 찬물",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "oyster",
+            "name": "굴소스",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "sourceRank": 3,
+            "optional": true,
+            "evidenceNote": "YoriTV 실제 춘장짜장밥 설명 굴소스 1숟갈; 기본 춘장 간을 보고 가정용 소량 선택"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "돼지고기를 1~1.5cm 크기로 썰고 양파와 양배추를 먹기 좋게 썬다. 감자전분을 전분물용 찬물에 섞어 둔다."
+        },
+        {
+          "text": "작은 팬에 식용유와 춘장을 넣고 중약불에서 2분 저으면서 볶아 덜어 둔다."
+        },
+        {
+          "text": "넓은 냄비를 달군 뒤 돼지고기에 후추를 뿌리고 중강불에서 5~6분 볶아 기름을 내고 겉면을 노릇하게 익힌다."
+        },
+        {
+          "text": "양파와 양배추를 넣어 4~5분 볶아 부드러워지면 볶아 둔 춘장과 물을 넣고 고루 섞는다."
+        },
+        {
+          "text": "뚜껑을 덮고 중불로 6~7분 끓인다. 돼지고기 중심 75℃ 이상 1분 유지해 완전히 익었는지 확인한다."
+        },
+        {
+          "text": "간을 보고 감칠맛이 부족할 때만 굴소스 소량을 더한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "YoriTV 실제 춘장짜장밥 설명 굴소스 1숟갈; 기본 춘장 간을 보고 가정용 소량 선택"
+        },
+        {
+          "text": "전분물을 다시 저어 조금씩 넣어가며 끓이고 걸쭉해지면 불을 끈다. 참기름을 섞고 인분 수만큼 밥에 나누어 얹는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "춘장을 따로 볶아 향을 내고 양파·양배추가 부드러워질 때까지 볶은 뒤 물을 붓는다."
+        },
+        {
+          "text": "춘장 염도를 확인하고 굴소스를 약간만 추가한다.",
+          "sourceRank": 3,
+          "optional": true,
+          "evidenceNote": "YoriTV 실제 춘장짜장밥 설명 굴소스 1숟갈; 기본 춘장 간을 보고 가정용 소량 선택"
+        }
+      ],
+      "handling": "원작 2~3인 기준 중 앱 2인 넉넉한 분량으로 원작 비율 유지. 컵은 240ml 환산, 전분물용 찬물은 가정용 조절량. 지방이 적은 고기를 사용하면 팬에 붙지 않을 만큼 기름을 더 쓸 수 있다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
