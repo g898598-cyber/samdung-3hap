@@ -74,6 +74,8 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'jeyuk-sauce': {'정호영의 오늘도 요리 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'pat-bap': {'찐 한국요리 Jin Koreanfood': '찐한국요리', '한국농수산식품유통공사': 'aT'}, 'mentaiko-butter-rice': {'くまクッキング': '쿠마', 'ハマごはん【お手軽レシピ】': '하마고한'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'pad-see-ew':{'Seonkyoung Longest':'선경', "Pailin's Kitchen":'파일린'}, 'ganjang-chicken-sauce':{'FoodSpoon':'푸드스푼','Korean Bapsang':'코리안밥상'}, 'yangnyeom-sauce':{'아하부장_JOHNCOOK':'아하부장','이연복의 복주머니':'이연복'}, 'jaecheop-guk':{'봉스레시피':'봉스','tvN Joy':'수미'}, 'kongnamul-guk':{'이 남자의 cook':'이남자'}, 'gamja-jorim':{'제철음식연구소':'제철연구소'}})
+
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
     'airfryer-gyeranppang': {'intro':'반죽을 틀 1/3만 채우고 치즈·달걀·햄을 올려 170℃에서 달걀과 반죽을 완전히 익힙니다.', 'tagline':'170℃ · 노릇한 완숙 계란빵','hook':'노릇한 계란빵'},
