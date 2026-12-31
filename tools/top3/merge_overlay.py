@@ -66,6 +66,12 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'yakgwa': {'안젤라베이킹 Anjela baking & 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'airfryer-gyeranppang': {'밥상차려주는남자':'밥차남'}, 'soboro-bbang': {"J'adore자도르":'자도르','Lovely baking 러블리베이킹':'러블리'}, 'castella': {'Just One Cookbook':'나미','HiroMaru CooK TV':'히로마루'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'ganjang-egg-rice': {'이 남자의 cook': '이남자'}, 'sujebi': {'이 남자의 cook': '이남자', '요리왕비룡': '비룡'}, 'gyeranmari': {'이 남자의 cook': '이남자'}, 'sesame-salt-sauce': {'Wandercooks': '원더쿡스', 'LCA recipes | Easy Asian Recipes for Everyone': 'LCA'}, 'khao-man-gai': {'Souped Up Recipes': '맨디', "Pailin's Kitchen": '파일린'}, 'kimchi-jjigae': {'축복언니살림꿀팁': '축복언니'}, 'doenjang-jjigae': {'1분요리 뚝딱이형': '뚝딱', '망치 Maangchi': '망치'}, 'tteokbokki': {'반디Bandi': '반디'}})
+
+DISPLAY_AUTHOR_BY_RECIPE.update({'jeyuk-sauce': {'정호영의 오늘도 요리 Kitchen Caden': '정호영', 'CookingStar': '쿠킹스타'}, 'magic-soy': {'임성근': '임성근', '이보은': '이보은'}, 'yogurt-cheesecake': {"料理研究家ゆかりのおうちで簡単レシピ / Yukari's Kitchen": '유카리', 'Kurashiru [クラシル]': '쿠라시루'}, 'brioche': {'Шеф Вивьен': '비비앙', 'Maison Kayser Academy': '카이저'}})
+
+DISPLAY_AUTHOR_BY_RECIPE.update({'pat-bap': {'찐 한국요리 Jin Koreanfood': '찐한국요리', '한국농수산식품유통공사': 'aT'}, 'mentaiko-butter-rice': {'くまクッキング': '쿠마', 'ハマごはん【お手軽レシピ】': '하마고한'}})
+
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
     'airfryer-gyeranppang': {'intro':'반죽을 틀 1/3만 채우고 치즈·달걀·햄을 올려 170℃에서 달걀과 반죽을 완전히 익힙니다.', 'tagline':'170℃ · 노릇한 완숙 계란빵','hook':'노릇한 계란빵'},
@@ -77,6 +83,10 @@ REVIEWED_DISPLAY_COPY = {
     'myeongnan-jjigae': {'intro':'무와 명란젓, 두부로 칼칼한 국물을 끓이며 명란 속까지 충분히 익힙니다.','tagline':'얼큰한 명란 두부찌개'},
     'beoseot-sotbap': {'intro':'표고버섯과 들기름, 쯔유로 향을 낸 뒤 약불로 익혀 뜸을 들입니다.','tagline':'표고버섯 향 가득'},
 }
+
+REVIEWED_DISPLAY_COPY.update({'kimchi-jjigae': {'intro': '고기부터 끓여 국물을 내고 김치를 넣어요. 김치 볶기는 선택.', 'tagline': '돼지고기·깊은 국물'}, 'dubu-jorim': {'intro': '두부를 노릇하게 굽고 양념을 부어 자작하게 졸여요.', 'tagline': '겉바속촉·자작한 양념'}, 'tteokbokki': {'intro': '물에 양념을 풀고 떡과 어묵을 차례로 끓여요.', 'tagline': '매콤달콤·쫀득한 떡'}, 'doenjang-jjigae': {'intro': '멸치 육수에 된장과 채소를 넣고 끓여요. 쌈장 볶기는 선택.', 'tagline': '멸치 육수·구수한 된장'}, 'ganjang-egg-rice': {'intro': '달걀물에 밥을 섞고 파기름으로 볶아요. 간장은 빈 팬에서 짧게 가열.', 'tagline': '파기름·간장 향'}, 'magic-soy': {'intro': '향신 채수를 간장과 끓이고 과일을 냉장에서 하루 우려요.', 'tagline': '과일 향·감칠맛'}, 'sesame-salt-sauce': {'intro': '참기름에 소금·후추를 넣고 구운 고기에 찍어 먹어요.', 'tagline': '구운 고기와 고소한 기름장'}})
+
+REVIEWED_DISPLAY_COPY.update({'mentaiko-butter-rice': {'intro':'따뜻한 밥에 명란·버터·크림치즈를 얹고 간장이나 쯔유로 간해요.','tagline':'고소한 버터·명란'}})
 
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
