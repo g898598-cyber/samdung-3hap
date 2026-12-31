@@ -81,6 +81,9 @@ KOREAN_DISPLAY_AUTHOR = {'이 남자의 cook': '이남자', 'MBN Entertainment':
 
 KOREAN_DISPLAY_AUTHOR.update({'정호영의 오늘도 요리 Kitchen Caden': '정호영'})
 
+KOREAN_DISPLAY_AUTHOR.update({'백종원 PAIK JONG WON':'백종원','딸을 위한 레시피 Recipes for daughters':'딸을 위한 레시피','간단해요리 Gandan_Yori':'간단해요리','킴서울 Kim seoul':'킴서울','자취요리신 simple cooking':'자취요리신'})
+
+DISPLAY_AUTHOR_BY_RECIPE.update({'rabokki': {'KBS Entertain':'어남'}, 'bajirak-guk':{'아하부장_JOHNCOOK':'아하부장','심방골주부 Korean Food Recipes':'심방골주부'}})
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
     'airfryer-gyeranppang': {'intro':'반죽을 틀 1/3만 채우고 치즈·달걀·햄을 올려 170℃에서 달걀과 반죽을 완전히 익힙니다.', 'tagline':'170℃ · 노릇한 완숙 계란빵','hook':'노릇한 계란빵'},
