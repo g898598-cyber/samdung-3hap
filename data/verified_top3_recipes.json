@@ -55731,5 +55731,640 @@
       "handling": "원작 2~3인 기준 중 앱 2인 넉넉한 분량으로 원작 비율 유지. 컵은 240ml 환산, 전분물용 찬물은 가정용 조절량. 지방이 적은 고기를 사용하면 팬에 붙지 않을 만큼 기름을 더 쓸 수 있다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "geundae-guk": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "건새우와 멸치 육수 근대된장국",
+    "rankingMethod": "원본 공개 설명과 계량·조리 확인 가능한 후보 기준 조회순. 검색 캐시 김진옥 지난달, 사위 3개월, 살리 2주 전. 상어이모는 제목과 근대1팩뿐, 순쿡 원본 ID 미확인, Daddy the Doenjang factory Director는 재료만 확인되어 조리 근거 미흡으로 제외. 전수 순위 및 실제 재생 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "XP1Y9n4gLOc",
+        "author": "김진옥요리가좋다",
+        "creatorId": "김진옥요리가좋다",
+        "title": "구수한 근대된장국 끓이는 방법 근대된장국 만드는법 김진옥요리가좋다",
+        "views": 88678,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=XP1Y9n4gLOc",
+        "videoUrl": "https://www.youtube.com/watch?v=XP1Y9n4gLOc",
+        "recipeEvidenceUrl": "https://www.10000recipe.com/recipe/7000001",
+        "primaryRecipeEvidence": "4~5인 근대400g, 멸치다시마육수1600ml, 건새우15g, 된장5T, 다진파5T, 다진마늘1T, 멸치액젓1T, 국간장1T, 밥숟가락 계량. 작가의 만개의레시피 4인 공개 조리: 육수에 된장을 풀고 건새우를 넣어 센불로 끓어오른 뒤 1분, 근대를 넣고 중불 뚜껑 4~5분, 마지막 파·마늘·액젓·국간장. 쌀뜨물 절반, 두부 선택 가능.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "DCdxzzvxYJ4",
+        "author": "사위TV_요리와 일상",
+        "creatorId": "사위TV_요리와 일상",
+        "title": "근대국 끓이는 법 #근대된장국",
+        "views": 5051,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=DCdxzzvxYJ4",
+        "videoUrl": "https://www.youtube.com/watch?v=DCdxzzvxYJ4",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=DCdxzzvxYJ4",
+        "primaryRecipeEvidence": "근대300g, 두부150g, 건새우30g, 디포리팩, 대파 반대, 마늘1T, 홍고추1, 쌀뜨물7컵, 된장2T, 고추장1T. 새우를 전자레인지 30초 건조하고 체에 쳐 가루 제거, 육수팩·새우 10분 끓인 뒤 된장 고추장 근대 두부 마늘 넣고 파 고추 마무리.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "2uhA8VCG34c",
+        "author": "살리재련",
+        "creatorId": "살리재련",
+        "title": "근대국 끓이는법 구수한 근대된장국",
+        "views": 210,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=2uhA8VCG34c",
+        "videoUrl": "https://www.youtube.com/watch?v=2uhA8VCG34c",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=2uhA8VCG34c",
+        "primaryRecipeEvidence": "근대100g, 건새우12g, 대파, 쌀뜨물4컵, 된장2.5T, 마늘1작은술, 국간장. 된장 푼 쌀뜨물 끓이고 근대·새우 넣은 뒤 마늘 파 넣고 국간장 간. 기본 방식과 중복되어 별도 귀속 없음.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "15분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "chard",
+            "name": "근대",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "stock",
+            "name": "멸치다시마육수",
+            "quantity": 800,
+            "unit": "ml"
+          },
+          {
+            "id": "shrimp",
+            "name": "마른 새우",
+            "quantity": 7.5,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "다진 대파",
+            "quantity": 2.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "tofu",
+            "name": "두부",
+            "quantity": 75,
+            "unit": "g",
+            "optional": true,
+            "usage": "기본 원본 선택 재료로 2인용 응용"
+          },
+          {
+            "id": "chili",
+            "name": "청양고추",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "usage": "어린이는 생략"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "doenjang",
+            "name": "된장",
+            "quantity": 2.5,
+            "unit": "큰술",
+            "usage": "원본 밥숟가락 기준, 처음에는 일부만 넣고 간 조절"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "fishsauce",
+            "name": "멸치액젓",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "usage": "간 부족할 때만"
+          },
+          {
+            "id": "soy",
+            "name": "국간장",
+            "quantity": 0.5,
+            "unit": "큰술",
+            "usage": "간 부족할 때만"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "근대의 질긴 줄기 끝을 잘라내고 여러 번 씻는다. 줄기와 잎을 먹기 편한 크기로 썬다. 선택 두부는 한입 크기로 썬다."
+        },
+        {
+          "text": "건새우의 잔가루가 걱정되면 전자레인지용 그릇에 펼쳐 짧게 약 30초 돌리고 체에 흔들어 가루를 떼어낸다. 적은 양일수록 상태를 보며 짧게 나눠 가열한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "사위TV 공개 원본에서 마른 새우를 전자레인지에 30초 돌린 뒤 체로 가루를 털어내어 국물 준비."
+        },
+        {
+          "text": "냄비에 준비한 멸치다시마육수와 된장 일부를 풀고 건새우를 넣는다. 센불로 끓여 끓어오르면 1분 더 끓인 뒤 근대와 선택 두부를 넣고 거품을 걷는다."
+        },
+        {
+          "text": "다시 끓으면 뚜껑을 덮어 중불에서 4~5분 끓인다. 근대 줄기가 부드러워지면 다진 마늘과 대파를 넣고, 액젓과 국간장으로 조금씩 간을 보면서 선택 고추를 더한 뒤 한소끔 끓인다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "된장마다 염도가 다르므로 된장과 액젓·국간장을 한꺼번에 다 넣지 않고 국물 맛을 보며 간을 맞춘다."
+        },
+        {
+          "text": "건새우를 짧게 데우고 가루를 떨어내면 국물이 덜 탁해진다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "사위TV 공개 원본에서 마른 새우를 전자레인지에 30초 돌린 뒤 체로 가루를 털어내어 국물 준비."
+        }
+      ],
+      "handling": "김진옥 원본 4인 기준 절반 환산. 준비된 육수를 사용할 때 15분. 원본 밥숟가락 계량. 갑각류 알레르기 주의, 남은 국은 신속히 냉장. 살리재련은 같은 조리법이어서 중복 팁 없음."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "makguksu": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "메밀면을 삶아 찬물에 헹군 뒤 매콤새콤한 과채 양념에 비벼 먹는 막국수(쟁반형)",
+    "rankingMethod": "동일 요리형의 독립 창작자 공개 원본 조회수 비교, 전 세계 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "6jndcJss5Ts",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Cold Spicy Platter Noodles (Jaengban-guksu: 쟁반국수)",
+        "views": 404436,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.maangchi.com/recipe/jaengban-guksu",
+        "videoUrl": "https://www.youtube.com/watch?v=6jndcJss5Ts",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/jaengban-guksu",
+        "primaryRecipeEvidence": "공식 레시피 2~3인분 메밀면 8oz, 달걀2, 상추3컵, 작은 토마토1, 오이채 반컵, 참기름1T, 깨1t, 얼음8개. 배1 양파1/4 생강2t 갈고 짜서 즙 1컵, 고춧가루1/4컵, 마늘2, 간장1T, 소금1t, 고추장2~3T, 식초2T. 양념 최소20분, 면3분 삶아 냉수 헹굼, 양념에 얼음 넣고 바로 비벼 먹음. 공식 사이트 404436회.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "OY3kBWifZ3A",
+        "author": "뚝딱Tooktak",
+        "creatorId": "뚝딱Tooktak",
+        "title": "만능 비빔국수",
+        "views": 326646,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.chefchef.app/ko/recipe/%EB%B9%84%EB%B9%94%EA%B5%AD%EC%88%98-OY3kBWifZ3A",
+        "videoUrl": "https://www.youtube.com/watch?v=OY3kBWifZ3A",
+        "recipeEvidenceUrl": "https://www.chefchef.app/ko/recipe/%EB%B9%84%EB%B9%94%EA%B5%AD%EC%88%98-OY3kBWifZ3A",
+        "primaryRecipeEvidence": "영상 연계 단계별 요약 00:00 배즙150ml, 사과즙150ml, 간장 및 매실액, 고춧가루·고추장·식초·마늘 등. 메밀국수 차갑게 헹구고 채소, 과일, 달걀고명과 비빔장 사용. 조회수 동일 페이지 326646.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "XLfOAnxvkwc",
+        "author": "쿠캣매거진",
+        "creatorId": "쿠캣매거진",
+        "title": "[COOKAT KOREA] 족발집 쟁반막국수",
+        "views": 321116,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=XLfOAnxvkwc",
+        "videoUrl": "https://www.youtube.com/watch?v=XLfOAnxvkwc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=XLfOAnxvkwc",
+        "primaryRecipeEvidence": "원본 설명 메밀국수, 상추, 양배추, 당근, 계란, 김, 사과주스 간장 고춧가루 마늘 식초 설탕 사이다 연겨자 포함 양념, 찬 메밀국수와 함께 먹음. 색인 4개월 전 321116회.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "30분",
+      "difficulty": "쉬움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodles",
+            "name": "메밀면",
+            "quantity": 227,
+            "unit": "g"
+          },
+          {
+            "id": "egg",
+            "name": "삶은 달걀",
+            "quantity": 2,
+            "unit": "개"
+          },
+          {
+            "id": "lettuce",
+            "name": "상추",
+            "quantity": 3,
+            "unit": "컵"
+          },
+          {
+            "id": "tomato",
+            "name": "작은 토마토",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "cucumber",
+            "name": "오이채",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "seeds",
+            "name": "통깨",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "ice",
+            "name": "얼음",
+            "quantity": 8,
+            "unit": "개"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "pear",
+            "name": "배",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.25,
+            "unit": "개"
+          },
+          {
+            "id": "ginger",
+            "name": "생강",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "chili",
+            "name": "고춧가루",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "garlic",
+            "name": "마늘",
+            "quantity": 2,
+            "unit": "쪽"
+          },
+          {
+            "id": "soy",
+            "name": "간장",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1,
+            "unit": "작은술",
+            "usage": "원본 코셔소금 기준, 고운 소금은 적게 넣고 간을 보세요."
+          },
+          {
+            "id": "gochujang",
+            "name": "고추장",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "vinegar",
+            "name": "식초",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "applejuice",
+            "name": "사과즙(배즙 일부 대신)",
+            "quantity": 60,
+            "unit": "ml",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "뚝딱Tooktak 원본 연계 레시피 00:00 배즙과 사과즙을 함께 사용. 기존 배즙 일부를 사과즙으로 대체하는 가정용 응용."
+          },
+          {
+            "id": "mustard",
+            "name": "연겨자",
+            "quantity": 0.5,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "쿠캣매거진 원본 설명의 소스에 연겨자 반 큰술 사용. TOP1 과채소스에는 없는 겨자를 소량 선택 추가."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "배는 껍질과 씨를 제거하고 양파·생강과 함께 곱게 간다. 면포에 짜 즙을 준비한다. 기본 2인 기준 즙은 240ml로 맞추고 부족한 분량은 찬물로 채운다(인분에 비례)."
+        },
+        {
+          "text": "사과즙을 선택하면 준비한 양만큼 배·양파·생강즙을 덜어 내고 사과즙으로 바꾼다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "뚝딱Tooktak 원본 연계 레시피 00:00 배즙과 사과즙을 함께 사용. 기존 배즙 일부를 사과즙으로 대체하는 가정용 응용."
+        },
+        {
+          "text": "과채즙에 고춧가루, 다진 마늘, 간장, 소금, 고추장, 식초를 섞고 냉장고에서 20분 이상 불린다."
+        },
+        {
+          "text": "연겨자를 선택하면 양념장에 풀어 매콤한 향을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "쿠캣매거진 원본 설명의 소스에 연겨자 반 큰술 사용. TOP1 과채소스에는 없는 겨자를 소량 선택 추가."
+        },
+        {
+          "text": "상추는 먹기 좋게 뜯고 오이는 채 썬다. 토마토와 완숙 달걀은 먹기 좋은 조각으로 자른다."
+        },
+        {
+          "text": "끓는 물에 메밀면을 넣어 포장지 시간에 맞춰 익힌다(원본은 약 3분). 찬물에 충분히 헹구고 채반에 건져 물기를 뺀다."
+        },
+        {
+          "text": "양념장에 얼음을 넣어 차게 만든다. 넓은 그릇에 메밀면, 상추를 펼치고 양념장을 부어 오이, 토마토, 달걀을 올린다. 참기름과 통깨를 뿌리고 바로 비빈다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "배·양파·생강을 곱게 갈아 면포에 짜면 맑고 부드러운 단맛의 양념을 만들 수 있다."
+        },
+        {
+          "text": "배즙 일부를 사과즙으로 바꿔 과일 향을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "뚝딱Tooktak 원본 연계 레시피 00:00 배즙과 사과즙을 함께 사용. 기존 배즙 일부를 사과즙으로 대체하는 가정용 응용."
+        },
+        {
+          "text": "연겨자를 조금 풀어 매콤새콤한 맛 끝에 알싸한 향을 더할 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "쿠캣매거진 원본 설명의 소스에 연겨자 반 큰술 사용. TOP1 과채소스에는 없는 겨자를 소량 선택 추가."
+        }
+      ],
+      "handling": "원본 2~3인분 중 2인 기준으로 적용(8oz=227g, 미국 컵 240ml, 고추장 2T부터). 소금과 양념은 맛을 보며 조절하고 영유아 등 매운맛에 민감하면 양념 적게. 메밀 알레르기 주의. 완숙 달걀과 씻은 채소를 사용하고 차게 준비한 국수와 바로 먹는다."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "modum-jeon": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "고기·두부 동그랑땡 반죽, 속 채운 표고전, 둥글게 썬 애호박전의 세 가지 명절 모둠전",
+    "rankingMethod": "동일 요리형 독립 창작자 공개 원본 조회수 비교(전체 유튜브 순위 아님).",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "RJdiRrfN6KU",
+        "author": "정미야밥먹자 jungmi Kitchen",
+        "creatorId": "정미야밥먹자 jungmi Kitchen",
+        "title": "명절전 만들기 8가지 모둠전 종류 / 꼬치전 동그랑땡 표고버섯전 참치깻잎전 동태전 애호박전 하트맛살전 두부전 / 예쁘고 맛있고 쉽게 만들고 싶다면 이렇게 해보세요",
+        "views": 2190000,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://dhesy.com/creators/UCLcEBZWuxB0HAJeY6zaC3g",
+        "videoUrl": "https://www.youtube.com/watch?v=RJdiRrfN6KU",
+        "recipeEvidenceUrl": "https://www.hibonny.com/recipes/RJdiRrfN6KU",
+        "primaryRecipeEvidence": "3종 분량은 양파 반개, 애호박1/3, 당근1/3, 대파 반대, 물기 제거한 두부 반모, 다짐육300g, 달걀2, 소금1/3T, 마늘1/2T 후추. 표고 기둥 제거, 칼집, 안쪽 밀가루 후 속 채움·달걀옷, 약불 뚜껑. 남은 반죽 밀가루와 달걀옷, 애호박 소금 밑간 후 밀가루 달걀 순 부침. 219만 근사 조회수.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "E55emC9Xgkw",
+        "author": "A place to find happiness in delicious food",
+        "creatorId": "A place to find happiness in delicious food",
+        "title": "[추석특집] '모둠전' 만들기_ 끝장나는 맛과 비주얼 모두 잡은 7가지 전 레시피",
+        "views": 591547,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=E55emC9Xgkw",
+        "videoUrl": "https://www.youtube.com/watch?v=E55emC9Xgkw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=E55emC9Xgkw",
+        "primaryRecipeEvidence": "원본 설명 동그랑땡 소고기100g 돼지고기200g 두부180g 및 야채, 계란, 마늘, 참기름. 표고전 불린 표고15장, 동그랑땡 소, 달걀·노른자, 밀가루, 간장1T 참기름0.5T 설탕0.5T. 애호박전 애호박1개 계란2 밀가루 소금. 색인 지난주.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "7V9FfQ0EeI8",
+        "author": "구름이네일상",
+        "creatorId": "구름이네일상",
+        "title": "저렴한 가격으로 명절모듬전9가지 만들기/모듬전/모둠전/명절음식/반찬만들기/korean fancake recipe",
+        "views": 22091,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=7V9FfQ0EeI8",
+        "videoUrl": "https://www.youtube.com/watch?v=7V9FfQ0EeI8",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=7V9FfQ0EeI8",
+        "primaryRecipeEvidence": "원본 설명 애호박전 2:40, 표고전3:51 표고7개 동그랑땡반죽, 동그랑땡4:27 채소 두부1모 계란2 다진돼지고기200 진간장 부침가루 크게4 전분 크게1 후추. 22091회 지난주 색인.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 4,
+      "time": "50분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "pork",
+            "name": "돼지고기 다짐육",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "tofu",
+            "name": "두부",
+            "quantity": 0.5,
+            "unit": "모"
+          },
+          {
+            "id": "onion",
+            "name": "양파",
+            "quantity": 0.5,
+            "unit": "개"
+          },
+          {
+            "id": "carrot",
+            "name": "당근",
+            "quantity": 0.33,
+            "unit": "개"
+          },
+          {
+            "id": "zucchini",
+            "name": "애호박",
+            "quantity": 1,
+            "unit": "개"
+          },
+          {
+            "id": "scallion",
+            "name": "대파",
+            "quantity": 0.5,
+            "unit": "대"
+          },
+          {
+            "id": "shiitake",
+            "name": "표고버섯",
+            "quantity": 4,
+            "unit": "장"
+          },
+          {
+            "id": "eggs",
+            "name": "달걀",
+            "quantity": 4,
+            "unit": "개"
+          },
+          {
+            "id": "flour",
+            "name": "밀가루",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "starch",
+            "name": "전분",
+            "quantity": 1,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "구름이네일상 원본 4:27 동그랑땡 200g 돼지고기·두부1모에 전분 크게1, 부침가루 크게4로 반죽 결착. 반죽 물기 많을 때 전분만 선택."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "salt",
+            "name": "소금(고기 반죽용)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt2",
+            "name": "소금(애호박 밑간용)",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 0.5,
+            "unit": "큰술"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "soy",
+            "name": "진간장(표고 밑간용)",
+            "quantity": 0.75,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "맛있는 음식에서 행복을 찾는 곳 원본 영상 설명의 표고전: 진간장1큰술, 참기름 반큰술, 설탕 반큰술로 불린 표고 15장 양념. 생표고에는 4장 기준 소량 환산."
+          },
+          {
+            "id": "sesame",
+            "name": "참기름(표고 밑간용)",
+            "quantity": 0.4,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "맛있는 음식에서 행복을 찾는 곳 원본 영상 설명의 표고전: 진간장1큰술, 참기름 반큰술, 설탕 반큰술로 불린 표고 15장 양념. 생표고에는 4장 기준 소량 환산."
+          },
+          {
+            "id": "sugar",
+            "name": "설탕(표고 밑간용)",
+            "quantity": 0.4,
+            "unit": "작은술",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "맛있는 음식에서 행복을 찾는 곳 원본 영상 설명의 표고전: 진간장1큰술, 참기름 반큰술, 설탕 반큰술로 불린 표고 15장 양념. 생표고에는 4장 기준 소량 환산."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "두부는 면포에 싸서 물기를 꽉 짠다. 양파, 당근, 대파, 애호박의 3분의 1을 잘게 다진다. 남은 애호박은 0.5cm 내외의 둥근 모양으로 썬 뒤 밑간용 소금을 뿌려 잠시 두었다가 물기를 닦는다."
+        },
+        {
+          "text": "다짐육, 두부, 다진 채소와 준비한 달걀의 절반, 반죽용 소금, 마늘, 후추를 섞고 끈기가 생기도록 치댄다."
+        },
+        {
+          "text": "반죽이 묽으면 전분을 선택해 넣고 고루 섞어 준다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "구름이네일상 원본 4:27 동그랑땡 200g 돼지고기·두부1모에 전분 크게1, 부침가루 크게4로 반죽 결착. 반죽 물기 많을 때 전분만 선택."
+        },
+        {
+          "text": "표고는 기둥을 떼고 갓에 장식 칼집을 얕게 낸다."
+        },
+        {
+          "text": "표고 갓 안쪽에 간장, 참기름, 설탕을 섞어 아주 얇게 바르고 물기를 닦는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "맛있는 음식에서 행복을 찾는 곳 원본 영상 설명의 표고전: 진간장1큰술, 참기름 반큰술, 설탕 반큰술로 불린 표고 15장 양념. 생표고에는 4장 기준 소량 환산."
+        },
+        {
+          "text": "표고 갓 안쪽에 밀가루를 얇게 바르고 고기 반죽을 조금씩 눌러 채운다. 나머지 반죽은 한입 크기로 빚어 얇게 누른다. 남은 달걀을 풀고 밀가루와 달걀옷을 애호박용과 고기전용으로 미리 따로 나눈다."
+        },
+        {
+          "text": "표고전은 속 면에 달걀물을 입혀 식용유를 두른 팬에 속이 밑으로 오게 놓고 약불로 뚜껑 덮어 익힌다. 뒤집어 양쪽을 노릇하게 익힌다."
+        },
+        {
+          "text": "동그랑땡은 밀가루, 달걀물 순서로 입힌 뒤 중약불에서 양쪽을 천천히 굽는다. 표고 속과 동그랑땡의 두꺼운 중심은 75°C에서 1분 이상 충분히 익힌다."
+        },
+        {
+          "text": "애호박은 따로 덜어 둔 깨끗한 밀가루와 달걀물을 차례로 입혀 깨끗한 팬에 중약불로 노릇하게 양면을 익힌다. 생고기가 닿은 달걀물과 밀가루는 재사용하지 않고, 도구도 씻어 전을 깨끗한 접시에 담는다."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "두부의 물기를 눌러 짜고 고기 반죽을 치대면 동그랑땡 모양이 유지된다."
+        },
+        {
+          "text": "표고에 간장·참기름·설탕을 소량 발라 버섯 향에 감칠맛을 더한다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "맛있는 음식에서 행복을 찾는 곳 원본 영상 설명의 표고전: 진간장1큰술, 참기름 반큰술, 설탕 반큰술로 불린 표고 15장 양념. 생표고에는 4장 기준 소량 환산."
+        },
+        {
+          "text": "반죽이 무르면 전분을 조금 넣어 결착을 보완할 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "구름이네일상 원본 4:27 동그랑땡 200g 돼지고기·두부1모에 전분 크게1, 부침가루 크게4로 반죽 결착. 반죽 물기 많을 때 전분만 선택."
+        },
+        {
+          "text": "표고는 약불 뚜껑을 덮어 두꺼운 속까지 익힌다."
+        }
+      ],
+      "handling": "정미야 원본 8종 중 기존 앱 3종만 선택. 반죽 원본 300g 다짐육 기준 유지, 애호박 1/3개는 반죽, 나머지는 전. 코팅 밀가루와 기름, 달걀은 4인 3종 가정량으로 조절. 표고 4장에 맞춰 밑간 비율 환산, 어린이 먹을 때 간 약하게. 고기 원재료와 생식 채소 교차오염 방지. 다 만든 전은 2시간 안 냉장하고 충분히 재가열."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
