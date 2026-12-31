@@ -6,7 +6,9 @@ sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
 from validate_verified_overlay import validate, MANIFEST
 PREFIX='window.APP_DATA = '
 # Recipe-only attribution display aliases; original source titles and author strings stay intact.
+# 2026-12-31: 축복언니 → 축복 (display label only).
 DISPLAY_AUTHOR = {'추추의 한끼식사': '추추', '추추': '추추', '1분요리 뚝딱이형': '뚝딱', '뚝딱이형': '뚝딱', '은수저': '은수저', '류수영': '어남', '어남선생': '어남', '어남선생 류수영': '어남', '어남선생 류수영 (KBS Entertain)': '어남', '어남선생(류수영) / KBS Entertain': '어남', '요리왕비룡': '비룡', '요리왕비룡 셰프TV': '비룡', '김대석 셰프TV': '김대석', '김진순 점심시간': '김진순', '망치 Maangchi': '망치', 'Maangchi 망치': '망치', 'Maangchi': '망치', '킴서울 Kim seoul': '킴서울', 'Cooking tree 쿠킹트리': '쿠킹트리', '신나는셰프 김선영': '김선영', '라비키친 Rabikitchen': '라비키친', '김진옥요리가좋다': '김진옥', '임성근 임짱TV': '임성근', '여경옥 옥사부TV': '여경옥', '쿡피아 Cookpia': '쿡피아', '오메추 : 오늘의 메뉴를 추천합니다': '오메추', '손맛비법tv': '손맛비법', '맛난메뉴 Delicious menu': '맛난메뉴', '아줌마 Ajumma': '아줌마', '집밥이좋다 Korean food recipe': '집밥이좋다', '윤이련 50년 요리비결': '윤이련', '유귀열 (EBS 최고의 요리비결)': '유귀열', '원영호 셰프 (알토란)': '원영호', '알토란 맛자랑 조민수': '조민수', '착한밥상TV GoodTableTV': '착한밥상', '카페동이 오늘의 밥상': '카페동이', '반디Bandi': '반디', '정이지쿡 요리를 쉽게': '정이지쿡', '최주부 Choi JuBu': '최주부', '한식집 Korean cuisine': '한식집', 'Soon Cook TV (순쿡)': '순쿡', 'Tarika Singh / Get Curried': 'Tarika Singh', 'Chef Jean-Pierre': 'Jean-Pierre', 'Chef Jack Ovens': 'Jack Ovens', "Let's Celebrate TV": "Let's Celebrate", 'Island Vibe Cooking': 'Island Vibe', '여가네 여경래·박은영 셰프': '여경래·박은영'}
+DISPLAY_AUTHOR.update({'축복언니살림꿀팁': '축복', '축복언니': '축복'})
 DISPLAY_AUTHOR.update({'ファビオ飯 /イタリア料理人の世界': '파비오', 'Citalia / Gennaro Contaldo': 'Gennaro', 'Giallozafferano / Luciano Monosilio': 'Luciano', 'La Empana Light de Bego': 'Bego', 'Tasty / Brooke Williamson': 'Brooke', 'MJ의후다닥레시피': 'MJ', 'The Stay At Home Chef': 'Stay at Home Chef', 'Chef Ranveer Brar': 'Ranveer'})
 
 # Batch 16 aliases are scoped to newly added recipe IDs to preserve existing displays exactly.
@@ -66,7 +68,7 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'yakgwa': {'안젤라베이킹 Anjela baking & 
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'airfryer-gyeranppang': {'밥상차려주는남자':'밥차남'}, 'soboro-bbang': {"J'adore자도르":'자도르','Lovely baking 러블리베이킹':'러블리'}, 'castella': {'Just One Cookbook':'나미','HiroMaru CooK TV':'히로마루'}})
 
-DISPLAY_AUTHOR_BY_RECIPE.update({'ganjang-egg-rice': {'이 남자의 cook': '이남자'}, 'sujebi': {'이 남자의 cook': '이남자', '요리왕비룡': '비룡'}, 'gyeranmari': {'이 남자의 cook': '이남자'}, 'sesame-salt-sauce': {'Wandercooks': '원더쿡스', 'LCA recipes | Easy Asian Recipes for Everyone': 'LCA'}, 'khao-man-gai': {'Souped Up Recipes': '맨디', "Pailin's Kitchen": '파일린'}, 'kimchi-jjigae': {'축복언니살림꿀팁': '축복언니'}, 'doenjang-jjigae': {'1분요리 뚝딱이형': '뚝딱', '망치 Maangchi': '망치'}, 'tteokbokki': {'반디Bandi': '반디'}})
+DISPLAY_AUTHOR_BY_RECIPE.update({'ganjang-egg-rice': {'이 남자의 cook': '이남자'}, 'sujebi': {'이 남자의 cook': '이남자', '요리왕비룡': '비룡'}, 'gyeranmari': {'이 남자의 cook': '이남자'}, 'sesame-salt-sauce': {'Wandercooks': '원더쿡스', 'LCA recipes | Easy Asian Recipes for Everyone': 'LCA'}, 'khao-man-gai': {'Souped Up Recipes': '맨디', "Pailin's Kitchen": '파일린'}, 'kimchi-jjigae': {'축복언니살림꿀팁': '축복'}, 'doenjang-jjigae': {'1분요리 뚝딱이형': '뚝딱', '망치 Maangchi': '망치'}, 'tteokbokki': {'반디Bandi': '반디'}})
 
 DISPLAY_AUTHOR_BY_RECIPE.update({'jeyuk-sauce': {'정호영의 오늘도 요리 Kitchen Caden': '정호영', 'CookingStar': '쿠킹스타'}, 'magic-soy': {'임성근': '임성근', '이보은': '이보은'}, 'yogurt-cheesecake': {"料理研究家ゆかりのおうちで簡単レシピ / Yukari's Kitchen": '유카리', 'Kurashiru [クラシル]': '쿠라시루'}, 'brioche': {'Шеф Вивьен': '비비앙', 'Maison Kayser Academy': '카이저'}})
 
