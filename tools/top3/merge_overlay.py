@@ -62,8 +62,11 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'jogi-gui': {'뚝딱Tooktak': '뚝딱', 'Soon C
 DISPLAY_AUTHOR_BY_RECIPE.update({'myeongnan-jjigae': {'감귤이네 식탁 gamgyul table': '감귤이네'}, 'naengi-doenjangguk': {'후다닥요리': '후다닥', "Young-Ja's Kitchen": '영자씨'}, 'jjajang-bap': {'YoriTV': '요리TV'}})
 DISPLAY_AUTHOR_BY_RECIPE.update({'geundae-guk': {'사위TV_요리와 일상': '사위TV'}, 'makguksu': {'뚝딱Tooktak':'뚝딱', '쿠캣매거진':'쿠캣'}, 'modum-jeon': {'A place to find happiness in delicious food':'소소황','구름이네일상':'구름이네'}})
 
+DISPLAY_AUTHOR_BY_RECIPE.update({'yakgwa': {'안젤라베이킹 Anjela baking & cooking':'안젤라','EBS 최고의 요리비결':'고준영'}, 'dantanmen': {'매일진진 every day JINJIN (황진선)':'진진'}, 'sikhye': {'Maangchi':'망치','스윗더미 . Sweet The MI':'스윗더미'}})
+
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
+    'yakgwa': {'intro':'반죽을 접어 겹을 잡고 두 번 튀긴 약과에 조청 집청을 충분히 배게 합니다.','tagline':'꿀 향과 바삭한 겹'},
     'geundae-guk': {'intro':'멸치다시마육수에 된장과 건새우를 넣고 근대를 부드럽게 끓입니다. 마지막으로 간을 맞춥니다.'},
     'ori-jumulleok': {'name':'매콤 훈제오리주물럭','hook':'매콤 촉촉','intro':'훈제오리에 매콤한 양념을 재워 볶고 부추무침을 곁들입니다. 조리 25분, 숙성 30분 별도.','tagline':'훈제오리와 부추무침'},
     'tteokgalbi': {'intro':'다진 소고기와 돼지고기를 섞어 치대고 노릇하게 굽습니다. 두부는 선택.','tagline':'고소하고 촉촉한 떡갈비'},

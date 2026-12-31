@@ -56366,5 +56366,636 @@
       "handling": "정미야 원본 8종 중 기존 앱 3종만 선택. 반죽 원본 300g 다짐육 기준 유지, 애호박 1/3개는 반죽, 나머지는 전. 코팅 밀가루와 기름, 달걀은 4인 3종 가정량으로 조절. 표고 4장에 맞춰 밑간 비율 환산, 어린이 먹을 때 간 약하게. 고기 원재료와 생식 채소 교차오염 방지. 다 만든 전은 2시간 안 냉장하고 충분히 재가열."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "dantanmen": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "두반장·땅콩버터를 물 베이스 국물에 풀고 돼지고기 고명을 얹는 국물 탄탄면",
+    "rankingMethod": "동일 국물형 공개 원본에서 재료·조리와 관찰 조회수를 확인한 독립 창작자 후보 순위. EBS 지난주, 끼리TV 2주 전, 진진 3주 전 색인. 전체 유튜브 순위 아님.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "HPEgg5No5Nw",
+        "author": "EBSCulture (EBS 교양)",
+        "creatorId": "EBSCulture (EBS 교양)",
+        "title": "최고의 요리 비결 - 박은영의 탄탄면과 고구마 빠스_#002",
+        "views": 42918,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=HPEgg5No5Nw",
+        "videoUrl": "https://www.youtube.com/watch?v=HPEgg5No5Nw",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=HPEgg5No5Nw",
+        "primaryRecipeEvidence": "원본 설명 고기100g, 대파30g, 고추기름2T, 마늘0.5T, 두반장1T, 굴소스1t, 흰후추. 국물 고추기름2T, 두반장0.5T, 물3컵, 굴소스1t, 치킨파우더0.5T, 땅콩버터1T와 물2T. 숙주50g 30초 데친 후 삶은 생면100g, 땅콩10g, 쪽파70g과 고기. 국물 3분 끓이고 물에 푼 땅콩버터 혼합. 1그릇 분량의 2배 가정용 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "DEweudJkVrc",
+        "author": "끼리TV",
+        "creatorId": "끼리TV",
+        "title": "집에서 탄탄면 만드는 법 / 탄탄면 황금레시피 / 擔擔麵 / 担々麺 / food recipe",
+        "views": 12584,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=DEweudJkVrc",
+        "videoUrl": "https://www.youtube.com/watch?v=DEweudJkVrc",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=DEweudJkVrc",
+        "primaryRecipeEvidence": "돼지고기200g·중화생면2인분·청경채2줄기, 물5컵, 두반장1T, 땅콩버터3T, 간장, 굴소스, 치킨스톡. 흰대파를 얇게 썰고 찬물 5분 담가 매운맛 제거.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "LJS-M3FPnvg",
+        "author": "매일진진 every day JINJIN (황진선)",
+        "creatorId": "매일진진 every day JINJIN (황진선)",
+        "title": "정말 초간단! 집에서도 간단하게 할 수 있는 탄탄면 요리하기!",
+        "views": 1092,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=LJS-M3FPnvg",
+        "videoUrl": "https://www.youtube.com/watch?v=LJS-M3FPnvg",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=LJS-M3FPnvg",
+        "primaryRecipeEvidence": "1인 물500ml, 두반장2T, 땅콩버터2T, 다진 돼지고기50g, 중화면1개, 청경채, 짜사이1T와 캐슈넛1T. 고기 두반장 마늘 생강 볶고 물과 땅콩버터 넣어 국물 끓임. 짜사이를 잘게 다져 고명으로.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 2,
+      "time": "25분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "noodle",
+            "name": "중화면(삶은 기준)",
+            "quantity": 200,
+            "unit": "g",
+            "usage": "원본 삶은 생면 100g 한 그릇 기준; 제품 조리 후 무게로 맞춤"
+          },
+          {
+            "id": "pork",
+            "name": "돼지고기 다짐육",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "leek",
+            "name": "대파",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "scallion",
+            "name": "쪽파",
+            "quantity": 140,
+            "unit": "g",
+            "usage": "풍미에 맞춰 적당량 사용"
+          },
+          {
+            "id": "sprouts",
+            "name": "숙주",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "peanut",
+            "name": "다진 땅콩",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물(육수용)",
+            "quantity": 1200,
+            "unit": "ml",
+            "usage": "1컵 200ml 가정 환산"
+          },
+          {
+            "id": "dilute",
+            "name": "물(땅콩버터 풀기)",
+            "quantity": 4,
+            "unit": "큰술"
+          },
+          {
+            "id": "bokchoy",
+            "name": "청경채",
+            "quantity": 2,
+            "unit": "줄기",
+            "optional": true
+          },
+          {
+            "id": "zhacai",
+            "name": "짜사이",
+            "quantity": 2,
+            "unit": "큰술",
+            "optional": true,
+            "sourceRank": 3,
+            "evidenceNote": "매일진진 원본 설명: 짜사이를 캐슈넛과 함께 잘게 썰어 고명으로 마무리."
+          }
+        ],
+        "sauce": [
+          {
+            "id": "porkoil",
+            "name": "고추기름(고기용)",
+            "quantity": 4,
+            "unit": "큰술",
+            "usage": "덜 맵게 하려면 적게 사용"
+          },
+          {
+            "id": "soupoil",
+            "name": "고추기름(국물용)",
+            "quantity": 4,
+            "unit": "큰술",
+            "usage": "기호로 감량"
+          },
+          {
+            "id": "porkpaste",
+            "name": "두반장(고기용)",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "souppaste",
+            "name": "두반장(국물용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "porkoyster",
+            "name": "굴소스(고기용)",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "soupoyster",
+            "name": "굴소스(국물용)",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "pepper",
+            "name": "흰 후춧가루",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "usage": "가정용 기호량"
+          },
+          {
+            "id": "stock",
+            "name": "치킨파우더",
+            "quantity": 1,
+            "unit": "큰술",
+            "usage": "제품 염도에 따라 일부만 사용"
+          },
+          {
+            "id": "peanutbutter",
+            "name": "땅콩버터",
+            "quantity": 2,
+            "unit": "큰술"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "쪽파와 대파를 씻고 썬다. 땅콩을 잘게 다지고 숙주와 선택 청경채를 씻는다."
+        },
+        {
+          "text": "쪽파 또는 대파의 흰 부분을 얇게 채 썬 일부는 찬물에 5분 담갔다 물기를 뺀다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "끼리TV 원본 설명: 대파 흰 부분을 가늘게 채 썬 다음 찬물에 5분 담가 매운맛을 덜어 냄."
+        },
+        {
+          "text": "팬에 고기용 고추기름을 두르고 다짐육을 중강불에서 풀어 볶은 다음 대파, 마늘, 고기용 두반장, 굴소스와 후추를 넣어 볶는다. 고기 중심까지 75°C에서 1분 이상 익힌다."
+        },
+        {
+          "text": "다른 냄비에서 국물용 고추기름과 두반장을 약불로 짧게 볶는다. 육수용 물을 붓고 국물용 굴소스와 치킨파우더를 일부씩 넣어 간을 맞추며 3분 끓인다."
+        },
+        {
+          "text": "따로 둔 물에 땅콩버터를 풀어 덩어리가 없게 만든 뒤 뜨거운 국물에 섞어 한소끔 끓인다."
+        },
+        {
+          "text": "숙주를 별도 끓는 물에 충분히 데쳐 익힌다(원본 30초, 어린이·고령자는 더 익혀 제공). 청경채를 선택하면 함께 데치고, 중화면은 제품 표시대로 익혀 물기를 뺀다."
+        },
+        {
+          "text": "면을 인분 수만큼 나눠 담고 고기와 채소, 다진 땅콩과 쪽파를 올린 뒤 따뜻한 국물을 부어 바로 먹는다."
+        },
+        {
+          "text": "짜사이를 선택하면 잘게 썰어 조금씩 올린다. 짠맛이 강하므로 필요하면 물에 잠깐 헹궈 물기를 뺀다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "매일진진 원본 설명: 짜사이를 캐슈넛과 함께 잘게 썰어 고명으로 마무리."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "땅콩버터는 별도 물에 먼저 풀어 국물에서 뭉치지 않게 한다."
+        },
+        {
+          "text": "대파채를 찬물에 5분 담그면 생파의 알싸한 맛이 덜해진다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "끼리TV 원본 설명: 대파 흰 부분을 가늘게 채 썬 다음 찬물에 5분 담가 매운맛을 덜어 냄."
+        },
+        {
+          "text": "잘게 썬 짜사이 고명은 아삭한 씹는 맛을 더한다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "매일진진 원본 설명: 짜사이를 캐슈넛과 함께 잘게 썰어 고명으로 마무리."
+        }
+      ],
+      "handling": "EBS 공개 설명의 100g 삶은 생면 한 그릇 분량을 2인 가정식으로 환산(컵 200ml 가정), 면은 삶은 기준으로 계량. 고추기름·두반장·치킨파우더는 매운맛과 염도에 맞춰 감량. 어린이는 맵지 않게 조절하고 숙주와 고기를 충분히 익힌다. 땅콩·대두·밀 등 알레르기 주의. 실제 영상 재생 미확인."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "yakgwa": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "밀가루·참기름 반죽의 겹을 잡아 저온 고온으로 두 단계 튀기고 꿀·조청 향을 배게 하는 전통형 약과",
+    "rankingMethod": "조회수·계량·조리법이 확인된 전통 참기름·겹반죽 튀김약과 독립 원본 기준. 최씨남매 3종 실험 영상 개별 약과 정량 불분명, Grooming Kitchen 참기름 없는 현대 변형 및 산출 불명으로 제외. 전체 유튜브 순위 아님. EBS 재편집 NkczCxP8N_A 제외하고 원본 9LAtfx8jCxU만 선정.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "s41UpqpY-qc",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Yakgwa (Korean honey cookies: 약과)",
+        "views": 324265,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.maangchi.com/recipe/yakgwa",
+        "videoUrl": "https://www.youtube.com/watch?v=s41UpqpY-qc",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/yakgwa",
+        "primaryRecipeEvidence": "공식 오늘 324265회. 20~24개: 중력분 2컵, 참기름2T 식용유1T 계피1/2t, 생강즙2t 소금1/4t 후추 꿀1/4컵 소주1/2컵, 집청 조청1/2컵 물1/2컵 설탕1T 계피1/4t 생강즙1t. 접어 겹을 만들고 구멍 뚫어 120도 약 10분, 165도 2~3분, 집청 3~4시간 이상.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "Ar1j-6tvuP4",
+        "author": "안젤라베이킹 Anjela baking & cooking",
+        "creatorId": "안젤라베이킹 Anjela baking & cooking",
+        "title": "추석에 용돈 따블, 모두가 좋아하는 한국인의 핑거푸드 달콤 빠삭 약과 만들기 | Anjela baking",
+        "views": 38817,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://allsnsrank.com/youtube/video/Ar1j-6tvuP4",
+        "videoUrl": "https://www.youtube.com/watch?v=Ar1j-6tvuP4",
+        "recipeEvidenceUrl": "https://www.10000recipe.com/recipe/7083591",
+        "primaryRecipeEvidence": "원본 영상 설명: 조청500g 물70g 생강40g, 반죽 중력분500g 설탕80g 물110g 소금5g 계피2g 참기름40g 식물유60g 소주110g. 3절 접기 4회, 130도 튀김, 집청 숙성 후 10시간 이상 건조. 생강을 두툼하게 썰어서 집청에 끓이면 건지기 쉬움.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "9LAtfx8jCxU",
+        "author": "EBS 최고의 요리비결",
+        "creatorId": "EBS 최고의 요리비결",
+        "title": "[최요비] 공방 | 약과 | 파비앙, 고준영 // [THE BEST RECIPE] yakgwa | Fabien, Ko Junyoung",
+        "views": 35567,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=9LAtfx8jCxU",
+        "videoUrl": "https://www.youtube.com/watch?v=9LAtfx8jCxU",
+        "recipeEvidenceUrl": "https://www.youtube.com/watch?v=9LAtfx8jCxU",
+        "primaryRecipeEvidence": "2026-12-31 검색, 3일 전 색인. 고준영 조청600g 꿀100g 물180ml 생강50g 계피4g; 밀가루300g 찹쌀가루120g 계피5g 노른자2 물115g 카놀라유70g 참기름10g 꿀110g 조청50g; 30분 휴지, 밀어 접기3회, 틀 성형, 100도 8~10분+150도 갈색, 집청 하루 후 2시간 말림. 겹과 온도는 TOP1 중복이며 찹쌀·노른자 반죽 변경은 제외.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "230~290분",
+      "difficulty": "어려움",
+      "ingredients": {
+        "main": [
+          {
+            "id": "flour",
+            "name": "중력분",
+            "quantity": 2,
+            "unit": "컵",
+            "usage": "1컵=240ml 계량컵"
+          },
+          {
+            "id": "sesame",
+            "name": "참기름",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "doughoil",
+            "name": "식용유(반죽용)",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "cinnamon",
+            "name": "계핏가루(반죽용)",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "ginger",
+            "name": "생강즙(반죽용)",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 0.25,
+            "unit": "작은술",
+            "usage": "원본 코셔소금 기준, 고운 소금은 적게"
+          },
+          {
+            "id": "pepper",
+            "name": "후추",
+            "quantity": null,
+            "unit": "",
+            "amountText": "한 꼬집"
+          },
+          {
+            "id": "honey",
+            "name": "꿀",
+            "quantity": 0.25,
+            "unit": "컵"
+          },
+          {
+            "id": "soju",
+            "name": "소주",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "fryoil",
+            "name": "식용유(튀김용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "냄비에 약 5cm 깊이",
+            "usage": "깊은 냄비의 절반 이하, 필요량만"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "gingersyrup",
+            "name": "생강즙(집청용)",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "rice",
+            "name": "조청",
+            "quantity": 0.5,
+            "unit": "컵"
+          },
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "cinnamonsyrup",
+            "name": "계핏가루(집청용)",
+            "quantity": 0.25,
+            "unit": "작은술"
+          },
+          {
+            "id": "gingerslice",
+            "name": "편 썬 생강(집청용)",
+            "quantity": null,
+            "unit": "",
+            "amountText": "생강즙 대신 기호량",
+            "optional": true,
+            "sourceRank": 2,
+            "evidenceNote": "안젤라 원본 설명 생강40g을 편 썰어 집청을 끓이고 건져 제거. 기존 생강즙 대신 향 조절용."
+          },
+          {
+            "id": "nuts",
+            "name": "호박씨 또는 잣",
+            "quantity": 1,
+            "unit": "큰술",
+            "optional": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "중력분을 체에 내리고 참기름, 반죽용 식용유, 계핏가루를 넣는다. 덩어리가 남지 않도록 손으로 가볍게 문질러 기름을 고루 먹인 뒤 다시 체에 내린다."
+        },
+        {
+          "text": "반죽용 생강즙, 소금, 후추, 꿀, 소주를 섞어 꿀을 녹인다."
+        },
+        {
+          "text": "집청은 생강즙, 물, 조청, 설탕, 계핏가루를 넣어 중불에서 10~12분 끓인 뒤 묽은 시럽 상태에서 불을 끈다."
+        },
+        {
+          "text": "집청에 생강즙 대신 큼직한 생강 편을 넣고 끓인 뒤 건져내도 좋다. 반드시 가루 반죽용 생강즙은 그대로 쓴다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "안젤라 원본 설명 생강 편을 넣으면 제거하기 쉬움."
+        },
+        {
+          "text": "기름 먹인 가루에 꿀 혼합물을 조금씩 넣어 주걱으로 자르듯 섞고 한 덩이로 모은다. 치대지 말고 눌러 편 뒤 접고 밀기를 두세 번 반복한다. 약 8mm 두께로 밀고 원하는 틀로 찍거나 2.5cm 사각형으로 자른 뒤 가운데 작은 구멍을 내 준다."
+        },
+        {
+          "text": "깊은 냄비에 튀김 기름을 절반 이하로 부어 120°C가 되면 반죽을 겹치지 않게 넣는다. 약 5분 후 떠오르면 뒤집으며 약 5분 더 익혀 연갈색이 되면 건진다. 반죽이 많으면 나누어 튀긴다."
+        },
+        {
+          "text": "기름 온도를 165°C로 올리고 약과를 다시 넣어 2~3분 뒤집으면서 갈색이 되면 꺼낸다. 중심까지 익었는지 확인한다."
+        },
+        {
+          "text": "기름을 잠시 빼고 만든 집청에 약과를 담는다. 3~4시간 또는 냉장 하룻밤 재워 중간중간 뒤집어 준다. 꺼내 망에 올려 남은 집청을 뺀 뒤 선택 고명을 얹는다."
+        },
+        {
+          "text": "집청을 뺀 약과를 건조망에 올려 서늘하고 청결한 곳에서 1~2시간 말리면 손에 묻는 시럽을 줄일 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "고준영 원본에서 집청 하루 후 2시간 건조."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "반죽을 치대지 말고 접어 겹을 내면 집청을 잘 흡수한다."
+        },
+        {
+          "text": "집청용 생강은 큼직한 편으로 썰어 끓인 뒤 제거하면 매운 조각이 씹히지 않는다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "안젤라 원본 설명 생강 편의 제거 편의."
+        },
+        {
+          "text": "집청 뒤 약과를 건조망에서 1~2시간 더 말려 끈적임을 줄인다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "고준영 원본에서 집청 하루 후 2시간 건조."
+        }
+      ],
+      "handling": "TOP1 20~24개 원본 한 배치 그대로 6인 간식(1인 3~4개). 조리 약 50분과 집청 3~4시간 포함, 선택 건조 1~2시간 별도. 조리 시 한 번에 많은 약과를 튀기지 않고, 온도계 사용 및 화기 주의. 술이 든 반죽으로 잔류 알코올 가능성이 있어 어린이·임신부에게 제공하지 않는다. 꿀은 12개월 미만 금지, 견과 알레르기 주의."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
+  },
+  "sikhye": {
+    "status": "recipe_ready",
+    "reviewedAt": "2026-12-31",
+    "style": "엿기름 앙금을 걸러 밥과 보온 당화하는 식혜",
+    "rankingMethod": "확인한 동일 분리형 원본 중 조회수순. 전체 순위 아님. 김선영 숏폼 물량·과정 부족, 윤이련 반대방식 앙금 사용, 딸을위한레시피 숏폼 조회수와 별도 전체영상 구분 및 주머니 함께 보온 방식 제외.",
+    "sources": [
+      {
+        "rank": 1,
+        "videoId": "Xsft2peImig",
+        "author": "김대석 셰프TV",
+        "creatorId": "김대석 셰프TV",
+        "title": "추석특집 100% 성공하는 식혜 만들기 ♥",
+        "views": 574475,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=Xsft2peImig",
+        "videoUrl": "https://www.youtube.com/watch?v=Xsft2peImig",
+        "recipeEvidenceUrl": "https://modurecipe.com/recipes/kim-dae-seok-shikhye",
+        "primaryRecipeEvidence": "원본 400g 엿기름·밥380g·물5L·설탕300g·생강5g·소금2g. 12/29 원본 색인 574475, 12/31 동일 원본 설명 재확인. 연결 레시피에서 30분 불림 및 30분 침전, 맑은 윗물과 밥 4~4.5시간 보온, 떠오른 밥알 일부 헹굼, 생강·설탕·소금 15분 끓임 확인. 생강은 8~10분 건짐. 원본 8인 기준 연계 레시피의 3/4 환산.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 2,
+        "videoId": "VVicZFswZ3M",
+        "author": "Maangchi",
+        "creatorId": "Maangchi",
+        "title": "Rice punch (Sikhye: 식혜)",
+        "views": 319819,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.maangchi.com/recipe/sikhye",
+        "videoUrl": "https://www.youtube.com/watch?v=VVicZFswZ3M",
+        "recipeEvidenceUrl": "https://www.maangchi.com/recipe/sikhye",
+        "primaryRecipeEvidence": "공식 12/31 319819 뷰, 재제작 원본 별도 정확히 확인. 공식 재료와 과정에서 밥알과 국물 분리하고 찬물에 헹궈 냉장, 차갑게 식힌 식혜에 올림은 TOP1과 중복. 공식 슬러시 방식은 냉동하여 반쯤 얼리고 바로 내는 선택 팁.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      },
+      {
+        "rank": 3,
+        "videoId": "Y8lCuynK4NI",
+        "author": "스윗더미 . Sweet The MI",
+        "creatorId": "스윗더미 . Sweet The MI",
+        "title": "Korean Rice Drink [Sikhye]  식혜  만들기 韓国のお米のジュース [シッケ] [스윗더미 . Sweet The MI]",
+        "views": 52396,
+        "checkedAt": "2026-12-31",
+        "sourceUrl": "https://www.youtube.com/watch?v=Y8lCuynK4NI",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8lCuynK4NI",
+        "recipeEvidenceUrl": "https://tuberecipe.com/en/recipe/7098/detail",
+        "primaryRecipeEvidence": "원본 설명 2019-04-20, 52396뷰. 쌀500g 물350g 설탕1T, 엿기름500g 물5.5L 설탕1컵. 원본 연계 00:18 엿기름 1L로 불림, 03:10 나머지 4.5L 여러 번 나누어 우림 후 침전, 밥과 보온하고 끓여 냉장. 다회 추출 선택 적용.",
+        "playbackCheckedAt": null,
+        "sec": 0
+      }
+    ],
+    "recipe": {
+      "baseServings": 6,
+      "time": "330분",
+      "difficulty": "보통",
+      "ingredients": {
+        "main": [
+          {
+            "id": "malt",
+            "name": "엿기름",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "id": "water",
+            "name": "물",
+            "quantity": 3750,
+            "unit": "ml"
+          },
+          {
+            "id": "rice",
+            "name": "고슬하게 지은 밥",
+            "quantity": 285,
+            "unit": "g"
+          },
+          {
+            "id": "ginger",
+            "name": "편 생강",
+            "quantity": 3.75,
+            "unit": "g"
+          }
+        ],
+        "sauce": [
+          {
+            "id": "sugar",
+            "name": "설탕",
+            "quantity": 225,
+            "unit": "g",
+            "usage": "입맛에 맞게 가감"
+          },
+          {
+            "id": "salt",
+            "name": "소금",
+            "quantity": 1.5,
+            "unit": "g"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "text": "깨끗한 면포에 엿기름을 넣어 묶고 물에 30분간 불린다. 주물러 진한 물을 우려낸 뒤 면포를 꼭 짜서 건진다."
+        },
+        {
+          "text": "선택: 물 일부를 따로 덜어 남은 엿기름 주머니를 여러 번 주물러 두 번째 물을 우린 뒤 첫 물에 합친다. 준비한 전체 물 분량을 넘기지 않는다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "연계 원본 03:10에서 남은 물을 여러 차례 부어 우려냄."
+        },
+        {
+          "text": "엿기름물을 30분 동안 가만히 두어 앙금을 가라앉힌다. 따뜻한 고슬밥을 밥솥 내솥에 넣어 풀고 맑은 윗물만 조심스레 붓는다. 밥솥 최대선을 넘기지 않게 나누어 작업한다."
+        },
+        {
+          "text": "취사가 아닌 보온으로 약 4~4시간 30분 삭힌다. 온도계를 사용해 내용물을 60~65°C로 유지하고, 밥알 몇 개가 수면에 떠오르면 당화 상태를 확인한다. 실온에 방치하지 말고 적정 보온이 되지 않으면 계속 삭히지 않는다."
+        },
+        {
+          "text": "당화된 식혜와 밥알을 모두 냄비에 옮겨 센불로 충분히 끓인다. 거품을 걷고 띄울 밥알 일부를 깨끗한 도구로 건져 차가운 식수로 헹군 후 바로 냉장한다."
+        },
+        {
+          "text": "설탕과 소금, 편 생강을 넣고 중약불에서 15분 끓인다. 8~10분 후 생강을 건져 쓴맛이 배는 것을 줄인다."
+        },
+        {
+          "text": "끓인 식혜는 작은 용기에 나누어 차가운 물에 담가 빠르게 식힌 뒤 냉장한다. 마실 때 따로 보관한 밥알을 띄운다."
+        },
+        {
+          "text": "선택: 차가운 식혜를 반쯤 얼렸다가 숟가락으로 저어 슬러시로 낸다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "망치 공식 슬러시 서비스법."
+        }
+      ],
+      "tipPoints": [
+        {
+          "text": "맑은 엿기름 윗물을 부어 앙금 섞이지 않게 한다."
+        },
+        {
+          "text": "밥알을 띄우는 용도는 일부만 헹궈 따로 냉장하고 먹을 때 넣는다."
+        },
+        {
+          "text": "남겨 둔 물로 엿기름물을 몇 차례 나눠 우려낼 수 있다.",
+          "optional": true,
+          "sourceRank": 3,
+          "evidenceNote": "연계 원본 03:10 엿기름 주머니 여러 번 우려내기."
+        },
+        {
+          "text": "반쯤 얼린 식혜를 슬러시로 즐길 수 있다.",
+          "optional": true,
+          "sourceRank": 2,
+          "evidenceNote": "망치 공식 슬러시 서비스법."
+        }
+      ],
+      "handling": "밥솥 권장 최대선·보온 온도 확인. 밥알도 먼저 끓이는 것은 가정용 안전 보완. 시간이 더 필요하면 적정 온도에서 상태를 확인하여 보온하고 실온에 오랫동안 방치하지 않는다. 끓인 뒤 2시간 안에 냉장하고 3일 이내 섭취하거나 냉동 보관한다. 엿기름은 보리(글루텐 포함). 준비/당화시간 포함 약 330분, 냉장 시간 별도."
+    },
+    "releaseBasis": "content-first-user-approved-2026-12-29"
   }
 }
