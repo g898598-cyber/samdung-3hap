@@ -5375,8 +5375,7 @@
             "id": "water",
             "name": "물",
             "quantity": 1350,
-            "unit": "ml",
-            "usage": "데침용 물은 별도 넉넉히"
+            "unit": "ml"
           },
           {
             "id": "potato",
@@ -5411,32 +5410,14 @@
           {
             "id": "chili",
             "name": "청양고추",
-            "quantity": 1.5,
-            "unit": "개",
-            "optional": true
+            "quantity": 15,
+            "unit": "g"
           },
           {
             "id": "red-chili",
             "name": "홍고추",
             "quantity": 0.75,
-            "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "radish",
-            "name": "무",
-            "quantity": 100,
-            "unit": "g",
-            "optional": true,
-            "usage": "감자 일부 대체 또는 함께"
-          },
-          {
-            "id": "king-oyster",
-            "name": "새송이버섯",
-            "quantity": 60,
-            "unit": "g",
-            "optional": true,
-            "usage": "표고 일부 대체 또는 함께"
+            "unit": "개"
           }
         ],
         "sauce": [
@@ -5444,29 +5425,25 @@
             "id": "soy",
             "name": "진간장",
             "quantity": 135,
-            "unit": "g",
-            "usage": "일부 먼저 넣고 간 조절"
+            "unit": "g"
           },
           {
             "id": "mirin",
             "name": "미림",
             "quantity": 67.5,
-            "unit": "g",
-            "usage": "맛술로 대체 가능"
+            "unit": "g"
           },
           {
             "id": "brown-sugar",
             "name": "흑설탕",
             "quantity": 37.5,
-            "unit": "g",
-            "usage": "황설탕·백설탕 동일 중량 대체"
+            "unit": "g"
           },
           {
             "id": "garlic",
             "name": "다진 마늘",
             "quantity": 1.5,
-            "unit": "큰술",
-            "usage": "일부 통마늘로 바꿔 채소와 넣기"
+            "unit": "큰술"
           },
           {
             "id": "ginger",
@@ -5491,110 +5468,54 @@
             "id": "stock",
             "name": "소고기 다시다",
             "quantity": 0.5,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "소량부터, 굴소스 선택 시 생략"
+            "unit": "큰술"
           },
           {
             "id": "sesame-oil",
             "name": "참기름",
             "quantity": 1,
             "unit": "작은술",
-            "optional": true
-          },
-          {
-            "id": "caramel",
-            "name": "조리용 캐러멜",
-            "quantity": 1,
-            "unit": "g",
             "optional": true,
-            "usage": "진한 색 원할 때"
-          },
-          {
-            "id": "syrup",
-            "name": "물엿",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "흑설탕 10g 대신"
-          },
-          {
-            "id": "oyster",
-            "name": "굴소스",
-            "quantity": 1,
-            "unit": "작은술",
-            "optional": true,
-            "usage": "진간장 1작은술 대신, 다시다 생략"
+            "sourceRank": 2,
+            "evidenceNote": "백종원 원본 참기름 추가(기존 3인 편집량 유지)"
           }
         ]
       },
       "steps": [
         {
-          "text": "갈비 뼛가루·겉지방을 정리한다. 냉동은 냉장 해동 후 찬물에 담가 냉장 1시간, 씻고 물기를 뺀다."
+          "text": "갈비를 씻어 뼛가루와 겉지방을 정리한다."
         },
         {
-          "text": "두꺼운 살에 칼집을 넣고 5분 데쳐 헹궈요. 구운 맛을 원하면 3단계로 대체해요.",
-          "optional": true,
-          "sourceRank": 2,
-          "evidenceNote": "백종원 02:22 데치기 및 칼집"
+          "text": "갈비·물·기본 양념을 넣고 센불로 30분 끓이며 거품과 기름을 걷는다."
         },
         {
-          "text": "선택: 데치기 대신 지방 쪽부터 기름 없이 중강불에 노릇하게 구워요.",
-          "optional": true,
-          "sourceRank": 3,
-          "evidenceNote": "김진순 00:15 굽기"
+          "text": "감자·당근을 넣고 10분 더 끓인다."
         },
         {
-          "text": "갈비에 간장·미림·설탕·마늘·생강·배주스·후추를 넣어요. 기본은 물도 바로 넣어요. 선택 양념은 재료표대로."
+          "text": "양파·대파·표고버섯·청양고추를 넣어 5분 더 끓인다."
         },
         {
-          "text": "구운 갈비는 물 붓기 전 설탕으로 2분, 양념으로 중약불 10분 볶은 뒤 물을 부어요.",
-          "optional": true,
-          "sourceRank": 3,
-          "evidenceNote": "김진순 00:38, 00:50, 01:04. 기본 양념 농도를 유지하는 선택 방법"
-        },
-        {
-          "text": "센불 끓으면 중불 30분 끓이며 거품·기름을 걷어요. 양파·파 일부를 초반 넣어도 좋아요."
-        },
-        {
-          "text": "감자·당근·선택 무 넣고 10분. 양파·파·버섯·선택 통마늘·청양고추 넣어 5분."
-        },
-        {
-          "text": "뼈 가까운 살 75℃ 이상 1분, 젓가락이 잘 들어갈 때까지 익혀요. 질기면 채소 건지고 물 보충해 더 끓여요."
-        },
-        {
-          "text": "양념이 자작해지면 홍고추 얹고 불을 꺼요."
-        },
-        {
-          "text": "뚜껑 덮고 10분 뜸을 들여요.",
-          "optional": true,
-          "sourceRank": 3,
-          "evidenceNote": "김진순 01:16 뜸"
+          "text": "고기 중심을 75℃ 이상 1분 익히고 부드러워지면 홍고추를 올린다."
         }
       ],
       "tipPoints": [
         {
-          "text": "배주스는 당도 확인 후 넣고 국물이 지나치게 줄면 물을 보충한다."
-        },
-        {
-          "text": "깔끔한 맛은 5분 데쳐 헹구고 새 물로 조리. 참기름·캐러멜은 향과 색을 더하는 선택 재료.",
-          "optional": true,
+          "text": "갈비에 칼집을 넣고 5분 데쳐 헹군다. 양념에 참기름을 더한다.",
           "sourceRank": 2,
-          "evidenceNote": "백종원 데치기, 참기름, 캐러멜"
+          "evidenceNote": "백종원 칼집·데침·참기름 원본 근거",
+          "optional": true
         },
         {
-          "text": "구운 풍미는 지방부터 굽고 설탕 2분·양념 10분 졸인 뒤 물을 넣는다.",
-          "optional": true,
+          "text": "갈비 지방 쪽을 노릇하게 굽고 설탕 2분·양념 10분 볶은 뒤 물을 붓는다.",
           "sourceRank": 3,
-          "evidenceNote": "김진순 00:15~01:04"
-        },
-        {
-          "text": "황설탕·백설탕·물엿은 기존 흑설탕 일부를 대신한다. 굴소스·다시다를 함께 전량 넣지 않는다."
+          "evidenceNote": "김진순 원본 00:15~01:04",
+          "optional": true
         }
       ],
       "handling": ""
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "latestPresentationApprovedAt": "2027-01-01T23:13:00+09:00"
   },
   "galbitang": {
     "status": "recipe_ready",

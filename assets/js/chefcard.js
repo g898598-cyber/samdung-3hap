@@ -222,14 +222,25 @@
     var sample = r.id === "tteokguk";
     var steps = m.steps.map(function (s, i) {
       return '<li class="rc__st"><span class="rc__n">' + (i + 1) + '.</span>' +
-        '<p class="rc__t">' + (sample ? '<span class="rc__steptext">' + textHTML(s.t) + '</span>' : textHTML(s.t)) + '</p></li>';
+        '<p class="rc__t">' + ('<span class="rc__steptext">' + textHTML(s.t) + '</span>') + '</p></li>';
     }).join('');
     var l = layout(m), points = rankPoints(r);
     function sampleRows(items, groups) {
-      if (!sample) return compactLineHTML(items);
-      var used = Object.create(null);
-      var rows = groups.map(function(ids){return ids.map(function(i){used[i]=true;return items[i];}).filter(Boolean);}).filter(function(row){return row.length;});
-      items.forEach(function(it,i){if(!used[i])rows.push([it]);});
+      var rows;
+      if (sample) {
+        var used = Object.create(null);
+        rows = groups.map(function(ids){return ids.map(function(i){used[i]=true;return items[i];}).filter(Boolean);}).filter(function(row){return row.length;});
+        items.forEach(function(it,i){if(!used[i])rows.push([it]);});
+      } else {
+        // 한 행에 작은 재료 둘까지. 긴 이름이나 분량을 잘라내지 않는다.
+        rows = [];
+        function size(it) {return (it.n + ' ' +(compactQty(it)||it.num+it.unit)+(it.note?'('+it.note+')':'')).length;}
+        for(var i=0;i<items.length;i++) {
+          var a=items[i],b=items[i+1];
+          if(b && size(a)<=8 && size(b)<=8 && size(a)+size(b)<=15){rows.push([a,b]);i++;}
+          else rows.push([a]);
+        }
+      }
       return rows.map(function(row){return '<span class="rc__row">'+compactLineHTML(row)+'</span>';}).join('');
     }
     var sec = '<div class="rc__sec rc__ingredients">' +
@@ -243,7 +254,7 @@
     if (m.steps.length) sec += '<div class="rc__sec"><h3 class="rc__lab">조리 순서</h3><ol class="rc__steps">' + steps + '</ol></div>';
     if (points.length) sec += '<div class="rc__pointbox"><h3>3합포인트</h3><ul>' + points.map(function(t){return '<li>'+textHTML(t)+'</li>';}).join('') + '</ul></div>';
     sec += '<p class="rc__measure">종이컵 1컵=180ml · 1T=15ml · 1t=5ml</p>';
-    return '<section class="tc3 rc rc--master' + (sample ? ' rc--sample' : '') + '" id="secCard" aria-label="한 장 레시피">' +
+    return '<section class="tc3 rc rc--master rc--compact" id="secCard" aria-label="한 장 레시피">' +
       '<div class="rc__head">' +
         '<div class="rc__txt">' +
           '<h2 class="rc__title"><span class="rc__brand">삼둥3합</span><i>·</i><em>' + esc(m.title) + '</em></h2>' +
