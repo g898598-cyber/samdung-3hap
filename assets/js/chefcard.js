@@ -219,23 +219,31 @@
   function sheetHTML(r, servings, _qtyText, servControl) {
     var m = model(r, servings);
     if (!m) return '';
+    var sample = r.id === "tteokguk";
     var steps = m.steps.map(function (s, i) {
       return '<li class="rc__st"><span class="rc__n">' + (i + 1) + '.</span>' +
-        '<p class="rc__t">' + textHTML(s.t) + '</p></li>';
+        '<p class="rc__t">' + (sample ? '<span class="rc__steptext">' + textHTML(s.t) + '</span>' : textHTML(s.t)) + '</p></li>';
     }).join('');
     var l = layout(m), points = rankPoints(r);
+    function sampleRows(items, groups) {
+      if (!sample) return compactLineHTML(items);
+      var used = Object.create(null);
+      var rows = groups.map(function(ids){return ids.map(function(i){used[i]=true;return items[i];}).filter(Boolean);}).filter(function(row){return row.length;});
+      items.forEach(function(it,i){if(!used[i])rows.push([it]);});
+      return rows.map(function(row){return '<span class="rc__row">'+compactLineHTML(row)+'</span>';}).join('');
+    }
     var sec = '<div class="rc__sec rc__ingredients">' +
       (servControl ? '<div class="rc__lab--servings rc__servrow">' + servControl + '</div>' : '') +
       '<div class="rc__cols">' +
-        '<div class="rc__col"><h3 class="rc__lab">재료</h3><p class="rc__line">' + (compactLineHTML(l.ing) || '<span class="rc__empty">없음</span>') + '</p></div>' +
-        '<div class="rc__col"><h3 class="rc__lab">양념</h3><p class="rc__line">' + (compactLineHTML(l.sauce) || '<span class="rc__empty">없음</span>') + '</p></div>' +
+        '<div class="rc__col"><h3 class="rc__lab">재료</h3><p class="rc__line">' + (sampleRows(l.ing, [[0],[1],[2,3],[4],[5,6]]) || '<span class="rc__empty">없음</span>') + '</p></div>' +
+        '<div class="rc__col"><h3 class="rc__lab">양념</h3><p class="rc__line">' + (sampleRows(l.sauce, [[0],[1],[2,3],[4,5]]) || '<span class="rc__empty">없음</span>') + '</p></div>' +
       '</div>' +
       (l.optional.length ? '<div class="rc__optional"><span class="rc__optlabel">선택</span><p class="rc__line">' + compactLineHTML(l.optional) + '</p></div>' : '') +
       '</div>';
     if (m.steps.length) sec += '<div class="rc__sec"><h3 class="rc__lab">조리 순서</h3><ol class="rc__steps">' + steps + '</ol></div>';
     if (points.length) sec += '<div class="rc__pointbox"><h3>3합포인트</h3><ul>' + points.map(function(t){return '<li>'+textHTML(t)+'</li>';}).join('') + '</ul></div>';
     sec += '<p class="rc__measure">종이컵 1컵=180ml · 1T=15ml · 1t=5ml</p>';
-    return '<section class="tc3 rc rc--master" id="secCard" aria-label="한 장 레시피">' +
+    return '<section class="tc3 rc rc--master' + (sample ? ' rc--sample' : '') + '" id="secCard" aria-label="한 장 레시피">' +
       '<div class="rc__head">' +
         '<div class="rc__txt">' +
           '<h2 class="rc__title"><span class="rc__brand">삼둥3합</span><i>·</i><em>' + esc(m.title) + '</em></h2>' +
