@@ -2487,7 +2487,8 @@
   }
   function pointSheetHTML(r) {
     if (r.verifiedTop3) {
-      return '<ul class="points">'+(r.tipPoints||[]).map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>';
+      const rankedPoints = (window.S3CH && window.S3CH.rankPoints) ? window.S3CH.rankPoints(r) : [];
+      return '<ul class="points">'+rankedPoints.map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>' + (rankedPoints.length ? '' : '<p class="note-line">차별화된 비법을 검수 중입니다.</p>');
     }
     if (r.tipsFrom === '바이럴') {
       const points=(r.tipPoints || []);

@@ -27580,6 +27580,14 @@
             "unit": "g"
           },
           {
+            "id": "beef",
+            "name": "소고기",
+            "quantity": 150,
+            "unit": "g",
+            "sourceRank": 3,
+            "evidenceNote": "백종원 양지 대신 얇은 불고깃감"
+          },
+          {
             "id": "egg",
             "name": "달걀",
             "quantity": 3,
@@ -27604,18 +27612,6 @@
             "unit": "ml"
           },
           {
-            "id": "garlic",
-            "name": "다진 마늘",
-            "quantity": 2,
-            "unit": "작은술"
-          },
-          {
-            "id": "oil",
-            "name": "식용유",
-            "quantity": 1,
-            "unit": "작은술"
-          },
-          {
             "id": "seaweed",
             "name": "김",
             "quantity": null,
@@ -27629,16 +27625,6 @@
             "unit": "ml",
             "sourceRank": 2,
             "evidenceNote": "추추 우유 반컵 비례 환산",
-            "optional": true,
-            "usage": "같은 양의 물 대체"
-          },
-          {
-            "id": "beef",
-            "name": "불고깃감 소고기",
-            "quantity": 150,
-            "unit": "g",
-            "sourceRank": 3,
-            "evidenceNote": "백종원 양지 대신 얇은 불고깃감",
             "optional": true
           }
         ],
@@ -27647,8 +27633,25 @@
             "id": "soup-soy",
             "name": "국간장",
             "quantity": 1.5,
-            "unit": "큰술",
-            "usage": "떡 밑간"
+            "unit": "큰술"
+          },
+          {
+            "id": "garlic",
+            "name": "다진 마늘",
+            "quantity": 2,
+            "unit": "작은술"
+          },
+          {
+            "id": "sesame-oil",
+            "name": "참기름",
+            "quantity": 1,
+            "unit": "작은술"
+          },
+          {
+            "id": "oil",
+            "name": "식용유",
+            "quantity": 1,
+            "unit": "작은술"
           },
           {
             "id": "salt",
@@ -27663,66 +27666,44 @@
             "quantity": null,
             "unit": "",
             "amountText": "약간"
-          },
-          {
-            "id": "sesame-oil",
-            "name": "참기름",
-            "quantity": 1,
-            "unit": "작은술",
-            "optional": true,
-            "usage": "고기 볶음용"
           }
         ]
       },
       "steps": [
         {
-          "text": "냉장 떡을 찬물에 30분 불린 후 물기를 빼 국간장으로 10분 밑간한다. 말랑한 신선 떡은 불림을 줄인다."
+          "text": "냉장 떡은 찬물에 30분 불려 물기를 빼고 국간장으로 10분 밑간한다."
         },
         {
-          "text": "달걀을 풀어 약불에서 식용유를 얇게 바른 팬에 지단을 완전히 익혀 식혀 채 썬다. 대파는 송송 썬다."
+          "text": "소고기를 참기름에 볶은 후 육수·물·마늘을 넣고 끓인다."
         },
         {
-          "text": "사골육수 또는 갈비탕 국물(기름 걷기)과 물을 합해 준비한 양을 합하고 마늘을 넣어 끓인다."
+          "text": "떡을 넣고 3~5분 끓인다."
         },
         {
-          "text": "사골육수라면 선택 우유를 넣는 대신 같은 양의 물을 줄여 중불에서 조리한다.",
-          "sourceRank": 2,
-          "evidenceNote": "추추 우유 추가",
-          "optional": true
+          "text": "대파를 넣고 30초 끓인 뒤 소금·후추로 간한다."
         },
         {
-          "text": "고기가 부족하면 비싼 양지 대신 불고깃감을 참기름에 별도로 충분히 볶아서 더한다.",
-          "sourceRank": 3,
-          "evidenceNote": "백종원 가성비 고기 사용",
-          "optional": true
-        },
-        {
-          "text": "육수가 끓으면 떡을 넣되 바닥에 남은 국간장은 붓지 않는다. 3~5분 끓여 떡이 떠오르고 부드러워지는지 확인."
-        },
-        {
-          "text": "대파를 넣어 30초 끓인 후 맛을 보고 소금·후추로 간한다. 지단과 김, 대파 고명을 얹어 바로 먹는다."
+          "text": "식용유에 달걀 지단을 부쳐 채 썰고 김과 함께 올린다."
         }
       ],
       "tipPoints": [
         {
-          "text": "30분 불리고 국간장에 10분 밑간한 떡, 남은 국간장을 붓지 않는다."
-        },
-        {
-          "text": "사골육수에 우유를 일부 대체해 고소하게.",
+          "text": "우유를 넣을 땐 물을 같은 양 줄인다.",
           "sourceRank": 2,
-          "evidenceNote": "추추",
+          "evidenceNote": "추추 우유 대체 비법",
           "optional": true
         },
         {
-          "text": "양지보다 저렴한 불고깃감 소고기로 고명 만들기.",
+          "text": "양지 대신 불고깃감을 써도 좋다.",
           "sourceRank": 3,
-          "evidenceNote": "백종원",
+          "evidenceNote": "백종원 불고깃감 대체 비법",
           "optional": true
         }
       ],
       "handling": ""
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "userDisplayApprovedAt": "2027-01-01T22:42:52+09:00"
   },
   "buchae-sal-steak": {
     "status": "recipe_ready",
