@@ -4391,3 +4391,11 @@ html.large .detail--sample .rc--sample .rc__cols .rc__line {
 .detail--sample .rc--sample .rc__cols .rc__lab {
   font-size:clamp(12.5px,3.45vw,14px);
 }
+
+/* 23:08 대표님 요청: 떡국 하단 실제 원본 영상 썸네일 두 장, 번호 제거. */
+.detail--sample #secVideos .vch__card--thumb { padding:0;overflow:hidden;gap:0;display:flex;flex-direction:column;min-width:0; }
+.detail--sample #secVideos .vch__poster {display:block;position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;background:#F1EFEB;}
+.detail--sample #secVideos .vch__poster img {width:100%;height:100%;display:block;object-fit:contain;}
+.detail--sample #secVideos .vch__poster-play {position:absolute;right:7px;bottom:7px;width:27px;height:27px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.94);color:#C9481C;}
+.detail--sample #secVideos .vch__poster-play svg {width:12px;height:12px;fill:currentColor;}
+.detail--sample #secVideos .vch__author {display:block;padding:7px 7px 8px;font-family:'Pretendard',sans-serif;font-weight:500;font-size:clamp(11.5px,3.35vw,14px);line-height:1.25;text-align:center;color:#3C3835;word-break:keep-all;overflow-wrap:anywhere;}
