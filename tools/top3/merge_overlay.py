@@ -87,6 +87,7 @@ DISPLAY_AUTHOR_BY_RECIPE.update({'rabokki': {'KBS Entertain':'어남'}, 'bajirak
 DISPLAY_AUTHOR_BY_RECIPE.update({'jjimdak':{'KBS Entertain':'어남'}, 'gochujang-jjageuli':{"엄마와아들 Mom's Cooking":'엄마와아들','백수남편 baegsuman':'백수남편'}, 'dongchimi':{'요리하는 냥냥':'냥냥'}})
 DISPLAY_AUTHOR_BY_RECIPE.update({'hwachae':{'조이나우joynow':'조이나우'},'buchu-geotjeori':{'요리남 cook man':'요리남'},'oi-muchim':{'1분요리왕통키':'통키','요리하는 장보고_저당 집밥':'장보고'}, 'tuna-jumeokbap':{'하루한끼 one meal a day':'하루한끼'}})
 DISPLAY_AUTHOR_BY_RECIPE.update({'kimchi-jjim': {'이상한 과자가게  weird sweets shop': '이상한과자가게'}, 'donkkaseu': {'카페동이, 오늘의 밥상': '카페동이'}, 'sausage-bokkeum': {'새벽6시 도시락싸는 주부': '새벽6시', '킴서울KIMSEOUL': '킴서울'}, 'la-galbi': {'요리왕비룡 셰프TV': '비룡', '딸을 위한 레시피 Recipes for daughters': '딸레시피'}, 'ojingeo-bokkeum': {'KBS Entertain': '어남'}, 'jjukkumi-bokkeum': {'1분요리왕통키': '통키', '김진순 점심시간': '김진순'}})
+DISPLAY_AUTHOR_BY_RECIPE.update({'godeungeo-gui': {'우리의식탁 W TABLE': '강레오', '심방골주부 Korean Food Recipes': '심방골주부'}, 'gosari-namul': {'딸을 위한 레시피 Recipes for daughters': '딸레시피'}, 'jangeo-deopbap': {'강레오 걍레오': '강레오'}, 'kongnamul-muchim': {'채광_eat': '채광'}, 'mu-saengchae': {'요리왕비룡 셰프TV': '비룡'}, 'hobak-bokkeum': {'맛난메뉴 Delicious menu': '맛난메뉴'}, 'sigeumchi-namul': {'금쪽같은 내 한끼': '금쪽한끼'}, 'salmon-deopbap': {'킴서울KIMSEOUL': '킴서울', '쿠킹빈 cookingbeen': '쿠킹빈'}, 'galbitang': {'딸을 위한 레시피 Recipes for daughters': '딸레시피', 'Maangchi': '망치'}, 'udon': {'Sudachi | Japanese Recipes | Yuto Omura': '유토', '和食の旨み': '와쇼쿠'}})
 # Only these reviewed records had legacy display copy contradicting the new content.
 REVIEWED_DISPLAY_COPY = {
     'airfryer-gyeranppang': {'intro':'반죽을 틀 1/3만 채우고 치즈·달걀·햄을 올려 170℃에서 달걀과 반죽을 완전히 익힙니다.', 'tagline':'170℃ · 노릇한 완숙 계란빵','hook':'노릇한 계란빵'},
@@ -102,6 +103,8 @@ REVIEWED_DISPLAY_COPY = {
 REVIEWED_DISPLAY_COPY.update({'kimchi-jjigae': {'intro': '고기부터 끓여 국물을 내고 김치를 넣어요. 김치 볶기는 선택.', 'tagline': '돼지고기·깊은 국물'}, 'dubu-jorim': {'intro': '두부를 노릇하게 굽고 양념을 부어 자작하게 졸여요.', 'tagline': '겉바속촉·자작한 양념'}, 'tteokbokki': {'intro': '물에 양념을 풀고 떡과 어묵을 차례로 끓여요.', 'tagline': '매콤달콤·쫀득한 떡'}, 'doenjang-jjigae': {'intro': '멸치 육수에 된장과 채소를 넣고 끓여요. 쌈장 볶기는 선택.', 'tagline': '멸치 육수·구수한 된장'}, 'ganjang-egg-rice': {'intro': '달걀물에 밥을 섞고 파기름으로 볶아요. 간장은 빈 팬에서 짧게 가열.', 'tagline': '파기름·간장 향'}, 'magic-soy': {'intro': '향신 채수를 간장과 끓이고 과일을 냉장에서 하루 우려요.', 'tagline': '과일 향·감칠맛'}, 'sesame-salt-sauce': {'intro': '참기름에 소금·후추를 넣고 구운 고기에 찍어 먹어요.', 'tagline': '구운 고기와 고소한 기름장'}})
 
 REVIEWED_DISPLAY_COPY.update({'mentaiko-butter-rice': {'intro':'따뜻한 밥에 명란·버터·크림치즈를 얹고 간장이나 쯔유로 간해요.','tagline':'고소한 버터·명란'}})
+
+REVIEWED_DISPLAY_COPY.update({'mu-saengchae': {'intro': '무채를 액젓에 절여 물기를 빼고 매실청·식초로 새콤하게 무칩니다.'}, 'sigeumchi-namul': {'name': '고소하고 산뜻한 시금치나물', 'intro': '시금치를 짧게 데치고 물기를 짠 뒤 고소하게 무칩니다.', 'hook': '산뜻 고소', 'tagline': '짧게 데쳐 고소하게'}, 'jangeo-deopbap': {'intro': '장어를 찌고 간장 양념을 덧발라 구운 뒤 밥과 지단 위에 올립니다.', 'tagline': '촉촉한 장어·단짠 소스'}, 'kongnamul-muchim': {'intro': '김이 오르면 뚜껑을 덮고 4분 쪄 아삭하게 무칩니다.', 'tagline': '뚜껑 덮어 4분'}, 'godeungeo-gui': {'intro': '껍질의 물기를 닦고 마늘 향을 낸 기름에 중약불로 노릇하게 굽습니다.', 'tagline': '마늘 기름·바삭한 껍질'}, 'salmon-deopbap': {'intro': '냉장 소금 절임한 연어를 식힌 밥과 양파, 간장 소스에 올립니다.', 'tagline':'시원한 연어·간장소스'}, 'galbitang': {'intro':'갈비 핏물을 빼고 데친 뒤 무·파·다시마와 중불에서 90분 끓입니다.'}})
 
 def parse(path):
     txt=path.read_text(); start=txt.index(PREFIX)+len(PREFIX)
