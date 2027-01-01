@@ -1621,6 +1621,12 @@
     const ranked = verifiedTopThree(r);
     /* TOP1은 상단 메인 영상에서 볼 수 있어 중복하지 않는다. 아래에는 TOP2 · TOP3만. */
     const rankedCards = ranked ? ranked.slice(1).map(function (v) {
+      if (r.id === 'tteokguk' && /^[A-Za-z0-9_-]{11}$/.test(v.videoId || '')) {
+        return '<a class="vch__card vch__card--thumb" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.author + ' 원본 영상 보기') + '">' +
+          '<span class="vch__poster"><img src="https://i.ytimg.com/vi/' + esc(v.videoId) + '/hqdefault.jpg" alt="' + esc(v.author + ' 떡국 원본 영상 썸네일') + '" loading="lazy" decoding="async">' +
+          '<span class="vch__poster-play" aria-hidden="true">' + I.play + '</span></span>' +
+          '<span class="vch__author">' + esc(v.author) + '</span></a>';
+      }
       const label = '원본 영상 TOP' + v.rank;
       const time = v.sec ? fmtDur(v.sec) : '';
       return '<a class="vch__card" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(label + ' ' + v.author + ' 열기') + '">' +
@@ -1759,7 +1765,7 @@
 
       /* v1.7.1 · 원본영상: 4명 채널 버튼 카드를 펼쳐서 (중복 얇은 줄 없음) */
       '<section class="dsec dsec--videos" id="secVideos">' +
-        '<div class="dsec__h"><h2>원본영상</h2><span>' + (ranked ? 'TOP2·TOP3 · TOP1은 위에' : '영상 4개 · 참고 포함') + '</span></div>' +
+        '<div class="dsec__h"><h2>원본영상</h2><span>' + (ranked ? (r.id === 'tteokguk' ? '영상을 눌러 보세요' : 'TOP2·TOP3 · TOP1은 위에') : '영상 4개 · 참고 포함') + '</span></div>' +
         '<div class="vch">' + chCards + '</div>' +
         (ranked && ranked.some(function(v){return !v.playbackConfirmed;}) ? '<p class="note-line">확인한 원본 후보 내 조회수 순위 · 실제 재생은 추가 검수 중입니다.</p>' : '') +
         '<p class="note-line">카드를 누르면 그 영상의 공식 유튜브로 이동합니다. 영상의 권리는 각 제작자에게 있으며, 이 앱은 각 채널과 제휴 관계가 없습니다.</p>' +
