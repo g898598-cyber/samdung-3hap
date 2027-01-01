@@ -1728,7 +1728,7 @@
          · 없으면: 사진 한 장이 아니라 1.8초마다 단계가 바뀌며 줌·크롭·슬라이드로 움직인다 */
     const heroVideo = mainRecipeVideo(r);
     const hasHeroVid = !!(heroVideo && heroVideo.type !== 'ig' && heroVideo.videoId);
-    return '<div class="detail detail--one">' +
+    return '<div class="detail detail--one' + (r.id === 'tteokguk' ? ' detail--sample' : '') + '">' +
       compactTop(r, servings, on, r.time + '분 · ' + r.difficulty + ' · ' + r.category, true) +
 
       '<div class="dtop2">' +
