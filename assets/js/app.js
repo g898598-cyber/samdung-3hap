@@ -3619,6 +3619,32 @@
     if (bgmNextEl) bgmNextEl.hidden = true;
   }
 
+  /* 2027-01-01 #104121 — 삼성 상단 미디어 카드 완전 종료(teardown):
+     닫기·정지·종료 때 playbackState none · metadata null · 조작 핸들러 해제까지 내려 카드가 즉시 사라지게 합니다. */
+  const BGM_MS_ACTIONS = ['play', 'pause', 'stop', 'seekbackward', 'seekforward', 'seekto', 'previoustrack', 'nexttrack'];
+  function bgmMsState(st) {
+    if (!('mediaSession' in navigator) || !navigator.mediaSession) return;
+    try { navigator.mediaSession.playbackState = st; } catch (e) { }
+  }
+  function bgmMsClear() {
+    if (!('mediaSession' in navigator) || !navigator.mediaSession) return;
+    const m = navigator.mediaSession;
+    try { m.playbackState = 'none'; } catch (e) { }
+    try { m.metadata = null; } catch (e) { }
+    try { if (typeof m.setPositionState === 'function') m.setPositionState(); } catch (e) { }
+    BGM_MS_ACTIONS.forEach(function (a) { try { m.setActionHandler(a, null); } catch (e) { } });
+  }
+  function bgmSessionHandlers() {
+    if (!('mediaSession' in navigator) || !navigator.mediaSession || !navigator.mediaSession.setActionHandler) return;
+    try {
+      /* v2.9.9 (#81110) — 잠금 화면·이어폰 버튼의 재생(play)은 [음악감상] 버튼을 누른 것으로 보지 않는다 → 재생 연결 안 함 */
+      navigator.mediaSession.setActionHandler('play', function () { });
+      navigator.mediaSession.setActionHandler('pause', function () { bgmEl.pause(); });
+      navigator.mediaSession.setActionHandler('nexttrack', function () { if (bgmUserOn) bgmWithGesture(function () { bgmNext(true); }); });
+      /* 2027-01-01 #104121 — 시스템 정지(카드 닫기·밀어 지우기)도 완전 종료 */
+      navigator.mediaSession.setActionHandler('stop', function () { bgmTeardown(); });
+    } catch (e) { }
+  }
   function bgmSession() {
     if (!('mediaSession' in navigator) || !navigator.mediaSession || typeof MediaMetadata === 'undefined') return;
     try {
@@ -3628,6 +3654,21 @@
         album: BGM_TRACKS[bgmState.idx].alb
       });
     } catch (e) { }
+    bgmSessionHandlers();
+  }
+  /* 완전 정지(닫기) — 소리 · <audio> src · 미디어 카드를 모두 내립니다 */
+  function bgmTeardown() {
+    if (!bgmEl) return;
+    bgmUserOn = false;
+    bgmState.on = false;
+    bgmState.started = false;
+    bgmResumeAfterVideo = false;
+    try { bgmEl.pause(); } catch (e) { }
+    try { bgmEl.currentTime = 0; } catch (e) { }
+    try { bgmEl.removeAttribute('src'); bgmEl.load(); } catch (e) { }
+    store.bgm = 'off'; saveStore();
+    bgmMsClear();
+    bgmPaint();
   }
 
   function bgmLoad(i) {
@@ -3720,8 +3761,8 @@
     bgmEl.setAttribute('aria-hidden', 'true');
     bgmEl.style.display = 'none';
     document.body.appendChild(bgmEl);
-    bgmEl.addEventListener('playing', function () { bgmState.on = true; bgmPaint(); });
-    bgmEl.addEventListener('pause', function () { bgmState.on = false; bgmPaint(); });
+    bgmEl.addEventListener('playing', function () { bgmState.on = true; bgmMsState('playing'); bgmPaint(); });
+    bgmEl.addEventListener('pause', function () { bgmState.on = false; if (bgmEl.getAttribute('src')) bgmMsState('paused'); bgmPaint(); });
     bgmEl.addEventListener('ended', function () {
       /* 5곡이 끝나면 처음 곡으로 돌아가 계속 이어 듣는다 */
       bgmNext(true);
@@ -3738,14 +3779,7 @@
     });
     bgmPaint();
     /* v2.9.2 · v2.9.9 (#81110·#81122) · 앱에 들어와도 음악은 켜지 않는다 — [🎵 음악감상] 을 직접 눌렀을 때만 재생 */
-    if ('mediaSession' in navigator && navigator.mediaSession && navigator.mediaSession.setActionHandler) {
-      try {
-        /* v2.9.9 (#81110) — 잠금 화면·이어폰 버튼의 재생(play)은 [음악감상] 버튼을 누른 것으로 보지 않는다 → 재생 연결 안 함 */
-        navigator.mediaSession.setActionHandler('play', function () { });
-        navigator.mediaSession.setActionHandler('pause', function () { bgmEl.pause(); });
-        navigator.mediaSession.setActionHandler('nexttrack', function () { if (bgmUserOn) bgmWithGesture(function () { bgmNext(true); }); });
-      } catch (e) { }
-    }
+    bgmSessionHandlers();
   }
 
   /* ── 부팅 ───────────────────────────────────────────────── */
