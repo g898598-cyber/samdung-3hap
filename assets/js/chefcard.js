@@ -177,6 +177,45 @@
     }).join('<i class="rc__dot">·</i>');
   }
 
+  /* 대표님 2027-01-01 확정: 양은 정확히 환산할 수 있을 때만 종이컵/T/t. */
+  function compactQty(it) {
+    var n = Number(it.num), u = it.unit;
+    if (it.num === '' || !Number.isFinite(n) || n <= 0 || !['ml', 'mL', 'L'].includes(u)) return null;
+    if (u === 'L') n *= 1000;
+    if (Math.abs(n - Math.round(n)) > 1e-8) return null;
+    var c = Math.floor(n / 180), rem = n - c * 180;
+    if (c && !rem) return c + '컵';
+    if (c && rem % 15 === 0) return c + '컵+' + (rem / 15) + 'T';
+    if (c && rem <= 10 && rem % 5 === 0) return c + '컵+' + (rem / 5) + 't';
+    if (!c && n >= 15 && n % 15 === 0) return (n / 15) + 'T';
+    if (!c && n <= 10 && n % 5 === 0) return (n / 5) + 't';
+    return null; // 억지로 반올림하거나 복잡한 분량을 만들지 않는다.
+  }
+  function layout(m) {
+    var opt = [], pick = function (items) {
+      return items.filter(function (it) {
+        if (!/\(\s*선택\s*\)|\(\s*생략\s*가능\s*\)|(?:^|[· ])생략\s*가능\s*$/.test(it.n)) return true;
+        opt.push(Object.assign({}, it, {n:it.n.replace(/\s*\(\s*(?:선택|생략\s*가능)\s*\)\s*/g, '').replace(/\s*·?\s*생략\s*가능\s*$/, '').trim()}));
+        return false;
+      });
+    };
+    return {ing:pick(m.ing),sauce:pick(m.sauce),optional:opt};
+  }
+  function rankPoints(r) {
+    if (!r.verifiedTop3 || r.verifiedTop3.length !== 3) return [];
+    var cc = window.APP_DATA && window.APP_DATA.chefCards && window.APP_DATA.chefCards.cards[r.id];
+    if (!cc || !cc.cards) return [];
+    var seen = Object.create(null);
+    return cc.cards.filter(function(c){return c.k==='top2'||c.k==='top3';}).flatMap(function(c){
+      return (c.tips||[]).map(function(t){return t.t;}).filter(function(t){if(!t||t==='별도 추가 비법 없음'||seen[t])return false;seen[t]=true;return true;});
+    });
+  }
+  function compactLineHTML(items) {
+    return items.map(function(it){
+      var c=compactQty(it);
+      return '<span class="rc__ing">'+esc(it.n)+((it.num||it.unit)?' '+(c?textHTML(c):qtyHTML(it.num,it.unit)):'')+noteHTML(it.note)+'</span>';
+    }).join('<i class="rc__dot">·</i>');
+  }
   function sheetHTML(r, servings, _qtyText, servControl) {
     var m = model(r, servings);
     if (!m) return '';
@@ -184,13 +223,19 @@
       return '<li class="rc__st"><span class="rc__n">' + (i + 1) + '.</span>' +
         '<p class="rc__t">' + textHTML(s.t) + '</p></li>';
     }).join('');
-    var sec = '';
-    if (m.ing.length) sec += '<div class="rc__sec">' +
-      (servControl ? '<div class="rc__lab rc__lab--servings"><h3>재료</h3>' + servControl + '</div>' : '<h3 class="rc__lab">재료</h3>') +
-      '<p class="rc__line">' + lineHTML(m.ing) + '</p></div>';
-    if (m.sauce.length) sec += '<div class="rc__sec"><h3 class="rc__lab">양념</h3><p class="rc__line">' + lineHTML(m.sauce) + '</p></div>';
+    var l = layout(m), points = rankPoints(r);
+    var sec = '<div class="rc__sec rc__ingredients">' +
+      (servControl ? '<div class="rc__lab--servings rc__servrow">' + servControl + '</div>' : '') +
+      '<div class="rc__cols">' +
+        '<div class="rc__col"><h3 class="rc__lab">재료</h3><p class="rc__line">' + (compactLineHTML(l.ing) || '<span class="rc__empty">없음</span>') + '</p></div>' +
+        '<div class="rc__col"><h3 class="rc__lab">양념</h3><p class="rc__line">' + (compactLineHTML(l.sauce) || '<span class="rc__empty">없음</span>') + '</p></div>' +
+      '</div>' +
+      (l.optional.length ? '<div class="rc__optional"><span class="rc__optlabel">선택</span><p class="rc__line">' + compactLineHTML(l.optional) + '</p></div>' : '') +
+      '</div>';
     if (m.steps.length) sec += '<div class="rc__sec"><h3 class="rc__lab">조리 순서</h3><ol class="rc__steps">' + steps + '</ol></div>';
-    return '<section class="tc3 rc" id="secCard" aria-label="한 장 레시피">' +
+    if (points.length) sec += '<div class="rc__pointbox"><h3>3합포인트</h3><ul>' + points.map(function(t){return '<li>'+textHTML(t)+'</li>';}).join('') + '</ul></div>';
+    sec += '<p class="rc__measure">종이컵 1컵=180ml · 1T=15ml · 1t=5ml</p>';
+    return '<section class="tc3 rc rc--master" id="secCard" aria-label="한 장 레시피">' +
       '<div class="rc__head">' +
         '<div class="rc__txt">' +
           '<h2 class="rc__title"><span class="rc__brand">삼둥3합</span><i>·</i><em>' + esc(m.title) + '</em></h2>' +
@@ -199,12 +244,12 @@
         (m.photo ? '<span class="rc__ph"><img src="' + esc(m.photo) + '" alt="" loading="lazy" decoding="async"></span>' : '') +
       '</div>' +
       '<div class="rc__card">' + sec + '</div>' +
-      '<p class="rc__foot">삼둥3합 한 장 레시피 · 1T=15cc / 1t=5cc</p>' +
+      '<p class="rc__foot">삼둥3합 한 장 레시피</p>' +
     '</section>';
   }
 
   window.S3CH = {
     INK: INK, RED: RED, ORANGE: ORANGE, NOTE: NOTE, NOTE_HEX: NOTE,
-    esc: esc, scaleQty: scaleQty, verifiedQty: verifiedQty, textHTML: textHTML, model: model, powers: powers, sheetHTML: sheetHTML
+    esc: esc, scaleQty: scaleQty, verifiedQty: verifiedQty, textHTML: textHTML, model: model, powers: powers, sheetHTML: sheetHTML, compactQty: compactQty, layout: layout, rankPoints: rankPoints
   };
 })();

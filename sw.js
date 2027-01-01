@@ -1,7 +1,7 @@
 /* 삼둥3합 · Service Worker
    앱 셸과 음식 사진을 미리 캐시해 오프라인에서도 열립니다.
    파일을 고친 뒤에는 아래 VERSION 을 올려 주세요. */
-const VERSION = 's3hap-v2.9.84';
+const VERSION = 's3hap-v2.9.85';
 const SHELL = [
   './',
   './index.html',
@@ -46,6 +46,7 @@ const SHELL = [
   './assets/images/season-dec-cream-wreath-dip.webp',
   './assets/images/season-dec-red-lace-cups.webp',
   './assets/images/season-dec-cucumber-tree-skewers.webp',
+  './assets/fonts/Pretendard-Light.woff2',
   './assets/fonts/Pretendard-Regular.woff2',
   './assets/fonts/Pretendard-Medium.woff2',
   './assets/fonts/Pretendard-SemiBold.woff2',

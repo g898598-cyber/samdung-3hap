@@ -1029,6 +1029,8 @@
       ['S3Jua', 'assets/fonts/jua-400.woff2', '400'],
       ['S3Bold', 'assets/fonts/Pretendard-Bold.woff2', '700'],
       ['S3Reg', 'assets/fonts/Pretendard-Regular.woff2', '400'],
+      ['S3Light', 'assets/fonts/Pretendard-Light.woff2', '300'],
+      ['S3Gaegu', 'assets/fonts/gaegu-400.woff2', '400'],
       ['S3Semi', 'assets/fonts/Pretendard-SemiBold.woff2', '600'],
       ['S3Gowun', 'assets/fonts/gowun-dodum-400.woff2', '400']
     ];
@@ -1234,10 +1236,10 @@
     var RED2 = '#CD2D2D', NOTE2 = '#9CA3AF', ORANGE = '#C2410C', HEAD = '#C9481C', INK2 = '#15130F';
     function fT(px) { return '400 ' + px + 'px "S3Jua", "Jua", sans-serif'; }
     function fP(px, w) {
-      var name = (w && w >= 700) ? '"S3Bold"' : ((w && w >= 600) ? '"S3Semi"' : '"S3Reg"');
+      var name = (w === 300) ? '"S3Light"' : ((w && w >= 700) ? '"S3Bold"' : ((w && w >= 600) ? '"S3Semi"' : '"S3Reg"'));
       return (w || 700) + ' ' + px + 'px ' + name + ', "Pretendard", "Malgun Gothic", sans-serif';
     }
-    function fG(px) { return '400 ' + px + 'px "S3Gowun", "Gowun", "Pretendard", sans-serif'; }
+    function fG(px) { return '400 ' + px + 'px "S3Gaegu", "Gaegu", "Gowun", "Pretendard", sans-serif'; }
     var NUM_RE = /(\d+\/\d+|\d+(?:\.\d+)?(?:\s*[~∼-]\s*\d+(?:\.\d+)?)?)/g;
 
     function segsFor(text, size, noteSize, font, stroke, baseColor) {
@@ -1264,7 +1266,7 @@
       parts.forEach(function (pt) {
         if (!pt) return;
         if (/^\s+$/.test(pt)) { chunks.push({ space: true, w: Math.max(7, size * 0.28) }); return; }
-        chunks.push({ segs: segsFor(pt, size, noteSize, fG, true, INK2) });
+        chunks.push({ segs: segsFor(pt, size, noteSize, fG, false, INK2) });
       });
       return chunks;
     }
@@ -1274,12 +1276,15 @@
       items.forEach(function (it, idx) {
         if (idx) chunks.push({ segs: [{ t: '·', color: '#B9B3AA', font: fP(size, 500) }], pre: sp, post: sp });
         String(it.n || '').split(/\s+/).forEach(function (w, wi) {
-          if (w) chunks.push({ segs: [{ t: w, color: INK2, font: fP(size, 700) }], pre: wi ? sp : 0 });
+          if (w) chunks.push({ segs: [{ t: w, color: INK2, font: fP(size, 300) }], pre: wi ? sp : 0 });
         });
         if (it.num || it.unit) {
-          var sg = [];
-          if (it.num) sg.push({ t: it.num, color: RED2, font: fP(size, 700) });
-          if (it.unit) sg.push({ t: it.unit, color: INK2, font: fP(size, 700) });
+          var sg = [], compact = CARD.compactQty && CARD.compactQty(it);
+          if (compact) sg = segsFor(compact, size, noteSize, function(px){return fP(px,300);}, false, INK2);
+          else {
+            if (it.num) sg.push({ t: it.num, color: RED2, font: fP(size, 300) });
+            if (it.unit) sg.push({ t: it.unit, color: INK2, font: fP(size, 300) });
+          }
           chunks.push({ segs: sg, pre: size * 0.34 });
         }
         if (it.note) chunks.push({ segs: [{ t: '(' + it.note + ')', color: NOTE2, font: fP(noteSize, 500) }], pre: size * 0.06 });
@@ -1317,8 +1322,8 @@
     }
 
     var mc = document.createElement('canvas').getContext('2d');
-    var H = 0, ING_SIZE = 30, ING_NOTE = 18, ING_LH = 46;
-    var STEP_SIZE = 32, STEP_NOTE = 19, STEP_LH = 48, STEP_GAP = 12;
+    var H = 0, ING_SIZE = 29, ING_NOTE = 18, ING_LH = 39;
+    var STEP_SIZE = 35, STEP_NOTE = 19, STEP_LH = 42, STEP_GAP = 7;
     var HEAD_SIZE = 33, PADX = 34;
 
     function drawSheet(g, draw) {
@@ -1363,68 +1368,47 @@
       y = Math.max(baseY + 70, phCY + phR + 10) + 24;
       var cardTop = y;
 
-      /* ── 흰 카드 3칸 ── */
-      var ix = PAD + PADX, iw = INNER - PADX * 2;
-      var cy = cardTop + 30;
-      var secs = [];
-      if (m.ing.length) secs.push({ lab: '재료', chunks: ingChunks(m.ing, ING_SIZE, ING_NOTE), type: 'ing' });
-      if (m.sauce.length) secs.push({ lab: '양념', chunks: ingChunks(m.sauce, ING_SIZE, ING_NOTE), type: 'ing' });
-      if (m.steps.length) secs.push({ lab: '조리 순서', type: 'steps' });
-
-      /* 높이 먼저 재기 */
-      var plan = [];
-      secs.forEach(function (sc, si) {
-        var yy = cy;
-        yy += HEAD_SIZE + 14;                        /* 라벨 */
-        yy += 12;                                     /* 구분선 아래 여백 */
-        if (sc.type === 'ing') {
-          var h = flowChunks(g, sc.chunks, ix, yy + ING_SIZE, iw, ING_LH, false);
-          yy += h;
-        } else {
-          m.steps.forEach(function (st, i) {
-            var hh = flowChunks(g, stepChunks(st.t, STEP_SIZE, STEP_NOTE), ix + 50, yy + STEP_SIZE, iw - 50, STEP_LH, false);
-            yy += hh + (i < m.steps.length - 1 ? STEP_GAP : 0);
-          });
-        }
-        secs[si]._y = cy;
-        plan.push({ y: cy, h: yy - cy + 26 });
-        cy = yy + 26;
-      });
-      var cardH = (cy - cardTop) - 26 + 30;
-
-      if (draw) {
-        roundRect(g, PAD, cardTop, INNER, cardH, 26); g.fillStyle = '#FFFFFF'; g.fill();
-        g.strokeStyle = '#E9E4DB'; g.lineWidth = 2; g.stroke();
+      /* 승인된 두 열 재료/양념, 선택 분리, 번호만 있는 순서와 TOP2·3 포인트. */
+      var ix = PAD + PADX, iw = INNER - PADX * 2, half = (iw - 36) / 2;
+      var l = CARD.layout ? CARD.layout(m) : {ing:m.ing,sauce:m.sauce,optional:[]};
+      var points = CARD.rankPoints ? CARD.rankPoints(r) : [];
+      var lc = ingChunks(l.ing, ING_SIZE, ING_NOTE), rc = ingChunks(l.sauce, ING_SIZE, ING_NOTE);
+      var oc = ingChunks(l.optional, ING_SIZE, ING_NOTE);
+      var cy = cardTop + 24, ingY = cy + HEAD_SIZE + 12;
+      var lh = lc.length ? flowChunks(g,lc,ix,ingY+ING_SIZE,half,ING_LH,false) : ING_LH;
+      var rh = rc.length ? flowChunks(g,rc,ix+half+36,ingY+ING_SIZE,half,ING_LH,false) : ING_LH;
+      var ingEnd = ingY + Math.max(lh,rh);
+      var optY = ingEnd+8, optH=oc.length?flowChunks(g,oc,ix+100,optY+ING_SIZE,iw-100,ING_LH,false)+12:0;
+      var stepHead = optY+optH+8, stepY=stepHead+HEAD_SIZE+15;
+      var sy=stepY;
+      m.steps.forEach(function(st,i){sy+=flowChunks(g,stepChunks(st.t,STEP_SIZE,STEP_NOTE),ix+48,sy+STEP_SIZE,iw-48,STEP_LH,false)+(i<m.steps.length-1?STEP_GAP:0);});
+      var ptY=sy+12, ptH=0;
+      if(points.length){
+        ptH=HEAD_SIZE+14;
+        points.forEach(function(t){ptH+=flowChunks(g,stepChunks(t,29,19),ix+42,ptY+ptH+29,iw-52,38,false)+5;});
+        ptH+=10;
       }
-
-      secs.forEach(function (sc, si) {
-        var yy = plan[si].y;
-        if (draw) {
-          g.font = fP(HEAD_SIZE, 800); g.fillStyle = HEAD; g.textBaseline = 'alphabetic';
-          g.fillText(sc.lab, ix, yy + HEAD_SIZE);
-          g.strokeStyle = '#E9E4DB'; g.lineWidth = 2;
-          g.beginPath(); g.moveTo(ix, yy + HEAD_SIZE + 14); g.lineTo(ix + iw, yy + HEAD_SIZE + 14); g.stroke();
-        }
-        var ty = yy + HEAD_SIZE + 14 + 12;
-        if (sc.type === 'ing') {
-          flowChunks(g, sc.chunks, ix, ty + ING_SIZE, iw, ING_LH, draw);
-        } else {
-          var sy = ty;
-          m.steps.forEach(function (st, i) {
-            if (draw) {
-              g.font = fP(31, 800); g.fillStyle = '#D24A1E'; g.textBaseline = 'alphabetic';
-              g.fillText((i + 1) + '.', ix, sy + STEP_SIZE);
-            }
-            var hh = flowChunks(g, stepChunks(st.t, STEP_SIZE, STEP_NOTE), ix + 50, sy + STEP_SIZE, iw - 50, STEP_LH, draw);
-            sy += hh + STEP_GAP;
-          });
-        }
-      });
+      var measureY=ptY+ptH+18;
+      var cardH=measureY-cardTop+42;
+      if(draw){
+        roundRect(g,PAD,cardTop,INNER,cardH,26);g.fillStyle='#FFFFFF';g.fill();g.strokeStyle='#E9E4DB';g.lineWidth=2;g.stroke();
+        function label(t,x,y){g.font=fP(HEAD_SIZE,700);g.fillStyle=HEAD;g.fillText(t,x,y+HEAD_SIZE);}
+        label('재료',ix,cy);label('양념',ix+half+36,cy);
+        g.strokeStyle='#E9E4DB';g.lineWidth=2;g.beginPath();g.moveTo(ix+half+18,cy);g.lineTo(ix+half+18,ingEnd);g.stroke();
+        if(lc.length) flowChunks(g,lc,ix,ingY+ING_SIZE,half,ING_LH,true);else {g.font=fP(ING_SIZE,300);g.fillStyle='#756D64';g.fillText('없음',ix,ingY+ING_SIZE);}
+        if(rc.length) flowChunks(g,rc,ix+half+36,ingY+ING_SIZE,half,ING_LH,true);else {g.font=fP(ING_SIZE,300);g.fillStyle='#756D64';g.fillText('없음',ix+half+36,ingY+ING_SIZE);}
+        if(oc.length){g.font=fP(24,600);g.fillStyle='#504A43';g.fillText('선택',ix,optY+ING_SIZE);flowChunks(g,oc,ix+100,optY+ING_SIZE,iw-100,ING_LH,true);}
+        label('조리 순서',ix,stepHead);sy=stepY;
+        m.steps.forEach(function(st,i){g.font=fP(31,600);g.fillStyle='#D24A1E';g.fillText((i+1)+'.',ix,sy+STEP_SIZE);sy+=flowChunks(g,stepChunks(st.t,STEP_SIZE,STEP_NOTE),ix+48,sy+STEP_SIZE,iw-48,STEP_LH,true)+STEP_GAP;});
+        if(points.length){roundRect(g,ix-8,ptY,iw+16,ptH,14);g.fillStyle='#FCF2E6';g.fill();label('3합포인트',ix+5,ptY+3);var py=ptY+HEAD_SIZE+14;
+          points.forEach(function(t){g.font=fP(25,600);g.fillStyle=HEAD;g.fillText('·',ix+12,py+29);py+=flowChunks(g,stepChunks(t,29,19),ix+42,py+29,iw-52,38,true)+5;});}
+        g.font=fP(23,400);g.fillStyle='#666';g.fillText('종이컵 1컵=180ml · 1T=15ml · 1t=5ml',ix,measureY+23);
+      }
 
       y = cardTop + cardH + 32;
       if (draw) {
         g.font = fP(22, 500); g.fillStyle = '#8E8880'; g.textBaseline = 'alphabetic';
-        g.fillText('삼둥3합 한 장 레시피 · 1T=15cc / 1t=5cc', PAD + 2, y);
+        g.fillText('삼둥3합 한 장 레시피', PAD + 2, y);
       }
       y += 34;
       return y;
