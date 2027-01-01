@@ -1943,7 +1943,7 @@
   },
   "bossam": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-31",
+    "reviewedAt": "2027-01-02",
     "style": "촉촉 수육에 새우젓 소스 보쌈",
     "rankingMethod": "동종 확인 후보 3개 유지. 2026-12-31 각 원본 유튜브 공개 메타데이터 조회수 직접 확인, 내림차순. 전체 유튜브 전수 순위 아님. 재생은 미확인.",
     "sources": [
@@ -2018,15 +2018,13 @@
             "id": "pork",
             "name": "돼지 앞다리살",
             "quantity": 750,
-            "unit": "g",
-            "usage": "지방 적당한 삼겹살·목살 등 대체 가능"
+            "unit": "g"
           },
           {
             "id": "water",
             "name": "물",
             "quantity": 1500,
-            "unit": "ml",
-            "usage": "고기가 잠기도록 가감"
+            "unit": "ml"
           },
           {
             "id": "onion",
@@ -2056,8 +2054,7 @@
             "id": "soup-soy",
             "name": "국간장",
             "quantity": 22.5,
-            "unit": "g",
-            "usage": "일부 먼저 넣기"
+            "unit": "g"
           },
           {
             "id": "mirin",
@@ -2073,63 +2070,11 @@
             "amountText": "약간"
           },
           {
-            "id": "sugar",
-            "name": "설탕",
-            "quantity": 1,
-            "unit": "작은술",
-            "sourceRank": 2,
-            "evidenceNote": "원작 설탕 사용; 과도한 단맛 피하는 가정 편집량",
-            "optional": true,
-            "usage": "흑설탕 대체, 올리고당 선택 시 생략"
-          },
-          {
-            "id": "cabbage",
-            "name": "배추",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "약간"
-          },
-          {
-            "id": "kimchi",
-            "name": "김치",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "약간"
-          },
-          {
             "id": "radish-side",
             "name": "무말랭이무침",
             "quantity": null,
             "unit": "",
-            "usage": "곁들임",
             "amountText": "적당량"
-          },
-          {
-            "id": "salt",
-            "name": "굵은소금",
-            "quantity": 0.5,
-            "unit": "작은술",
-            "usage": "국간장·된장 일부 대신, 간 보며",
-            "optional": true
-          },
-          {
-            "id": "soju",
-            "name": "소주",
-            "quantity": 68,
-            "unit": "ml",
-            "usage": "미림 대신",
-            "optional": true
-          },
-          {
-            "id": "greenpepper",
-            "name": "청양고추",
-            "quantity": 2,
-            "unit": "개",
-            "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "첫째아들 원작 청양고추 2개"
           },
           {
             "id": "coffee",
@@ -2137,8 +2082,8 @@
             "quantity": 0.25,
             "unit": "작은술",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "첫째아들 원작 선택 커피, 편집 시작량"
+            "evidenceNote": "첫째아들 원작 선택 커피, 편집 시작량",
+            "sourceRank": 2
           },
           {
             "id": "ginger",
@@ -2146,124 +2091,60 @@
             "quantity": 5,
             "unit": "g",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "착한밥상 원작 생강 조금, 편집량"
+            "evidenceNote": "착한밥상 원작 생강 조금, 편집량",
+            "sourceRank": 3
           },
           {
             "id": "syrup",
-            "name": "올리고당 또는 물엿",
+            "name": "올리고당",
             "quantity": 1.5,
             "unit": "큰술",
-            "usage": "설탕 대신",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "원작 500g에 1큰술"
-          },
-          {
-            "id": "tofu",
-            "name": "두부",
-            "quantity": 1.5,
-            "unit": "모",
-            "usage": "별도 가열해 곁들임",
-            "optional": true
+            "evidenceNote": "원작 500g에 1큰술",
+            "sourceRank": 3
           }
         ],
-        "sauce": [
-          {
-            "id": "shrimp",
-            "name": "새우젓",
-            "quantity": 2,
-            "unit": "큰술"
-          },
-          {
-            "id": "scallion-minced",
-            "name": "다진 파",
-            "quantity": 1,
-            "unit": "큰술"
-          },
-          {
-            "id": "red-pepper",
-            "name": "고춧가루",
-            "quantity": 0.5,
-            "unit": "작은술"
-          },
-          {
-            "id": "garlic-minced",
-            "name": "다진 마늘",
-            "quantity": 0.5,
-            "unit": "작은술"
-          },
-          {
-            "id": "dip-water",
-            "name": "물 (새우젓 소스)",
-            "quantity": 1,
-            "unit": "큰술"
-          }
-        ]
+        "sauce": []
       },
       "steps": [
         {
-          "text": "고기를 비슷한 두 덩어리로 잘라 키친타월로 닦아요. 핏물을 빼려면 냉장 물에 2시간 담갔다 빼요."
+          "text": "고기를 두 덩어리로 나누고 물기를 닦는다."
         },
         {
-          "text": "양파·대파·통마늘·통후추·물에 된장과 국간장을 풀어 센불에 끓여요."
+          "text": "물·양파·대파·통마늘·통후추에 된장과 국간장을 풀어 끓인다."
         },
         {
-          "text": "선택 소금은 된장·국간장 일부 대신. 설탕·청양고추·커피는 기호에 따라 넣어요.",
-          "sourceRank": 2,
-          "evidenceNote": "원작 선택 향신채",
-          "optional": true
+          "text": "고기·미림을 넣고 뚜껑을 열어 중강불 10분 삶는다."
         },
         {
-          "text": "생강은 선택, 올리고당은 설탕 대신 써요.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 생강·올리고당",
-          "optional": true
+          "text": "뚜껑을 덮어 중불 70분 삶고 필요하면 뜨거운 물을 보충한다."
         },
         {
-          "text": "끓으면 고기와 미림(또는 소주)을 넣고 뚜껑 열어 중강불 10분 삶아요."
+          "text": "젓가락이 쉽게 들어가고 중심이 75℃에서 1분 이상 익으면 불을 끄고 20분 뜸 들인다."
         },
         {
-          "text": "덮어 중불 70분 삶으며 중간에 뒤집어요. 물이 줄면 뜨거운 물을 보충해요."
-        },
-        {
-          "text": "젓가락이 쉽게 들어가고 중심 75℃ 1분 이상인지 확인해요. 불 끄고 덮어 20분 뜸 들여요."
-        },
-        {
-          "text": "5분 식힌 뒤 결 반대로 썰어요. 지방 있는 살을 살코기 위에 담으면 촉촉해요.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 식힘·담는 법"
-        },
-        {
-          "text": "새우젓·다진 파·고춧가루·다진 마늘·물로 찍어 먹는 소스를 만들어요. 무말랭이·김치·배추를 곁들여요."
-        },
-        {
-          "text": "선택 두부는 찬물부터 끓여 속까지 데워 곁들여요.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 두부 곁들임",
-          "optional": true
+          "text": "5분 식혀 결 반대로 썰고 무말랭이무침을 곁들인다."
         }
       ],
       "tipPoints": [
         {
-          "text": "지방 적당한 고기를 중불로 충분히 삶고 20분 뜸 들여요."
-        },
-        {
-          "text": "청양고추와 커피는 잡내 제거용 선택 재료예요.",
+          "text": "커피가루를 조금 넣어 고기 잡내를 줄인다.",
           "sourceRank": 2,
-          "evidenceNote": "원본 설명",
-          "optional": true
+          "evidenceNote": "원작 설명 및 chefclip: 삼겹살700g, 물2L, 소금1숟갈, 설탕1숟갈(흑설탕 대체), 소주 반컵, 청양고추2, 선택 파 양파 통후추 된장 커피. 중약불 후 10~20분 뜸. 삼겹살/가브리/목살 지방 적당한 선택, 별도 세척은 생고기 비산 방지 위해 미채택. 양념은 TOP1와 상충하므로 소금/된장·국간장, 소주/미림 택1. 커피 등 선택량 편집값."
         },
         {
-          "text": "생강·올리고당은 선택. 지방 있는 조각은 위에 담아요.",
+          "text": "생강과 올리고당을 삶는 물에 조금 넣고 고기를 썬 뒤 지방층이 위로 오게 담는다.",
           "sourceRank": 3,
-          "evidenceNote": "원본 설명",
-          "optional": true
+          "evidenceNote": "원작 설명 앞다리살500g, 생강 조금, 굵은소금1T, 올리고당1T(물엿 대체), 두부1모. 핏물 빼기 2시간, 끓는 물에 소금·고기·생강·올리고당, 중불30분 중간에 뒤집기, 20분 뜸, 5분 식힘, 지방층 위로 담기. 1위 시간 우선, 냉장 담금 선택. 두부 별도 가열."
         }
       ],
-      "handling": "미림/소주, 설탕/올리고당 택1. 소금은 기존 장류 일부 대체. 1위 시간을 유지하고 원본에 없는 두부용 물은 충분히 준비. 선택 핏물 빼는 시간 별도. 새우젓 양념은 앱 기존 보쌈 곁들임 유지."
+      "handling": "고기를 삶은 뒤 잠시 뜸 들이면 썰 때 육즙이 잘 유지된다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 추추 3/4 원본, 무말랭이 유지. 기존 새우젓 소스는 1위 근거에 없는 별도 곁들임이므로 제거. TOP2 커피, TOP3 생강·올리고당/담기. 별도 소주·염도 조미 대체·두부 제외. / 이전 편집 기록: 미림/소주, 설탕/올리고당 택1. 소금은 기존 장류 일부 대체. 1위 시간을 유지하고 원본에 없는 두부용 물은 충분히 준비. 선택 핏물 빼는 시간 별도. 새우젓 양념은 앱 기존 보쌈 곁들임 유지.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "budae-jjigae": {
     "status": "recipe_ready",
@@ -2543,7 +2424,7 @@
   },
   "bukeo-guk": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-31",
+    "reviewedAt": "2027-01-02",
     "style": "해장 끝판왕 북엇국",
     "rankingMethod": "2026-12-28 공개 원본 연결 조회수 스냅샷을 열람, 집계 시각 미표시/반올림 포함. 비교한 동일 종류 후보 내 내림차순이며 전체 유튜브 전수 순위 아님. 12/31 연결 레시피 재검수, 기존 조회수 스냅샷은 유지(실시간 비교 아님).",
     "sources": [
@@ -2601,31 +2482,23 @@
         "main": [
           {
             "id": "dried-fish",
-            "name": "북어 또는 황태채",
+            "name": "북어채",
             "quantity": 55,
-            "unit": "g",
-            "usage": "2인용 편집량"
+            "unit": "g"
           },
           {
             "id": "water",
             "name": "물",
             "quantity": 800,
-            "unit": "ml",
-            "usage": "국물 농도에 따라 보충"
+            "unit": "ml"
           },
           {
             "id": "radish",
             "name": "무",
             "quantity": 165,
             "unit": "g",
-            "optional": true
-          },
-          {
-            "id": "scallion",
-            "name": "대파",
-            "quantity": 0.33,
-            "unit": "대",
-            "optional": true
+            "optional": true,
+            "sourceRank": 2
           },
           {
             "id": "bean-sprout",
@@ -2633,44 +2506,16 @@
             "quantity": 60,
             "unit": "g",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "추추 00:41 콩나물 추가"
+            "evidenceNote": "추추 00:41 콩나물 추가",
+            "sourceRank": 3
           },
           {
             "id": "egg",
             "name": "달걀",
             "quantity": 1,
             "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "onion",
-            "name": "양파",
-            "quantity": 40,
-            "unit": "g",
-            "optional": true
-          },
-          {
-            "id": "tofu",
-            "name": "두부",
-            "quantity": 80,
-            "unit": "g",
-            "optional": true
-          },
-          {
-            "id": "redpepper",
-            "name": "홍고추",
-            "quantity": 0.67,
-            "unit": "개",
             "optional": true,
-            "usage": "맵지 않은 고명"
-          },
-          {
-            "id": "cheongyang",
-            "name": "청양고추",
-            "quantity": 8,
-            "unit": "g",
-            "optional": true
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -2678,23 +2523,14 @@
             "id": "perilla-oil",
             "name": "들기름",
             "quantity": 2,
-            "unit": "큰술",
-            "usage": "참기름 볶기 선택 시 생략"
+            "unit": "큰술"
           },
           {
             "id": "salt",
             "name": "굵은 소금",
             "quantity": null,
             "unit": "",
-            "amountText": "약간",
-            "usage": "액젓 쓰면 줄이기"
-          },
-          {
-            "id": "garlic",
-            "name": "다진 마늘",
-            "quantity": 2,
-            "unit": "작은술",
-            "optional": true
+            "amountText": "약간"
           },
           {
             "id": "cheongju",
@@ -2702,105 +2538,44 @@
             "quantity": 65,
             "unit": "ml",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "첫째아들 03:09 청주 넣고 우림"
-          },
-          {
-            "id": "fish-sauce",
-            "name": "멸치액젓",
-            "quantity": 10,
-            "unit": "ml",
-            "optional": true,
-            "usage": "소금 일부 대신"
-          },
-          {
-            "id": "pepper",
-            "name": "후추",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true
-          },
-          {
-            "id": "soup-soy",
-            "name": "국간장",
-            "quantity": 8,
-            "unit": "ml",
-            "optional": true,
-            "usage": "소금 일부 대신"
-          },
-          {
-            "id": "tuna-extract",
-            "name": "참치액",
-            "quantity": 16,
-            "unit": "ml",
-            "optional": true,
-            "usage": "멸치액젓 대신"
-          },
-          {
-            "id": "oil",
-            "name": "식용유",
-            "quantity": 4,
-            "unit": "ml",
-            "optional": true,
-            "usage": "볶는 방식에만 사용"
-          },
-          {
-            "id": "sesame-oil",
-            "name": "참기름",
-            "quantity": 8,
-            "unit": "ml",
-            "optional": true,
-            "usage": "들기름 대신, 볶기용"
+            "evidenceNote": "첫째아들 03:09 청주 넣고 우림",
+            "sourceRank": 2
           }
         ]
       },
       "steps": [
         {
-          "text": "북어는 한입 크기로 잘라 살짝 헹구고 물기를 짜요. 기본은 들기름으로 버무려요."
+          "text": "북어채를 물에 가볍게 헹궈 물기를 빼고 먹기 좋게 자른다."
         },
         {
-          "text": "선택으로 참기름·식용유를 써 중불 2~3분 볶아도 좋아요. 들기름 절임 대신 택1이에요.",
-          "sourceRank": 3,
-          "evidenceNote": "추추 00:20 참기름·식용유 볶기",
-          "optional": true
+          "text": "냄비에 들기름을 두르고 북어를 중약불에서 1~2분 볶는다."
         },
         {
-          "text": "물 일부를 부어 센불로 끓여요. 청주를 넣거나 생략하고 뚜껑 없이 약 5분 우려요."
+          "text": "물을 조금씩 나누어 붓고 끓이며 국물이 뽀얗게 우러나게 한다."
         },
         {
-          "text": "국물이 줄고 뽀얘지면 물을 두 번 나눠 보충해요. 선택 무·마늘·국간장은 마지막 물과 넣고 중불 20~30분 익혀요."
-        },
-        {
-          "text": "선택 양파·콩나물을 넣고 뚜껑 없이 3~5분 더 끓여요. 고추와 두부를 넣고 달걀을 풀어 2~3분 완전히 익혀요.",
-          "sourceRank": 3,
-          "evidenceNote": "추추 00:41~00:45 콩나물·두부·달걀",
-          "optional": true
-        },
-        {
-          "text": "대파와 후추는 취향대로 넣어요. 소금 또는 액젓으로 간을 보며 마무리해요."
+          "text": "남은 물을 붓고 중불 5~10분 더 끓여 굵은 소금으로 간을 맞춘다."
         }
       ],
       "tipPoints": [
         {
-          "text": "오래 불리지 않은 북어에 기름을 묻히고 물을 나눠 부으면 국물이 뽀얘져요."
-        },
-        {
-          "text": "청주를 넣어 뚜껑 없이 끓이면 잡내를 줄여요.",
+          "text": "무를 썰어 넣고 청주를 넣은 뒤 충분히 끓이면 시원하고 잡내가 줄어든다.",
           "sourceRank": 2,
-          "evidenceNote": "첫째아들 03:09",
-          "optional": true
+          "evidenceNote": "3인 황태60g 무250g 물1.5L, 무 및 마늘 파 넣어 끓임. 반복 물 우림은 TOP1 중복 제외.; 12/31 재확인: 3인 황태60g·들기름2T·무250g·파0.5대·홍고추1·두부 선택·청주100ml·물1.5L·마늘1T·멸치액젓1T·소금·후추·달걀2 선택. 청주 끓임, 30분 무 익힘 및 간, 모두 2인 환산/선택 반영."
         },
         {
-          "text": "콩나물은 뚜껑 열고 끓이고, 달걀물은 넣자마자 젓지 않아요.",
+          "text": "콩나물을 넣어 익힌 뒤 푼 달걀을 마지막에 부어 익히면 든든한 해장국이 된다.",
           "sourceRank": 3,
-          "evidenceNote": "추추 00:41~00:45",
-          "optional": true
+          "evidenceNote": "콩나물과 달걀을 넣어 해장국을 든든하게 마무리.; 12/31 재확인: 5인 식용유1스푼·참기름2스푼(10ml/스푼), 물2L·무350g·국간장2스푼·참치액4스푼·마늘1스푼·양파100g·콩나물150g·청양고추20g·두부200g·달걀2·파·황태80g. 2인 환산한 선택재료 및 대체 양념 반영. 서로 다른 볶는 방식은 대체 옵션, 양과 불/시간 확인."
         }
       ],
-      "handling": "2인 기본 북어·물은 원본의 반복 보충량이 불명확해 기존 편집량 유지. 선택 양념은 중복 간을 피하고 멸치액젓과 참치액 중 하나만 선택. 들기름 절임과 참기름·식용유 볶기 중 택1. 기름 종류별 용량 추가 합산 금지. 참기름 볶기 선택 시 참기름과 식용유는 표의 선택 양만 사용(추추 2인 환산)."
+      "handling": "물 800ml는 2인 가정용 분량이다. 끓이면서 농도를 조절한다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 호균식당 물 반복량 불명확해 기존 편집량800ml 유지, 1~2분 볶기와 5~10분 끓이기는 가정용 익힘 안내. TOP2 무/청주, TOP3 콩나물/달걀. 다른 선택 소스 채소 삭제. / 이전 편집 기록: 2인 기본 북어·물은 원본의 반복 보충량이 불명확해 기존 편집량 유지. 선택 양념은 중복 간을 피하고 멸치액젓과 참치액 중 하나만 선택. 들기름 절임과 참기름·식용유 볶기 중 택1. 기름 종류별 용량 추가 합산 금지. 참기름 볶기 선택 시 참기름과 식용유는 표의 선택 양만 사용(추추 2인 환산).",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "cheese-buldak": {
     "status": "recipe_ready",
@@ -5383,7 +5158,7 @@
   },
   "gamjatang": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "등뼈 진국 들깨 감자탕",
     "rankingMethod": "원본 연결 TOP1 217만 기존 표기 유지(1/1 직접 페이지 조회수 누락), TOP2 1,694,391 및 TOP3 834,132 직접 메타 확인. 전체 유튜브 전수 순위 아님; 원본 직접 설명과 연계 절차 대조. 실제 재생 미검증.",
     "sources": [
@@ -5477,10 +5252,9 @@
           },
           {
             "id": "siraegi",
-            "name": "삶은 시래기 또는 우거지",
+            "name": "삶은 시래기",
             "quantity": 320,
-            "unit": "g",
-            "usage": "데친 얼갈이 또는 우거지로 대체 가능"
+            "unit": "g"
           },
           {
             "id": "perilla",
@@ -5512,33 +5286,23 @@
             "name": "소주",
             "quantity": 53,
             "unit": "ml",
-            "usage": "데침용, 선택",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "김대석 데치는 물에 소주 활용"
+            "evidenceNote": "김대석 데치는 물에 소주 활용",
+            "sourceRank": 3
           },
           {
             "id": "peppercorn",
             "name": "통후추",
             "quantity": 0.5,
             "unit": "큰술",
-            "optional": true
-          },
-          {
-            "id": "sprouts",
-            "name": "콩나물",
-            "quantity": 150,
-            "unit": "g",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "어남 얼갈이감자탕 콩나물 300g/8인"
+            "sourceRank": 3
           },
           {
             "id": "blanch-water",
             "name": "핏물·데침물",
             "quantity": null,
             "unit": "",
-            "usage": "등뼈가 잠길 만큼",
             "amountText": "약간"
           }
         ],
@@ -5559,8 +5323,7 @@
             "id": "garlic",
             "name": "다진 마늘",
             "quantity": 16,
-            "unit": "ml",
-            "usage": "선택 통마늘 일부로 대체"
+            "unit": "ml"
           },
           {
             "id": "gochugaru",
@@ -5607,113 +5370,55 @@
             "amountText": "약간"
           },
           {
-            "id": "ginger",
-            "name": "다진 생강",
-            "quantity": 0.5,
-            "unit": "큰술",
-            "optional": true
-          },
-          {
-            "id": "salt",
-            "name": "천일염",
-            "quantity": 1.5,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "얼갈이 데침용, 감자 절임용 일부"
-          },
-          {
             "id": "perilla-oil",
             "name": "볶은 들기름",
             "quantity": 45,
             "unit": "ml",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "어남 볶은 들기름90ml/8인"
-          },
-          {
-            "id": "sugar",
-            "name": "설탕",
-            "quantity": 1.6,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "핏물 제거용",
-            "sourceRank": 3,
-            "evidenceNote": "김대석 설탕3숟갈/등뼈3kg"
-          },
-          {
-            "id": "shrimp",
-            "name": "새우젓",
-            "quantity": 0.5,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "액젓 일부 대체"
-          },
-          {
-            "id": "dip",
-            "name": "참소스",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "usage": "찍어 먹기",
-            "amountText": "약간"
-          },
-          {
-            "id": "mustard",
-            "name": "연겨자",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "usage": "참소스에 섞기",
-            "amountText": "약간"
+            "evidenceNote": "어남 볶은 들기름90ml/8인",
+            "sourceRank": 2
           }
         ]
       },
       "steps": [
         {
-          "text": "등뼈는 냉장 찬물에 2시간 담가요. 선택 설탕은 핏물에 넣고 버려요."
+          "text": "등뼈를 냉장 찬물에 2시간 담그고 월계수잎을 넣은 끓는 물에 5분 데쳐 건진다."
         },
         {
-          "text": "월계수잎과 끓는 물에 5분 데쳐요. 선택 소주·통후추도 넣고 데친 물을 버려 깨끗이 정리해요."
+          "text": "무·양파·청양고추·대파 일부를 갈기용 물과 갈아 등뼈·국물용 물에 넣는다."
         },
         {
-          "text": "무·양파·고추·대파 1/3을 갈기용 물과 갈아요. 등뼈·국물용 물과 넣고 센불에 끓여요."
+          "text": "고추장·된장·마늘·고춧가루·간장·액젓·다시다를 풀고 중불로 60분 끓인다."
         },
         {
-          "text": "양념을 풀고 중불에 뚜껑 덮어 60분 끓여요. 바닥을 가끔 저어요. 양념 일부는 마지막 간 조절용으로 남겨요."
+          "text": "삶은 시래기를 넣어 30분 끓인 뒤 감자·남은 대파를 넣는다."
         },
         {
-          "text": "시래기 대신 얼갈이는 소금물에 3~5분 데쳐 헹구고 짜요. 시래기에 양념 일부를 미리 버무려도 좋아요."
+          "text": "중불로 30분 더 끓여 감자가 익고 살이 뼈에서 부드럽게 떨어지는지 확인한다."
         },
         {
-          "text": "시래기를 넣고 중불 30분 끓여요. 선택 감자는 소금물에 미리 절였다 헹궈요. 감자·남은 대파·콩나물을 넣어요."
-        },
-        {
-          "text": "중불 30분 더 끓여요. 선택 볶은 들기름을 넣고 감자 속이 부드러워지며 살이 뼈에서 쉽게 떨어질 때까지 익혀요."
-        },
-        {
-          "text": "깻잎·들깨가루·후추를 넣고 한소끔 끓여 간을 봐요. 참소스에 연겨자를 섞어 곁들여요."
+          "text": "깻잎·들깨가루·후추를 넣고 한소끔 끓인다. 기호에 따라 미원으로 간을 보완한다."
         }
       ],
       "tipPoints": [
         {
-          "text": "갈아 넣은 채소를 거르지 않고 끓여요."
-        },
-        {
-          "text": "양념 일부를 남기고 콩나물·볶은 들기름을 선택해 더해요.",
+          "text": "양념 일부를 마지막 간 맞춤용으로 남기고 볶은 들기름을 넣으면 고소하다.",
           "sourceRank": 2,
-          "evidenceNote": "어남 원본 식재료와 간조절",
-          "optional": true
+          "evidenceNote": "양념 일부 남겨 마지막 간 조절.; 1/1 재검수: 직접 KBS 원본 2kg/8인 얼갈이1단 콩나물300g 파2대 깻잎 감자, 고추장2 된장6 마늘3 생강1 고춧가루4 밥숟갈, 소금3T 데침용, 볶은 들기름90ml, 물6+1L. 얼갈이 3~5분 데치고 잔열, 등뼈5분 데침, 육수90분, 2/3양념 후 간조절, 채소와 들기름20분. TOP1 채소가루 육수·시간 유지, 얼갈이/우거지 대체."
         },
         {
-          "text": "양념을 시래기에 미리 버무리고 감자를 소금물에 절여요.",
+          "text": "등뼈를 데칠 때 소주와 통후추를 넣으면 잡내가 줄어든다.",
           "sourceRank": 3,
-          "evidenceNote": "김대석 원본 연결 방법",
-          "optional": true
+          "evidenceNote": "우거지 양념을 미리 무쳐 두는 팁, 데침물 소주와 통후추 선택.; 1/1 재검수: 직접 원본 등뼈3kg 설탕3숟갈 소주100ml 통후추1숟갈 된장1 마늘10 파1 감자4 천일염1 들깨4 고춧가루1 깻잎20 청양3 후추3꼬집; 양념 고춧가루4 된장2 다진마늘2 새우젓1 생강1/2 천일염1 다시다8g. 별도 원본 연결 식자재 방법: 설탕 핏물, 소주 통후추 데침, 된장·마늘·대파 삶기, 감자 소금물 절임, 우거지 양념 묻힘. 수량은 1.6/3 환산 또는 TOP1 기존 우선."
         }
       ],
-      "handling": "핏물 2시간·감자 절임 선택 90분은 조리 시간 별도. 감자 절임용 소금은 일부만 쓰고 헹궈요. 새우젓은 액젓 일부 대체, 조미료·간은 소량부터. 고기는 중심 75℃ 1분 이상. 뼛가루 제거. 볶은 들기름은 선택. 물은 국물 농도에 따라 보충."
+      "handling": "고기 중심까지 충분히 익히고 끓이는 중 국물이 부족하면 뜨거운 물을 넣는다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 추추 5인 4/5, 장/채소 갈기 물과 60+30+30분, 미원 원본 포함 선택 유지. TOP2 들기름/분할 양념, TOP3 데침 소주 통후추. 기타 대체 시래기·소금물·찍는 소스는 곁들임 생략. / 이전 편집 기록: 핏물 2시간·감자 절임 선택 90분은 조리 시간 별도. 감자 절임용 소금은 일부만 쓰고 헹궈요. 새우젓은 액젓 일부 대체, 조미료·간은 소량부터. 고기는 중심 75℃ 1분 이상. 뼛가루 제거. 볶은 들기름은 선택. 물은 국물 농도에 따라 보충.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "ganjang-gyeranbap": {
     "status": "recipe_ready",
@@ -6350,7 +6055,7 @@
   },
   "janchi-guksu": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "멸치육수 시원한 잔치국수",
     "rankingMethod": "2027-01-01 원본 유튜브 watch 메타데이터 직접 조회, 전체 재료 및 과정 확인 가능한 동형 독립 원본 후보 내 조회수 순위. 전 유튜브 전수 순위 아님.",
     "sources": [
@@ -6410,8 +6115,7 @@
             "id": "noodles",
             "name": "소면",
             "quantity": 200,
-            "unit": "g",
-            "usage": "중면 대체"
+            "unit": "g"
           },
           {
             "id": "anchovy",
@@ -6449,14 +6153,8 @@
             "name": "달걀",
             "quantity": 2,
             "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "onion",
-            "name": "양파",
-            "quantity": 1,
-            "unit": "개",
-            "optional": true
+            "optional": true,
+            "sourceRank": 2
           },
           {
             "id": "zucchini",
@@ -6464,37 +6162,24 @@
             "quantity": null,
             "unit": "",
             "amountText": "적당량",
-            "optional": true
-          },
-          {
-            "id": "carrot",
-            "name": "당근",
-            "quantity": null,
-            "unit": "",
-            "amountText": "적당량",
-            "optional": true
-          },
-          {
-            "id": "scallion",
-            "name": "대파",
-            "quantity": null,
-            "unit": "",
-            "amountText": "적당량",
-            "optional": true
+            "optional": true,
+            "sourceRank": 2
           },
           {
             "id": "radish",
             "name": "무",
             "quantity": 40,
             "unit": "g",
-            "optional": true
+            "optional": true,
+            "sourceRank": 3
           },
           {
             "id": "shrimp",
             "name": "건새우",
             "quantity": 4,
             "unit": "g",
-            "optional": true
+            "optional": true,
+            "sourceRank": 3
           },
           {
             "id": "kimchi",
@@ -6510,8 +6195,7 @@
             "id": "garlic",
             "name": "다진 마늘",
             "quantity": 1,
-            "unit": "큰술",
-            "usage": "육수용·양념장 별도"
+            "unit": "큰술"
           },
           {
             "id": "soup-soy",
@@ -6521,124 +6205,51 @@
             "amountText": "약간"
           },
           {
-            "id": "salt",
-            "name": "소금",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true
-          },
-          {
             "id": "oil",
             "name": "식용유",
             "quantity": null,
             "unit": "",
             "amountText": "약간",
             "optional": true
-          },
-          {
-            "id": "soy",
-            "name": "양조간장",
-            "quantity": 2,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "양념장"
-          },
-          {
-            "id": "pepper",
-            "name": "고춧가루",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true
-          },
-          {
-            "id": "sesameoil",
-            "name": "참기름",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true
-          },
-          {
-            "id": "sesame",
-            "name": "통깨",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true
-          },
-          {
-            "id": "fishsauce",
-            "name": "멸치액젓",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true,
-            "usage": "국간장 대체"
-          },
-          {
-            "id": "fishcake-stock",
-            "name": "어묵육수",
-            "quantity": 96,
-            "unit": "ml",
-            "optional": true,
-            "usage": "아하식 대체"
           }
         ]
       },
       "steps": [
         {
-          "text": "멸치를 손질하고 물에 멸치·건표고·씻은 양파껍질·다시마를 넣고 센불로 끓인다."
+          "text": "손질한 멸치·건표고·깨끗한 양파껍질·다시마를 물에 넣어 센불로 끓인다."
         },
         {
-          "text": "끓으면 다시마를 건진 뒤 약불 15분 이상 우려 건더기를 건지고 마늘·국간장으로 간한다.",
-          "sourceRank": 2,
-          "evidenceNote": "하루한끼 원본 설명 및 연결 단계 01:17~02:24, 채소 볶기, 지단, 다시마를 끓으면 건지고 약불15분, 양념장 및 찬물3번."
+          "text": "끓으면 다시마를 건지고 약불로 15분 이상 우려 건더기를 건진다."
         },
         {
-          "text": "선택: 얇게 썬 채소는 소금 조금과 기름에 각각 볶는다. 달걀은 약불에서 얇게 부쳐 지단으로 썬다.",
-          "sourceRank": 2,
-          "evidenceNote": "하루한끼 원본 설명 및 연결 단계 01:17~02:24, 채소 볶기, 지단, 다시마를 끓으면 건지고 약불15분, 양념장 및 찬물3번.",
-          "optional": true
+          "text": "마늘과 국간장으로 육수의 간을 맞춘다."
         },
         {
-          "text": "소면을 포장지 시간에 맞춰 삶아 심이 사라지면 찬물에 헹궈 물기를 뺀다."
+          "text": "소면을 포장 시간대로 삶아 찬물에 헹군 뒤 물기를 뺀다."
         },
         {
-          "text": "차가운 면에 뜨거운 육수를 부었다 따라내 한 번 데운다.",
-          "sourceRank": 3,
-          "evidenceNote": "아하부장 원본 설명, 무·양파·대파·멸치·건새우 육수에 어묵육수 가미, 면을 토렴하고 계란을 풀어 익힌다."
-        },
-        {
-          "text": "면에 뜨거운 육수를 붓고, 선택한 고명과 김치를 곁들인다. 양념장은 양조간장·고춧가루·마늘 1큰술 별도·참기름·파·깨를 섞어 조금씩 넣는다.",
-          "sourceRank": 2,
-          "evidenceNote": "하루한끼 원본 설명 및 연결 단계 01:17~02:24, 채소 볶기, 지단, 다시마를 끓으면 건지고 약불15분, 양념장 및 찬물3번.",
-          "optional": true
-        },
-        {
-          "text": "아하식 선택은 무·건새우·양파·대파·멸치·다시마로 육수를 내고 어묵육수로 간한다. 육수 1.2L에 호박을 넣고 끓으면 달걀을 풀어 넣어 익힌 뒤 면에 붓는다.",
-          "sourceRank": 3,
-          "evidenceNote": "아하부장 원본 설명, 무·양파·대파·멸치·건새우 육수에 어묵육수 가미, 면을 토렴하고 계란을 풀어 익힌다.",
-          "optional": true
+          "text": "그릇에 면을 담고 뜨거운 육수를 부어 총각김치를 곁들인다."
         }
       ],
       "tipPoints": [
         {
-          "text": "표고와 양파껍질로 육수를 낸다."
-        },
-        {
-          "text": "다시마를 먼저 건지고 멸치만 약불에서 우린다.",
+          "text": "달걀지단과 채 썬 애호박을 기름에 볶아 고명으로 올리면 든든하다.",
           "sourceRank": 2,
-          "evidenceNote": "하루한끼 원본 설명 및 연결 단계 01:17~02:24, 채소 볶기, 지단, 다시마를 끓으면 건지고 약불15분, 양념장 및 찬물3번."
+          "evidenceNote": "원본 설명 및 연결 원본 1인 소면 또는 중면·양파1/2·애호박·당근·대파 적당량·달걀1·식용유 약간, 육수 멸치1줌·다시마2장·물 넉넉·소금/액젓/국간장. 양념장 양조간장1·고춧가루1/2·마늘1/2·참기름1/2큰술·깨·파. 채소 각각 볶고 지단 익히기, 다시마 건지고 약불15분, 면 삶을 때 찬물3번, 물기 뺀 면에 고명·육수."
         },
         {
-          "text": "면을 뜨거운 육수로 토렴하면 식지 않는다.",
+          "text": "육수를 낼 때 무와 건새우를 넣고 면에 뜨거운 육수를 부었다 따라내면 깊고 따뜻하다.",
           "sourceRank": 3,
-          "evidenceNote": "아하부장 원본 설명, 무·양파·대파·멸치·건새우 육수에 어묵육수 가미, 면을 토렴하고 계란을 풀어 익힌다."
+          "evidenceNote": "원본 설명 전체: 육수4L+보충1L, 무100g·양파50g·대파50g·다시마7g·멸치15g·건새우10g·마늘2큰술·어묵육수240ml. 소면100g·계란1·호박35g·깨, 소면2분30초 삶고 헹구기, 중약불 육수15분 후 물 보충/어묵육수, 면 토렴, 육수2.5컵에 호박·계란, 불 끄고 면 위 붓기."
         }
       ],
-      "handling": "박막례 1인 원본 2배. 하루한끼식 양념장에 쓰는 마늘은 별도 1큰술; 선택 시 총 2큰술. 국간장과 액젓은 택1. 아하식은 대용량 육수 5L의 2/5 환산으로 무40g·양파20g·파20g·다시마2.8g·멸치6g·건새우4g·마늘0.8큰술·어묵육수96ml 사용, 기본 육수 대신 선택. 면200g에 호박70g·달걀2개. 두 육수 혼합하지 않으며 삶는 물은 넉넉히 준비."
+      "handling": "양파껍질은 깨끗하게 씻은 것만 사용한다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 원작 멸치/건표고/껍질/다시마 1인량×2. TOP2 지단·호박 고명, TOP3 무·건새우·토렴. 별도 대량 양념장과 어묵육수 제외. / 이전 편집 기록: 박막례 1인 원본 2배. 하루한끼식 양념장에 쓰는 마늘은 별도 1큰술; 선택 시 총 2큰술. 국간장과 액젓은 택1. 아하식은 대용량 육수 5L의 2/5 환산으로 무40g·양파20g·파20g·다시마2.8g·멸치6g·건새우4g·마늘0.8큰술·어묵육수96ml 사용, 기본 육수 대신 선택. 면200g에 호박70g·달걀2개. 두 육수 혼합하지 않으며 삶는 물은 넉넉히 준비.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "jeyuk": {
     "status": "recipe_ready",
@@ -7807,7 +7418,7 @@
   },
   "kimchi-jjim": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "돼지고기와 신김치를 자박하게 푹 찌는 김치찜",
     "rankingMethod": "2027-01-01 직접 원본 메타데이터 조회수, 동형 확인 후보 중 내림차순. 전체 유튜브 전수순위 아님.",
     "sources": [
@@ -7870,8 +7481,7 @@
             "id": "pork",
             "name": "돼지고기 앞다리살",
             "quantity": 500,
-            "unit": "g",
-            "usage": "목살 대체 가능"
+            "unit": "g"
           },
           {
             "id": "kimchi",
@@ -7898,20 +7508,13 @@
             "unit": "g"
           },
           {
-            "id": "tofu",
-            "name": "두부",
-            "quantity": 0.5,
-            "unit": "모",
-            "evidenceNote": "원작 적당량, 3인 선택 시작값",
-            "optional": true
-          },
-          {
             "id": "potato",
             "name": "감자",
             "quantity": 1,
             "unit": "개",
             "evidenceNote": "원작 적당량, 3인 선택 시작값",
-            "optional": true
+            "optional": true,
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -7931,8 +7534,7 @@
             "id": "soupsoy",
             "name": "국간장",
             "quantity": 10,
-            "unit": "g",
-            "usage": "진간장 대체 가능"
+            "unit": "g"
           },
           {
             "id": "doenjang",
@@ -7958,149 +7560,64 @@
             "quantity": null,
             "unit": "",
             "amountText": "약간",
-            "usage": "마지막 간 맞추기"
+            "optional": true
           },
           {
             "id": "juice",
             "name": "김칫국물",
             "quantity": 100,
             "unit": "ml",
-            "sourceRank": 2,
             "evidenceNote": "원작 1컵; 3인 편집 시작값",
             "optional": true,
-            "usage": "물 일부 대신"
-          },
-          {
-            "id": "mirin",
-            "name": "맛술",
-            "quantity": 30,
-            "unit": "ml",
-            "evidenceNote": "원작 1/2컵; 3인 선택 시작량",
-            "optional": true
+            "sourceRank": 2
           },
           {
             "id": "perilla",
             "name": "들기름",
             "quantity": 1,
             "unit": "큰술",
-            "sourceRank": 2,
             "evidenceNote": "원작 2큰술; 3인 선택 시작량",
-            "optional": true
-          },
-          {
-            "id": "oil",
-            "name": "식용유",
-            "quantity": 0.5,
-            "unit": "큰술",
-            "evidenceNote": "원작 1큰술; 3인 선택 시작량",
-            "optional": true
-          },
-          {
-            "id": "anchovy",
-            "name": "멸치다시다",
-            "quantity": 0.5,
-            "unit": "작은술",
-            "sourceRank": 2,
-            "evidenceNote": "원작 1큰술; 염도 고려 소량 시작값",
             "optional": true,
-            "usage": "국간장 일부 대신"
-          },
-          {
-            "id": "gochujang",
-            "name": "고추장",
-            "quantity": 1,
-            "unit": "큰술",
-            "sourceRank": 3,
-            "evidenceNote": "원작 2숟가락; 3인 선택 시작량",
-            "optional": true
-          },
-          {
-            "id": "chickenstock",
-            "name": "치킨스톡",
-            "quantity": 0.5,
-            "unit": "작은술",
-            "sourceRank": 3,
-            "evidenceNote": "원작 1/2숟가락; 염도 고려 소량 시작값",
-            "optional": true,
-            "usage": "멸치다시다·국간장 일부 대신"
-          },
-          {
-            "id": "sesame",
-            "name": "통깨",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "evidenceNote": "원작 마무리 고명",
-            "optional": true
+            "sourceRank": 2
           }
         ]
       },
       "steps": [
         {
-          "text": "고기는 주먹 크기, 양파는 굵게 채 썬다. 대파는 송송, 청양고추는 도톰하게 썬다."
+          "text": "고기는 큼직하게 썰고 양파·대파·청양고추를 손질한다."
         },
         {
-          "text": "냄비에 신김치 절반을 깔고 고기를 올린 뒤 남은 김치로 덮는다. 양파·대파·고추를 얹는다."
+          "text": "냄비에 신김치 절반을 깔고 고기를 올린 뒤 나머지 김치와 채소를 얹는다."
         },
         {
-          "text": "황설탕·국간장·된장·마늘·고춧가루를 물에 섞어 붓는다."
+          "text": "물에 설탕·국간장·된장·마늘·고춧가루를 섞어 붓는다."
         },
         {
-          "text": "더 진하게 하려면 물 일부 대신 김칫국물과 맛술·들기름·식용유를 섞어 붓고, 다시다를 국간장 일부 대신 넣는다.",
-          "sourceRank": 2,
-          "evidenceNote": "원작 들기름 양념",
-          "optional": true
+          "text": "센불로 끓인 뒤 중약불로 줄여 뚜껑을 덮고 약 90분 익힌다. 물이 부족하면 보충한다."
         },
         {
-          "text": "매운 맛은 고추장을 넣고, 치킨스톡은 다시다나 국간장 일부 대신 쓴다.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 매운 목살 양념",
-          "optional": true
-        },
-        {
-          "text": "센불에서 끓으면 중약불로 줄여 뚜껑을 덮고 약 90분 푹 익힌다. 국물이 부족하면 물을 조금씩 보충한다."
-        },
-        {
-          "text": "감자는 2~3cm로 잘라 마지막 15~20분에 넣는다.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 졸인 뒤 감자 추가",
-          "optional": true
-        },
-        {
-          "text": "고기 중심 75℃ 1분 이상, 김치 줄기와 고기가 부드러운지 확인한다. 맛을 보고 식초는 필요한 만큼 넣는다."
-        },
-        {
-          "text": "두부를 1cm로 썰어 마지막 1분 데운다.",
-          "sourceRank": 2,
-          "evidenceNote": "원작 두부·파 마무리",
-          "optional": true
-        },
-        {
-          "text": "통깨를 뿌린다.",
-          "evidenceNote": "원작 통깨 마무리",
-          "optional": true
+          "text": "고기가 속까지 익고 부드러우면 간을 본다. 신맛이 부족하면 식초를 조금 넣는다."
         }
       ],
       "tipPoints": [
         {
-          "text": "김치로 고기를 덮고 중약불에서 푹 익히기."
-        },
-        {
-          "text": "김칫국물과 들기름으로 진한 풍미 더하기.",
+          "text": "김칫국물과 들기름을 넣어 조리면 감칠맛과 고소함이 살아난다.",
           "sourceRank": 2,
-          "evidenceNote": "원작 양념",
-          "optional": true
+          "evidenceNote": "원본 연결 상세 4인분: 목살500g, 김치2쪽, 양파·두부·파 적당량, 김칫국물1컵 물1컵 맛술1/2컵, 멸치다시다1T 마늘2T 간장2T 고춧가루3T 들기름2T 식용유1T 설탕1T. 00:12 김치 위에 목살·양파, 00:26 양념, 00:43 약불30분, 두부·파1분."
         },
         {
-          "text": "감자는 마지막 15~20분에 넣어 부서지지 않게.",
+          "text": "감자를 마지막 15~20분에 넣어 국물에 익히면 든든하다.",
           "sourceRank": 3,
-          "evidenceNote": "원작 감자 후반",
-          "optional": true
+          "evidenceNote": "원본 설명: 목살600g, 김치2컵, 감자·청양고추, 물 고기 2/3 잠길 만큼, 고추장2숟가락, 진간장1, 설탕1, 고춧가루1, 마늘1, 치킨스톡1/2, 통깨. 국물 절반 졸인 뒤 감자·청양 추가 후 뚜껑 덮어 익힘. 연결 상세 20~25분 후 15~20분."
         }
       ],
-      "handling": "원본 TOP1 인분 미표기, 3인 고기500g 기준 반배 환산. 목살은 선택 대체. 양념 대체품은 동시에 넣지 말고 간을 보며 조절한다. 남은 김치찜은 식혀 소분 냉장하고 다시 충분히 가열한다."
+      "handling": "고기 중심이 75℃에서 1분 이상 익도록 확인한다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 원본 전지·김치·채소·양념 1/2, 식초 기호 선택. TOP2 국물/들기름 TOP3 감자. 나머지 두부/추가 소스 등 과잉 선택 제외. / 이전 편집 기록: 원본 TOP1 인분 미표기, 3인 고기500g 기준 반배 환산. 목살은 선택 대체. 양념 대체품은 동시에 넣지 말고 간을 보며 조절한다. 남은 김치찜은 식혀 소분 냉장하고 다시 충분히 가열한다.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "kkanpunggi": {
     "status": "recipe_ready",
@@ -10835,7 +10352,7 @@
   },
   "sogogi-muguk": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "무 단맛 맑은 소고기무국",
     "rankingMethod": "2027-01-01 원본 영상 페이지 직접 메타데이터 조회수, 확인 가능한 기존 후보 3개 비교(전 유튜브 전수 순위 아님). 실제 재생 미확인.",
     "sources": [
@@ -10895,8 +10412,7 @@
             "id": "beef",
             "name": "소양지",
             "quantity": 150,
-            "unit": "g",
-            "usage": "목심 국거리로 대체 가능"
+            "unit": "g"
           },
           {
             "id": "radish",
@@ -10928,8 +10444,8 @@
             "quantity": 6,
             "unit": "g",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "킴서울 다시마 단시간 우림"
+            "evidenceNote": "킴서울 다시마 단시간 우림",
+            "sourceRank": 2
           }
         ],
         "sauce": [
@@ -10959,17 +10475,15 @@
           },
           {
             "id": "fish",
-            "name": "멸치액젓 또는 참치액",
+            "name": "멸치액젓",
             "quantity": 20,
-            "unit": "g",
-            "usage": "둘 중 하나만, 절반부터 간 확인"
+            "unit": "g"
           },
           {
             "id": "salt",
-            "name": "꽃소금 또는 천일염",
+            "name": "꽃소금",
             "quantity": 5,
-            "unit": "g",
-            "usage": "부족할 때만; 선택 데침용 천일염은 3인 기준 ¾큰술 별도(인분 비례)"
+            "unit": "g"
           },
           {
             "id": "pepper",
@@ -10977,66 +10491,45 @@
             "quantity": null,
             "unit": "약간",
             "amountText": "약간"
-          },
-          {
-            "id": "yeondoo",
-            "name": "연두 국물용",
-            "quantity": null,
-            "unit": "",
-            "amountText": "조금",
-            "optional": true,
-            "usage": "액젓 일부 대신",
-            "sourceRank": 3,
-            "evidenceNote": "원본 설명 끝 선택"
           }
         ]
       },
       "steps": [
         {
-          "text": "무는 사방 3cm로 얇게, 양파는 채 썰고 파는 송송 썰어요. 소고기는 핏기 닦고 한입 크기로 썰어요."
+          "text": "소고기와 무를 먹기 좋게 썰고 양파·대파를 썬다."
         },
         {
-          "text": "기본: 중불에 참기름·식용유, 고기 2~3분 볶고 무를 넣어 2~3분 더 볶아요."
+          "text": "냄비에 참기름·식용유를 두르고 소고기를 중불에 볶는다."
         },
         {
-          "text": "선택 맑은 국법: 볶는 대신 소금물(별도 준비)에 고기를 10초 데쳐 물은 버려요. 냄비에 물의 반·무를 중불 5분, 남은 물과 고기를 넣어요.",
-          "sourceRank": 3,
-          "evidenceNote": "비룡 10초 데치기, 물 2회 분할",
-          "optional": true
+          "text": "고기 겉이 익으면 무를 넣고 2~3분 볶는다."
         },
         {
-          "text": "계량한 물(선택법은 이미 넣었으니 추가하지 않음)에 마늘·국간장·액젓 일부를 넣고 중불 약 20분 끓여요."
+          "text": "물·마늘·국간장·멸치액젓을 넣고 끓여 중불 20분 익힌다."
         },
         {
-          "text": "선택 다시마는 끓기 시작할 때 넣어 10분 이내 건져요.",
-          "sourceRank": 2,
-          "evidenceNote": "킴서울 다시마 10분",
-          "optional": true
-        },
-        {
-          "text": "무가 투명하고 고기가 부드러워지면 양파 3~5분, 파·후추 1분 끓여요. 소금은 부족할 때만; 거품·기름은 걷어요."
+          "text": "고기와 무가 부드러워지면 양파를 넣고 한소끔 끓인다. 대파·소금·후추로 마무리한다."
         }
       ],
       "tipPoints": [
         {
-          "text": "고기를 먼저 볶고 무를 볶은 뒤 물을 부어 깊은 맛을 내요."
-        },
-        {
-          "text": "다시마를 끓기 시작할 때 넣고 10분 안에 건져요.",
+          "text": "다시마를 국물에 10분 우렸다 건지면 감칠맛이 진해진다.",
           "sourceRank": 2,
-          "evidenceNote": "원작 10분 우림",
-          "optional": true
+          "evidenceNote": "원영상 연결 4인: 목심600g, 물2.5L, 무 반개, 다시마10g, 국간장2T, 참치액2T, 마늘1T, 소금0.3T, 후추0.3t, 대파1대; 고기 물에 30분 핏물 제거, 한번 끓여 거품 걷고 무·다시마 넣어 10분 우림, 중불20분 후 중약불10분, 파 1분. 기본 고기량·물량 유지, 목심 및 참치액은 대체, 다시마 6g."
         },
         {
-          "text": "맑은 국은 고기를 데쳐 건지고 무부터 물 절반으로 우린 뒤 남은 물을 붓는 대체법.",
+          "text": "고기를 끓는 물에 10초 데쳐 건진 뒤 사용하면 국물이 깔끔해진다.",
           "sourceRank": 3,
-          "evidenceNote": "원작 데침·물 분할",
-          "optional": true
+          "evidenceNote": "직접 설명과 연결 레시피: 국거리500g(연결 페이지), 무 반개, 대파2대, 마늘2T(영상 설명), 국간장3T, 참기름1T, 천일염1~2T, 후추0.5T, 물2L, 전처리 천일염1T. 10초 데쳐 폐기, 물 절반에 무 5분 후 남은 물·고기, 양념·파·마늘·참기름, 무 반투명까지 약5분. 연두 조금 선택. 데치기·물 두 번은 택1 대체 조리, 기본 소금은 꽃소금 기준만 유지."
         }
       ],
-      "handling": "기본 볶기 유지. 선택 맑은 국은 볶는 대신 데침·물 두 번 조리, 참기름은 마지막에 조금만 쓰고 식용유는 생략. 액젓은 멸치/참치 택1, 연두는 일부 대신. 데친 물·소금은 폐기. 목심은 필요하면 냉장 물에 30분 담갔다 헹궈 물기 빼고 쓰며 고기가 질기면 중약불로 더 익혀요."
+      "handling": "국간장·액젓을 먼저 넣고 소금은 간을 본 후 추가한다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 백종원 공식 재료 그대로. TOP2 다시마·TOP3 데치기. 대체 액젓, 연두 제외. / 이전 편집 기록: 기본 볶기 유지. 선택 맑은 국은 볶는 대신 데침·물 두 번 조리, 참기름은 마지막에 조금만 쓰고 식용유는 생략. 액젓은 멸치/참치 택1, 연두는 일부 대신. 데친 물·소금은 폐기. 목심은 필요하면 냉장 물에 30분 담갔다 헹궈 물기 빼고 쓰며 고기가 질기면 중약불로 더 익혀요.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "sundubu-jjigae": {
     "status": "recipe_ready",
@@ -12208,7 +11701,7 @@
   },
   "bibim-naengmyeon": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "style": "살얼음 육수 비빔냉면",
     "rankingMethod": "2027-01-01 확인한 동일 요리 후보의 실제 원본 watch 영상 조회수 비교. 모든 유튜브 전수 순위가 아님. 원본 설명 및 영상 연결 레시피를 검토했고 실제 재생은 미확인.",
@@ -12306,16 +11799,7 @@
             "id": "water",
             "name": "물",
             "quantity": 3,
-            "unit": "컵",
-            "usage": "농축육수 2컵+배 담금 1컵; 삶기·헹굼 물 별도 넉넉히"
-          },
-          {
-            "id": "pickled-radish",
-            "name": "무쌈 또는 무초절임",
-            "quantity": 5,
-            "unit": "장",
-            "optional": true,
-            "usage": "선택 고명"
+            "unit": "컵"
           }
         ],
         "sauce": [
@@ -12371,8 +11855,7 @@
             "id": "salt",
             "name": "소금",
             "quantity": 1,
-            "unit": "작은술",
-            "usage": "양념용; 오이절임 선택 시 원본 소금 1/2큰술 별도"
+            "unit": "작은술"
           },
           {
             "id": "rice-syrup",
@@ -12396,8 +11879,7 @@
             "id": "sugar",
             "name": "설탕",
             "quantity": 4,
-            "unit": "작은술",
-            "usage": "양념 3작은술+배 담금 1작은술"
+            "unit": "작은술"
           },
           {
             "id": "orange",
@@ -12405,9 +11887,8 @@
             "quantity": 0.5,
             "unit": "개",
             "optional": true,
-            "usage": "식초 일부 대체; 즙 내어 조금씩",
-            "sourceRank": 2,
-            "evidenceNote": "뚝딱 원본 오렌지 반 개즙"
+            "evidenceNote": "뚝딱 원본 오렌지 반 개즙",
+            "sourceRank": 2
           },
           {
             "id": "honey",
@@ -12415,20 +11896,8 @@
             "quantity": 1,
             "unit": "큰술",
             "optional": true,
-            "usage": "조청 일부 대신",
-            "sourceRank": 2,
-            "evidenceNote": "뚝딱 원본 꿀 1큰술"
-          },
-          {
-            "id": "sand-eel",
-            "name": "까나리액젓",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "간 보며 소량",
-            "usage": "간장·소금 일부 대신",
-            "sourceRank": 2,
-            "evidenceNote": "뚝딱 조리법에 액젓 명시, 원본 양 미기재"
+            "evidenceNote": "뚝딱 원본 꿀 1큰술",
+            "sourceRank": 2
           },
           {
             "id": "apple",
@@ -12436,9 +11905,8 @@
             "quantity": 0.25,
             "unit": "개",
             "optional": true,
-            "usage": "갈아 넣는 배 일부 대체",
-            "sourceRank": 3,
-            "evidenceNote": "오래된 식탁 원본 사과 1/4개"
+            "evidenceNote": "오래된 식탁 원본 사과 1/4개",
+            "sourceRank": 3
           },
           {
             "id": "soda",
@@ -12446,81 +11914,50 @@
             "quantity": 50,
             "unit": "ml",
             "optional": true,
-            "usage": "단맛 조절, 조청 일부 줄이기",
-            "sourceRank": 3,
-            "evidenceNote": "오래된 식탁 원본 사이다 50ml"
-          },
-          {
-            "id": "mustard",
-            "name": "연겨자",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "조금",
-            "usage": "뚝딱 기호량; 오래된 식탁 1큰술"
-          },
-          {
-            "id": "cornsyrup",
-            "name": "물엿",
-            "quantity": 2,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "조청 일부 대신"
+            "evidenceNote": "오래된 식탁 원본 사이다 50ml",
+            "sourceRank": 3
           }
         ]
       },
       "steps": [
         {
-          "text": "농축육수에 물 2컵을 풀어 2~3시간 얼린다. 급하면 물 1컵과 얼음 10~12개를 넣는다."
+          "text": "냉면 육수에 물 2컵을 섞어 2~3시간 얼린다."
         },
         {
-          "text": "배 반 개는 채 썰어 설탕 1작은술 푼 물 1컵에 담근다. 오이도 채 썬다."
+          "text": "배 반은 채 썰어 설탕 일부를 푼 물 1컵에 담그고 오이도 채 썬다."
         },
         {
-          "text": "남은 배와 마늘·생강·양파·쪽파, 고춧가루·고추장·진간장·소금·설탕 3작은술·조청·식초·참기름을 갈아 차갑게 둔다."
+          "text": "남은 배·마늘·생강·양파·쪽파·고춧가루·고추장·간장·소금·남은 설탕·조청·식초·참기름을 갈아 차갑게 둔다."
         },
         {
-          "text": "꿀은 조청 일부, 오렌지즙은 식초 일부, 까나리액젓은 간장·소금 일부 대신 쓰고 1시간 냉장 숙성한다.",
-          "sourceRank": 2,
-          "evidenceNote": "뚝딱 원본 꿀·오렌지즙·까나리액젓 및 숙성 과정",
-          "optional": true
+          "text": "냉면은 포장 시간대로 삶고 찬물에 전분을 씻은 뒤 얼음물에 헹군다."
         },
         {
-          "text": "사과를 배 일부 대신 갈고 사이다를 넣을 땐 조청을 줄인다. 오이는 소금으로 20분 절여 물기를 짜도 된다.",
-          "sourceRank": 3,
-          "evidenceNote": "오래된 식탁 원본 사이다·사과 및 오이 절임",
-          "optional": true
-        },
-        {
-          "text": "면은 끓는 물에 3~5분 또는 포장 시간대로 삶는다. 찬물에 비벼 전분을 씻고 얼음물에 마지막으로 헹군다."
-        },
-        {
-          "text": "면에 살얼음 육수와 양념을 조금씩 담고 배·오이·달걀·갈은 볶은깨를 올린다. 무쌈 또는 무초절임은 선택 고명이다."
+          "text": "면에 살얼음 육수와 양념을 담고 배·오이·달걀·갈은 깨를 올린다."
         }
       ],
       "tipPoints": [
         {
-          "text": "면의 전분을 충분히 씻고 마지막 얼음물로 식힌다."
-        },
-        {
-          "text": "오렌지즙과 1시간 냉장 숙성으로 상큼한 양념을 만든다.",
+          "text": "오렌지즙과 꿀을 조금 넣고 양념을 냉장 1시간 숙성한다. 단맛과 신맛은 간을 보며 조절한다.",
           "sourceRank": 2,
-          "evidenceNote": "뚝딱 원본 오렌지·숙성",
-          "optional": true
+          "evidenceNote": "원본 고운 고춧가루3큰술·마늘2큰술·고추장1큰술·배즙1큰술·통깨2큰술·양파즙1큰술·꿀1큰술·설탕2큰술·진간장3큰술·냉면1팩·육수1팩·오렌지반개·오이반개·연겨자·배1/4. 단계에 식초 및 까나리액젓 추가(계량 없음), 양념 냉장 1시간, 면 삶고 얼음물 헹굼, 무초절임 고명, 양념 3숟가락 넣고 취향 식초."
         },
         {
-          "text": "사이다와 사과로 양념의 단맛을 더하거나 오이를 절인다.",
+          "text": "사과를 갈고 사이다를 조금 넣으면 상큼하다. 조청을 줄여 단맛을 맞춘다.",
           "sourceRank": 3,
-          "evidenceNote": "오래된 식탁 원본",
-          "optional": true
+          "evidenceNote": "원본 설명 1인분 면1인분, 오이반개, 무쌈5장, 달걀1개. 양념 양파1/3·마늘3·사과1/4·고춧가루1/2컵·고추장2·양조간장3·식초3·물엿2·비정제설탕2큰술·사이다50ml·연겨자1큰술·육수 약간; 오이 소금1/2큰술 20분 절임; 면 30~40초 삶고 전분 씻기. 기본 양념 재료 중복이며 사과·사이다·오이절임·무쌈 추가 가능."
         }
       ],
-      "handling": "육수 냉동 2~3시간, 선택 양념 숙성 1시간은 조리시간 별도. 금은동(46,202회)은 주재료와 양념 목록은 있지만 전체 조리순서 확인 부족으로 제외. 오래된 식탁 원본의 비정제설탕·양조간장·물엿은 기본 설탕·간장·조청과 대체 가능하고, 뚝딱 배즙·양파즙은 갈아 넣는 배·양파와 중복이므로 따로 더하지 않는다. 구운 깨와 통깨는 동일 재료로 합산. 선택 오이 절임만 할 때 소금 1/2큰술을 넣고 20분 뒤 짜낸다."
-    }
+      "handling": "냉면 농축육수는 제품에 따라 물 분량을 조절한다."
+    },
+    "auditNotes": "TOP1 망치 공식 2인 원본 검색 재확인. 원본 컵은 US cup 기준 기존 표기 유지; 기본 2+1 물 분배, 선택 급속 육수 생략. TOP2 오렌지 꿀 숙성, TOP3 사과 사이다. 기타 조미료 제외. / 이전 편집 기록: 육수 냉동 2~3시간, 선택 양념 숙성 1시간은 조리시간 별도. 금은동(46,202회)은 주재료와 양념 목록은 있지만 전체 조리순서 확인 부족으로 제외. 오래된 식탁 원본의 비정제설탕·양조간장·물엿은 기본 설탕·간장·조청과 대체 가능하고, 뚝딱 배즙·양파즙은 갈아 넣는 배·양파와 중복이므로 따로 더하지 않는다. 구운 깨와 통깨는 동일 재료로 합산. 선택 오이 절임만 할 때 소금 1/2큰술을 넣고 20분 뒤 짜낸다.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "bibimbap": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-29",
+    "reviewedAt": "2027-01-02",
     "style": "나물 다섯 색 고추장 비빔밥",
     "rankingMethod": "2026-12-29 확인한 동일 조리 형태의 원본 연결 조회수 스냅샷 비교. 레시피오 표시 근사치는 반올림 숫자로 저장했으며 전체 유튜브 순위나 실시간 수치가 아님. 12/29 직접 원본 메타가 있을 때 별도 최신 조회수 및 재생 가능 표기만 추가; 실제 재생 미확인.",
     "sources": [
@@ -12633,9 +12070,8 @@
           {
             "id": "garlic",
             "name": "다진 마늘",
-            "quantity": 2,
-            "unit": "작은술",
-            "usage": "나물용"
+            "quantity": 3.5,
+            "unit": "작은술"
           },
           {
             "id": "salt",
@@ -12653,16 +12089,14 @@
           {
             "id": "vegesoil",
             "name": "참기름",
-            "quantity": 2,
-            "unit": "큰술",
-            "usage": "나물과 고명용"
+            "quantity": 7,
+            "unit": "작은술"
           },
           {
             "id": "sesame",
             "name": "깨",
-            "quantity": 2,
-            "unit": "작은술",
-            "usage": "나물과 고명용"
+            "quantity": 2.5,
+            "unit": "작은술"
           }
         ],
         "sauce": [
@@ -12685,93 +12119,52 @@
             "unit": "큰술"
           },
           {
-            "id": "meatgarlic",
-            "name": "다진 마늘",
-            "quantity": 0.5,
-            "unit": "큰술",
-            "usage": "고기용"
-          },
-          {
-            "id": "meatoil",
-            "name": "참기름",
-            "quantity": 1,
-            "unit": "작은술",
-            "usage": "고기용"
-          },
-          {
-            "id": "meatsesame",
-            "name": "깨",
-            "quantity": 0.5,
-            "unit": "작은술",
-            "usage": "고기용"
-          },
-          {
             "id": "rice-syrup",
             "name": "쌀조청",
             "quantity": 2,
             "unit": "작은술",
-            "sourceRank": 3,
             "evidenceNote": "원작 조청, 각 그릇 1작은술 편집",
-            "optional": true
-          },
-          {
-            "id": "perillaoil",
-            "name": "들기름",
-            "quantity": 2,
-            "unit": "큰술",
-            "sourceRank": 3,
-            "evidenceNote": "원작 들기름, 나물/고명의 참기름 대체",
-            "optional": true
+            "optional": true,
+            "sourceRank": 3
           }
         ]
       },
       "steps": [
         {
-          "text": "콩나물은 씻어 콩나물이 익을 정도의 물과 소금을 조금 넣고 뚜껑을 덮어 익힌 뒤 건져 다진 마늘·참기름을 소량 넣어 무친다. 남은 물은 국으로 활용할 수 있다."
+          "text": "콩나물은 소금물에 익혀 마늘·참기름을 조금 넣어 무친다."
         },
         {
-          "text": "시금치는 30~60초 데쳐 식히고 물기를 짜서 마늘·참기름·깨·소금을 조금 섞는다."
+          "text": "데친 시금치는 물기를 짜서 마늘·참기름·깨·소금으로 무친다."
         },
         {
-          "text": "당근과 애호박을 채 썰어 각각 소금을 조금 뿌리고 5~10분 뒤 물기를 뺀다. 파프리카도 채 썬다. 팬에 기름을 조금씩 두르고 당근 1분, 파프리카 30초, 애호박은 마늘·대파와 1분씩 따로 볶는다."
+          "text": "당근·애호박·파프리카를 채 썰어 기름에 각각 볶는다. 애호박은 대파·마늘을 넣는다."
         },
         {
-          "text": "소고기를 간장, 꿀, 고기용 다진 마늘과 참기름, 깨에 버무려 냉장 20분 재운다.",
-          "sourceRank": 2,
-          "evidenceNote": "원작 20분 고기 밑간"
+          "text": "소고기는 간장·꿀·남겨 둔 마늘·참기름·깨 일부로 밑간하고 중강불 3~5분 볶아 완전히 익힌다."
         },
         {
-          "text": "고기를 중강불에 3~5분 충분히 익히고 달걀도 흰자와 노른자가 굳게 프라이한다."
-        },
-        {
-          "text": "밥에 다섯 나물·고기·달걀과 고추장, 참기름·깨를 담아 비빈다."
-        },
-        {
-          "text": "고추장에 선택 조청을 조금씩 섞거나 나물과 고명에 참기름 대신 들기름을 사용한다. 두 기름을 모두 넣지 않는다.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 조청·들기름",
-          "optional": true
+          "text": "달걀을 충분히 익혀 프라이하고 밥 위에 채소·고기와 올린다. 고추장·참기름·깨로 비빈다."
         }
       ],
       "tipPoints": [
         {
-          "text": "나물별로 물기를 제거해 따로 익힌 뒤 고추장은 먹을 때 간을 맞춘다."
-        },
-        {
-          "text": "소고기 20분 재워 풍미를 살린다.",
+          "text": "고기를 양념한 뒤 냉장고에서 20분 재우면 맛이 고르게 밴다.",
           "sourceRank": 2,
-          "evidenceNote": "원작"
+          "evidenceNote": "원작 설명 쇠고기 20분 밑간. 마요네즈 소스는 기존과 상충."
         },
         {
-          "text": "조청을 고추장에 섞고 들기름은 참기름 대신 선택한다.",
+          "text": "고추장에 쌀조청을 조금 섞으면 매운맛이 부드러워진다.",
           "sourceRank": 3,
-          "evidenceNote": "원작",
-          "optional": true
+          "evidenceNote": "원작 고추장에 조청, 들기름 사용."
         }
       ],
-      "handling": ""
+      "handling": "채소를 각각 볶아서 색과 식감을 살린다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 망치 공식 일반 빠른 비빔밥 반량, 공식 페이지 검색 재확인. 기본 나물/고기용 참기름·깨·마늘의 정확한 양을 각각 합산하여 한 줄만 표시, 나누어 사용, 생고기 대신 충분히 익힘. TOP2 20분 밑간, TOP3 조청; 대체 들기름 제외. / 이전 편집 기록: ",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "biji-jjigae": {
     "status": "recipe_ready",
@@ -13961,7 +13354,7 @@
   },
   "cheonggukjang": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "style": "구수한 고기 김치 청국장찌개",
     "rankingMethod": "2027-01-01 유튜브 원본 공개 videoDetails.viewCount 정수 확인. 비교한 고기 청국장찌개 후보 중 내림차순, 유튜브 전체 전수 순위 아님. 기존 바지락 청국장은 다른 국물 유형이라 제외.",
@@ -14022,8 +13415,7 @@
             "id": "beef",
             "name": "다진 소고기",
             "quantity": 105,
-            "unit": "g",
-            "usage": "돼지 다짐육으로 대체 가능"
+            "unit": "g"
           },
           {
             "id": "kimchi",
@@ -14074,47 +13466,13 @@
             "unit": "ml"
           },
           {
-            "id": "pork",
-            "name": "다진 돼지고기",
-            "quantity": 105,
-            "unit": "g",
-            "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "원작 돼지 다짐육; 기본 소고기와 동량 대체",
-            "usage": "소고기 대신"
-          },
-          {
-            "id": "redpepper",
-            "name": "홍고추",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "조금"
-          },
-          {
             "id": "shiitake",
             "name": "표고버섯",
             "quantity": 1.5,
             "unit": "개",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "원작 고기와 표고 볶기"
-          },
-          {
-            "id": "zucchini",
-            "name": "애호박",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "조금"
-          },
-          {
-            "id": "enoki",
-            "name": "팽이버섯",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "amountText": "조금"
+            "evidenceNote": "원작 고기와 표고 볶기",
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -14122,8 +13480,7 @@
             "id": "oil",
             "name": "식용유",
             "quantity": 2,
-            "unit": "큰술",
-            "usage": "원작 스푼 10ml 환산"
+            "unit": "큰술"
           },
           {
             "id": "garlic",
@@ -14143,19 +13500,8 @@
             "quantity": 1,
             "unit": "작은술",
             "optional": true,
-            "sourceRank": 2,
             "evidenceNote": "원작 들기름에 고기 볶기",
-            "usage": "식용유 일부 대신"
-          },
-          {
-            "id": "sesameoil",
-            "name": "참기름",
-            "quantity": 1.5,
-            "unit": "큰술",
-            "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "원작 참기름으로 고기·표고 볶기",
-            "usage": "식용유 일부 대신"
+            "sourceRank": 2
           },
           {
             "id": "doenjang",
@@ -14163,106 +13509,46 @@
             "quantity": 1.5,
             "unit": "큰술",
             "optional": true,
-            "sourceRank": 3,
             "evidenceNote": "원작 된장·고춧가루와 고기를 먼저 볶음",
-            "usage": "청국장이 짜면 줄이거나 생략"
-          },
-          {
-            "id": "fishsauce",
-            "name": "멸치액젓",
-            "quantity": 0.5,
-            "unit": "작은술",
-            "optional": true,
-            "usage": "마지막 간 조절, 짜면 생략"
-          },
-          {
-            "id": "soupsauce",
-            "name": "국간장",
-            "quantity": 0.5,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "액젓 대신 부족한 간 조절"
-          },
-          {
-            "id": "beefdashida",
-            "name": "쇠고기다시다",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "usage": "멸치다시다와 택1, 짜면 생략",
-            "amountText": "2꼬집"
-          },
-          {
-            "id": "anchovydashida",
-            "name": "멸치다시다",
-            "quantity": null,
-            "unit": "",
-            "optional": true,
-            "usage": "쇠고기다시다와 택1, 짜면 생략",
-            "amountText": "조금"
+            "sourceRank": 3
           }
         ]
       },
       "steps": [
         {
-          "text": "김치를 잘게 썬다. 무는 2~3mm, 양파·두부는 한입 크기, 고추와 대파는 송송 썬다."
+          "text": "김치·무·양파·두부를 썰고 고추와 대파는 송송 썬다."
         },
         {
-          "text": "식용유를 두르고 중불에 다진 소고기를 2~3분 볶는다. 덩어리를 풀고 붉은색이 없어지면 김치를 1~2분 더 볶는다."
+          "text": "식용유에 다진 소고기를 중불 2~3분 볶고 김치를 넣어 1~2분 더 볶는다."
         },
         {
-          "text": "돼지고기로 바꾸면 식용유 일부 대신 들기름을 써 고소하게 볶는다.",
-          "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "김대석 2:18"
+          "text": "쌀뜨물·무·양파·청양고추·마늘·고춧가루를 넣고 끓인다."
         },
         {
-          "text": "표고와 참기름을 선택하면 고기와 같이 약불로 볶고, 된장·준비한 고춧가루를 넣어 1~2분 더 볶는다.",
-          "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "뚝딱 00:08~00:16, 고춧가루 중복 투입 금지"
+          "text": "중불로 5분 이상 끓여 무가 익으면 청국장을 풀고 두부를 넣어 1~2분 더 익힌다."
         },
         {
-          "text": "쌀뜨물을 붓고 센불로 올린다. 무·양파·청양고추·마늘·고춧가루를 넣고 끓으면 중불 5분, 무가 익을 때까지 끓인다. 앞서 고춧가루를 볶았다면 더 넣지 않는다."
-        },
-        {
-          "text": "진한 국물은 무·양파·고추·마늘 일부를 준비한 쌀뜨물 일부와 갈아 붓는다. 물을 추가하지 말고 바닥을 저어 끓인다.",
-          "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "뚝딱 00:20~00:28; 물과 무·양파 중복 없이 기존 분량 응용"
-        },
-        {
-          "text": "청국장을 넣어 풀고 두부를 넣어 중불 1~2분 더 끓인다. 고기 중심 75℃ 1분 이상 충분히 가열한다."
-        },
-        {
-          "text": "애호박과 팽이버섯은 선택 시 깨끗이 손질해 두부와 넣고 5~7분 충분히 끓인다.",
-          "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "뚝딱 원작 6~7단계"
-        },
-        {
-          "text": "맛을 보고 국간장 또는 멸치액젓, 다시다 한 종류를 필요한 만큼만 넣는다. 이미 짜면 생략하고 물을 보충한다. 대파와 선택 홍고추를 넣고 한소끔 끓인다."
+          "text": "고기가 속까지 익으면 대파를 넣고 한소끔 끓인다."
         }
       ],
       "tipPoints": [
         {
-          "text": "고기와 신김치를 먼저 볶고, 무가 부드러워진 뒤 청국장을 푼다."
-        },
-        {
-          "text": "돼지 다짐육은 들기름에 볶고 끓으면서 올라오는 거품을 걷는다.",
+          "text": "고기를 볶을 때 들기름을 조금 쓰면 더 고소하다.",
           "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "김대석 2:18~2:49"
+          "evidenceNote": "원본 설명란 2~3인분 재료 전체와 2:18 들기름에 돼지고기 볶기, 2:49 무/쌀뜨물, 3:19 고춧가루/마늘, 3:34 청국장, 4:21 다시다/액젓/고추/두부, 5:03 대파/홍고추."
         },
         {
-          "text": "무·양파·마늘·고추를 일부 갈아 넣어 진한 국물을 만들고, 된장은 고기와 먼저 볶는다.",
+          "text": "표고와 된장을 약불에 볶아 국물에 넣으면 구수한 맛이 난다. 된장은 간을 보며 조절한다.",
           "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "뚝딱 00:16~00:28"
+          "evidenceNote": "원본 연결 2인분, 전체 재료 및 7단계; 참기름, 표고, 된장, 고춧가루를 먼저 볶는 방법/채소+물 갈기/애호박·팽이·국간장·멸치다시다 포함."
         }
       ],
-      "handling": "뜨거운 찌개는 식사 직후 얕은 용기에 옮겨 2시간 내 냉장. 청국장과 김치 염도에 따라 간을 마지막에 맞추고 다시 끓여 먹는다."
-    }
+      "handling": "청국장과 김치의 간이 충분하면 추가 소금이 필요 없다."
+    },
+    "auditNotes": "TOP1 추추 2인 원본 3인 기존 환산, 실제 기본 소고기·김치 볶음. TOP2 들기름 TOP3 표고·된장. 대체 고기와 조미료 과다 선택 제외. / 이전 편집 기록: 뜨거운 찌개는 식사 직후 얕은 용기에 옮겨 2시간 내 냉장. 청국장과 김치 염도에 따라 간을 마지막에 맞추고 다시 끓여 먹는다.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "chicken-mayo": {
     "status": "recipe_ready",
@@ -16417,7 +15703,7 @@
   },
   "gamjachae-bokkeum": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "아삭아삭 감자채볶음",
     "rankingMethod": "2027-01-01 KST YouTube 원본 watch 페이지 직접 videoDetails.viewCount 관찰. 동형 후보 3편 조회수 내림차순(전체 전수 순위 아님). 영상 연속재생 미검증.",
     "sources": [
@@ -16483,8 +15769,7 @@
             "id": "potato",
             "name": "감자",
             "quantity": 2,
-            "unit": "개",
-            "usage": "중간 크기"
+            "unit": "개"
           },
           {
             "id": "carrot",
@@ -16498,8 +15783,7 @@
             "name": "청양고추",
             "quantity": null,
             "unit": "",
-            "amountText": "약간",
-            "optional": true
+            "amountText": "약간"
           },
           {
             "id": "oil",
@@ -16509,26 +15793,17 @@
           },
           {
             "id": "salt",
-            "name": "꽃소금",
+            "name": "절임용 꽃소금",
             "quantity": 1,
-            "unit": "큰술",
-            "usage": "절임용, 씻어 버림"
+            "unit": "큰술"
           },
           {
             "id": "onion",
             "name": "양파",
             "quantity": 0.25,
             "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "blanch-water",
-            "name": "물",
-            "quantity": null,
-            "unit": "",
-            "amountText": "감자가 잠길 만큼",
-            "usage": "데치기 선택",
-            "optional": true
+            "optional": true,
+            "sourceRank": 2
           }
         ],
         "sauce": [
@@ -16541,120 +15816,73 @@
           },
           {
             "id": "salt-finish",
-            "name": "꽃소금",
+            "name": "간맞춤 꽃소금",
             "quantity": null,
             "unit": "",
-            "amountText": "한 꼬집",
-            "optional": true,
-            "usage": "마무리"
+            "amountText": "한 꼬집"
           },
           {
             "id": "vinegar",
             "name": "식초",
             "quantity": 2,
             "unit": "작은술",
-            "sourceRank": 2,
             "evidenceNote": "이연복 감자6개당 식초2T의 1/3",
-            "optional": true
+            "optional": true,
+            "sourceRank": 2
           },
           {
             "id": "garlic",
             "name": "마늘",
             "quantity": 2,
             "unit": "쪽",
-            "sourceRank": 3,
             "evidenceNote": "최주부 감자 1개당 마늘2알, 향 조절 시작량",
             "optional": true,
-            "usage": "다져서, 향 조절"
+            "sourceRank": 3
           },
           {
             "id": "oyster",
             "name": "굴소스",
             "quantity": 1,
             "unit": "작은술",
-            "usage": "마무리 소금 대신",
             "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "최주부 감칠맛; 절임 감자 기준 소량 시작"
-          },
-          {
-            "id": "sesame",
-            "name": "깨",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true
-          },
-          {
-            "id": "sesame-oil",
-            "name": "참기름",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true
+            "evidenceNote": "최주부 감칠맛; 절임 감자 기준 소량 시작",
+            "sourceRank": 3
           }
         ]
       },
       "steps": [
         {
-          "text": "감자 2~3mm 채 썰어 소금에 10분 절이고 헹궈 물기를 빼요. 당근·고추는 얇게 썰어요."
+          "text": "감자를 2~3mm로 채 썰어 꽃소금에 10분 절인 뒤 헹궈 물기를 뺀다."
         },
         {
-          "text": "절이는 대신 물에 10분 담갔다 소금물에 10초 데쳐 찬물에 헹궈도 돼요.",
-          "sourceRank": 2,
-          "evidenceNote": "공식 알토란 설명 10초 데침",
-          "optional": true
+          "text": "당근은 가늘게 채 썰고 청양고추는 씨를 빼서 썬다."
         },
         {
-          "text": "다른 방법: 감자채를 헹군 뒤 채소에 소금을 조금 뿌려 2~3분 두어 볶아도 돼요.",
-          "sourceRank": 3,
-          "evidenceNote": "최주부 짧은 절임 대안",
-          "optional": true
+          "text": "달군 팬에 식용유를 두르고 감자·당근을 센불로 4~6분 볶는다."
         },
         {
-          "text": "기름을 중불에 달궈 다진 마늘을 20~30초 볶아도 좋아요.",
-          "sourceRank": 3,
-          "evidenceNote": "최주부 마늘기름",
-          "optional": true
-        },
-        {
-          "text": "감자와 당근을 센불 4~6분 볶아요. 양파를 쓰면 감자가 투명해질 때 넣어요."
-        },
-        {
-          "text": "감자가 익으면 후추·고추를 넣고 간을 봐요."
-        },
-        {
-          "text": "굴소스 쓰면 마무리 소금 대신 조금 넣고 30초 볶아요.",
-          "optional": true,
-          "sourceRank": 3,
-          "evidenceNote": "최주부 굴소스 간"
-        },
-        {
-          "text": "식초는 끝에 넣어 10초 볶아도 돼요.",
-          "sourceRank": 2,
-          "evidenceNote": "알토란 식초",
-          "optional": true
-        },
-        {
-          "text": "불을 끄고 선택한 깨·참기름을 섞어요."
+          "text": "감자가 익으면 청양고추·후추·소금 한 꼬집을 넣어 간을 맞춘다."
         }
       ],
       "tipPoints": [
         {
-          "text": "절임 뒤 전분물을 버리고 헹구면 채가 덜 부서져요."
-        },
-        {
-          "text": "식초 마무리 또는 10초 데치기 선택.",
+          "text": "양파를 함께 볶고 마지막에 식초를 조금 넣어 짧게 볶으면 산뜻하다.",
           "sourceRank": 2,
-          "evidenceNote": "알토란"
+          "evidenceNote": "동일 공식 방송 458회 2023-10-08 원본 레시피 설명 https://www.youtube.com/watch?v=VuPr6Mt9N_o : 감자6, 양파1/4, 당근1/3, 청양고추2, 식초2큰술, 후추1큰술, 소금·식용유 약간. 10분 담금, 소금 넣은 끓는 물 10초 데치고 찬물에 헹굼, 고추·양파·당근·감자 볶고 소금·후추·식초. 10초 데치기는 TOP1 절임 대신 선택."
         },
         {
-          "text": "마늘기름과 굴소스로 감칠맛을 내요.",
+          "text": "기름에 다진 마늘을 먼저 볶고 감자가 투명해지면 굴소스를 조금 넣는다. 소금은 간을 본다.",
           "sourceRank": 3,
-          "evidenceNote": "최주부"
+          "evidenceNote": "제작자 설명: 감자1, 당근·양파 조금, 굴소스1밥숟가락, 깨1, 참기름1, 맛소금 조금, 마늘2알. 채 썰어 감자 물에 헹굼, 채소 맛소금 2~3분, 중불 마늘기름, 감자 투명해지면 당근·양파·굴소스 중강불, 불 끄고 깨·참기름. 굴소스는 짠맛 때문에 마무리 소금 대신 맛보며 감량; 2감자 기준 원본 배수와 달리 절임 감자용 시작량 편집."
         }
       ],
-      "handling": "녹색 부분이 심하거나 싹이 많이 난 감자는 사용하지 않아요. 소금·굴소스는 간을 보며 조절."
+      "handling": "감자는 굵기가 일정해야 골고루 익는다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 비룡 원본 기준 청양고추와 마무리 소금도 포함. TOP2 양파 식초, TOP3 마늘 굴소스. 추가 데침·깨·참기름 등 과다 선택 제외. / 이전 편집 기록: 녹색 부분이 심하거나 싹이 많이 난 감자는 사용하지 않아요. 소금·굴소스는 간을 보며 조절.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "ganjjajang": {
     "status": "recipe_ready",
@@ -31547,7 +30775,7 @@
   },
   "gyeran-guk": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-29",
+    "reviewedAt": "2027-01-02",
     "style": "5분 컷 계란국 (몽글몽글 계란·파)",
     "rankingMethod": "2026-12-29 공개 검색 원본/공개 집계 확인 후보 간 조회수 비교 (전수 순위 아님); 실제 재생 미확인.",
     "sources": [
@@ -31626,12 +30854,12 @@
           },
           {
             "id": "crab",
-            "name": "크래미",
+            "name": "맛살",
             "quantity": 1,
             "unit": "개",
-            "sourceRank": 3,
             "optional": true,
-            "evidenceNote": "원작 2인 레시피 크래미 1개"
+            "evidenceNote": "원작 2인 레시피 크래미 1개",
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -31665,64 +30893,54 @@
             "name": "감자전분",
             "quantity": 2,
             "unit": "작은술",
-            "sourceRank": 2,
             "optional": true,
-            "evidenceNote": "원작 2인 400mL에 전분2t, 소량부터 사용"
+            "evidenceNote": "원작 2인 400mL에 전분2t, 소량부터 사용",
+            "sourceRank": 2
           },
           {
             "id": "water",
-            "name": "물",
+            "name": "전분물용 물",
             "quantity": 3,
             "unit": "작은술",
-            "sourceRank": 2,
             "optional": true,
-            "evidenceNote": "전분물 2t:3t"
+            "evidenceNote": "전분물 2t:3t",
+            "sourceRank": 2
           }
         ]
       },
       "steps": [
         {
-          "text": "미리 만들어 둔 멸치다시마육수를 냄비에 붓고 끓인다. 달걀은 그릇에 풀고 대파는 얇게 썬다."
+          "text": "달걀을 풀고 대파를 송송 썬다."
         },
         {
-          "text": "다진 마늘과 새우젓국물, 참치액을 넣고 처음에는 양념을 덜 넣어 간을 본다."
+          "text": "멸치다시마육수에 마늘·새우젓국물을 넣어 끓인다."
         },
         {
-          "text": "조금 걸쭉한 국물을 원하면 감자전분을 찬물에 풀어 끓는 국물에 조금씩 넣어 농도를 맞춘다.",
-          "sourceRank": 2,
-          "evidenceNote": "원작 설명 전분물",
-          "optional": true
+          "text": "달걀물을 가늘게 둘러 붓고 잠시 두어 익힌다."
         },
         {
-          "text": "크래미를 넣을 때는 결대로 찢어 국물에 넣는다.",
-          "sourceRank": 3,
-          "evidenceNote": "원작 설명 크래미",
-          "optional": true
-        },
-        {
-          "text": "계란물을 끓는 육수에 천천히 두르고 계란이 익기 시작하면 가볍게 젓는다. 대파와 후추를 넣고 완전히 익혀 낸다."
+          "text": "대파·후추를 넣고 참치액으로 간을 맞춘 뒤 한소끔 끓인다."
         }
       ],
       "tipPoints": [
         {
-          "text": "미리 준비한 육수로 빠르게 끓인다."
-        },
-        {
-          "text": "전분물은 선택이며 소량씩 농도를 확인한다.",
+          "text": "감자전분과 찬물을 풀어 국에 넣으면 부드럽게 걸쭉해진다.",
           "sourceRank": 2,
-          "evidenceNote": "감자전분물",
-          "optional": true
+          "evidenceNote": "지난주 색인. 2인 물400ml, 계란2, 감자전분2t+물3t, 치킨파우더1t, 양파1/4, 국간장1t, 참기름1t, 통깨1t. 전분물 선택만 채택."
         },
         {
-          "text": "크래미를 결대로 찢어 넣으면 색과 풍미가 더해진다.",
+          "text": "맛살을 가늘게 찢어 넣고 달걀물을 부은 뒤 15초쯤 있다 저으면 몽글몽글하다.",
           "sourceRank": 3,
-          "evidenceNote": "원작자 크래미",
-          "optional": true
+          "evidenceNote": "12/03 집계, 원작 설명 물600ml, 달걀2, 코인육수2, 크래미1, 국간장1/2스푼, 파10cm, 참기름1/2스푼. 크래미 선택, 15초 뒤 젓기는 https://tubecookbook.com/recipe/xnUiqFqwfhE 확인."
         }
       ],
-      "handling": ""
+      "handling": "달걀물이 완전히 익을 때까지 끓인다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 양장금 하얀 계란국 2/3. TOP2 전분물, TOP3 크래미/15초. 참치액 간 보고 추가. / 이전 편집 기록: ",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "sigeumchi-doenjangguk": {
     "status": "recipe_ready",
@@ -34972,7 +34190,7 @@
   },
   "dakgomtang": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-29",
+    "reviewedAt": "2027-01-02",
     "style": "닭 한 마리로 우린 담백한 닭곰탕",
     "rankingMethod": "2026-12-29 원본 연결 공개 색인 조회수 비교. 조회수는 관측치 및 만 단위 반올림이며 전체 유튜브 전수 순위가 아님. 순살 급속/구이·닭다리 변형과 타인 레시피 재현은 제외.",
     "sources": [
@@ -35032,8 +34250,7 @@
             "id": "chicken",
             "name": "닭(9호)",
             "quantity": 0.75,
-            "unit": "마리",
-            "usage": "뼈 있는 닭, 절단해도 됨"
+            "unit": "마리"
           },
           {
             "id": "onion",
@@ -35051,8 +34268,7 @@
             "id": "water",
             "name": "물",
             "quantity": 2295,
-            "unit": "ml",
-            "usage": "닭이 잠기도록 냄비 조절"
+            "unit": "ml"
           },
           {
             "id": "rice",
@@ -35071,9 +34287,9 @@
             "name": "무",
             "quantity": 90,
             "unit": "g",
-            "sourceRank": 2,
             "optional": true,
-            "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
+            "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산.",
+            "sourceRank": 2
           },
           {
             "id": "herbs",
@@ -35081,9 +34297,9 @@
             "quantity": null,
             "unit": "",
             "amountText": "제품 사용량에 따라",
-            "sourceRank": 3,
             "optional": true,
-            "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+            "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절.",
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -35091,8 +34307,7 @@
             "id": "salt",
             "name": "꽃소금",
             "quantity": 0.75,
-            "unit": "큰술",
-            "usage": "조금씩 넣으며 간 조절"
+            "unit": "큰술"
           },
           {
             "id": "pepper",
@@ -35105,57 +34320,44 @@
       },
       "steps": [
         {
-          "text": "닭은 뼈와 살이 있는 상태로 준비한다. 배 안쪽의 내장 잔여물 및 눈에 띄는 지방을 제거하고 키친타월로 닦는다."
+          "text": "닭의 내장과 불필요한 지방을 정리하고 양파·육수용 대파와 물을 냄비에 넣는다."
         },
         {
-          "text": "한방 향을 좋아하면 닭을 삶기 전에 식용 삼계탕 약재를 제품 안내대로 준비해 냄비에 함께 넣는다.",
-          "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+          "text": "닭을 넣고 끓여 중불로 30분 삶는다."
         },
         {
-          "text": "큰 냄비에 닭·물·양파·육수용 대파를 넣어 끓이고 거품을 걷은 뒤 중불에서 약 30분 삶는다. 닭 속까지 완전히 익도록 중심 75℃ 이상 1분을 확인한다."
+          "text": "닭을 건져 살을 발라내고 뼈를 다시 넣어 30분 더 끓인다."
         },
         {
-          "text": "닭을 꺼내 한 김 식혀 살과 뼈를 분리한다. 살은 따로 두고 뼈를 육수에 다시 넣어 약 30분 더 끓이며 처음보다 국물이 진해지도록 졸인다."
+          "text": "육수를 걸러 닭살을 넣고 충분히 끓여 꽃소금·후추로 간한다."
         },
         {
-          "text": "뼈·양파·대파와 선택한 약재는 체로 걸러낸다. 꽃소금 조금씩 넣어 간을 맞춘다."
-        },
-        {
-          "text": "선택: 무를 작은 사각형으로 썰어 걸러낸 육수에 닭살과 함께 넣고 중불에서 10분, 무가 부드러워질 때까지 끓인다.",
-          "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
-        },
-        {
-          "text": "그릇에 밥과 찢은 닭살을 담고 뜨거운 국물을 부어 송송 썬 고명 대파·후추를 올린다."
+          "text": "밥 위에 닭살과 국물을 담고 송송 썬 대파를 올린다."
         }
       ],
       "tipPoints": [
         {
-          "text": "닭을 먼저 건져 살을 분리하고 뼈만 국물에 되넣어 추가로 끓이면 육수는 진해지고 살은 퍽퍽해지지 않는다."
-        },
-        {
-          "text": "무를 네모 썰어 닭살과 함께 마지막에 10분 익히면 더 시원한 국물을 즐길 수 있다.",
+          "text": "육수를 거른 후 네모 썬 무를 닭살과 넣어 중불 10분 더 익히면 시원하다.",
           "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "추추 원작: 발라낸 닭살을 걸러 낸 육수에 무120g과 함께 중불10분. 앱 3인분 무90g 환산."
+          "evidenceNote": "원본 연결 단계 기록 00:44, 육수 거른 뒤 무120g 네모 썬 것, 닭살 넣고 10분 중불 끓이기. 4인 기준 앱 3인 90g."
         },
         {
-          "text": "한방 향을 원하면 닭을 삶을 때 삼계탕 약재를 넣고 나중에 건져낸다.",
+          "text": "닭을 처음 삶을 때 삼계탕용 한방약재를 넣어 향을 더한다.",
           "sourceRank": 3,
-          "optional": true,
-          "evidenceNote": "성시경 원작 연계 조리 자료: 삼계탕용 약재를 넣어 한방 향을 더하는 선택. 앱은 포장지에 따른 양으로 조절."
+          "evidenceNote": "원본 연결 조리 3단계에서 삼계탕용 한방약재 선택. 다른 원본 연계 https://www.yumatchu.com/recipes/272 에도 한방약재 선택 명시."
         }
       ],
-      "handling": ""
+      "handling": "닭 중심이 75℃에서 1분 이상 익었는지 확인하고 사용한 도구를 세척한다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 백종원 4인 원본 0.75배. 닭 30분→뼈30분, 살 충분 가열. TOP2 무, TOP3 한방약재. 원본 기본 유지. / 이전 편집 기록: ",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "kongnamul-bap": {
     "status": "recipe_ready",
-    "reviewedAt": "2026-12-29",
+    "reviewedAt": "2027-01-02",
     "style": "고소한 콩나물밥",
     "rankingMethod": "2026-12-29 동일 요리 조리 유형 후보의 공개 링크 조회수 스냅샷(반올림 포함), 실시간·전수 순위 아님.",
     "sources": [
@@ -35220,8 +34422,8 @@
           {
             "id": "water",
             "name": "물",
-            "quantity": 180,
-            "unit": "ml"
+            "quantity": 1,
+            "unit": "종이컵"
           },
           {
             "id": "kelp",
@@ -35264,17 +34466,16 @@
             "name": "달걀",
             "quantity": 2,
             "unit": "개",
-            "sourceRank": 2,
             "optional": true,
-            "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+            "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용.",
+            "sourceRank": 2
           },
           {
             "id": "oil",
             "name": "식용유",
             "quantity": 0.5,
             "unit": "작은술",
-            "optional": true,
-            "usage": "달걀 프라이용"
+            "optional": true
           }
         ],
         "sauce": [
@@ -35282,8 +34483,7 @@
             "id": "soupsauce",
             "name": "국간장",
             "quantity": 1,
-            "unit": "큰술",
-            "usage": "고기 밑간"
+            "unit": "큰술"
           },
           {
             "id": "pepper",
@@ -35345,56 +34545,40 @@
       },
       "steps": [
         {
-          "text": "쌀을 깨끗이 씻어 물기를 뺀다. 콩나물은 씻고 당근은 다지며 표고는 얇게 썬다."
+          "text": "쌀을 씻어 물기를 빼고 콩나물·당근·표고·대파를 손질한다."
         },
         {
-          "text": "대파를 세로로 갈라 안쪽 심을 빼고 잘게 다지는 방법도 있다.",
-          "sourceRank": 3,
-          "evidenceNote": "요리공작소 01:02 대파 칼집 내 안쪽 심 제거 후 다지기.",
-          "optional": true
+          "text": "다진 소고기에 국간장·후추를 섞어 밑간한다."
         },
         {
-          "text": "기본 방식이면 대파를 그대로 잘게 다진다."
+          "text": "밥솥에 쌀·물·다시마를 넣고 고기·콩나물·대파·당근·표고를 올려 백미 취사한다."
         },
         {
-          "text": "다진 소고기를 국간장과 후추로 밑간한다. 밥솥에 쌀과 물, 다시마를 넣는다."
+          "text": "부추·청양고추·고춧가루·진간장·참기름·매실액·마늘·깨를 섞어 양념장을 만든다."
         },
         {
-          "text": "고기, 콩나물, 대파, 당근, 표고를 차례로 올려 백미 취사한다. 밥솥 용량에 맞춰 재료를 조절하고 고기는 충분히 익힌다."
-        },
-        {
-          "text": "부추와 청양고추를 썰어 진간장·고춧가루·참기름·매실액·마늘·깨에 섞는다."
-        },
-        {
-          "text": "취사가 끝나면 다시마를 건지고 밥을 섞어 양념장을 조금씩 넣어 비빈다."
-        },
-        {
-          "text": "기호에 따라 달걀 프라이를 완숙으로 익혀 밥 위에 올린다.",
-          "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+          "text": "취사가 끝나면 다시마를 건지고 고기가 충분히 익었는지 확인해 밥과 양념장을 비빈다."
         }
       ],
       "tipPoints": [
         {
-          "text": "콩나물 자체의 수분을 고려해 밥물을 줄인다."
-        },
-        {
-          "text": "달걀 프라이를 곁들이면 더 든든하다.",
+          "text": "달걀 프라이를 충분히 익혀 밥 위에 올리면 한 끼가 든든하다.",
           "sourceRank": 2,
-          "optional": true,
-          "evidenceNote": "망치 원작 반숙 달걀 곁들임; 안전하게 완숙으로 조리하는 가정용 응용."
+          "evidenceNote": "2~3인, 밥과 콩나물 고기에 달걀 프라이 고명 곁들임."
         },
         {
-          "text": "대파를 가르고 안쪽 심을 빼서 잘게 다질 수 있다.",
+          "text": "대파를 세로로 갈라 속심을 빼고 잘게 다지면 고명이 고르게 섞인다.",
           "sourceRank": 3,
-          "evidenceNote": "요리공작소 01:02 대파 칼집 내 안쪽 심 제거 후 다지기.",
-          "optional": true
+          "evidenceNote": "01:02 대파에 칼집 내 안쪽 심 제거하고 다짐."
         }
       ],
-      "handling": ""
+      "handling": "밥솥 용량보다 재료를 많이 넣지 않는다. 고기는 충분히 익힌다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 뚝딱 쌀400g 원본 절반, 물180ml=종이컵1. TOP2 달걀프라이, TOP3 파 다지기. 선택 외 원본 기본 유지. / 이전 편집 기록: ",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "mu-bap": {
     "status": "recipe_ready",
@@ -64813,7 +63997,7 @@
   },
   "dwaeji-galbi-jjim": {
     "status": "recipe_ready",
-    "reviewedAt": "2027-01-01",
+    "reviewedAt": "2027-01-02",
     "style": "국물 자작 매콤 돼지갈비찜",
     "rankingMethod": "2027-01-01 공개 원본 watch 페이지 viewCount 확인; 동일 뼈 돼지갈비 매운 찜 방식으로 비교. 매콤 등갈비(갈비 부위 다름), 먹방 제외. 전 유튜브 완전 순위 아님.",
     "sources": [
@@ -64879,8 +64063,7 @@
             "id": "water",
             "name": "물",
             "quantity": 337.5,
-            "unit": "ml",
-            "usage": "조림용, 데치기 물 별도"
+            "unit": "ml"
           },
           {
             "id": "potato",
@@ -64907,45 +64090,13 @@
             "unit": "개"
           },
           {
-            "id": "radish",
-            "name": "무",
-            "quantity": 150,
-            "unit": "g",
-            "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "무를 갈아 양념 베이스로",
-            "usage": "선택"
-          },
-          {
-            "id": "carrot",
-            "name": "당근",
-            "quantity": 0.5,
-            "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "king-oyster",
-            "name": "새송이버섯",
-            "quantity": 0.5,
-            "unit": "개",
-            "optional": true
-          },
-          {
-            "id": "enoki",
-            "name": "팽이버섯",
-            "quantity": 0.5,
-            "unit": "봉",
-            "optional": true
-          },
-          {
             "id": "beer",
             "name": "맥주",
             "quantity": 0.5,
             "unit": "캔",
             "optional": true,
-            "sourceRank": 3,
             "evidenceNote": "맥주 초벌",
-            "usage": "초벌용"
+            "sourceRank": 3
           },
           {
             "id": "peppercorn",
@@ -64954,7 +64105,7 @@
             "unit": "",
             "amountText": "약간",
             "optional": true,
-            "usage": "초벌용"
+            "sourceRank": 3
           }
         ],
         "sauce": [
@@ -64984,7 +64135,7 @@
           },
           {
             "id": "syrup",
-            "name": "올리고당 또는 물엿",
+            "name": "물엿",
             "quantity": 1.5,
             "unit": "큰술"
           },
@@ -64996,7 +64147,7 @@
           },
           {
             "id": "ginger",
-            "name": "다진 생강 또는 생강청",
+            "name": "다진 생강",
             "quantity": 0.375,
             "unit": "큰술"
           },
@@ -65025,39 +64176,13 @@
             "unit": "ml"
           },
           {
-            "id": "sugar",
-            "name": "설탕",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true,
-            "usage": "물엿 일부 대신 또는 초벌용"
-          },
-          {
-            "id": "salt",
-            "name": "소금",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true
-          },
-          {
             "id": "vinegar",
             "name": "식초",
             "quantity": 1,
             "unit": "큰술",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "겉면 설탕 식초 코팅"
-          },
-          {
-            "id": "tuna-extract",
-            "name": "참치액",
-            "quantity": 1,
-            "unit": "큰술",
-            "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "원작 참치액 양념",
-            "usage": "간장 일부 대신"
+            "evidenceNote": "겉면 설탕 식초 코팅",
+            "sourceRank": 2
           },
           {
             "id": "ketchup",
@@ -65065,103 +64190,50 @@
             "quantity": 2,
             "unit": "큰술",
             "optional": true,
-            "sourceRank": 2,
-            "evidenceNote": "원작 케첩 2~3큰술"
-          },
-          {
-            "id": "gochujang",
-            "name": "고추장",
-            "quantity": 30,
-            "unit": "g",
-            "optional": true,
-            "sourceRank": 3,
-            "evidenceNote": "원작 60g/6인",
-            "usage": "고춧가루 일부 대신"
-          },
-          {
-            "id": "pepper",
-            "name": "후추",
-            "quantity": null,
-            "unit": "",
-            "amountText": "약간",
-            "optional": true
-          },
-          {
-            "id": "dashida",
-            "name": "소고기 다시다",
-            "quantity": 5,
-            "unit": "g",
-            "optional": true,
-            "usage": "간장 일부 감량"
-          },
-          {
-            "id": "msg",
-            "name": "미원",
-            "quantity": 0.75,
-            "unit": "g",
-            "optional": true
+            "evidenceNote": "원작 케첩 2~3큰술",
+            "sourceRank": 2
           }
         ]
       },
       "steps": [
         {
-          "text": "갈비의 뼛가루를 제거하고 냉장 찬물에 1시간 담갔다가 건져 물기를 닦아요."
+          "text": "갈비를 냉장 찬물에 1시간 담갔다가 건져 뼛가루와 물기를 제거한다."
         },
         {
-          "text": "맥주·통후추·설탕을 넣은 물에 20분 데치는 방법도 있어요. 건져 물기를 닦아요.",
-          "sourceRank": 3,
-          "evidenceNote": "맥주 초벌",
-          "optional": true
+          "text": "감자·양파·대파·고추를 썰고 간장·고춧가루 두 종류·매실액·물엿·마늘·생강·깨·참기름에 물 1/3을 섞는다."
         },
         {
-          "text": "감자·양파는 큼직하게 썰고 파·고추는 송송 썰어요. 선택 당근·버섯도 손질해요."
+          "text": "팬에 기름을 두르고 갈비를 노릇하게 구워 맛술을 두른다."
         },
         {
-          "text": "진간장·고춧가루·매실액·물엿·마늘·생강·깨·참기름과 물의 1/3을 섞어요. 고추장 선택 시 고춧가루 일부를 줄여요."
+          "text": "양념 2/3와 남은 물 중 일부를 넣고 중불 15~20분 끓인다."
         },
         {
-          "text": "무를 사용할 때는 양파·고추 일부와 물을 조금 넣어 갈아 체에 내린 뒤 양념에 섞어요.",
-          "sourceRank": 3,
-          "evidenceNote": "무 양념 베이스",
-          "optional": true
+          "text": "감자·양파와 남은 양념 및 물을 넣고 중약불 10~15분 더 조린다."
         },
         {
-          "text": "팬에 기름을 두르고 갈비를 노릇하게 구워 맛술을 둘러요."
-        },
-        {
-          "text": "선택: 설탕과 식초를 써 1분 코팅해요. 이때 물엿은 줄이고 참치액·케첩으로 간장 일부를 대신해요.",
-          "sourceRank": 2,
-          "evidenceNote": "코팅 및 케첩",
-          "optional": true
-        },
-        {
-          "text": "양념 2/3와 남은 물의 2/3를 넣어 끓인 뒤 중불 15~20분 익혀요."
-        },
-        {
-          "text": "국물이 절반쯤 줄면 감자·양파·선택 당근, 나머지 양념과 물을 넣어 중약불 10~15분 더 익혀요."
-        },
-        {
-          "text": "갈비 중심까지 완전히 익고 부드러워질 때까지 필요시 물을 더해 약불로 익혀요. 선택 버섯을 넣어 익히고 대파·청양고추·깨로 마무리해요."
+          "text": "갈비와 감자가 부드럽고 고기 중심까지 익으면 대파·고추·깨를 넣어 마무리한다."
         }
       ],
       "tipPoints": [
         {
-          "text": "갈비를 먼저 구워 맛술로 잡내를 줄여요. 양념을 나눠 넣으면 조림 농도를 조절하기 좋아요."
-        },
-        {
-          "text": "설탕·식초 코팅, 참치액과 케첩은 선택하고 원래 양념 양을 줄여요.",
+          "text": "갈비를 구울 때 식초를 조금 넣고 양념에 케첩을 더하면 새콤달콤한 맛이 난다.",
           "sourceRank": 2,
-          "evidenceNote": "코팅과 케첩"
+          "evidenceNote": "3인 돼지갈비1kg, 양파1개, 파1쪽, 청양3개, 소금2꼬집, 설탕5T, 식초1T, 진간장5T, 참치액5T, 고춧가루3T, 마늘3T, 케첩3T(원작 재료표2T/과정3T), 물500ml, 후추. 기름 쪽부터 굽고 설탕 식초 1분 코팅→간장 참치액→채소, 고춧가루, 케첩→중약불 40분→센불 5분→파, 청양. 기본 양념을 유지하고 식초·케첩 선택, 설탕·참치액은 기존 감미료와 간장 일부 대체."
         },
         {
-          "text": "맥주 초벌, 무·양파·고추를 갈아 체에 걸러 양념 국물에 사용해요.",
+          "text": "핏물을 뺀 갈비를 맥주·통후추를 넣은 물에 20분 데쳐 건지면 잡내가 줄어든다.",
           "sourceRank": 3,
-          "evidenceNote": "맥주 초벌·무 베이스"
+          "evidenceNote": "6인 돼지갈비2kg, 무300g, 양파1개, 청양10개, 파2대, 당근1개, 감자2개, 새송이1개, 팽이1봉지, 맥주1캔, 통후추, 설탕62g(초벌 일부), 물180ml, 고춧가루100g, 진간장100ml, 맛술50ml, 고추장60g, 마늘60g, 생강4.5g, 후추, 다시다10g, 미원1.5g. 맥주 통후추 설탕 초벌 20분→무/고추/양파/물 갈아 체에 거름→갈비+감자 당근 파 및 양념→약불50분→버섯. 선택 재료·대체 조리로 반영. https://tenb.io/trends/keyword/%EB%A7%A4%EC%9A%B4-%EA%B0%88%EB%B9%84-%EC%B0%9C 제목과 조회수 순서 교차 확인."
         }
       ],
-      "handling": "3인 기준 TOP1은 4인량 0.75배. 핏물 담금 시간 별도. 선택 양념은 동시에 모두 더하지 않고 기존 간장·물엿·고춧가루 일부 대체. 센 매운맛은 청양고추 및 매운 고춧가루로 조절. 고기가 질기면 채소를 덜고 물을 보충해 익혀요."
+      "handling": "고기 중심 75℃에서 1분 이상 익히고 질기면 물을 보충해 더 끓인다."
     },
-    "releaseBasis": "content-first-user-approved-2026-12-29"
+    "releaseBasis": "content-first-user-approved-2026-12-29",
+    "auditNotes": "TOP1 쿡톡 매운 갈비 3/4 원본 양과 투입 시간. 물 분배 기존 모순 해결: 1/3 양념, 남은 물을 두 차례. TOP2 식초·케첩, TOP3 맥주·통후추 초벌. 부재료/고추장/조미료 과잉 선택 제외. / 이전 편집 기록: 3인 기준 TOP1은 4인량 0.75배. 핏물 담금 시간 별도. 선택 양념은 동시에 모두 더하지 않고 기존 간장·물엿·고춧가루 일부 대체. 센 매운맛은 청양고추 및 매운 고춧가루로 조절. 고기가 질기면 채소를 덜고 물을 보충해 익혀요.",
+    "newStandardReviewedAt": "2027-01-02",
+    "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
+    "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
   },
   "bajirak-guk": {
     "status": "recipe_ready",
