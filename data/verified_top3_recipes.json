@@ -2104,7 +2104,38 @@
             "sourceRank": 3
           }
         ],
-        "sauce": []
+        "sauce": [
+          {
+            "id": "shrimp",
+            "name": "새우젓",
+            "quantity": 2,
+            "unit": "큰술"
+          },
+          {
+            "id": "scallion-minced",
+            "name": "다진 파",
+            "quantity": 1,
+            "unit": "큰술"
+          },
+          {
+            "id": "red-pepper",
+            "name": "고춧가루",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "garlic-minced",
+            "name": "소스용 다진 마늘",
+            "quantity": 0.5,
+            "unit": "작은술"
+          },
+          {
+            "id": "dip-water",
+            "name": "소스용 물",
+            "quantity": 1,
+            "unit": "큰술"
+          }
+        ]
       },
       "steps": [
         {
@@ -2123,7 +2154,7 @@
           "text": "젓가락이 쉽게 들어가고 중심이 75℃에서 1분 이상 익으면 불을 끄고 20분 뜸 들인다."
         },
         {
-          "text": "5분 식혀 결 반대로 썰고 무말랭이무침을 곁들인다."
+          "text": "5분 식혀 결 반대로 썬다. 새우젓·다진 파·고춧가루·소스용 마늘·물을 섞어 무말랭이와 곁들인다."
         }
       ],
       "tipPoints": [
@@ -2141,7 +2172,7 @@
       "handling": "고기를 삶은 뒤 잠시 뜸 들이면 썰 때 육즙이 잘 유지된다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
-    "auditNotes": "TOP1 추추 3/4 원본, 무말랭이 유지. 기존 새우젓 소스는 1위 근거에 없는 별도 곁들임이므로 제거. TOP2 커피, TOP3 생강·올리고당/담기. 별도 소주·염도 조미 대체·두부 제외. / 이전 편집 기록: 미림/소주, 설탕/올리고당 택1. 소금은 기존 장류 일부 대체. 1위 시간을 유지하고 원본에 없는 두부용 물은 충분히 준비. 선택 핏물 빼는 시간 별도. 새우젓 양념은 앱 기존 보쌈 곁들임 유지.",
+    "auditNotes": "TOP1 추추 3/4 원본, 무말랭이 유지. 앱 제목에 명시된 기존 새우젓 소스는 별도 곁들임으로 정량 유지(1위 원본이라고 주장하지 않음). TOP2 커피, TOP3 생강·올리고당/담기. 별도 소주·염도 조미 대체·두부 제외. / 이전 편집 기록: 미림/소주, 설탕/올리고당 택1. 소금은 기존 장류 일부 대체. 1위 시간을 유지하고 원본에 없는 두부용 물은 충분히 준비. 선택 핏물 빼는 시간 별도. 새우젓 양념은 앱 기존 보쌈 곁들임 유지.",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "Previously recorded source evidence reviewed for TOP1 baseline and two distinct rank tips; historical observed view counts unchanged; playback unverified.",
     "reviewNotes": "2027-01-02 approved compact format. Existing source records preserved. Removed duplicate seasonings and optional alternative instructions from main process."
