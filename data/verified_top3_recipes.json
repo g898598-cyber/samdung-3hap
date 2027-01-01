@@ -193,7 +193,7 @@
       ],
       "tipPoints": [
         {
-          "text": "양파를 전자레인지에 4분 익혀 볶는 시간을 줄이고, 마무리에 초콜릿 5g.",
+          "text": "양파를 전자레인지에 4분 익혀 볶는 시간을 줄이고, 마무리에 초콜릿을 녹인다.",
           "sourceRank": 2,
           "evidenceNote": "기존 원본 스크립트 0:15~0:46 확인: 양파 전자레인지 약 4분, 중불로 볶고 설탕을 약간 넣기, 고기, 물과 카레, 버터와 초콜릿. 12/31 보조 원본 타임라인 연계 자료 https://www.recipio.kr/recipes/WwyLyMJ3 와 https://www.hemogry.com/recipes/61ffad7c-955b-4d6d-af32-c014f384c50f 에서 올리브유, 대패삼겹살/우삼겹, 고형카레, 설탕, 초콜릿, 달걀과 파슬리 고명 확인; 수량은 서로 차이가 있어 소량 선택재료는 3인 가정 편집 시작값으로 표시. 실제 재생 미확인."
         },
@@ -203,11 +203,12 @@
           "evidenceNote": "2026-12-28 KST 원작 영상 페이지 직접 조회 및 제작자 설명: 뒷다리300g, 물1.8L, 양파500g, 당근67g, 카레100g, 케첩40g, 식용유35g, 진간장20g, 버터20g. 보조 상세 03:06 비계 먼저 구워 기름을 내는 차별법. 연속재생은 미확인. 12/31 원작 설명의 조리순서 다시 확인: 비계를 먼저 노릇하게 볶고 살코기, 양파를 펼쳐 갈색 볶음, 진간장과 케첩을 팬에서 볶기, 토마토나 토마토주스 사용 시 함께 볶기, 물 추가해 끓이기, 버터 마무리."
         }
       ],
-      "handling": "원본의 3/5 환산. 기름·케첩은 가정용 계량. 초콜릿은 선택량으로 기존 편집값 유지. 다른 고기·토마토·설탕·고형카레 등은 별도 조리 변형 및 중복 단맛이라 제외."
+      "handling": "카레가루를 넣은 뒤 약불에서 저어 바닥이 타지 않게 한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "원본의 3/5 환산. 기름·케첩은 가정용 계량. 초콜릿은 선택량으로 기존 편집값 유지. 다른 고기·토마토·설탕·고형카레 등은 별도 조리 변형 및 중복 단맛이라 제외.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "ganjang-egg-rice": {
@@ -870,6 +871,22 @@
             "quantity": 120,
             "unit": "g",
             "optional": true
+          },
+          {
+            "id": "orange",
+            "name": "오렌지",
+            "quantity": 0.5,
+            "unit": "개",
+            "optional": true,
+            "evidenceNote": "원본 과일 양념"
+          },
+          {
+            "id": "mustard",
+            "name": "연겨자",
+            "quantity": 2.5,
+            "unit": "ml",
+            "optional": true,
+            "evidenceNote": "원본 연겨자, 편집 소량"
           }
         ]
       },
@@ -892,21 +909,22 @@
       ],
       "tipPoints": [
         {
-          "text": "연겨자 1/2t부터 넣어 톡 쏘는 맛을 낸다.",
+          "text": "연겨자를 조금씩 섞어 톡 쏘는 맛을 낸다.",
           "sourceRank": 2,
           "evidenceNote": "12/31 저장한 원본 쇼트 설명 재대조. 쫄면600g, 콩나물300g, 오이1, 양배추10장, 달걀3, 사과1, 배1, 설탕1T, 깨·참기름 약간. 양념 고추장1컵, 고춧가루0.5컵, 간장3T, 연겨자3T, 깻잎2~4장, 사이다1컵, 물엿7T, 2배식초7T, 마늘2T, 생강즙1T. 기본 TOP1 비율과 중복 또는 상충하는 양은 원값을 혼합하지 않으며 추가 고명·양념은 가정 편집 소량 선택."
         },
         {
-          "text": "사과에 오렌지 1/2개를 함께 갈고 깨를 빻아 넣는다.",
+          "text": "사과와 오렌지를 함께 갈고 깨를 빻아 넣는다.",
           "sourceRank": 3,
           "evidenceNote": "12/31 저장한 원본 설명 재대조: 2인 면400g, 콩나물200g, 양배추80g, 오이0.5개, 당근40g, 삶은달걀1. 양념 고춧가루3숟가락, 수북 고추장3, 설탕2, 진간장3, 마늘1, 사과0.5, 양파0.125, 오렌지0.5, 청양3, 매실청2, 2배식초3, 참기름1, 빻은 깨1숟가락. 원작 연결 https://www.hibonny.com/recipes/2_RCd4Ffwic 및 https://modurecipe.com/recipes/kim-dae-seok-jjolmyeon 에서 과일/양파/고추 갈기와 오이채, 면 물에 풀기 공정 교차 확인. 양념 과잉 방지 위해 TOP1 기준 및 선택량 사용."
         }
       ],
-      "handling": "원본 1인분을 2인으로 환산. 면 삶는 시간은 제품 표시 우선. 사과는 TOP1 선택이기도 하며 3위는 다른 과일과 갈아 쓰는 방식. 2위 추가 연겨자는 선택 비법, 원본 양념 대량 비율을 통째로 더하지 않는다. 사이다·물엿·매실청 등 중복 당류와 상충 농도 제외."
+      "handling": "면은 제품에 표시된 시간에 맞춰 삶는다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "원본 1인분을 2인으로 환산. 면 삶는 시간은 제품 표시 우선. 사과는 TOP1 선택이기도 하며 3위는 다른 과일과 갈아 쓰는 방식. 2위 추가 연겨자는 선택 비법, 원본 양념 대량 비율을 통째로 더하지 않는다. 사이다·물엿·매실청 등 중복 당류와 상충 농도 제외.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "kong-guksu": {
@@ -5019,7 +5037,7 @@
       ],
       "tipPoints": [
         {
-          "text": "데워 식힌 기름에 고춧가루 3/4T를 5분 우려 마지막에 섞는다.",
+          "text": "데워 식힌 기름에 고춧가루를 5분 우려 마지막에 섞는다.",
           "sourceRank": 2,
           "evidenceNote": "원작 영상 설명란 200g에 식용유3·고춧가루1·양파1/2·대파1/2·홍고추1·청양고추1(아이 제외)·진간장3·마늘1·설탕0.5·물엿2·참기름1·후추2꼬집·스테이크소스1·미림2·통깨1. 중불 기름 데워 식힌 뒤 고춧가루에 부어 5분, 약불 양념 끓이고 채소 1~2분·어묵 2~3분·고추기름 1분·고추와 깨 30초~1분. 매운 고추기름 방식은 기본 물볶음과 병행하지 않고 선택."
         },
@@ -5029,11 +5047,12 @@
           "evidenceNote": "원작 설명란 어묵6장300g·양파1/4·청양고추1·식용유3스푼·양조 또는 진간장1스푼10g·물엿3스푼39g·통깨1. 중불 달군 팬에 어묵 먼저 갈색으로 볶고 양파, 간장·물엿, 청양고추·깨. 간단형 선택시 굴소스·설탕 제외/조리 방식 대체."
         }
       ],
-      "handling": "원본 4인분에서 2인 환산. 고추기름은 기본 식용유 일부 사용, 원작 별도 매콤 양념과 간장물엿형은 통째로 합치지 않음."
+      "handling": "물기를 날린 뒤 기름을 넣어 튀지 않게 볶는다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "원본 4인분에서 2인 환산. 고추기름은 기본 식용유 일부 사용, 원작 별도 매콤 양념과 간장물엿형은 통째로 합치지 않음.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "galbi-jjim": {
@@ -12101,11 +12120,12 @@
           "evidenceNote": "무염 멸치 육수로 물 대체; 1/1 재검수: 직접 원본 설명 1인 참기름1숟가락·식용유2·파2·다짐육2·양파2·마늘1·고춧가루2·간장1·멸치다시마육수2종이컵·바지락 한줌·소금/설탕·순두부·애호박·달걀·대파/후추/청양고추. 팽이 마지막 자막 확인; 미상 양은 가정용 시작량."
         }
       ],
-      "handling": "순두부 TOP1 물·양념 비율 유지. 바지락은 벌어지도록 완전히 가열하고 열리지 않은 것은 버린다. 굴소스·참치액 등 중복 간 제외."
+      "handling": "바지락은 해감하고 충분히 익힌다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "순두부 TOP1 물·양념 비율 유지. 바지락은 벌어지도록 완전히 가열하고 열리지 않은 것은 버린다. 굴소스·참치액 등 중복 간 제외.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "tteokbokki-sauce": {
@@ -38545,11 +38565,12 @@
           "evidenceNote": "직접 원본 설명: 물400ml와 계란물400ml, 미림1T, 참치액1T, 소금·다시다 각 한 꼬집, 식소다1t. 900ml 뚝배기 물 센불로 끓여 계란물 붓고 바닥 저음, 가장자리 익으면 약불, 70%에 채소, 깊은 덮개 아주 약불 3분, 참기름1T. 영상 연결 레시피 05:36 양파·당근 적당량. 식소다 및 1:1 물은 다량 물 폭탄 조리 전용이어서 기본 TOP1 비율에 첨가하지 않고 별도 선택법으로 안내."
         }
       ],
-      "handling": "TOP1 물 60ml 유지. 다른 폭탄계란찜 전용 물 1:1·식소다·대체 조미료는 혼합하지 않음."
+      "handling": "달걀물이 남지 않게 완전히 익히고 장갑으로 뚜껑을 연다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "TOP1 물 60ml 유지. 다른 폭탄계란찜 전용 물 1:1·식소다·대체 조미료는 혼합하지 않음.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "kongjaban": {
@@ -58801,11 +58822,12 @@
           "evidenceNote": "원본 설명/공개 메타데이터 12/29 저장: 스팸, 달걀, 냄비 소스 간장4 설탕2 물4를 약불에서 15초 조리. 김 선택."
         }
       ],
-      "handling": "기본 양파 양념은 TOP1 비율. 3위 소스는 별도 선택, 양파에 간장·설탕을 중복 사용하지 않는다. 잔여 달걀물 없이 익힌다."
+      "handling": "햄의 간을 고려해 양파 간장 양을 조절한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "기본 양파 양념은 TOP1 비율. 3위 소스는 별도 선택, 양파에 간장·설탕을 중복 사용하지 않는다. 잔여 달걀물 없이 익힌다.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "tuna-kimchi-rice": {
@@ -58964,21 +58986,22 @@
       ],
       "tipPoints": [
         {
-          "text": "마요네즈 1T를 섞어 고소하게.",
+          "text": "마요네즈를 조금 섞어 고소하게.",
           "sourceRank": 2,
           "evidenceNote": "공개 Filmot 원본 영상 연결과 자동자막(2개월 전 색인) 조회 1.1M, 2020-10-04. 요리왕비룡이 직접 군대식 참치김치볶음밥을 실연하며 케첩과 마요네즈 넣는 조합 설명. 마요네즈만 기본 버터 대신 풍미용 선택 채택, 케첩은 3위 돈가스소스와 겹쳐 제외. 양은 앱 편집."
         },
         {
-          "text": "돈가스소스 1T로 감칠맛을 낸다. 간장은 줄여 간을 맞춘다.",
+          "text": "돈가스소스로 감칠맛을 낸다. 간장은 줄여 간을 맞춘다.",
           "sourceRank": 3,
           "evidenceNote": "직접 원본 설명과 조회수 보존 batch10_a_sources/4C5etiL9BAI.json: 참치기름째 김치·고추장·돈가스소스 볶음 후 밥·청양고추. 돈가스소스는 진간장 일부 대신 선택. 고추장과 고추는 맵기 중복으로 제외."
         }
       ],
-      "handling": "김치 염도에 맞춰 간장·설탕은 절반부터. 버터·마요네즈의 유지 중복 유의. 케첩·고추장·청양고추 등 별도 양념형은 강제 혼합하지 않음. 냉장밥은 전체 74℃ 이상 재가열."
+      "handling": "김치 염도에 맞춰 간장과 설탕을 조금씩 넣는다. 냉장밥은 74℃ 이상 재가열한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 recipe from previously recorded original evidence; TOP2/3 only distinct points. Historical source view counts retained; actual video playback unverified.",
+    "auditNotes": "김치 염도에 맞춰 간장·설탕은 절반부터. 버터·마요네즈의 유지 중복 유의. 케첩·고추장·청양고추 등 별도 양념형은 강제 혼합하지 않음. 냉장밥은 전체 74℃ 이상 재가열.",
     "reviewNotes": "2027-01-02 newest user-approved compact TOP1 baseline + distinctive rank2/3 points; all source records preserved. Older evidence remains dated. Removed alternate methods/duplicate seasoning from display; historical revision retained by Git."
   },
   "ganjang-chicken": {
