@@ -4768,8 +4768,7 @@
             "name": "양파",
             "quantity": 1,
             "unit": "개",
-            "optional": true,
-            "sourceRank": 2
+            "optional": true
           },
           {
             "id": "shiitake",
@@ -4836,8 +4835,7 @@
             "name": "식용유",
             "quantity": 2,
             "unit": "작은술",
-            "optional": true,
-            "sourceRank": 3
+            "optional": true
           }
         ]
       },
@@ -11214,8 +11212,7 @@
             "quantity": 0.5,
             "unit": "개",
             "optional": true,
-            "evidenceNote": "비룡 무 반개",
-            "sourceRank": 2
+            "evidenceNote": "비룡 무 반개"
           },
           {
             "id": "tofu",
@@ -11223,8 +11220,7 @@
             "quantity": 0.5,
             "unit": "모",
             "optional": true,
-            "evidenceNote": "비룡 두부 반모",
-            "sourceRank": 2
+            "evidenceNote": "비룡 두부 반모"
           }
         ],
         "sauce": [
@@ -11373,8 +11369,7 @@
             "name": "삶은 달걀",
             "quantity": 1,
             "unit": "개",
-            "optional": true,
-            "sourceRank": 3
+            "optional": true
           }
         ],
         "sauce": [
@@ -15299,8 +15294,7 @@
             "quantity": 0.5,
             "unit": "개",
             "optional": true,
-            "evidenceNote": "비룡 감자 추가",
-            "sourceRank": 2
+            "evidenceNote": "비룡 감자 추가"
           },
           {
             "id": "greens",
@@ -18152,8 +18146,7 @@
             "name": "청양고추",
             "quantity": 0.5,
             "unit": "개",
-            "optional": true,
-            "sourceRank": 3
+            "optional": true
           },
           {
             "id": "seaweed",
@@ -62508,8 +62501,7 @@
             "quantity": 7.5,
             "unit": "g",
             "optional": true,
-            "evidenceNote": "김대석 다시마 물 육수; 가정용 시작량",
-            "sourceRank": 3
+            "evidenceNote": "김대석 다시마 물 육수; 가정용 시작량"
           },
           {
             "id": "bone",
