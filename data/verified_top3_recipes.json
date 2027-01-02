@@ -28776,8 +28776,8 @@
           {
             "id": "water",
             "name": "물",
-            "quantity": 1.0,
-            "unit": "종이컵"
+            "quantity": 200,
+            "unit": "ml"
           },
           {
             "id": "oil",
@@ -28857,7 +28857,7 @@
       "handling": "국물이 너무 졸면 뜨거운 물을 조금 보충한다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
-    "auditNotes": "최주부 기본 양념/감자/물 비율 복원. 심방골 생강청·된장, 김대석 15분 밑간은 별도 팁.",
+    "auditNotes": "최주부 기본 양념/감자/물 비율 복원. 심방골 생강청·된장, 김대석 15분 밑간은 별도 팁. 앱 종이컵 표준 180ml와 원본별 잔 크기가 달라 물은 정확한 ml로 유지.",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 정량·조리 자체 재검토, TOP2/3 각 고유 비법만 3합포인트에 별도, 기본 목록·공정·인분·장보기 연동 검수. 기존 원본 조회수/실제 재생 관찰 날짜 유지.",
     "reviewNotes": "기존 원본 3개 증거에 맞춰 본문을 정리; 기본 재료 중복 및 선택 대체는 분리."
@@ -30182,8 +30182,8 @@
           {
             "id": "water",
             "name": "물",
-            "quantity": 4.0,
-            "unit": "종이컵"
+            "quantity": 800,
+            "unit": "ml"
           },
           {
             "id": "zucchini",
@@ -30301,10 +30301,10 @@
           "evidenceNote": "4개월전 색인. 원작 채널의 조리 설명: 무 소금 국물→양념→두부·호박·양파→오징어를 늦게 넣어 3분. 다른 유명인 레시피 원본으로 표시하지 않음. 기본보다 짧게 익히는 선택적 대안 순서로 적용."
         }
       ],
-      "handling": "청양고추와 홍고추는 원본 기본이며 맵기는 조절한다."
+      "handling": "고추 양은 원하는 매운맛에 맞춘다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
-    "auditNotes": "TOP1 무 먼저 볶고 2+5+5분. TOP2 생강즙과 별도 된장·육수 방식, TOP3 오징어 후투입은 별도 팁으로만.",
+    "auditNotes": "TOP1 무 먼저 볶고 2+5+5분. TOP2 생강즙과 별도 된장·육수 방식, TOP3 오징어 후투입은 별도 팁으로만. 앱 종이컵 표준 180ml와 원본별 잔 크기가 달라 물은 정확한 ml로 유지.",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 정량·조리 자체 재검토, TOP2/3 각 고유 비법만 3합포인트에 별도, 기본 목록·공정·인분·장보기 연동 검수. 기존 원본 조회수/실제 재생 관찰 날짜 유지.",
     "reviewNotes": "기존 원본 3개 증거에 맞춰 본문을 정리; 기본 재료 중복 및 선택 대체는 분리."
@@ -30590,8 +30590,8 @@
           {
             "id": "water",
             "name": "물",
-            "quantity": 3.0,
-            "unit": "종이컵"
+            "quantity": 600,
+            "unit": "ml"
           },
           {
             "id": "anchovy",
@@ -30680,7 +30680,7 @@
       "handling": "육수는 처음 물의 약 5/6이 남도록 맞춘다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
-    "auditNotes": "TOP1 사각어묵 5장, 육수용 야채와 양념 전량, 무 다시 넣기는 TOP2 팁. 원본 불명 후추 제거.",
+    "auditNotes": "TOP1 사각어묵 5장, 육수용 야채와 양념 전량, 무 다시 넣기는 TOP2 팁. 원본 불명 후추 제거. 앱 종이컵 표준 180ml와 원본별 잔 크기가 달라 물은 정확한 ml로 유지.",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 정량·조리 자체 재검토, TOP2/3 각 고유 비법만 3합포인트에 별도, 기본 목록·공정·인분·장보기 연동 검수. 기존 원본 조회수/실제 재생 관찰 날짜 유지.",
     "reviewNotes": "기존 원본 3개 증거에 맞춰 본문을 정리; 기본 재료 중복 및 선택 대체는 분리."
@@ -59981,8 +59981,8 @@
           {
             "id": "water",
             "name": "물",
-            "quantity": 4.0,
-            "unit": "종이컵"
+            "quantity": 800,
+            "unit": "ml"
           }
         ],
         "sauce": [
@@ -60049,7 +60049,7 @@
       "handling": "콩나물은 풋내 없이 충분히 익힌다."
     },
     "releaseBasis": "content-first-user-approved-2026-12-29",
-    "auditNotes": "비타민밥상 4인 반량. TOP2 직접육수/쑥갓/맛술, TOP3 두부와 참치액 대체는 팁.",
+    "auditNotes": "비타민밥상 4인 반량. TOP2 직접육수/쑥갓/맛술, TOP3 두부와 참치액 대체는 팁. 앱 종이컵 표준 180ml와 원본별 잔 크기가 달라 물은 정확한 ml로 유지.",
     "newStandardReviewedAt": "2027-01-02",
     "newStandardBasis": "TOP1 정량·조리 자체 재검토, TOP2/3 각 고유 비법만 3합포인트에 별도, 기본 목록·공정·인분·장보기 연동 검수. 기존 원본 조회수/실제 재생 관찰 날짜 유지.",
     "reviewNotes": "기존 원본 3개 증거에 맞춰 본문을 정리; 기본 재료 중복 및 선택 대체는 분리."
